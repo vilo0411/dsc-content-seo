@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio project</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1b1f24;--muted:#5d6670;--line:#dde1e6;--accent:#2f5d8a;--warn:#9a5b00}
+@media (prefers-color-scheme:dark){:root{--bg:#14171a;--card:#1d2125;--ink:#e8eaed;--muted:#9aa3ad;--line:#30363d;--accent:#8ab4e0;--warn:#e0a84a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1100px;margin:0 auto;padding:32px 16px}h1{margin:0 0 4px;font-size:24px}
+.muted{color:var(--muted);margin:4px 0}code{font-size:13px}
+.sum{display:flex;gap:24px;flex-wrap:wrap;margin:16px 0 24px}.sum b{font-size:22px;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}.card.active{border-color:var(--accent)}
+.card header{display:flex;justify-content:space-between;align-items:center;gap:8px}.card h2{font-size:17px;margin:0}
+.badge{font-size:12px;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:1px 8px}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}.kpi div{border:1px solid var(--line);border-radius:8px;padding:6px 8px}
+.kpi dt{font-size:12px;color:var(--muted)}.kpi dd{margin:0;font-size:18px;font-weight:600}.kpi .warn dd{color:var(--warn)}
+.open{color:var(--accent);font-weight:600;text-decoration:none}
+@media (max-width:480px){.kpi{grid-template-columns:repeat(2,1fr)}}
+</style></head><body><main>
+<h1>Portfolio project</h1>
+<p class="muted">2 project · sinh 2026-11-29 09:35 bởi <code>scripts/build_portfolio.py</code> · đổi project: <code>python scripts/project.py use &lt;slug&gt;</code></p>
+<div class="sum"><div><b>3</b>bài chờ duyệt</div><div><b>3</b>bản nháp kênh chờ duyệt</div><div><b>110</b>việc 7 ngày qua</div></div>
+<section class="grid"><article class="card active"><header><h2>Chứng khoán DSC</h2><span class="badge">đang chọn</span></header><p class="muted"><code>dsc</code> · https://www.dsc.com.vn · finance-vn · finance-vn</p><dl class="kpi"><div class="warn"><dt>Chờ duyệt bài</dt><dd>3</dd></div><div class="warn"><dt>Chờ duyệt kênh</dt><dd>3</dd></div><div class=""><dt>Đang làm</dt><dd>7</dd></div><div class=""><dt>Bài live</dt><dd>846</dd></div></dl><p class="muted">7 ngày: 104 việc (SEO 88 · Campaign 1 · Meta Ads 1 · Landing 1 · Social 1 · Creative 1 · Analytics 7 · Thị trường 4) · 30 ngày: 169</p><p class="muted">Hoạt động gần nhất 2026-11-27 11:15 · dashboard dựng 2026-11-29 09:35</p><a class="open" href="../projects/dsc/knowledge/0-dashboard/index.html">Mở dashboard →</a></article><article class="card"><header><h2>Thư Viện Dược Liệu</h2></header><p class="muted"><code>duoc-lieu</code> · https://duoclieu.nguyenvietloc.com · duoc-lieu-vn · duoc-lieu-vn</p><dl class="kpi"><div class=""><dt>Chờ duyệt bài</dt><dd>0</dd></div><div class=""><dt>Chờ duyệt kênh</dt><dd>0</dd></div><div class=""><dt>Đang làm</dt><dd>0</dd></div><div class=""><dt>Bài live</dt><dd>165</dd></div></dl><p class="muted">7 ngày: 6 việc (SEO 6) · 30 ngày: 6</p><p class="muted">Hoạt động gần nhất 2026-11-29 09:31 · dashboard dựng 2026-11-29 09:35</p><a class="open" href="../projects/duoc-lieu/knowledge/0-dashboard/index.html">Mở dashboard →</a></article></section>
+</main></body></html>

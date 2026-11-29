@@ -1,0 +1,464 @@
+{
+  "generated_at": "2026-11-29T09:35:11+07:00",
+  "snapshot": "Không rõ",
+  "snapshot_mode": null,
+  "tasks": [
+    {
+      "name": "Theo dõi đối thủ",
+      "group": "Đối thủ",
+      "source": "knowledge/2-market/competitors/competitors.json",
+      "state": "Chưa chạy tuần này",
+      "evidence": "Báo cáo gần nhất: chưa có · 0 bài mới của đối thủ tuần 2026-W48.",
+      "next_step": "/competitor-watch (competitor_watch.py run → report), rồi đưa chủ đề \"Thư Viện Dược Liệu chưa có\" vào /keyword-plan."
+    },
+    {
+      "name": "Báo cáo tháng 2026-10",
+      "group": "Đo lường",
+      "source": "knowledge/5-analytics/kpi-definitions.md",
+      "state": "Đến hạn",
+      "evidence": "Lead, CPL SEO, CPA Ads theo kpi-definitions.md.",
+      "next_step": "/analytics-report 2026-10"
+    },
+    {
+      "name": "Bản nháp kênh khác chờ duyệt",
+      "group": "Kênh khác",
+      "source": "knowledge/4-channels/README.md",
+      "state": "Đạt trong snapshot",
+      "evidence": "Ads / email / landing / social có Status: Draft.",
+      "next_step": "Duyệt → đổi Status: Approved; agent không tự đăng / gửi.",
+      "details": ""
+    },
+    {
+      "name": "Bản Final chưa ghi nhận live",
+      "group": "Sau publish",
+      "source": "knowledge/3-seo/logs/publish-ledger.csv",
+      "state": "Không có mục thiếu mốc",
+      "evidence": "0 bài thiếu mốc first_live trong ledger; seed là mốc nhập lịch sử.",
+      "next_step": "Đối chiếu CMS, publish rồi sync; Finalized chưa có nghĩa là đã lên web.",
+      "details": ""
+    },
+    {
+      "name": "Bài live chưa ghi nhận backfill",
+      "group": "Sau publish",
+      "source": "knowledge/3-seo/logs/publish-ledger.csv",
+      "state": "Không có mục thiếu mốc",
+      "evidence": "0 bài thiếu mốc backfill_done trong ledger; seed là mốc nhập lịch sử.",
+      "next_step": "Gom backfill bằng /weekly, xác minh rồi ghi nhận vào ledger.",
+      "details": ""
+    },
+    {
+      "name": "Bài live chưa ghi nhận kiểm tra GSC",
+      "group": "Sau publish",
+      "source": "knowledge/3-seo/logs/publish-ledger.csv",
+      "state": "Không có mục thiếu mốc",
+      "evidence": "0 bài thiếu mốc gsc_checked trong ledger; seed là mốc nhập lịch sử.",
+      "next_step": "Chạy /weekly để lọc bài đến hạn 28–56 ngày; danh sách này gồm cả bài chưa đến hạn.",
+      "details": ""
+    },
+    {
+      "name": "Content audit: xóa / sửa / gộp",
+      "group": "Content audit",
+      "source": "knowledge/3-seo/content/audits/content-audit-2026-11-05/tracker.html",
+      "state": "Tiến độ ở trình duyệt",
+      "evidence": "Tracker lưu localStorage và có Xuất/Nhập tiến độ; chưa có bản xuất chung trong repo.",
+      "next_step": "Mở tracker trên trình duyệt đã dùng; xuất tiến độ để đối chiếu. Chưa suy ra hoàn tất từ file báo cáo."
+    },
+    {
+      "name": "Registry bài viết",
+      "group": "Dữ liệu",
+      "source": "knowledge/3-seo/strategy/pages.csv",
+      "state": "Đạt trong snapshot",
+      "evidence": "166 URL · 165 live · 1 bài Final chờ đăng · 0 Finalized không có file Final · 0 key chính trùng · 0 chưa có cluster.",
+      "next_step": "Chờ đăng: xem mục \"Chờ publish\" của weekly_review.py. Lỗi dữ liệu: python scripts/registry.py check → sửa slug / status / cluster; trùng key → cân nhắc gộp (301).",
+      "details": "chờ đăng: ky-thuat-trong-actiso"
+    },
+    {
+      "name": "Backlog có trạng thái lệch nguồn chính",
+      "group": "Dữ liệu tiến độ",
+      "source": "knowledge/3-seo/strategy/sprint-backlog.md",
+      "state": "Không thấy lệch ở từ khóa khớp chính xác",
+      "evidence": "0 từ khóa khớp chính xác nhưng khác trạng thái. Nguồn trạng thái bài: strategy/pages.csv (topic_status.py).",
+      "next_step": "Tra trạng thái bằng python scripts/topic_status.py <slug>; backlog cũ chỉ để tham khảo.",
+      "details": ""
+    }
+  ],
+  "catalog": [
+    {
+      "path": "knowledge/3-seo/strategy/Keyword_Mindmap_Structured.xlsx",
+      "name": "Keyword_Mindmap_Structured.xlsx",
+      "group": "SEO strategy",
+      "archived": false
+    },
+    {
+      "path": "knowledge/3-seo/strategy/anchor-index.md",
+      "name": "anchor-index.md",
+      "group": "SEO strategy",
+      "archived": false
+    },
+    {
+      "path": "knowledge/3-seo/strategy/pages.csv",
+      "name": "pages.csv",
+      "group": "SEO strategy",
+      "archived": false
+    },
+    {
+      "path": "knowledge/3-seo/strategy/published-content-index.md",
+      "name": "published-content-index.md",
+      "group": "SEO strategy",
+      "archived": false
+    },
+    {
+      "path": "knowledge/3-seo/strategy/rules-summary.md",
+      "name": "rules-summary.md",
+      "group": "SEO strategy",
+      "archived": false
+    },
+    {
+      "path": "knowledge/3-seo/strategy/sprint-backlog.md",
+      "name": "sprint-backlog.md",
+      "group": "SEO strategy",
+      "archived": false
+    },
+    {
+      "path": "knowledge/3-seo/strategy/taxonomy.json",
+      "name": "taxonomy.json",
+      "group": "SEO strategy",
+      "archived": false
+    },
+    {
+      "path": "knowledge/3-seo/strategy/topical-map-duoc-lieu.csv",
+      "name": "topical-map-duoc-lieu.csv",
+      "group": "SEO strategy",
+      "archived": false
+    },
+    {
+      "path": "knowledge/3-seo/strategy/topical_map_analysis.md",
+      "name": "topical_map_analysis.md",
+      "group": "SEO strategy",
+      "archived": false
+    },
+    {
+      "path": "knowledge/3-seo/logs/progress-log.md",
+      "name": "progress-log.md",
+      "group": "Log",
+      "archived": false
+    },
+    {
+      "path": "knowledge/3-seo/logs/revision-log.md",
+      "name": "revision-log.md",
+      "group": "Log",
+      "archived": false
+    },
+    {
+      "path": "knowledge/3-seo/logs/site-sync.json",
+      "name": "site-sync.json",
+      "group": "Log",
+      "archived": false
+    },
+    {
+      "path": "knowledge/2-market/competitor-landscape.md",
+      "name": "competitor-landscape.md",
+      "group": "Thị trường & đối thủ",
+      "archived": false
+    },
+    {
+      "path": "knowledge/2-market/competitors/competitors.json",
+      "name": "competitors.json",
+      "group": "Thị trường & đối thủ",
+      "archived": false
+    },
+    {
+      "path": "knowledge/logs/activity/2026-11.jsonl",
+      "name": "2026-11.jsonl",
+      "group": "Log",
+      "archived": false
+    },
+    {
+      "path": "knowledge/3-seo/strategy/pages.csv",
+      "name": "pages.csv",
+      "group": "Nội dung",
+      "archived": false
+    },
+    {
+      "path": "knowledge/3-seo/strategy/sprint-backlog.md",
+      "name": "sprint-backlog.md",
+      "group": "Nội dung",
+      "archived": false
+    },
+    {
+      "path": "knowledge/0-dashboard/cms.html",
+      "name": "cms.html",
+      "group": "Nội dung",
+      "archived": false
+    }
+  ],
+  "stats": {
+    "in_progress": 0,
+    "competitor_new": 0,
+    "channel_drafts": 0,
+    "approvals": 0,
+    "channel_pending": 0
+  },
+  "activity_recent": [
+    {
+      "ts": "2026-11-29T09:31:42",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "site_sync",
+      "action": "sync",
+      "target": "benh-kham-la",
+      "path": "knowledge/3-seo/logs/site-sync.json",
+      "note": "pull 1 bài"
+    },
+    {
+      "ts": "2026-11-29T09:31:32",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "site_sync",
+      "action": "sync",
+      "target": "benh-kham-la",
+      "path": "knowledge/3-seo/logs/site-sync.json",
+      "note": "pull 1 bài"
+    },
+    {
+      "ts": "2026-11-29T09:31:20",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "site_sync",
+      "action": "publish",
+      "target": "benh-kham-la",
+      "path": "knowledge/3-seo/logs/site-sync.json",
+      "note": "push 1 bài"
+    },
+    {
+      "ts": "2026-11-29T09:29:30",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "qa_gate",
+      "action": "qa",
+      "target": "benh-kham-la",
+      "path": "knowledge/3-seo/content/3-finalized/Final-benh-kham-la.md",
+      "result": "FAIL"
+    },
+    {
+      "ts": "2026-11-29T09:28:50",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "qa_gate",
+      "action": "qa",
+      "target": "benh-kham-la",
+      "path": "knowledge/3-seo/content/3-finalized/Final-benh-kham-la.md",
+      "result": "FAIL"
+    },
+    {
+      "ts": "2026-11-29T09:28:34",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "site_sync",
+      "action": "sync",
+      "target": "bao-quan-duoc-lieu,benh-dom-la,benh-heo-xanh-heo-vang,benh-kham-la,benh-lo-co-re-thoi-re,benh-moc-suong,benh-moc-xam-muoi-den,benh-nut-than-xi-mu,benh-phan-trang,benh-ri-sat,benh-than-thu,cac-loai-dat",
+      "path": "knowledge/3-seo/logs/site-sync.json",
+      "note": "pull 166 bài"
+    }
+  ],
+  "activity_counts": {
+    "seo": {
+      "d7": 6,
+      "d30": 6,
+      "last": "2026-11-29T09:31:42"
+    }
+  },
+  "channels": [
+    {
+      "domain": "seo",
+      "label": "SEO",
+      "metrics": [
+        [
+          "Đang làm",
+          0
+        ],
+        [
+          "Chờ duyệt outline",
+          0
+        ],
+        [
+          "Chờ duyệt bài",
+          0
+        ],
+        [
+          "Live",
+          165
+        ]
+      ],
+      "d7": 6,
+      "d30": 6,
+      "last": "2026-11-29 09:31"
+    },
+    {
+      "domain": "campaign",
+      "label": "Campaign",
+      "metrics": [
+        [
+          "Job",
+          0
+        ],
+        [
+          "Chờ duyệt",
+          0
+        ],
+        [
+          "Live",
+          0
+        ],
+        [
+          "Nháp trong job",
+          0
+        ]
+      ],
+      "d7": 0,
+      "d30": 0,
+      "last": ""
+    },
+    {
+      "domain": "ads-meta",
+      "label": "Meta Ads",
+      "metrics": [
+        [
+          "Nháp chờ duyệt",
+          0
+        ],
+        [
+          "Review",
+          0
+        ]
+      ],
+      "d7": 0,
+      "d30": 0,
+      "last": ""
+    },
+    {
+      "domain": "ads-google",
+      "label": "Google Ads",
+      "metrics": [
+        [
+          "File kênh",
+          0
+        ],
+        [
+          "Nháp",
+          0
+        ]
+      ],
+      "d7": 0,
+      "d30": 0,
+      "last": ""
+    },
+    {
+      "domain": "email",
+      "label": "Email",
+      "metrics": [
+        [
+          "File kênh",
+          0
+        ],
+        [
+          "Nháp",
+          0
+        ]
+      ],
+      "d7": 0,
+      "d30": 0,
+      "last": ""
+    },
+    {
+      "domain": "landing",
+      "label": "Landing",
+      "metrics": [
+        [
+          "File kênh",
+          0
+        ],
+        [
+          "Nháp",
+          0
+        ]
+      ],
+      "d7": 0,
+      "d30": 0,
+      "last": ""
+    },
+    {
+      "domain": "social",
+      "label": "Social",
+      "metrics": [
+        [
+          "Syndication",
+          0
+        ],
+        [
+          "Post trong job",
+          0
+        ]
+      ],
+      "d7": 0,
+      "d30": 0,
+      "last": ""
+    },
+    {
+      "domain": "creative",
+      "label": "Creative",
+      "metrics": [
+        [
+          "Bộ creative",
+          0
+        ],
+        [
+          "Lần duyệt",
+          0
+        ]
+      ],
+      "d7": 0,
+      "d30": 0,
+      "last": ""
+    },
+    {
+      "domain": "analytics",
+      "label": "Analytics",
+      "metrics": [
+        [
+          "Báo cáo tháng mới nhất",
+          "—"
+        ],
+        [
+          "Weekly mới nhất",
+          "—"
+        ]
+      ],
+      "d7": 0,
+      "d30": 0,
+      "last": ""
+    },
+    {
+      "domain": "market",
+      "label": "Thị trường",
+      "metrics": [
+        [
+          "Watch mới nhất",
+          "—"
+        ],
+        [
+          "Profile",
+          0
+        ],
+        [
+          "Research",
+          0
+        ]
+      ],
+      "d7": 0,
+      "d30": 0,
+      "last": ""
+    }
+  ],
+  "channel_pending": []
+}
