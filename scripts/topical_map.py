@@ -13,17 +13,18 @@ Re-run after `sync_live.py` (links changed) or `page_groups.py report` (new GSC/
 from __future__ import annotations
 
 import csv
+import html
 import json
 import re
 import sys
 from collections import Counter, defaultdict
 from datetime import date
 
-from _common import PIPELINE_DIR, ROOT, setup_utf8
+from _common import PIPELINE_DIR, ROOT, setup_utf8, PROOT, relp, KB_URL, BRAND_NAME, CONTENT_PATH
 from page_groups import CLUSTERS, SUBGROUPS, TOPICS, OUT_AUDIT, OUT_GROUPS, sg_key
 
 LINK_CLUSTERS = PIPELINE_DIR / "strategy/taxonomy.json"
-LINKS = ROOT / "knowledge/raw/live/links.csv"
+LINKS = PROOT / "knowledge/raw/live/links.csv"
 OUT = PIPELINE_DIR / "strategy/topical-map.html"
 REG_TO_CLUSTER = {"mo-tai-khoan": "1", "cach-choi-chung-khoan": "2"}  # c3-… → "3" etc. parsed from the id
 
@@ -37,13 +38,15 @@ def fnum(x, default=0.0):
 
 def build_data() -> dict:
     src = OUT_AUDIT if OUT_AUDIT.exists() else OUT_GROUPS
+    if not src.exists():
+        sys.exit(f"Chưa có {relp(OUT_GROUPS)} — chạy `python scripts/page_groups.py build` trước (cần sitemap + taxonomy).")
     rows = list(csv.DictReader(open(src, encoding="utf-8")))
     reg = json.loads(LINK_CLUSTERS.read_text(encoding="utf-8"))["clusters"]
 
     ctx: dict[str, set] = defaultdict(set)
     for r in csv.DictReader(open(LINKS, encoding="utf-8-sig")):
         if r["kind"] == "contextual":
-            m = re.search(r"/kien-thuc/([a-z0-9-]+)", r["to"])
+            m = re.search(re.escape(CONTENT_PATH) + r"([a-z0-9-]+)", r["to"])
             if m and m.group(1) != r["from"]:
                 ctx[r["from"]].add(m.group(1))
     sg_of = {r["slug"]: r["subgroup"] for r in rows}
@@ -110,7 +113,7 @@ def build_data() -> dict:
 
 TEMPLATE = r"""<!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Topical map — Chứng khoán DSC</title>
+<title>Topical map — __NAME__</title>
 <style>
 /* Brand: knowledge/1-brand/DESIGN.md — Plus Jakarta Sans, DSC palette only, no red (bad = gunmetal / neutral) */
 @font-face{font-family:"Plus Jakarta Sans";src:url("../../1-brand/assets/fonts/PlusJakartaSans-VF.ttf") format("truetype");font-weight:200 800;font-display:swap}
@@ -170,7 +173,7 @@ a{color:inherit}.tip{position:fixed;pointer-events:none;background:var(--surface
 .bridge{font-size:11.5px;color:var(--text-secondary);margin-top:3px}.warnb{color:var(--critical);font-weight:600}
 </style></head>
 <body><div class="viz-root">
-<header><img src="../../1-brand/assets/logos/logo-for-light-bg.png" alt="Chứng khoán DSC"><div><h1>Topical map</h1>
+<header><img src="../../1-brand/assets/logos/logo-for-light-bg.png" alt="__NAME__"><div><h1>Topical map</h1>
 <div class="sub" id="meta"></div></div><a class="back" href="../../0-dashboard/index.html#strategy">← Bảng điều hành</a></header>
 <div class="bar">
  <span class="seg" id="view"><button data-v="site" class="on">Bản đồ site</button><button data-v="graph">Cấu trúc link chuẩn</button><button data-v="live">Link đang có trên web</button><button data-v="list">Bảng nhóm bài</button></span>
@@ -186,7 +189,7 @@ a{color:inherit}.tip{position:fixed;pointer-events:none;background:var(--surface
 <div class="tip" id="tip"></div>
 </div>
 <script>
-const D=__DATA__;
+const D=__DATA__, KB=__KB__;
 const $=s=>document.querySelector(s), fmt=n=>(n||0).toLocaleString("vi-VN"), pct=(a,b)=>b?Math.round((a-b)/b*100):null;
 let mode="link", lab="", q="", selSg=null, sortKey="pr", sortDir=-1;
 const A=D.arts, byG={}; A.forEach(a=>(byG[a.g]=byG[a.g]||[]).push(a));
@@ -228,7 +231,7 @@ function renderList(){ let h="";
   h+=`<div class="card" id="c${cl}"><div class="ch"><h2>C${cl}. ${name}</h2>
    <span class="kpi"><b>${a.n}</b> bài · <b>${fmt(a.cl)}</b> clicks ${dtxt(a.d)} · CTR ${a.ctr.toFixed(2)}% · link trong cụm <b>${outC?Math.round(inC/outC*100):0}%</b> · 0 inlink ngữ cảnh: <b>${a.orph}</b></span></div>
    <div class="pill">${P.slug?`<span class="d pillar" style="width:14px;height:14px;background:var(--${col(pa||{r:"pillar"})[0]})"></span>
-     <span>Pillar <a href="https://www.dsc.com.vn/kien-thuc/${P.slug}" target="_blank">${P.slug}</a>${pa?` · ${fmt(pa.cl)} clicks · pos ${pa.pos??"–"}`:""} · link xuống hub <b>${P.hubs_linked}/${P.hubs}</b></span>`
+     <span>Pillar <a href="${KB}${P.slug}" target="_blank">${P.slug}</a>${pa?` · ${fmt(pa.cl)} clicks · pos ${pa.pos??"–"}`:""} · link xuống hub <b>${P.hubs_linked}/${P.hubs}</b></span>`
      :`<span class="ph">Chưa có pillar</span>`}
      <span title="Tỷ lệ bài trong cụm (hub+spoke) đủ link / thiếu hub / thiếu pillar" class="health"><i style="width:${okw}px;background:var(--good)"></i><i style="width:${hw}px;background:var(--warning)"></i><i style="width:${pw}px;background:var(--critical)"></i></span>
      <span>${a.ok}/${a.sp} đủ link${a.noreg?` · ${a.noreg} chưa vào registry`:""}</span>${P.note?`<span>· ${P.note}</span>`:""}</div>`;
@@ -250,9 +253,9 @@ function panel(){
  $("#panel").innerHTML=`<p class="note"><a href="#" id="back">← Thứ tự audit</a></p>
   <h2 style="font-size:15px;margin:0 0 4px"><span class="rank">${rk[selSg]}</span>${selSg} ${D.subgroups[selSg]||""}</h2>
   <div class="kpi">${s.n} bài · <b>${fmt(s.cl)}</b> clicks ${dtxt(s.d)} · CTR ${s.ctr.toFixed(2)}% · thiếu link pillar ${s.np} · thiếu hub ${s.nh}${s.noreg?` · chưa registry ${s.noreg}`:""}</div>
-  <div class="note">Hub: ${hub?`<a target="_blank" href="https://www.dsc.com.vn/kien-thuc/${hub.s}">${hub.s}</a>`:"chưa có"}</div><div style="margin:6px 0">${L}</div>
+  <div class="note">Hub: ${hub?`<a target="_blank" href="${KB}${hub.s}">${hub.s}</a>`:"chưa có"}</div><div style="margin:6px 0">${L}</div>
   <table><thead><tr>${[["t","Bài"],["r","Vai trò"],["cl","Clicks"],["dd","Δ"],["pos","Pos"],["qs","Striking"],["se","Sess."],["ic","Inlink"],["pr","Ưu tiên"]].map(([k,t])=>`<th data-k="${k}">${t}${sortKey===k?(sortDir<0?" ↓":" ↑"):""}</th>`).join("")}</tr></thead><tbody>`+
-  rs.map(a=>{const st=stat(a);return `<tr><td><a target="_blank" href="https://www.dsc.com.vn/kien-thuc/${a.s}">${a.t||a.s}</a><div class="st"><i class="sw" style="background:var(--${st[0]})"></i>${st[1]}</div>${a.lb.split(" ").filter(Boolean).map(k=>`<span class="tag">${k}</span>`).join("")}${a.tq?`<div class="note">top query: ${a.tq}</div>`:""}</td>
+  rs.map(a=>{const st=stat(a);return `<tr><td><a target="_blank" href="${KB}${a.s}">${a.t||a.s}</a><div class="st"><i class="sw" style="background:var(--${st[0]})"></i>${st[1]}</div>${a.lb.split(" ").filter(Boolean).map(k=>`<span class="tag">${k}</span>`).join("")}${a.tq?`<div class="note">top query: ${a.tq}</div>`:""}</td>
    <td>${a.r||"–"}</td><td class="n">${fmt(a.cl)}</td><td class="n">${dtxt(pct(a.cl,a.pc))}</td><td class="n">${a.pos??"–"}</td><td class="n">${a.qs}</td><td class="n">${fmt(a.se)}</td><td class="n">${a.ic}</td><td class="n">${fmt(Math.round(a.pr))}</td></tr>`}).join("")+`</tbody></table>`;
  $("#back").onclick=e=>{e.preventDefault();selSg=null;history.replaceState(null,"",location.pathname);render();}; }
 A.forEach(a=>a.dd=pct(a.cl,a.pc));
@@ -274,8 +277,8 @@ $("#meta").innerHTML=`${A.length} bài · ${Object.keys(D.clusters).length} clus
 // ───────── graph view: cluster = radial (pillar centre → subgroup/hub ring → articles), clusters on a big ring ─────────
 let view="site", showXC=false, VB=null, LAY=null, LIVEN=null;
 const HELP={
- site:"<b>Bản đồ site</b> = chiến lược toàn dsc.com.vn: mọi khu vực URL xếp theo vai trò. <b>Core</b> = trang chuyển đổi / phục vụ khách (bài khác phải dẫn về). <b>Outer</b> = nội dung kéo traffic, xây thẩm quyền chủ đề, mỗi cụm có 1 trang Core để dẫn về (bridge). <b>Trust</b> = trang chứng minh DSC là ai. <b>Off</b> = ngoài định vị: giữ bài đang có traffic, không viết thêm, không xoá. Viền đen = cụm /kien-thuc (bấm để xem nhóm bài). Sửa: taxonomy.json → site / topics.",
- graph:"<b>Cấu trúc link chuẩn</b> = cách các bài /kien-thuc <i>nên</i> nối với nhau theo taxonomy.json: mỗi cụm 1 pillar (ô vuông giữa), mỗi nhóm con 1 hub (vòng tròn viền đậm), bài thường quanh hub. Đường nét đứt đậm = bài đang <i>thiếu</i> link bắt buộc về hub / pillar.",
+ site:"<b>Bản đồ site</b> = chiến lược toàn site: mọi khu vực URL xếp theo vai trò. <b>Core</b> = trang chuyển đổi / phục vụ khách (bài khác phải dẫn về). <b>Outer</b> = nội dung kéo traffic, xây thẩm quyền chủ đề, mỗi cụm có 1 trang Core để dẫn về (bridge). <b>Trust</b> = trang chứng minh brand là ai. <b>Off</b> = ngoài định vị: giữ bài đang có traffic, không viết thêm, không xoá. Viền đen = cụm /kien-thuc (bấm để xem nhóm bài). Sửa: taxonomy.json → site / topics.",
+ graph:"<b>Cấu trúc link chuẩn</b> = cách các bài __CP__ <i>nên</i> nối với nhau theo taxonomy.json: mỗi cụm 1 pillar (ô vuông giữa), mỗi nhóm con 1 hub (vòng tròn viền đậm), bài thường quanh hub. Đường nét đứt đậm = bài đang <i>thiếu</i> link bắt buộc về hub / pillar.",
  live:"<b>Link đang có trên web</b> = link ngữ cảnh thật trong thân bài theo snapshot sync_live, vẽ trên cùng vị trí node. So với 'Cấu trúc link chuẩn' để thấy chỗ thiếu / chỗ link lan sang cụm khác (xám đậm).",
  list:"<b>Bảng nhóm bài</b> = từng cụm → nhóm con → bài, kèm clicks, nhãn audit và thứ tự ưu tiên audit (bấm 1 nhóm ở cột phải)."};
 function renderSite(){
@@ -291,9 +294,9 @@ function renderSite(){
   (cols[s.section]||cols.off).push(`<div class="area"><h3>${s.name}</h3><span class="kpi"><b>${fmt(s.clicks)}</b> clicks ${dtxt(pct(s.clicks,s.prev))} · ${fmt(s.urls)} URL · ${Math.round(s.clicks/tot*100)}% clicks site</span>
    <span class="note">${s.note||""}</span><div>${s.folders.map(f=>`<span class="tag">${f}</span>`).join("")}</div></div>`); }
  const H={core:["Core","Trang chuyển đổi / phục vụ khách — nơi các bài khác dẫn về."],outer:["Outer","Kéo traffic, xây thẩm quyền chủ đề — mỗi cụm có trang Core để dẫn về."],
-  trust:["Trust","Chứng minh DSC là ai (pháp nhân, IR, tin tức) — củng cố định vị, không viết SEO."],off:["Off — ngoài định vị","Giữ bài đang có traffic, không viết thêm, không xoá; nếu viết thì phải có góc dẫn về chứng khoán."]};
+  trust:["Trust","Chứng minh brand là ai (pháp nhân, IR, tin tức) — củng cố định vị, không viết SEO."],off:["Off — ngoài định vị","Giữ bài đang có traffic, không viết thêm, không xoá; nếu viết thì phải có góc dẫn về chứng khoán."]};
  $("#site").innerHTML=`<div class="pos"><div><b>Định vị nội dung</b> ${D.pos.positioning||"chưa ghi — profile.md §0"}</div><div><b>Thực thể trung tâm</b> ${D.pos.entity||"–"}</div>
-  <div class="note">Áp cho toàn site, không chỉ /kien-thuc. GSC ${S.start||""} → ${S.end||""} so 90 ngày trước · tổng ${fmt(tot)} clicks · sửa: <code>knowledge/1-brand/profile.md</code> §0</div></div>
+  <div class="note">Áp cho toàn site, không chỉ __CP__. GSC ${S.start||""} → ${S.end||""} so 90 ngày trước · tổng ${fmt(tot)} clicks · sửa: <code>knowledge/1-brand/profile.md</code> §0</div></div>
   <div class="cols">${Object.entries(H).map(([k,[h,p]])=>`<div class="col"><h2>${h}</h2><p>${p}</p>${cols[k].join("")||'<p class="note">—</p>'}</div>`).join("")}</div>
   ${(S.unmapped||[]).length?`<p class="note">Thư mục có clicks chưa xếp vào khu vực nào: ${S.unmapped.map(g=>g.group).join(", ")} → thêm vào taxonomy.json → site.</p>`:""}`;
 }
@@ -404,9 +407,10 @@ addEventListener("hashchange",()=>{const g=decodeURIComponent(location.hash.slic
 def main():
     setup_utf8()
     data = build_data()
-    OUT.write_text(TEMPLATE.replace("__DATA__", json.dumps(data, ensure_ascii=False)), encoding="utf-8")
+    OUT.write_text(TEMPLATE.replace("__DATA__", json.dumps(data, ensure_ascii=False)).replace("__KB__", json.dumps(KB_URL))
+                   .replace("__NAME__", html.escape(BRAND_NAME)).replace("__CP__", CONTENT_PATH), encoding="utf-8")
     a = data["arts"]
-    print(f"[OK] {OUT.relative_to(ROOT)} — {len(a)} bài · thiếu link pillar {sum(x['np'] for x in a)} · "
+    print(f"[OK] {relp(OUT)} — {len(a)} bài · thiếu link pillar {sum(x['np'] for x in a)} · "
           f"thiếu hub {sum(x['nh'] for x in a)} · chưa vào registry {sum(1 for x in a if not x['reg'] and x['r'] != 'pillar')}")
     return 0
 

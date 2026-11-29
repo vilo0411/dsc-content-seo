@@ -29,9 +29,11 @@ if hasattr(sys.stdout, "reconfigure"):
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import PROOT, relp  # noqa: E402  (active project root)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from activity_log import emit  # noqa: E402
 SCRIPTS = ROOT / "scripts"
-CONTENT = ROOT / "knowledge/3-seo/content"
+CONTENT = PROOT / "knowledge/3-seo/content"
 MAX_SHOWN = 12
 BLOCKING = ("CRITICAL", "MAJOR")
 
@@ -171,7 +173,7 @@ def mark_qg(draft: Path) -> int:
     dest = qg_path(slug_of(draft))
     dest.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(draft, dest)
-    print(f"Đã lưu mốc QG: {dest.relative_to(ROOT)}")
+    print(f"Đã lưu mốc QG: {relp(dest)}")
     return 0
 
 
@@ -196,7 +198,7 @@ def main() -> int:
     if a.mark_qg:
         return mark_qg(draft)
     outline = Path(a.outline) if a.outline else find_outline(slug_of(draft))
-    print(f"# QA gate · {draft.name} · outline: {outline.relative_to(ROOT) if outline else '(không có)'}")
+    print(f"# QA gate · {draft.name} · outline: {relp(outline) if outline else '(không có)'}")
     ok = tier_lint(draft, outline, a.cta, a.fix, a.original)
     if ok or a.all:
         ok = tier_slop(draft) and ok

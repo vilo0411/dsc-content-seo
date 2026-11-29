@@ -22,8 +22,8 @@ Chèn tầng chuyển đổi vào bài viết: đoạn Product Bridge dẫn từ
 ### 🔄 Bước 0: System Context Load (BẮT BUỘC — trước mọi bước)
 1. `knowledge/1-brand/profile.md`
 2. `knowledge/1-brand/anti-ai-rules.md` — bước dựng Product Bridge là viết văn xuôi, không có exception
-3. `.agents/rules/cta-conversion.md` — rule cứng về CTA
-4. `.agents/memory/instincts.md` — bản rút gọn
+3. `projects/<p>/rules/cta-conversion.md` — rule cứng về CTA
+4. `.agents/memory/instincts-core.md` + `projects/<p>/memory/instincts.md` — bản rút gọn
 5. Persona của bài (xác định ở Bước 2) — `python scripts/persona.py P<n> --part bridge` (+ `--part tone` nếu viết đoạn dẫn); ma trận CTA: `python scripts/persona.py --matrix`
 
 > Đây là lần load context **duy nhất** trong session. Các bước sau không đọc lại.
@@ -38,10 +38,10 @@ Chèn tầng chuyển đổi vào bài viết: đoạn Product Bridge dẫn từ
 ```bash
 python scripts/cta_audit.py knowledge/3-seo/content/3-finalized/Final-[slug].md   # file local
 python scripts/cta_audit.py [slug]                                            # slug
-python scripts/cta_audit.py https://www.dsc.com.vn/kien-thuc/[slug]           # URL
+python scripts/cta_audit.py {host}{content_path}[slug]           # URL
 ```
 
-**🚫 TUYỆT ĐỐI KHÔNG dùng `web-serp` / `scrape.py` / Firecrawl / Jina cho URL dsc.com.vn.**
+**🚫 TUYỆT ĐỐI KHÔNG dùng `web-serp` / `scrape.py` / Firecrawl / Jina cho URL {domain}.**
 Những công cụ đó tồn tại để vượt bot protection của **trang đối thủ** và **tốn phí mỗi lần gọi**. Site của mình trả HTML trực tiếp: `cta_audit.py` đọc snapshot live chung `knowledge/raw/live/html/` (do `sync_live.py` tạo bằng `urllib` stdlib, ~0.6 giây/trang). Gọi Firecrawl ở đây là vừa chậm vừa mất tiền vô ích.
 
 Thứ tự phân giải (script tự làm):

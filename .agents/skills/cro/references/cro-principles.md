@@ -1,6 +1,6 @@
 # CRO Principles — tra cứu khi viết copy CTA
 
-> Rule cứng ở `.agents/rules/cta-conversion.md`. File này là phần diễn giải + công thức, đọc khi cần viết copy.
+> Rule cứng ở `projects/<p>/rules/cta-conversion.md`. File này là phần diễn giải + công thức, đọc khi cần viết copy.
 
 ---
 

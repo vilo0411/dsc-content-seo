@@ -11,7 +11,7 @@ description: "Làm lại cả 1 bài SEO cũ đang tụt hoặc lỗi thời (Se
 - `--step`: dừng chờ `/approve` sau Proposal.
 - `--auto`: tự chốt Proposal và rewrite không cần duyệt.
 
-Input: `/optimize chi-so-ps` · `/optimize https://www.dsc.com.vn/kien-thuc/chi-so-ps` · `/optimize Final-chi-so-ps.md`.
+Input: `/optimize chi-so-ps` · `/optimize {host}{content_path}chi-so-ps` · `/optimize Final-chi-so-ps.md`.
 
 ## Nhiệm vụ
 Cập nhật bài đang publish để tăng thứ hạng, đúng Brand và chuẩn SEO mới. Không xóa trắng viết lại — giữ "SEO Juice" của bài gốc: không đổi slug, không đổi H1 nếu Proposal không ghi.
@@ -21,7 +21,7 @@ Cập nhật bài đang publish để tăng thứ hạng, đúng Brand và chu�
 ### 🔄 Bước 0: System Context Load (BẮT BUỘC — 1 lần/session)
 1. `knowledge/1-brand/profile.md` · `knowledge/1-brand/service-operations.md`
 2. `knowledge/1-brand/anti-ai-rules.md` · `knowledge/1-brand/glossary.md`
-3. `.agents/memory/instincts.md` (+ `instincts-by-scope/<topic>.md` nếu có) + `python scripts/optimize_instincts.py --show [slug]` (ghi chú ARTICLE của chính bài này). Không mở `instincts-archive.md`.
+3. `.agents/memory/instincts-core.md` + `projects/<p>/memory/instincts.md` (+ `instincts-by-scope/<topic>.md` nếu có) + `python scripts/optimize_instincts.py --show [slug]` (ghi chú ARTICLE của chính bài này). Không mở `instincts-archive.md`.
 4. Lịch sử sửa bài: `grep -rn "[slug]" knowledge/3-seo/logs/revision-log*` (không đọc cả file). Outline gốc nếu có: `python scripts/article_snapshot.py [slug] --path outline`
 5. Bài gốc `knowledge/3-seo/content/3-finalized/Final-[slug].md` (chưa có → Bước 1.1)
 6. Persona — `python scripts/persona.py P<n>` sau Bước 1.2 (không mở `personas.md`)
@@ -35,10 +35,11 @@ Các bước sau (kể cả QA ở Bước 5) không đọc lại các file này
 **1.1 — Bản gốc & baseline**
 - Đồng bộ bản live (bài có thể đã sửa thẳng trên CMS):
   ```bash
+  python scripts/site_sync.py pull [slug]        # project có `site` (repo site): bản đang publish → Final-[slug].md, thay cho 2 lệnh dưới
   python scripts/sync_live.py --only [slug]      # bản đang publish → knowledge/raw/live/html/[slug].html
   python scripts/sync_live.py --compare [slug]   # link chỉ có trên live + độ lệch văn bản
   ```
-  - **Chưa có `Final-[slug].md`:** dùng `knowledge/raw/live/html/[slug].html` làm bản gốc (giữ nguyên 100% ảnh, heading, bảng), lưu thành `Final-[slug].md` với front matter `source: https://www.dsc.com.vn/kien-thuc/[slug]` + `fetched_at`. Slug không có trên live → dừng, báo user.
+  - **Chưa có `Final-[slug].md`:** dùng `knowledge/raw/live/html/[slug].html` làm bản gốc (giữ nguyên 100% ảnh, heading, bảng), lưu thành `Final-[slug].md` với front matter `source: {host}{content_path}[slug]` + `fetched_at`. Slug không có trên live → dừng, báo user.
   - Link "chỉ có trên live" **phải giữ** trong bản Optimize. Độ giống < 90% → báo user, đề xuất dùng nội dung live làm bản gốc.
 - `python scripts/topic_status.py [slug] --set Optimizing`
 - Ghi baseline GSC vào sổ (MCP `query_search_analytics`, page = URL bài, `days: 14`; không có MCP: `dashboard_cache.py report [slug]`):
@@ -68,7 +69,7 @@ Bài gốc lệch intent/persona → ghi vào Proposal Section 0 và đề xuấ
 ### ⚙️ Bước 2: Audit
 
 **2.1 — SERP & đối thủ** (làm trực tiếp — không cần mở `seo-collector.md`, `outlining/references/playbook.md` hay `brief-template.md`)
-1. `python .agents/skills/web-serp/scripts/serp_research.py "<keyword>" --top 10 --extract 5` (cache 30 ngày, không `--no-cache`; trang dsc.com.vn tự bị loại khỏi phần so sánh).
+1. `python .agents/skills/web-serp/scripts/serp_research.py "<keyword>" --top 10 --extract 5` (cache 30 ngày, không `--no-cache`; trang {domain} tự bị loại khỏi phần so sánh).
    - **Topic Coverage → khối máy đọc của Proposal:** `Thuật ngữ BẮT BUỘC phủ` → `Entities:` (bỏ cụm nào ghi `Entities_Skipped`); `Chủ đề con nhiều đối thủ cùng có` mà bài chưa có → `[THÊM MỚI]` ở Section 5; `Nguồn đối thủ trích` → nguồn gốc cần link.
    - **Information_Gain (≥ 2 mục có `proof`):** điều bản mới sẽ có mà top 5 không có. Bài gốc không có gì riêng → đây là việc chính của lần optimize, không phải sửa câu chữ.
    - **PAA refresh (ghi vào Proposal):** câu PAA chưa có trong bài → `[THÊM MỚI]` vào FAQ (câu đầu ≤ 60 từ, có số + mốc thời gian) hoặc nâng thành H2/H3 nếu thuộc intent chính. Câu FAQ cũ không còn trong PAA và không có traffic GSC → cân nhắc `[XÓA BỎ]`. `Google answer` thuộc đối thủ → viết đáp án ngắn và cụ thể hơn. Ghi `PAA_Questions:` vào YAML Proposal.
@@ -77,7 +78,7 @@ Bài gốc lệch intent/persona → ghi vào Proposal Section 0 và đề xuấ
 **2.2 — Brand Guardian** (`.agents/skills/qa-qc/references/brand-guardian.md`): vi phạm anti-AI, thông tin sản phẩm lỗi thời, giọng sai persona → danh sách (dòng, loại lỗi, gợi ý sửa).
 
 **2.3 — GSC** (không block — không có data thì bỏ qua). Playbook: `.agents/skills/seo-dashboard/SKILL.md`.
-- Có MCP `SEO Dashboard`: `query_search_analytics` (`property_url: "sc-domain:dsc.com.vn"`, `dimensions: ["query"]`, `page_value: "/kien-thuc/[slug]"`, `days: 90`, `compare_mode: "prev_period"`, `limit: 30`) → lưu JSON `scratch/dashboard-pq.json` → `python scripts/dashboard_cache.py save page-queries [slug] --file scratch/dashboard-pq.json`.
+- Có MCP `SEO Dashboard`: `query_search_analytics` (`property_url: "{gsc_property}"`, `dimensions: ["query"]`, `page_value: "{content_path}[slug]"`, `days: 90`, `compare_mode: "prev_period"`, `limit: 30`) → lưu JSON `scratch/dashboard-pq.json` → `python scripts/dashboard_cache.py save page-queries [slug] --file scratch/dashboard-pq.json`.
   Cannibalization: thêm `query_search_analytics` (`dimensions: ["page"]`, `query_value: "[keyword]"`, `days: 90`, `limit: 10`) — URL DSC khác nhận impressions đáng kể → Section 0.
 - Mọi agent: `python scripts/dashboard_cache.py report [slug]` → dán block vào Proposal Section 1 (`📊 GSC Performance Context`). Từ đó: CTR < 3% → flag rewrite Title; tối đa 5 query clicks ≥ 5, position ≤ 20 chưa được bài phục vụ → đề xuất thêm H2/section hoặc đưa vào sapo. **Exit 3 (chưa có cache) → ghi `[GSC] Chưa có data — bỏ qua`**.
 
@@ -104,8 +105,8 @@ Bài gốc lệch intent/persona → ghi vào Proposal Section 0 và đề xuấ
 - Trước khi viết: đọc lại Content Strategy Header. `anti-ai-rules.md` + `instincts.md` đã có trong context — chỉ load lại nếu session mới.
 - Chỉ sửa phần gắn `[CẬP NHẬT]` / `[XÓA BỎ]` / `[THÊM MỚI]`; `[GIỮ NGUYÊN]` không chạm.
 - **Ảnh:** giữ nguyên vị trí và cú pháp 100% ảnh gốc. Vị trí ảnh mới ở Section 7.2 → chạy skill `/image` (`.agents/skills/image/SKILL.md` — prompt, palette, luật cấm chữ/cấm đỏ nằm ở đó), lưu `knowledge/3-seo/content/images/[slug]-[concept].jpg`, chèn thẳng `![alt có keyword](../images/[slug]-[concept].jpg)` — không để placeholder.
-- **Internal link:** URL tuyệt đối `https://www.dsc.com.vn/...`, lấy từ `find_links.py` (không đoán slug); `qa_gate` kiểm khớp sitemap.
-- **CRO (BẮT BUỘC):** `.agents/skills/cro/references/playbook.md` — Persona/Intent/Bridge đọc từ Content Strategy Header; dựng Product Bridge nếu thiếu, chèn banner theo giới hạn persona (**P4: không banner**, chỉ link text). Rule: `.agents/rules/cta-conversion.md`.
+- **Internal link:** URL tuyệt đối `{host}/...`, lấy từ `find_links.py` (không đoán slug); `qa_gate` kiểm khớp sitemap.
+- **CRO (BẮT BUỘC):** `.agents/skills/cro/references/playbook.md` — Persona/Intent/Bridge đọc từ Content Strategy Header; dựng Product Bridge nếu thiếu, chèn banner theo giới hạn persona (**P4: không banner**, chỉ link text). Rule: `projects/<p>/rules/cta-conversion.md`.
 - **7 Sweeps** theo thứ tự:
   1. **Clarity** — một câu một ý, bỏ thuật ngữ không cần.
   2. **Voice** — POV chuyên gia DSC, đúng persona.

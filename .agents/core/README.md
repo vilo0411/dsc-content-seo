@@ -9,7 +9,7 @@
 |---|---|---|
 | 1 | `knowledge/1-brand/profile.md` | mọi domain |
 | 2 | `knowledge/1-brand/brand.json` | domain có hình / landing / ads (màu, logo, font, tone máy đọc được) |
-| 3 | `.agents/core/rules/compliance-finance.md` | mọi domain — bắt buộc |
+| 3 | `.agents/packs/finance-vn/rules/compliance-finance.md` | mọi domain — bắt buộc |
 | 4 | `knowledge/1-brand/anti-ai-rules-blacklist.md` | mọi output có chữ; SEO đọc thêm `anti-ai-rules.md` |
 | 5 | Persona: `python scripts/persona.py P<n> [--part tone\|bridge]` | khi output nhắm 1 persona |
 | 6 | `.agents/domains/<domain>/README.md` + `learnings.md` | domain đang làm |

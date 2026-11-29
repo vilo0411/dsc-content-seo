@@ -20,10 +20,10 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import ROOT, setup_utf8, slugify  # noqa: E402
+from _common import ROOT, setup_utf8, slugify, PROOT, relp  # noqa: E402
 from activity_log import emit  # noqa: E402
 
-CAMPAIGNS_DIR = ROOT / "knowledge/6-campaigns"
+CAMPAIGNS_DIR = PROOT / "knowledge/6-campaigns"
 TEMPLATE = ROOT / ".agents/domains/campaign/references/brief-template.md"
 CHANNELS = ("seo", "social", "ads", "landing")
 STATUSES = ("Brief", "Đang làm", "Chờ duyệt", "Approved", "Live", "Đo kết quả", "Đóng")
@@ -118,7 +118,7 @@ def main(argv=None) -> int:
         if bad:
             raise SystemExit(f"Kênh không hợp lệ: {bad}. Chọn trong {CHANNELS}")
         job = new(a.slug, a.title, chans, date.fromisoformat(a.date) if a.date else date.today())
-        print(job.relative_to(ROOT))
+        print(relp(job))
     elif a.cmd == "status":
         rows = summary()
         if a.json:
@@ -135,7 +135,7 @@ def main(argv=None) -> int:
         set_status(job, a.status)
         print(f"{job.name} → {a.status}")
     elif a.cmd == "path":
-        print(find(a.ref).relative_to(ROOT))
+        print(relp(find(a.ref)))
     return 0
 
 

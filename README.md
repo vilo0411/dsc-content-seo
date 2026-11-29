@@ -1,10 +1,26 @@
-# DSC Digital Marketing Agent (SEO là lõi)
+# Digital Marketing Agent Workspace (SEO là lõi, đa project)
 
-Bộ công cụ cho đội marketing **Chứng khoán DSC**. Bạn giao việc bằng lệnh trong chat (`/write`, `/optimize`, `/weekly`…), một coding agent (Claude Code, Codex, Cursor, Antigravity, Gemini CLI) làm theo quy trình viết sẵn, dùng script Python để kiểm tra và ghi kết quả vào thư mục `knowledge/`. Agent chỉ soạn bản nháp và đề xuất; đăng CMS, chạy quảng cáo, gửi email là việc của người.
+Workspace cho đội marketing quản lý **nhiều project / brand / khách hàng, mọi ngành**. Bạn giao việc bằng lệnh trong chat (`/write`, `/optimize`, `/weekly`…), một coding agent (Claude Code, Codex, Cursor, Antigravity, Gemini CLI) làm theo quy trình viết sẵn, dùng script Python để kiểm tra và ghi kết quả vào thư mục của project đang chọn. Agent chỉ soạn bản nháp và đề xuất; đăng CMS, chạy quảng cáo, gửi email là việc của người.
 
-- **Mỗi ngày:** mở [`knowledge/0-dashboard/index.html`](knowledge/0-dashboard/index.html) trên trình duyệt.
-- **Danh sách lệnh đầy đủ:** [START-HERE.md](START-HERE.md) · **luật cho agent:** [AGENTS.md](AGENTS.md) · **thư mục và thuật ngữ:** [knowledge/README.md](knowledge/README.md).
-- **Sau khi clone:** `python scripts/link_agent_dirs.py` (để Claude Code thấy skill) · test: `python -m unittest discover -s tests`.
+- **Mỗi ngày:** mở [`portfolio/index.html`](portfolio/index.html) (mọi project) → dashboard từng project `projects/<slug>/knowledge/0-dashboard/index.html`.
+- **Danh sách lệnh đầy đủ:** [START-HERE.md](START-HERE.md) · **luật cho agent:** [AGENTS.md](AGENTS.md) · **project mẫu:** [`projects/dsc/`](projects/dsc/) (Chứng khoán DSC).
+- **Sau khi clone:** `python scripts/link_agent_dirs.py` (để Claude Code thấy skill) · `python scripts/project.py use <slug>` · test: `python -m unittest discover -s tests`.
+
+## 0. Làm việc với nhiều project
+
+| Việc | Lệnh |
+|---|---|
+| Xem các project, project nào đang chọn | `python scripts/project.py list` |
+| Chọn project để làm | `python scripts/project.py use <slug>` (ghi `.active-project`, trỏ link `knowledge/` về project đó) |
+| Tạo project mới | `python scripts/project.py new <slug> --name "Tên brand" --domain www.example.vn --industry <ngành> [--packs finance-vn] --content-path /blog/ --cta-path /dang-ky` → `use` → `/setup all` |
+| Kiểm cấu hình | `python scripts/project.py check` |
+| 2 project cùng lúc (2 terminal) | `MKT_PROJECT=<slug> claude` ở mỗi terminal, hoặc mỗi project 1 `git worktree` |
+| Dựng lại mọi dashboard + trang tổng | `python scripts/build_content_index.py --all` |
+
+- **Engine dùng chung** (`.agents/`, `scripts/`, `tests/`): skill, rule, script. Sửa 1 lần, mọi project được hưởng.
+- **Project** (`projects/<slug>/`): `project.json` (host, GSC property, brand, đường dẫn bài, pack ngành) · `context.md` · `knowledge/` · `memory/` · `rules/` · `cache/`.
+- **Pack ngành** (`.agents/packs/<ngành>/`): rule chỉ đúng cho 1 ngành (vd `finance-vn`: compliance quảng cáo tài chính, fact thị trường). Bật trong `project.json`.
+- **Học từ feedback:** rule riêng brand → memory của project; rule đúng mọi nơi → `.agents/memory/instincts-core.md` (`/learn`).
 
 ---
 
@@ -26,9 +42,10 @@ flowchart LR
 | **Luật chung** | `AGENTS.md` | Agent nào cũng đọc: chọn skill, quy tắc bắt buộc (không bịa số, QA trước khi trình, tối đa 2 vòng sửa…) |
 | **Skill** | `.agents/skills/<tên>/SKILL.md` | Quy trình của từng lệnh `/x` |
 | **Script** | `scripts/`, `.agents/skills/*/scripts/` | Việc máy làm được, không tốn token: SERP, lint, QA, registry, dashboard. Mọi script có `--help` |
-| **Dữ liệu** | `knowledge/` | Brand, thị trường, chiến lược, bài viết, log. Thư mục nào để làm gì: `knowledge/README.md` |
-| **Số liệu thật** | SEO Dashboard MCP | GSC, GA4, Google Ads của `sc-domain:dsc.com.vn` (chỉ đọc) |
-| **Dashboard** | `knowledge/0-dashboard/` | Sinh tự động từ dữ liệu, không sửa tay. Làm mới: `python scripts/build_content_index.py` |
+| **Project** | `projects/<slug>/` | `project.json` + context + memory + dữ liệu của 1 brand. `knowledge/` ở root = link tới project đang chọn |
+| **Dữ liệu** | `projects/<slug>/knowledge/` | Brand, thị trường, chiến lược, bài viết, log. Thư mục nào để làm gì: `knowledge/README.md` của project |
+| **Số liệu thật** | SEO Dashboard MCP | GSC, GA4, Google Ads của `{gsc_property}` (chỉ đọc) |
+| **Dashboard** | `knowledge/0-dashboard/` (từng project) · `portfolio/` (tổng) | Sinh tự động từ dữ liệu, không sửa tay. Làm mới: `python scripts/build_content_index.py [--all]` |
 
 ---
 
@@ -38,12 +55,12 @@ Mọi skill và script đọc chung các file dưới đây. Muốn đổi đị
 
 | Khái niệm | Sửa ở | Xem |
 |---|---|---|
-| **Định vị nội dung** (Source Context) — DSC là ai, viết từ góc nào | `knowledge/1-brand/profile.md` §0 | Dashboard → Chiến lược |
+| **Định vị nội dung** (Source Context) — brand là ai, viết từ góc nào | `knowledge/1-brand/profile.md` §0 | Dashboard → Chiến lược |
 | **Thực thể trung tâm** (Central Entity) — cả site nói về gì | `knowledge/1-brand/profile.md` §0 | như trên |
 | **Khu vực site** — sản phẩm, hướng dẫn, kiến thức, phân tích, tin tức… và vai trò `core` / `outer` / `trust` / `off` | `knowledge/3-seo/strategy/taxonomy.json` → `site` | Topical map → Bản đồ site |
 | **Cụm /kien-thuc** — mã, tên, vai trò, thực thể, `bridge_to`, thuộc tính | `taxonomy.json` → `topics` | `python scripts/registry.py cluster [mã]` |
 | **Liên kết pillar / hub / bài** | `taxonomy.json` → `clusters` | Topical map → Cấu trúc link chuẩn |
-| **Số liệu DSC** (phí, margin, eKYC…) | `knowledge/1-brand/brand-facts.json` | `python scripts/fact_consistency.py` |
+| **Số liệu của brand** (giá, phí, thông số…) | `knowledge/1-brand/brand-facts.json` | `python scripts/fact_consistency.py` |
 | **Trạng thái từng bài** | `knowledge/3-seo/strategy/pages.csv` (qua script) | `python scripts/topic_status.py <slug>` |
 | **Chuyển đổi** — Lead, micro-conversion, trọng số | `knowledge/5-analytics/kpi-definitions.md` | — |
 
@@ -106,13 +123,19 @@ Google Ads (`/ads-audit`, `/ads-copy`), Meta Ads (`/ads-brief` → `/meta-ads-co
 ```
 AGENTS.md            luật chung cho agent (CLAUDE.md, GEMINI.md chỉ import file này)
 START-HERE.md        bản đồ lệnh theo mảng
-.agents/
-  context.md         bối cảnh marketing chung
+.agents/             ENGINE dùng chung
+  context.md         agent đọc gì để lấy bối cảnh project
   skills/<tên>/      SKILL.md + references/ + scripts/
-  rules/ memory/ core/ domains/ templates/
-knowledge/
+  rules/ core/ domains/
+  memory/            instincts-core.md (rule chung mọi project)
+  packs/<ngành>/     rule + dữ liệu theo ngành (finance-vn)
+  templates/project/ khung cho project mới
+projects/<slug>/     1 brand / khách hàng: project.json · context.md · rules/ · memory/ · cache/ · scripts/
+  knowledge/         (root `knowledge/` = link tới project đang chọn)
+portfolio/           trang tổng mọi project (sinh tự động)
+knowledge/ (của project)
   0-dashboard/       bảng điều hành (sinh tự động)
-  1-brand/           DSC là ai, viết thế nào: profile (§0 định vị), brand-facts, DESIGN.md, anti-ai-rules…
+  1-brand/           brand là ai, viết thế nào: profile (§0 định vị), brand-facts, DESIGN.md, anti-ai-rules…
   2-market/          thị trường, đối thủ
   3-seo/             strategy/ (pages.csv, taxonomy.json, page-audit, topical-map) · content/ · links/ · logs/
   4-channels/        ads · email · landing · social
@@ -154,5 +177,5 @@ flowchart TD
     FIN -. "feedback" .-> LE["/learn"]:::llm
 ```
 
-Lịch sử các nút thắt đã xử lý: `.agents/memory/DECISIONS.md`.
+Lịch sử các nút thắt đã xử lý: `projects/<p>/memory/DECISIONS.md`.
 </details>

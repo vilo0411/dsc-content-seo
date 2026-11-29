@@ -15,7 +15,7 @@ Tạo campaign / ad set / ad / creative trên Meta **không phải skill mặc �
 ## Context riêng
 1. `.agents/domains/ads/references/meta-ads-playbook.md`
 2. `.agents/domains/ads/learnings.md`
-3. `.agents/core/rules/compliance-finance.md` §3 (quảng cáo tài chính)
+3. `.agents/packs/finance-vn/rules/compliance-finance.md` §3 (quảng cáo tài chính)
 
 ## QA
 `python scripts/mkt_lint.py <file> --channel meta-ad` → luôn chạy Compliance Reviewer trước gate (ads là kênh rủi ro compliance cao nhất).

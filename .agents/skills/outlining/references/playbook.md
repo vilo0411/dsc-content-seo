@@ -56,7 +56,7 @@ Template: [`references/brief-template.md`](references/brief-template.md) · Gate
 
 - **Keyword đã có chủ:** `outline_lint` báo `KW-pillar` khi keyword trùng `pillar_keyword`/`pillar_anchors` của bài khác hoặc dòng registry có trạng thái `Merged`. Mặc định → `/optimize` bài đó. Chỉ tạo URL mới khi user xác nhận; ghi `Lint_Skip: KW-pillar` vào YAML.
 - `python scripts/find_links.py "<keyword>" --top 6`. Không đọc `pages.csv`.
-- Chọn **3–6 link `/kien-thuc/`** có Sitemap ✓ (qa_lint của draft cần ≥ 3), cộng thêm link mở tài khoản. Mỗi link gắn với một câu/ý cụ thể của H2, không gắn chung chung cả section.
+- Chọn **3–6 link `{content_path}`** có Sitemap ✓ (qa_lint của draft cần ≥ 3), cộng thêm link mở tài khoản. Mỗi link gắn với một câu/ý cụ thể của H2, không gắn chung chung cả section.
 - Bài thuộc cụm trong `taxonomy.json` → bắt buộc có link pillar (+ hub), và thêm slug vào `spokes`.
 - Quy tắc đặt link: `.agents/skills/link/references/link-rules.md`. Mỗi link trong outline ghi luôn **cụm từ có sẵn** trong câu sẽ được bọc (vd Bước 1: “mở tài khoản tại công ty chứng khoán”). Không tìm được cụm tự nhiên → bỏ link đó, không viết câu “… có trong bài [x]” (`LINK-pointer`, MAJOR).
 

@@ -4,6 +4,8 @@ Usage: python scripts/build_work_dashboard.py
 """
 from __future__ import annotations
 
+import sys
+
 import contextlib
 import csv
 from collections import Counter
@@ -16,17 +18,22 @@ import re
 from types import SimpleNamespace
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / 'knowledge/0-dashboard'
-PIPE = ROOT / 'knowledge/3-seo'
-CONTENT = ROOT / 'knowledge/3-seo/content'
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import BRAND, BRAND_NAME, CONTENT_PATH, OWN_DOMAIN, PROOT, relp  # noqa: E402  (active project root)
+OUT = PROOT / 'knowledge/0-dashboard'
+PIPE = PROOT / 'knowledge/3-seo'
+CONTENT = PROOT / 'knowledge/3-seo/content'
 
 
-def read_json(path):
+def read_json(path, default=None):
+    """Parsed JSON; `default` (when given) for a file a new project does not have yet."""
+    if default is not None and not path.exists():
+        return default
     return json.loads(path.read_text(encoding='utf-8-sig'))
 
 
 def rel(path):
-    return path.relative_to(ROOT).as_posix()
+    return relp(path).as_posix()
 
 
 NEXT_BY_STATUS = {
@@ -67,32 +74,32 @@ def workflow_tasks(task) -> dict:
              'sửa slug / status / cluster; trùng key → cân nhắc gộp (301).',
              details='\n'.join([*(f'không có file Final: {r["file_slug"]}' for r in nofile), *(f'trùng key: {k}' for k in dup),
                                 *(f'chưa cluster: {s}' for s in nocl), *(f'chờ đăng: {r["file_slug"]}' for r in waiting)]))
-    watch = sorted((ROOT / 'knowledge/2-market/competitors/watch').glob('*.md'))
+    watch = sorted((PROOT / 'knowledge/2-market/competitors/watch').glob('*.md'))
     y, w, _ = today.isocalendar()
     this_week = f'{y}-W{w:02d}'
-    vel = ROOT / 'knowledge/2-market/competitors/velocity.csv'
+    vel = PROOT / 'knowledge/2-market/competitors/velocity.csv'
     new_posts = 0
     if vel.exists():
         with vel.open(encoding='utf-8', newline='') as fh:
             new_posts = sum(int(r['new'] or 0) for r in csv.DictReader(fh) if r['week'] == this_week)
     stats['competitor_new'] = new_posts
-    latest = watch[-1] if watch else ROOT / 'knowledge/2-market/competitors/competitors.json'
+    latest = watch[-1] if watch else PROOT / 'knowledge/2-market/competitors/competitors.json'
     task('Theo dõi đối thủ', 'Đối thủ', latest,
          'Đạt trong snapshot' if watch and watch[-1].stem == this_week else 'Chưa chạy tuần này',
          f'Báo cáo gần nhất: {watch[-1].stem if watch else "chưa có"} · {new_posts} bài mới của đối thủ tuần {this_week}.',
-         '/competitor-watch (competitor_watch.py run → report), rồi đưa chủ đề "DSC chưa có" vào /keyword-plan.')
+         f'/competitor-watch (competitor_watch.py run → report), rồi đưa chủ đề "{BRAND} chưa có" vào /keyword-plan.')
     prev = (today.replace(day=1) - timedelta(days=1)).strftime('%Y-%m')
-    rep = ROOT / f'knowledge/5-analytics/reports/{prev}.md'
+    rep = PROOT / f'knowledge/5-analytics/reports/{prev}.md'
     due = today.day >= 5
-    task(f'Báo cáo tháng {prev}', 'Đo lường', rep if rep.exists() else ROOT / 'knowledge/5-analytics/kpi-definitions.md',
+    task(f'Báo cáo tháng {prev}', 'Đo lường', rep if rep.exists() else PROOT / 'knowledge/5-analytics/kpi-definitions.md',
          'Đạt trong snapshot' if rep.exists() else ('Đến hạn' if due else 'Chưa đến hạn (GSC trễ 2–4 ngày)'),
          'Lead, CPL SEO, CPA Ads theo kpi-definitions.md.', f'/analytics-report {prev}')
     drafts = []
-    for p in sorted((ROOT / 'knowledge/4-channels').rglob('*.md')):
+    for p in sorted((PROOT / 'knowledge/4-channels').rglob('*.md')):
         if p.name != 'README.md' and re.search(r'^Status:\s*Draft', p.read_text(encoding='utf-8', errors='replace')[:600], re.M):
             drafts.append(p)
     stats['channel_drafts'] = len(drafts)
-    task('Bản nháp kênh khác chờ duyệt', 'Kênh khác', ROOT / 'knowledge/4-channels/README.md' if not drafts else drafts[0],
+    task('Bản nháp kênh khác chờ duyệt', 'Kênh khác', PROOT / 'knowledge/4-channels/README.md' if not drafts else drafts[0],
          'Đạt trong snapshot' if not drafts else f'{len(drafts)} bản nháp',
          'Ads / email / landing / social có Status: Draft.', 'Duyệt → đổi Status: Approved; agent không tự đăng / gửi.',
          details='\n'.join(rel(p) for p in drafts))
@@ -138,7 +145,7 @@ def md_preview(path: Path) -> str:
             return mt.group(0)
         target = (path.parent / src).resolve()
         try:
-            return f'{mt.group(1)}../../{target.relative_to(ROOT).as_posix()}"'
+            return f'{mt.group(1)}../../{relp(target).as_posix()}"'
         except ValueError:
             return mt.group(0)
     return re.sub(r'(<img[^>]*?src=")([^"]+)"', fix, doc)
@@ -238,7 +245,7 @@ def today_view(approvals: list[dict]) -> dict:
             audit = list(csv.DictReader(fh))
     audit_dir = page_groups.latest_audit_dir()
     site = registry.site_sections()
-    serp = sorted((ROOT / 'knowledge/raw/serp').glob('*.json'), key=lambda p: p.stat().st_mtime)
+    serp = sorted((PROOT / 'knowledge/raw/serp').glob('*.json'), key=lambda p: p.stat().st_mtime)
     fresh = dict(
         audit=audit_dir.name if audit_dir else '', site=site['date'],
         audit_built=datetime.fromtimestamp(audit_path.stat().st_mtime).strftime('%Y-%m-%d') if audit_path.exists() else '',
@@ -399,7 +406,7 @@ def channels_view(approvals, act):
          '/campaign-brief · /mkt-status')
 
     # Meta Ads: drafts in jobs + review files
-    reviews = sorted(ROOT.glob('knowledge/6-campaigns/CMP-*/ads/review-*.md')) + sorted(ROOT.glob('knowledge/raw/ads/review-*.md'))
+    reviews = sorted(PROOT.glob('knowledge/6-campaigns/CMP-*/ads/review-*.md')) + sorted(PROOT.glob('knowledge/raw/ads/review-*.md'))
     card('ads-meta', [f"{i['stage']} · {i['job']} · {i['name']}" for i in by_dom['ads-meta']]
          + [f"Review · {rel(p)}" for p in reviews[-3:]],
          [('Nháp chờ duyệt', len(by_dom['ads-meta'])), ('Review', len(reviews))], '/ads-brief → /meta-ads-copy · /ads-review')
@@ -407,7 +414,7 @@ def channels_view(approvals, act):
     # Channels with their own folder in 4-channels (Status: Draft in frontmatter)
     def chan_files(sub):
         out = []
-        for f in sorted((ROOT / 'knowledge/4-channels' / sub).glob('*.md')):
+        for f in sorted((PROOT / 'knowledge/4-channels' / sub).glob('*.md')):
             if f.name != 'README.md':
                 m = STAGE_RE.search(_head(f))
                 out.append((m.group(1).strip() if m else '?', f))
@@ -423,7 +430,7 @@ def channels_view(approvals, act):
         pending += [draft_item(dom, f, 'Draft') for s, f in fs if s.startswith('Draft')]
 
     # Social: syndication ledger + campaign posts
-    ledger = ROOT / 'knowledge/4-channels/social/ledger.csv'
+    ledger = PROOT / 'knowledge/4-channels/social/ledger.csv'
     srows = list(csv.DictReader(ledger.open(encoding='utf-8-sig', newline=''))) if ledger.exists() else []
     st = Counter(r.get('status', '') for r in srows)
     card('social', [f"{i['stage']} · {i['job']} · {i['name']}" for i in by_dom['social']]
@@ -433,7 +440,7 @@ def channels_view(approvals, act):
 
     # Creative: design.json per channel in each job
     items, n_sets, n_appr = [], 0, 0
-    for design in sorted(ROOT.glob('knowledge/6-campaigns/CMP-*/*/creatives/design.json')):
+    for design in sorted(PROOT.glob('knowledge/6-campaigns/CMP-*/*/creatives/design.json')):
         try:
             d = read_json(design)
         except Exception:
@@ -443,18 +450,18 @@ def channels_view(approvals, act):
         qs = Counter(c.get('status', '?') for c in read_json(qa).get('creatives', {}).values()) if qa.exists() else Counter()
         n_appr += len(d.get('approved') or [])
         n_sets += 1
-        job, ch = design.relative_to(ROOT / 'knowledge/6-campaigns').parts[:2]
+        job, ch = design.relative_to(PROOT / 'knowledge/6-campaigns').parts[:2]
         items.append(f"{job} · {ch} v{v} · " + (', '.join(f'{k} {c}' for k, c in qs.items()) or 'chưa QA')
                      + f" · đã duyệt {len(d.get('approved') or [])} lần")
     card('creative', items, [('Bộ creative', n_sets), ('Lần duyệt', n_appr)], '/creative')
 
     # Analytics + market
-    reps = sorted((ROOT / 'knowledge/5-analytics/reports').glob('20*.md'))
-    weekly = sorted((ROOT / 'knowledge/5-analytics/weekly').glob('20*.md'))
+    reps = sorted((PROOT / 'knowledge/5-analytics/reports').glob('20*.md'))
+    weekly = sorted((PROOT / 'knowledge/5-analytics/weekly').glob('20*.md'))
     card('analytics', [f"Báo cáo tháng · {p.stem}" for p in reversed(reps)][:4] + [f"Weekly · {p.stem}" for p in reversed(weekly)][:4],
          [('Báo cáo tháng mới nhất', reps[-1].stem if reps else '—'), ('Weekly mới nhất', weekly[-1].stem if weekly else '—')],
          '/analytics-report · /weekly')
-    mk = ROOT / 'knowledge/2-market'
+    mk = PROOT / 'knowledge/2-market'
     watch = sorted((mk / 'competitors/watch').glob('20*.md'))
     profiles = sorted((mk / 'competitors/profiles').glob('*.md'))
     research = sorted((mk / 'research').glob('*.md'))
@@ -476,7 +483,7 @@ def build():
 
     OUT.mkdir(parents=True, exist_ok=True)
     tasks = []
-    meta = read_json(ROOT / 'knowledge/raw/live/_meta.json')
+    meta = read_json(PROOT / 'knowledge/raw/live/_meta.json', {})
     snapshot = meta.get('last_run', 'Không rõ')
 
     def task(name, group, source, state, evidence, next_step, **extra):
@@ -506,7 +513,7 @@ def build():
         done = pending = unknown = 0
         details = []
         for edit in read_json(spec).get('edits', []):
-            page = ROOT / 'knowledge/raw/live/html' / (edit['slug'] + '.html')
+            page = PROOT / 'knowledge/raw/live/html' / (edit['slug'] + '.html')
             before, after = edit.get('find', ''), edit.get('replace', '')
             if edit.get('field') or not page.exists() or not before or not after:
                 unknown += 1
@@ -550,8 +557,10 @@ def build():
 
     # Ledger is authoritative for recorded milestones, not exact CMS version parity.
     ledger = PIPE / 'logs/publish-ledger.csv'
-    with ledger.open(encoding='utf-8-sig', newline='') as f:
-        records = list(csv.DictReader(f))
+    records = []
+    if ledger.exists():  # a new project has no ledger until its first article reaches a gate
+        with ledger.open(encoding='utf-8-sig', newline='') as f:
+            records = list(csv.DictReader(f))
     for label, field, prerequisite, step in [
         ('Bản Final chưa ghi nhận live', 'first_live', 'final', 'Đối chiếu CMS, publish rồi sync; Finalized chưa có nghĩa là đã lên web.'),
         ('Bài live chưa ghi nhận backfill', 'backfill_done', 'first_live', 'Gom backfill bằng /weekly, xác minh rồi ghi nhận vào ledger.'),
@@ -586,9 +595,9 @@ def build():
     catalog = []
     for base, category in [(PIPE / 'strategy', 'SEO strategy'), (PIPE / 'links', 'Internal link'), (PIPE / 'logs', 'Log'),
                            (CONTENT / 'audits', 'Audit'), (CONTENT / '4-cms', 'CMS'),
-                           (ROOT / 'knowledge/2-market', 'Thị trường & đối thủ'), (ROOT / 'knowledge/4-channels', 'Kênh khác'),
-                           (ROOT / 'knowledge/5-analytics', 'Đo lường'),
-                           (ROOT / 'knowledge/6-campaigns', 'Chiến dịch'), (ROOT / 'knowledge/logs', 'Log')]:
+                           (PROOT / 'knowledge/2-market', 'Thị trường & đối thủ'), (PROOT / 'knowledge/4-channels', 'Kênh khác'),
+                           (PROOT / 'knowledge/5-analytics', 'Đo lường'),
+                           (PROOT / 'knowledge/6-campaigns', 'Chiến dịch'), (PROOT / 'knowledge/logs', 'Log')]:
         if not base.exists():
             continue
         for path in sorted(base.rglob('*')):
@@ -619,6 +628,8 @@ def build():
     payload['activity'] = act
     payload['channels'] = channels['cards']
     template = (ROOT / 'scripts/templates/work-dashboard.html').read_text(encoding='utf-8')
+    template = (template.replace('__NAME__', html.escape(BRAND_NAME)).replace('__DOMAIN__', html.escape(OWN_DOMAIN or 'site'))
+                .replace('__CP__', html.escape(CONTENT_PATH)))
     (OUT / 'index.html').write_text(template.replace('__PAYLOAD__', json.dumps(payload, ensure_ascii=False).replace('<', '\\u003c')), encoding='utf-8')
     print(f'Work dashboard: {len(tasks)} workstreams, {len(catalog)} files, snapshot {snapshot}')
     return payload

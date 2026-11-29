@@ -35,22 +35,23 @@ if hasattr(sys.stdout, "buffer"):
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import PROOT, KB_URL, SITEMAP_CACHE, BRAND_LOW  # noqa: E402  (active project root)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import registry  # noqa: E402  single source: strategy/pages.csv
-LIVE_DIR = ROOT / "knowledge/raw/live"
+LIVE_DIR = PROOT / "knowledge/raw/live"
 LIVE_HTML = LIVE_DIR / "html"
 LIVE_LINKS = LIVE_DIR / "links.csv"
 LIVE_PAGES = LIVE_DIR / "pages.csv"
 LIVE_META = LIVE_DIR / "_meta.json"
-SITEMAP_CACHE = ROOT / ".agents/skills/link/scripts/sitemap-cache.json"
-FINALIZED_DIR = ROOT / "knowledge/3-seo/content/3-finalized"
-GSC_PAGES = ROOT / "knowledge/raw/gsc/pages.csv"
-DSC_KB = "https://www.dsc.com.vn/kien-thuc/"
+FINALIZED_DIR = PROOT / "knowledge/3-seo/content/3-finalized"
+GSC_PAGES = PROOT / "knowledge/raw/gsc/pages.csv"
+DSC_KB = KB_URL
 
 STOPWORDS = {
     "la", "gi", "va", "cua", "cho", "cac", "nhung", "co", "khong", "duoc", "trong", "khi", "voi", "de",
     "mot", "nay", "nao", "nhu", "the", "cach", "nen", "hay", "ve", "tu", "den", "theo", "tai", "bi", "se",
     "da", "dang", "hon", "nhat", "huong", "dan", "chi", "tiet", "nguoi", "moi", "f0", "kien", "thuc",
-    "dsc", "bai", "viet", "2024", "2025", "2026", "cap", "nhat", "top", "nhung", "dieu", "can", "biet",
+    BRAND_LOW, "bai", "viet", "2024", "2025", "2026", "cap", "nhat", "top", "nhung", "dieu", "can", "biet",
     "ma", "hieu", "qua", "tot", "nhanh", "an", "toan", "phuong", "phap", "huong", "buoc",
 }
 

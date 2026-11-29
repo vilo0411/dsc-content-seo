@@ -1,7 +1,7 @@
 # DSC Image Design System — ảnh trong bài viết Kiến thức
 
-> Áp dụng cho ảnh bìa và infographic/biểu đồ trong bài SEO. Mã nguồn: `scripts/images/dsc_design.py` (token + component). Sửa token ở cả 2 nơi.
-> Ví dụ chuẩn: `scripts/images/generate_cach_choi_chung_khoan_images.py` → `knowledge/3-seo/content/images/cach-choi-chung-khoan-*.jpg`.
+> Áp dụng cho ảnh bìa và infographic/biểu đồ trong bài SEO. Mã nguồn: `projects/<p>/scripts/images/<brand>_design.py` (token + component). Sửa token ở cả 2 nơi.
+> Ví dụ chuẩn: `projects/<p>/scripts/images/generate_cach_choi_chung_khoan_images.py` → `knowledge/3-seo/content/images/cach-choi-chung-khoan-*.jpg`.
 > Màu, font, logo, khổ ảnh, điều cấm: `knowledge/1-brand/DESIGN.md` v1.0 (brand guideline chính thức). File này chỉ thêm lưới, component cho ảnh trong bài viết; không tự thêm màu/font.
 
 ## 1. Hướng thiết kế
@@ -49,7 +49,7 @@ Câu chữ trong ảnh: viết hoa đầu câu, không viết hoa toàn bộ (tr
   1. Logo nền sáng góc trên bên trái, cao 20 px, cách lề 40 px. Eyebrow nằm cùng hàng, căn phải.
   2. Tiêu đề `h1`, bên dưới là phụ đề `body`/`ink_2` nêu điều kiện của số liệu.
   3. Vùng nội dung, từ khoảng y 124 đến y 442: các card.
-  4. Footer: đường kẻ `line`, bên trái ghi nguồn (`caption`/`ink_3`), bên phải `dsc.com.vn` (`green_700`).
+  4. Footer: đường kẻ `line`, bên trái ghi nguồn (`caption`/`ink_3`), bên phải `{domain}` (`green_700`).
 - **Card:** nền trắng, viền 1 px `line`, bo góc 14, bóng mềm (blur 12, độ đậm 10%, lệch xuống 5).
 - Khung 800×500 ngang và thấp: chuỗi 4–5 bước dàn **thành cột ngang**, so sánh 2 vế dàn **thành 2 card cạnh nhau**.
 

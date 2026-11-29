@@ -23,12 +23,14 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FINAL_DIR = ROOT / "knowledge/3-seo/content/3-finalized"
-OUT_DIR = ROOT / "knowledge/3-seo/content/4-cms"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import PROOT, relp, CFG  # noqa: E402  (active project root)
+FINAL_DIR = PROOT / "knowledge/3-seo/content/3-finalized"
+OUT_DIR = PROOT / "knowledge/3-seo/content/4-cms"
 
 BLOCK_TAGS = r"div|section|table|figure"
 # Live pages render images from the extgw host, but the CMS source must use relative /uploads/.
-UPLOADS_ABS = re.compile(r"https?://extgw\.dsc\.com\.vn/eback/uploads/", re.I)
+UPLOADS_ABS = re.compile(CFG.get("cms_upload_regex") or r"(?!x)x", re.I)  # absolute CMS upload URL -> /uploads/
 
 
 def split_frontmatter(text: str) -> tuple[dict, list[str]]:
@@ -65,7 +67,7 @@ size_warnings: list[str] = []
 
 def img_size(src: str) -> tuple[int, int] | None:
     """Width/height of a local JPEG/PNG (stdlib only); None if not a local file."""
-    path = ROOT / src
+    path = PROOT / src
     if src.startswith("http") or not path.is_file():
         return None
     data = path.read_bytes()
@@ -239,7 +241,7 @@ def main() -> int:
     emit("seo", "export", slug, skill="md_to_cms_html", path=out, note="CMS HTML")
     from build_content_index import build
     build()
-    print(f"HTML  : {out.relative_to(ROOT)}  ({len(body):,} ký tự, không gồm H1)")
+    print(f"HTML  : {relp(out)}  ({len(body):,} ký tự, không gồm H1)")
     print(f"Slug  : {slug}")
     print(f"Title : {fm.get('Title', '')}  ({len(fm.get('Title', ''))} ký tự)")
     print(f"Meta  : {fm.get('Meta_Description', '')}  ({len(fm.get('Meta_Description', ''))} ký tự)")

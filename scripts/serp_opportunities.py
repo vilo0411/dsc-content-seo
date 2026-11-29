@@ -30,11 +30,11 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = Path(__file__).resolve().parent.parent
-SERP_DIR = ROOT / "knowledge/raw/serp"
-SITEMAP_CACHE = ROOT / ".agents/skills/link/scripts/sitemap-cache.json"
-REGISTRY = ROOT / "knowledge/3-seo/strategy/pages.csv"
-OUT = ROOT / "knowledge/3-seo/strategy/serp-opportunities.md"
-OWN_DOMAIN = "dsc.com.vn"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import PROOT, relp, KB_URL, OWN_DOMAIN, SITEMAP_CACHE, BRAND  # noqa: E402  (active project root)
+SERP_DIR = PROOT / "knowledge/raw/serp"
+REGISTRY = PROOT / "knowledge/3-seo/strategy/pages.csv"
+OUT = PROOT / "knowledge/3-seo/strategy/serp-opportunities.md"
 MATCH_RATIO = 0.7   # share of query content-words that must appear in an article slug/anchor
 BIGRAM_RATIO = 0.6  # share of query bigrams that must appear too (keeps compound terms apart)
 
@@ -81,7 +81,7 @@ def load_articles() -> list[tuple[str, set[str], set[tuple[str, str]]]]:
             for r in csv.DictReader(f):
                 if r.get("status") == "Merged":
                     continue
-                url = "https://www.dsc.com.vn/kien-thuc/" + r["slug"]
+                url = KB_URL + r["slug"]
                 add(url, r["slug"].replace("-", " "))
                 for c in (r.get("anchor"), r.get("key_chinh"), r.get("key_phu"), r.get("keywords"), r.get("title")):
                     if c:
@@ -162,7 +162,7 @@ def aggregate(serp, articles):
         it["seeds"] = sorted(set(it["seeds"]))
         it["count"] = len(it["seeds"])
         it["article"], it["confidence"] = find_article(it["text"], articles)
-        it["dsc_owns"] = OWN_DOMAIN in it["owner"]
+        it["dsc_owns"] = bool(OWN_DOMAIN) and OWN_DOMAIN in it["owner"]
     return sorted(items.values(), key=lambda x: (-x["count"], x["type"], x["text"]))
 
 
@@ -181,7 +181,7 @@ def bucket(items):
 # ---------------------------------------------------------------- render
 
 def short_url(u: str | None) -> str:
-    return u.replace("https://www.dsc.com.vn/kien-thuc/", "") if u else "—"
+    return u.replace(KB_URL, "") if u else "—"
 
 
 def render(serp, items, min_count):
@@ -206,7 +206,7 @@ def render(serp, items, min_count):
         "|---|---|---|",
         "| 1. Chưa có bài | %d | `/keyword-plan`, `/cluster` — ứng viên bài mới |" % len(new),
         "| 2. Có bài, chưa giữ PAA | %d | `/optimize` — bổ sung/sửa FAQ để chiếm PAA |" % len(optimize),
-        "| 3. DSC đang giữ PAA | %d | Giữ nguyên, không viết bài trùng |" % len(keep),
+        f"| 3. {BRAND} đang giữ PAA | %d | Giữ nguyên, không viết bài trùng |" % len(keep),
         "",
         "*Cột “Bài hiện có” là heuristic từ khoá (≥%d%% từ + ≥%d%% cụm từ khớp slug/anchor, kèm %% tin cậy) — kiểm tra lại trước khi quyết định.*"
         % (int(MATCH_RATIO * 100), int(BIGRAM_RATIO * 100)),
@@ -235,7 +235,7 @@ def render(serp, items, min_count):
           "Thêm câu hỏi vào FAQ (câu đầu ≤ 60 từ, có số liệu + mốc thời gian) hoặc nâng thành H2/H3.", ""]
     table(optimize, with_article=True)
 
-    L += ["## 3. DSC đang giữ PAA — giữ vững", ""]
+    L += [f"## 3. {BRAND} đang giữ PAA — giữ vững", ""]
     if keep:
         table(keep, with_article=True)
     else:
@@ -246,7 +246,7 @@ def render(serp, items, min_count):
         L.append("### %s  *(fetched %s%s)*" % (s["keyword"], s["fetched_at"],
                                               "; featured: " + s["featured"] if s["featured"] else ""))
         for q in s["paa"]:
-            tag = " ⚑ DSC" if OWN_DOMAIN in (q.get("source_domain") or "") else (
+            tag = f" ⚑ {BRAND}" if OWN_DOMAIN and OWN_DOMAIN in (q.get("source_domain") or "") else (
                 " (%s)" % q["source_domain"] if q.get("source_domain") else "")
             L.append("- PAA: %s%s" % (q["question"], tag))
         if s["related"]:
@@ -271,7 +271,7 @@ def main():
     OUT.write_text(render(serp, items, args.min_count), encoding="utf-8")
     new, optimize, keep = bucket(items)
     print("Wrote %s — %d keywords, %d items (new %d / optimize %d / keep %d)"
-          % (OUT.relative_to(ROOT), len(serp), len(items), len(new), len(optimize), len(keep)))
+          % (relp(OUT), len(serp), len(items), len(new), len(optimize), len(keep)))
 
 
 if __name__ == "__main__":

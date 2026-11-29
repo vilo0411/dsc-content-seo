@@ -28,10 +28,10 @@ from datetime import date, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import ROOT, FINAL_DIR, setup_utf8, slug_from_path, read_text  # noqa: E402
+from _common import ROOT, FINAL_DIR, setup_utf8, slug_from_path, read_text, PROOT, relp, BRAND_LOW  # noqa: E402
 
-FACTS_FILE = ROOT / "knowledge/1-brand/brand-facts.json"
-LIVE_HTML = ROOT / "knowledge/raw/live/html"
+FACTS_FILE = PROOT / "knowledge/1-brand/brand-facts.json"
+LIVE_HTML = PROOT / "knowledge/raw/live/html"
 
 _NUM = r"(\d+(?:,\d+)?)"
 
@@ -54,7 +54,7 @@ def _fmt(v: float) -> str:
 
 
 def _triggered(fact: dict, sl: str) -> bool:
-    if "dsc" not in sl:
+    if BRAND_LOW not in sl:
         return False
     if any(t not in sl for t in fact.get("trigger_all", [])):
         return False
@@ -164,7 +164,7 @@ def scan(source: str, facts: list[dict], only: str | None = None):
         facts = [f for f in facts if f["id"] == only]
     for origin, slug, path, lines in corpus(source):
         for i, ln in enumerate(lines):
-            if "dsc" not in ln.lower():
+            if BRAND_LOW not in ln.lower():
                 continue
             for sent in _sentences(ln):
                 for fact, found in check_sentence(sent, facts):
@@ -188,7 +188,10 @@ def main() -> int:
         print(f"brand-facts.json không hợp lệ: {e}")
         return 2
     if not facts:
-        print(f"Không thấy register: {FACTS_FILE.relative_to(ROOT)}")
+        if FACTS_FILE.exists():
+            print(f"Register trống: {relp(FACTS_FILE)} — thêm fact khi /setup company.")
+            return 0
+        print(f"Không thấy register: {relp(FACTS_FILE)}")
         return 2
 
     if a.list:

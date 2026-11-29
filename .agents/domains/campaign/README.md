@@ -24,4 +24,4 @@ knowledge/6-campaigns/CMP-YYMMDD-<slug>/
 ## Context riêng
 - `references/brief-template.md` (dùng bởi `campaign.py new`)
 - `references/landing-structure.md`
-- `.agents/rules/cta-conversion.md` (CTA, persona → sản phẩm)
+- `projects/<p>/rules/cta-conversion.md` (CTA, persona → sản phẩm)

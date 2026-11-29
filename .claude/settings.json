@@ -61,7 +61,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python \"$CLAUDE_PROJECT_DIR/scripts/hooks/guard_read.py\"",
+            "command": "sh \"$CLAUDE_PROJECT_DIR/scripts/hooks/run.sh\" guard_read.py",
             "timeout": 10
           }
         ]
@@ -73,12 +73,12 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python \"$CLAUDE_PROJECT_DIR/scripts/hooks/qa_reminder.py\"",
+            "command": "sh \"$CLAUDE_PROJECT_DIR/scripts/hooks/run.sh\" qa_reminder.py",
             "timeout": 10
           },
           {
             "type": "command",
-            "command": "python \"$CLAUDE_PROJECT_DIR/scripts/hooks/activity_hook.py\"",
+            "command": "sh \"$CLAUDE_PROJECT_DIR/scripts/hooks/run.sh\" activity_hook.py",
             "timeout": 10
           }
         ]
@@ -89,7 +89,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python \"$CLAUDE_PROJECT_DIR/scripts/hooks/activity_hook.py\" --stop",
+            "command": "sh \"$CLAUDE_PROJECT_DIR/scripts/hooks/run.sh\" activity_hook.py --stop",
             "timeout": 15
           }
         ]

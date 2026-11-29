@@ -25,7 +25,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import registry  # noqa: E402
 from activity_log import emit  # noqa: E402
-from _common import (CONTENT, DRAFTS_DIR, FINAL_DIR, OUTLINES_DIR, ROOT, setup_utf8,  # noqa: E402
+from _common import (CONTENT, DRAFTS_DIR, FINAL_DIR, OUTLINES_DIR, ROOT, relp, setup_utf8,  # noqa: E402
                      stamp_frontmatter, unaccent, working_files)
 
 ARCHIVE_DIR = CONTENT / "archive"
@@ -181,7 +181,7 @@ def stale(apply: bool) -> int:
     leftovers, mismatch = find_stale()
     print(f"## File tồn đọng — bài đã Finalized, bản Final mới hơn ({len(leftovers)})")
     for p, slug in leftovers:
-        print(f"- {p.relative_to(ROOT).as_posix()} → archive/{slug}/")
+        print(f"- {relp(p).as_posix()} → archive/{slug}/")
     print(f"\n## Trạng thái lệch — đã có Final nhưng registry chưa Finalized ({len(mismatch)})")
     for p, slug, st in mismatch:
         print(f"- {p.name} · registry: {st} → kiểm tra rồi `topic_status.py {slug} --set Finalized`")

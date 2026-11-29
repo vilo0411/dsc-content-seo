@@ -25,13 +25,13 @@ Sau đó set biến môi trường (hoặc script tự detect):
 
 ```bash
 # Trong terminal trước khi chạy script
-set GSC_SITE=https://www.dsc.com.vn/
+set GSC_SITE={host}/
 
 # Hoặc truyền trực tiếp
-python scripts/sync_gsc.py --site https://www.dsc.com.vn/
+python scripts/sync_gsc.py --site {host}/
 ```
 
-Site property mặc định nếu không set: `https://www.dsc.com.vn/`
+Site property mặc định nếu không set: `{host}/`
 
 ## Bước 4: Chạy lần đầu (Authorization)
 

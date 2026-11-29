@@ -16,7 +16,7 @@ Bài viết SEO tốt mà không có đường dẫn tới hành động thì ch
 
 ## 🔄 Context Loading (đọc trước khi bắt đầu)
 
-- [ ] `.agents/rules/cta-conversion.md` — rule cứng, nguồn sự thật duy nhất về CTA
+- [ ] `projects/<p>/rules/cta-conversion.md` — rule cứng, nguồn sự thật duy nhất về CTA
 - [ ] Persona của bài — `python scripts/persona.py P<n> --part bridge` · ma trận CTA: `python scripts/persona.py --matrix`
 - [ ] `.agents/skills/cro/references/product-bridge-patterns.md` — bảng tra persona + khuôn đoạn
 - [ ] `.agents/skills/cro/references/banner-templates.md` — HTML template chuẩn Brand Guideline v1.0
@@ -80,7 +80,7 @@ Cần dựng mới thì:
 2. Viết `{{HEADLINE}}` `{{SUB}}` `{{BUTTON}}` theo công thức trong `references/cro-principles.md`.
 3. Kiểm tra headline bằng phép thử thay tên: thay "DSC" bằng tên đối thủ, câu còn đúng → headline rỗng, viết lại.
 4. Headline phải gắn với **chủ đề bài này**, không dùng chung cho mọi bài.
-5. `{{URL}}` = `https://www.dsc.com.vn/mo-tai-khoan`, không UTM trừ khi workflow bật `--utm`.
+5. `{{URL}}` = `{host}{cta_path}`, không UTM trừ khi workflow bật `--utm`.
 
 **Không sửa màu, không sửa style trong template.** Cần đổi → sửa file template, không sửa tại chỗ trong bài.
 

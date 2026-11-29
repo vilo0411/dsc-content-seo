@@ -36,11 +36,11 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import ROOT, setup_utf8, read_text  # noqa: E402
+from _common import ROOT, setup_utf8, read_text, PROJECT_CACHE  # noqa: E402
 
 setup_utf8()
 
-CACHE = ROOT / "scripts/market-cache.json"
+CACHE = PROJECT_CACHE / "market-cache.json"
 CACHE_TTL = 24 * 3600
 SYMBOL_TTL = 7 * 24 * 3600
 TIMEOUT = 15

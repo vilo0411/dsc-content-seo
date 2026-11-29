@@ -8,23 +8,25 @@ Exit 2 + stderr = block the call and show the message to the model.
 """
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 
-# repo-relative path -> what to use instead
+# project-relative path (projects/<slug>/ stripped) -> what to use instead
 GUARDED = {
     "knowledge/3-seo/strategy/pages.csv":
         'python scripts/topic_status.py <slug> | --find "<từ>" | --summary · links: find_links.py "<kw>" · '
         'one row: registry.py show <slug>',
     "knowledge/3-seo/logs/revision-log.md":
         'grep -rn "<slug>" knowledge/3-seo/logs/revision-log*  ·  python scripts/revision_log.py brief',
-    ".agents/memory/instincts-archive.md":
+    "memory/instincts-archive.md":
         "python scripts/optimize_instincts.py --show <ID|tag|slug>",
-    ".agents/skills/link/scripts/sitemap-cache.json":
+    "cache/sitemap-cache.json":
         'python scripts/find_links.py "<keyword>"',
 }
+PROJECT_PREFIX = re.compile(r"^projects/[^/]+/")
 GENERIC_LIMIT = 150_000  # bytes; any other file this big needs grep / offset+limit
 
 
@@ -48,9 +50,10 @@ def main() -> int:
         rel = path.resolve().relative_to(ROOT.resolve()).as_posix()
     except (ValueError, OSError):
         return 0
+    key = PROJECT_PREFIX.sub("", rel)  # projects/dsc/knowledge/... == knowledge/... (root link)
 
-    if rel in GUARDED or rel.startswith(".agents/memory/archive/"):
-        alt = GUARDED.get(rel, "python scripts/optimize_instincts.py --show <ID|tag|slug>")
+    if key in GUARDED or key.startswith("memory/archive/"):
+        alt = GUARDED.get(key, "python scripts/optimize_instincts.py --show <ID|tag|slug>")
         size = os.path.getsize(path) // 1024 if path.exists() else 0
         print(f"Blocked full read of {rel} (~{size} KB). Use instead: {alt}. "
               f"Need to edit it? grep -n the spot, then Read with offset/limit.", file=sys.stderr)

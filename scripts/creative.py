@@ -30,12 +30,12 @@ from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import ROOT, setup_utf8, unaccent  # noqa: E402
+from _common import ROOT, setup_utf8, unaccent, PROOT, relp, CFG, BRAND_NAME  # noqa: E402
 from activity_log import classify as _act_classify, emit  # noqa: E402
 import mkt_lint as ml  # noqa: E402
 
 LAYOUT_DIR = ROOT / ".agents/core/creative/layouts"
-BRAND_FILE = ROOT / "knowledge/1-brand/brand.json"
+BRAND_FILE = PROOT / "knowledge/1-brand/brand.json"
 STYLE_THEME = {"S01": "dark", "S02": "mint", "S03": "paper", "S04": "dark"}  # ảnh 1 dòng chữ: layout thesis + tông của style
 SIZE_PRESET = {"xs": 0.026, "s": 0.034, "m": 0.045, "l": 0.06, "xl": 0.075, "xxl": 0.095, "mega": 0.24}
 TEXT_SLOTS = ("badge", "eyebrow", "script", "big", "headline", "sub", "cta", "note")
@@ -55,7 +55,7 @@ ASPECTS = {"4:5": 0.8, "1:1": 1.0, "9:16": 0.5625, "1.91:1": 1.91}
 PHONE_W = 390
 MIN_SCALE = 0.6
 TODO = "TODO"
-NOTE_FEE = "Theo biểu phí hiện hành của Chứng khoán DSC"
+NOTE_FEE = CFG.get("fee_note") or f"Theo biểu phí hiện hành của {BRAND_NAME}"
 
 
 def nfc(s: str) -> str:
@@ -286,7 +286,7 @@ def resolve_src(src: str) -> str:
     if src and src.startswith("lib:"):
         import asset_lib
         p = asset_lib.path_of(src[4:])
-        return str(p.relative_to(ROOT)) if p else f"missing-lib-asset/{src[4:]}"
+        return str(relp(p)) if p else f"missing-lib-asset/{src[4:]}"
     return src
 
 
@@ -304,7 +304,7 @@ def auto_theme(src: str) -> str:
     """Ảnh sáng → theme mint, ảnh tối → dark (để nền chữ liền với ảnh)."""
     try:
         from PIL import Image, ImageStat
-        im = Image.open(ROOT / src).convert("L").resize((64, 64))
+        im = Image.open(PROOT / src).convert("L").resize((64, 64))
         return "mint" if ImageStat.Stat(im).mean[0] > 140 else "dark"
     except Exception:  # noqa: BLE001
         return "dark"
@@ -324,17 +324,17 @@ def compose(cr: dict, brand: dict) -> tuple[str, dict]:
     fam, fb = fonts["family"], fonts.get("fallback", "Be Vietnam Pro")
     face_files = [(fonts.get(k), wt, st) for k, wt, st in (("regular", 400, "normal"), ("semibold", 600, "normal"),
                   ("bold", 700, "normal"), ("extrabold", 800, "normal"), ("italic", 400, "italic"))]
-    faces_css = "".join(f'@font-face{{font-family:"{fam}";src:url("{(ROOT / f).as_uri()}");font-weight:{wt};font-style:{st}}}'
-                        for f, wt, st in face_files if f and (ROOT / f).exists())
-    faces_css += "".join(f'@font-face{{font-family:"{fb}";src:url("{(ROOT / f).as_uri()}");font-weight:{wt}}}'
-                         for f, wt in zip(fonts.get("fallback_files", {}).values(), (400, 700)) if (ROOT / f).exists())
+    faces_css = "".join(f'@font-face{{font-family:"{fam}";src:url("{(PROOT / f).as_uri()}");font-weight:{wt};font-style:{st}}}'
+                        for f, wt, st in face_files if f and (PROOT / f).exists())
+    faces_css += "".join(f'@font-face{{font-family:"{fb}";src:url("{(PROOT / f).as_uri()}");font-weight:{wt}}}'
+                         for f, wt in zip(fonts.get("fallback_files", {}).values(), (400, 700)) if (PROOT / f).exists())
     font_stack = f'"{fam}","{fb}",sans-serif'
     # one brand typeface (DESIGN.md §4): old layout "type" values only change weight/caps, never the family
     typeface = cr.get("type") or layout.get("type") or "body"
     disp_family = font_stack
     disp_weight = 800 if typeface in ("serif", "serif_alt", "sans") else 700
     caps = cr.get("caps", typeface in ("serif", "serif_alt", "sans"))
-    logo = ROOT / brand["logo"][theme["logo"]]
+    logo = PROOT / brand["logo"][theme["logo"]]
     logo_w = int(w * (0.14 if w / h > 1.3 else 0.17))
     logo_y = int(h * var.get("logo_y", 0.04))
     logo_h = int(logo_w * 0.3)
@@ -422,7 +422,7 @@ body{{position:relative;background:{theme['bg']};color:{theme['fg']};font-family
         """Lớp chồng lên nền, dưới chữ: motif tách nền (bóng đổ mềm) hoặc lớp ánh sáng (blend screen)."""
         out = []
         for lay in cr.get("layers", []):
-            src = ROOT / resolve_src(lay["src"])
+            src = PROOT / resolve_src(lay["src"])
             if not src.exists():
                 meta.setdefault("layer_missing", []).append(lay["src"])
                 continue
@@ -457,7 +457,7 @@ body{{position:relative;background:{theme['bg']};color:{theme['fg']};font-family
         size = SIZE_PRESET.get(r.get("size", "m"), 0.045) * base * (1.25 if w / h > 1.6 else 1)
         v = r.get("valign", "start")
         if slot == "image":
-            if img and not (ROOT / img["src"]).exists():
+            if img and not (PROOT / img["src"]).exists():
                 meta["kv_missing"] = img["src"]
                 img = None
             if not img and layout.get("needs_image"):
@@ -466,7 +466,7 @@ body{{position:relative;background:{theme['bg']};color:{theme['fg']};font-family
                 continue
             if img:
                 fade = img.get("fade", r.get("fade", "none"))
-                parts.append(f'<div class="r image fade-{fade}" style="{style}"><img src="{(ROOT / img["src"]).as_uri()}" '
+                parts.append(f'<div class="r image fade-{fade}" style="{style}"><img src="{(PROOT / img["src"]).as_uri()}" '
                              f'style="object-position:{img["focus"]}"></div>')
             parts.extend(layers_html())
             continue
@@ -502,7 +502,7 @@ body{{position:relative;background:{theme['bg']};color:{theme['fg']};font-family
         fgs = ([fg] + (acc if (slot in ("headline", "big") and theme.get("accent") and ("**" in val or slot == "big")) else []))
         meta["slots"][slot] = {"fg": fgs, "bg": bgs}
     if logo.exists():
-        parts.append(f'<img class="logo pos-{cr.get("logo_pos") or layout.get("logo", "left")}" src="{logo.as_uri()}" alt="Chứng khoán DSC">')
+        parts.append(f'<img class="logo pos-{cr.get("logo_pos") or layout.get("logo", "left")}" src="{logo.as_uri()}" alt="{html.escape(BRAND_NAME)}">')
     if cr.get("group") and cr.get("page") and cr.get("pages"):
         dots = "".join(f'<i class="{"on" if i == cr["page"] else ""}"></i>' for i in range(1, cr["pages"] + 1))
         parts.append(f'<div class="dots">{dots}</div>')
@@ -710,7 +710,7 @@ def render(design_path: Path, only: list[str] | None = None, bump: bool = False)
                 for ext in ("png", "jpg", "jpeg", "webp"):
                     cand = design_path.parent / "assets" / f"{cr.get('adapted_from') or cr['id']}.{ext}"
                     if cand.exists():
-                        cr = dict(cr, image={"src": str(cand.relative_to(ROOT)), **(cr.get("kv_focus") and {"focus": cr["kv_focus"]} or {})})
+                        cr = dict(cr, image={"src": str(relp(cand)), **(cr.get("kv_focus") and {"focus": cr["kv_focus"]} or {})})
                         break
             doc, meta = compose(cr, brand)
             hp = out / "html" / f"{cr['id']}.html"
@@ -821,7 +821,7 @@ def kv_prompt(cr: dict) -> str:
     red = ("Touches of Vietnamese lacquer red (#BA382B) are allowed only on the flag, silk ribbon, lotus or lanterns. "
            if cr.get("allow_red") else "No red anywhere. ")
     parts = [
-        f"Key visual for a social media post of Chung khoan DSC, a Vietnamese securities company. Subject: {kv.get('subject', 'TODO')}.",
+        f"Key visual for a social media post of {CFG.get('creative_subject') or BRAND_NAME}. Subject: {kv.get('subject', 'TODO')}.",
         f"Motifs: {', '.join(kv.get('motifs', []))}." if kv.get("motifs") else "",
         f"Mood: {kv['mood']}." if kv.get("mood") else "",
         f"Style: {KV_STYLE.get(theme, KV_STYLE['dark'])}.",
@@ -839,7 +839,7 @@ def write_prompts(design_path: Path, only: list[str] | None = None) -> Path:
     data = json.loads(design_path.read_text(encoding="utf-8"))
     lines = [f"# Prompts KV — {data.get('job')}", "",
              "Dán từng prompt vào Gemini (hoặc công cụ tạo ảnh khác), chọn ảnh đẹp nhất, lưu đúng tên file bên dưới vào "
-             f"`{(design_path.parent / 'assets').relative_to(ROOT)}/`, rồi `python scripts/creative.py render {design_path.relative_to(ROOT)}`.",
+             f"`{relp((design_path.parent / 'assets'))}/`, rồi `python scripts/creative.py render {relp(design_path)}`.",
              "Quy tắc: DESIGN.md §5. Ảnh có chữ / logo / đồng xu → tạo lại.", ""]
     n = 0
     for cr in data["creatives"]:

@@ -36,11 +36,11 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import ROOT, setup_utf8, unaccent  # noqa: E402
+from _common import ROOT, setup_utf8, unaccent, PROJECT_CACHE  # noqa: E402
 
 setup_utf8()
 
-CACHE = ROOT / "scripts/news-cache.json"
+CACHE = PROJECT_CACHE / "news-cache.json"
 CACHE_TTL = 6 * 3600
 TIMEOUT = 12
 

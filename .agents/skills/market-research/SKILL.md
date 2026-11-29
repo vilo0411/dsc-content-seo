@@ -9,7 +9,7 @@ description: "Nghiên cứu thị trường chứng khoán / nhà đầu tư cá
 Khung theo `customer-research` + `content-strategy` của coreyhaines31/marketingskills: insight xếp theo tần suất × mức độ, mỗi insight có độ tin cậy (cao / vừa / thấp) và nguồn.
 
 ## Bước 0 — Context
-`.agents/context.md` · `knowledge/2-market/market-landscape.md` (bản hiện tại) · `knowledge/2-market/research/voc-objections.md` (VoC & rào cản hiện tại) · `knowledge/1-brand/personas.md` qua `python scripts/persona.py --matrix`.
+`projects/<p>/context.md` · `knowledge/2-market/market-landscape.md` (bản hiện tại) · `knowledge/2-market/research/voc-objections.md` (VoC & rào cản hiện tại) · `knowledge/1-brand/personas.md` qua `python scripts/persona.py --matrix`.
 
 ## Bước 1 — Nguồn theo loại câu hỏi (Zero-Hallucination: chỉ dùng dữ liệu thật)
 | Câu hỏi | Nguồn (ưu tiên script / dữ liệu thật trong repo / nguồn chính thức) |

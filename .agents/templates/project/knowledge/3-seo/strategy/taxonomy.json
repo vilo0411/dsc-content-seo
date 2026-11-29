@@ -1,0 +1,7 @@
+{
+  "_doc": "Cluster registry cho rule internal link (xem .agents/skills/link/references/playbook.md §Quy tắc cụm) + chiến lược cụm (registry.py cluster). Mẫu đầy đủ: projects/dsc/knowledge/3-seo/strategy/taxonomy.json.",
+  "site": {"_doc": "Mọi khu vực URL của site, section: core | outer | trust | off.", "sections": []},
+  "_topics_doc": "Mỗi topic: section (core/outer/off), entity, bridge_to, attributes.",
+  "topics": {},
+  "clusters": []
+}

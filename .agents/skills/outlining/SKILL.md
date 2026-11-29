@@ -11,12 +11,12 @@ Dùng khi chỉ muốn làm Research + Outline, chưa viết bài. Tương đư�
 ## Quy trình
 
 ### Bước 0: Context Load (1 lần / session)
-`knowledge/1-brand/profile.md` · `knowledge/1-brand/anti-ai-rules.md` · `knowledge/1-brand/glossary.md` · `.agents/memory/instincts.md` (+ `instincts-by-scope/<topic>.md` nếu bài thuộc topic đó).
+`knowledge/1-brand/profile.md` · `knowledge/1-brand/anti-ai-rules.md` · `knowledge/1-brand/glossary.md` · `.agents/memory/instincts-core.md` + `projects/<p>/memory/instincts.md` (+ `instincts-by-scope/<topic>.md` nếu bài thuộc topic đó).
 - Trạng thái bài: `python scripts/topic_status.py <slug>`. Không đọc `pages.csv`.
 - Persona: `python scripts/persona.py P<n>` sau Bước 2 (không mở `personas.md`).
 
 ### Bước 0.5: Cannibalization Gate (trước khi gọi SERP có phí)
-- Có MCP `SEO Dashboard`: `query_search_analytics` (`property_url: "sc-domain:dsc.com.vn"`, `dimensions: ["page"]`, `query_value: "[keyword]"`, `days: 90`, `limit: 10`).
+- Có MCP `SEO Dashboard`: `query_search_analytics` (`property_url: "{gsc_property}"`, `dimensions: ["page"]`, `query_value: "[keyword]"`, `days: 90`, `limit: 10`).
 - Không có MCP: `python scripts/find_links.py "[keyword]" --top 5`.
 - Đã có URL DSC cùng intent đang ở top 10, hoặc keyword là `pillar_keyword` / dòng `Merged → …` (outline_lint `KW-pillar`) → **DỪNG**, đề xuất `/optimize [slug]`. Khác intent → ghi ranh giới vào mục Gap Synthesis + link chéo 2 chiều.
 
@@ -26,7 +26,7 @@ Agent `.agents/skills/outlining/references/seo-collector.md` chạy Step 1–3 c
 2. SERP degraded → báo user trước khi đi tiếp.
 3. **EAV (thuộc tính phải nêu giá trị):** `serp_research.py "[keyword]" --eav` (đọc full text đối thủ trong cache, 0 phí; chưa có nội dung thì chạy `--extract 5` trước) + `python scripts/registry.py cluster <mã cụm>` (thực thể, thuộc tính cụm, `bridge_to`). Gộp tên đồng nghĩa → khối `EAV:` của outline: mọi thuộc tính **root**, ≥ 1 dòng **rare/unique**; value lấy từ `brand-facts.json` / `market_facts.py` / URL whitelist — số của đối thủ chỉ là bằng chứng, không phải nguồn. Cụm `outer` → outline có 1 đoạn/H2 cầu nối về `bridge_to` (qa_lint `LINK-bridge`).
 4. Dữ liệu: `market_facts.py --brief`, `news_feed.py`. Ưu tiên số năm hiện tại.
-5. Internal links: `find_links.py`, 3–6 link `/kien-thuc/`.
+5. Internal links: `find_links.py`, 3–6 link `{content_path}`.
 
 > **30-second Rule:** data/insight hay nhưng không dùng cho bài này → ghi 1 dòng vào `knowledge/raw/intel/dump.md` (ngày + nguồn + mô tả).
 

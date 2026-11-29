@@ -27,15 +27,15 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-from _common import ROOT, setup_utf8
+from _common import ROOT, setup_utf8, PROOT, relp, KB_URL, CONTENT_PATH, BRAND
 from activity_log import emit
 
-GSC_DIR = ROOT / "knowledge/raw/gsc"
+GSC_DIR = PROOT / "knowledge/raw/gsc"
 CACHE_DIR = GSC_DIR / "dashboard"
 PAGES_CSV = GSC_DIR / "pages.csv"
 QUERIES_CSV = GSC_DIR / "queries.csv"
 META_FILE = GSC_DIR / "cache-meta.json"
-SITE_URL = "https://www.dsc.com.vn/kien-thuc/"
+SITE_URL = KB_URL
 TTL_DAYS = 7
 KINDS = ("page-queries", "pages", "page-query", "cannibalization")
 
@@ -62,7 +62,7 @@ def write_csv(path: Path, rows: list[dict], fields: list[str]):
         for r in rows:
             # CSV schema (sync_gsc.py) stores CTR as a fraction; the dashboard returns a percentage
             w.writerow({k: (round(float(r.get("ctr", 0)) / 100, 4) if k == "ctr" else r.get(k, "")) for k in fields})
-    print(f"[OK] {path.relative_to(ROOT)} ({len(rows)} rows)")
+    print(f"[OK] {relp(path)} ({len(rows)} rows)")
 
 
 def update_meta(data: dict, rows_key: str):
@@ -86,7 +86,7 @@ def cmd_save(a):
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     out = cache_path(a.kind, a.slug if a.kind == "page-queries" else None)
     out.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"[OK] {out.relative_to(ROOT)} ({len(data['rows'])} rows)")
+    print(f"[OK] {relp(out)} ({len(data['rows'])} rows)")
     emit("analytics", "sync", a.kind + (f" {a.slug}" if a.slug else ""), skill="dashboard_cache", path=out,
          result=f"{len(data['rows'])} rows")
     if a.kind == "pages":
@@ -116,7 +116,7 @@ def cmd_report(a):
     path = cache_path("page-queries", a.slug)
     if not path.exists():
         print(f"[GSC] Chưa có cache cho {a.slug}. Agent có SEO Dashboard MCP: chạy query_search_analytics "
-              f"(dimensions=['query'], page_value='/kien-thuc/{a.slug}', days=90, compare_mode='prev_period') "
+              f"(dimensions=['query'], page_value='{CONTENT_PATH}{a.slug}', days=90, compare_mode='prev_period') "
               f"rồi `dashboard_cache.py save page-queries {a.slug}`. Không có MCP → bỏ qua Bước 2.3 Part A.")
         return 3
     data = json.loads(path.read_text(encoding="utf-8"))
@@ -155,7 +155,7 @@ def cmd_report(a):
         cdata = json.loads(can.read_text(encoding="utf-8"))
         hits = [r for r in cdata.get("rows", []) if a.slug in json.dumps(r, ensure_ascii=False)]
         if hits:
-            lines.append(f"- Cannibalization: {len(hits)} query có nhiều URL DSC cùng cạnh tranh (xem cache cannibalization.json).")
+            lines.append(f"- Cannibalization: {len(hits)} query có nhiều URL {BRAND} cùng cạnh tranh (xem cache cannibalization.json).")
     print("\n".join(lines))
     return 0
 

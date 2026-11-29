@@ -12,7 +12,7 @@ description: Senior SEO Content Specialist. SERP analysis and detailed Content B
 - [ ] `.agents/skills/outlining/references/brief-template.md` — template outline (**chỉ khi dựng outline**; `/optimize` không cần 2 file này — làm theo Bước 2.1 của `.agents/skills/optimize/SKILL.md`)
 - [ ] Không mở `web-serp/SKILL.md` (13 KB): lệnh và cách đọc digest đã có trong `outlining/references/playbook.md` Step 1
 - [ ] Trạng thái bài: `python scripts/topic_status.py <slug>` (không đọc `pages.csv`)
-- [ ] _(Nếu chạy độc lập)_ `knowledge/1-brand/profile.md`, `knowledge/1-brand/glossary.md`, `.agents/memory/instincts.md`
+- [ ] _(Nếu chạy độc lập)_ `knowledge/1-brand/profile.md`, `knowledge/1-brand/glossary.md`, `.agents/memory/instincts-core.md` + `projects/<p>/memory/instincts.md`
 
 ---
 

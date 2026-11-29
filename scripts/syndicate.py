@@ -1,10 +1,13 @@
 """Local syndication ledger and three-way merge for agent-mediated Sheets sync."""
+import sys
 import argparse, csv, html, json
 from pathlib import Path
 from datetime import date, datetime, timedelta
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = ROOT / 'knowledge/4-channels/social'
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import PROOT  # noqa: E402  (active project root)
+BASE = PROOT / 'knowledge/4-channels/social'
 FIELDS = ['id','slug','source_url','channel','format','version','content','asset_path','target_url','utm_url','anchor','status','posted_url','posted_at','minutes','notes','index_status','checked_at','evidence','channel_url','compose_url','asset_url','title','hashtags']
 DATE_FIELDS = {'posted_at', 'checked_at'}
 
@@ -65,7 +68,7 @@ def dashboard():
             return '<td><a href="'+safe+'" target="_blank" rel="noopener noreferrer">'+safe+'</a></td>'
         return '<td>'+safe+'</td>'
     body = ''.join('<tr>' + ''.join(cell(k,r.get(k,'')) for k in FIELDS if k != 'utm_url')+'</tr>' for r in rows.values())
-    (BASE/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>DSC Syndication</title><style>body{font:14px system-ui;margin:24px}table{border-collapse:collapse}td,th{padding:8px;border:1px solid #ddd;max-width:360px;white-space:pre-wrap}th{background:#153d59;color:white;position:sticky;top:0}</style><h1>DSC Syndication</h1><p>Edit ledger.csv or Google Sheets; sync through agent. Index status requires evidence.</p><a href="https://docs.google.com/spreadsheets/d/'+sheet_id+'/edit">Open Google Sheets</a><table><thead><tr>'+''.join('<th>'+k+'</th>' for k in FIELDS if k != 'utm_url')+'</tr></thead><tbody>'+body+'</tbody></table>',encoding='utf-8')
+    (BASE/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>Syndication</title><style>body{font:14px system-ui;margin:24px}table{border-collapse:collapse}td,th{padding:8px;border:1px solid #ddd;max-width:360px;white-space:pre-wrap}th{background:#153d59;color:white;position:sticky;top:0}</style><h1>DSC Syndication</h1><p>Edit ledger.csv or Google Sheets; sync through agent. Index status requires evidence.</p><a href="https://docs.google.com/spreadsheets/d/'+sheet_id+'/edit">Open Google Sheets</a><table><thead><tr>'+''.join('<th>'+k+'</th>' for k in FIELDS if k != 'utm_url')+'</tr></thead><tbody>'+body+'</tbody></table>',encoding='utf-8')
 
 def _emit(*a, **k):
     import sys

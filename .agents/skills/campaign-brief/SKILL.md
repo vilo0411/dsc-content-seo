@@ -6,7 +6,7 @@ description: Khởi tạo chiến dịch marketing đa kênh — tạo job folde
 # /campaign-brief <tên chiến dịch> [--channels seo,social,ads,landing]
 
 ## Bước 0 — Context
-`.agents/core/README.md` §1 + `.agents/domains/campaign/README.md` + `.agents/rules/cta-conversion.md`.
+`.agents/core/README.md` §1 + `.agents/domains/campaign/README.md` + `projects/<p>/rules/cta-conversion.md`.
 
 ## Bước 1 — Tạo job
 ```bash

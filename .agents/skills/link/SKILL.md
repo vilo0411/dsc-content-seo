@@ -22,7 +22,7 @@ Quy tắc đặt link (đọc trước khi chèn): `.agents/skills/link/referenc
 ## Chế độ 1 — Bài mới / bài đang sửa (`/link <file>`)
 1. `python scripts/registry.py show <slug>` → role + hub của bài. Spoke phải có link lên hub; hub lên pillar.
 2. Ứng viên: `python scripts/find_links.py "<keyword chính>" --top 8 --exclude <slug>` (+ 1 lần với chủ đề phụ). Chỉ dùng dòng **Sitemap ✓**.
-3. Chèn 3–6 link bọc cụm từ có sẵn trong câu mang nội dung (không "xem thêm", không câu chỉ để trỏ đi — `LINK-pointer`). ≥ 1 link mở tài khoản theo `.agents/rules/cta-conversion.md` (banner là việc của `/cro`).
+3. Chèn 3–6 link bọc cụm từ có sẵn trong câu mang nội dung (không "xem thêm", không câu chỉ để trỏ đi — `LINK-pointer`). ≥ 1 link mở tài khoản theo `projects/<p>/rules/cta-conversion.md` (banner là việc của `/cro`).
 4. Kiểm: `python scripts/qa_lint.py <file>` — mọi `LINK-*` sạch.
 5. Bài mới finalize: `/approve` tự chạy `find_links.py --add-anchor <slug> --anchor "…" --cluster <subgroup>`.
 

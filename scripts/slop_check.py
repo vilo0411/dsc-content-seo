@@ -25,7 +25,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import (FINAL_DIR, setup_utf8, split_frontmatter, body_end, slug_from_path,  # noqa: E402
+from _common import (brand_regex, BRAND_LOW, BRAND, FINAL_DIR, setup_utf8, split_frontmatter, body_end, slug_from_path,  # noqa: E402
                      read_text, unaccent)
 
 setup_utf8()
@@ -120,11 +120,11 @@ SYNONYM_GROUPS = {
 TICKER_STOP = {"VND", "USD", "CEO", "CFO", "GDP", "CPI", "IPO", "NAV", "ROE", "ROA",
                "EPS", "ETF", "FDI", "VAT", "ATO", "ATC", "LTD", "JSC", "FAQ", "SEO", "CTA",
                "API", "PDF", "KPI", "MMO", "TNC", "VIP", "AND", "THE", "FOR", "MUA", "BAN",
-               "DSC"}
+               *([BRAND.upper()] if BRAND else [])}
 
 # The brand naming itself is not evidence: "DSC hỗ trợ bạn tận tình" verifies nothing.
 # Stripped before anchor detection so a self-mention cannot launder an empty sentence.
-RE_BRAND = re.compile(r"(App\s+)?(Chứng khoán\s+)?DSC(\s+(Trading|Invest|Smart\w*))?|Môi giới 1:1", re.I)
+RE_BRAND = brand_regex()
 
 RE_TICKER = re.compile(r"\b[A-Z]{3}\b")
 RE_EXCHANGE = re.compile(r"\b(HOSE|HNX|UPCoM|UPCOM|VN-?Index|HNX-?Index|VN30|VN100)\b", re.I)
@@ -303,7 +303,7 @@ class Doc:
 
     def h2_tokens(self) -> set[str]:
         stop = {"la", "gi", "cac", "va", "cho", "nhu", "the", "nao", "cua", "trong", "mot",
-                "khi", "de", "voi", "tai", "nhung", "co", "ban", "ve", "dsc", "ket", "luan"}
+                "khi", "de", "voi", "tai", "nhung", "co", "ban", "ve", BRAND_LOW, "ket", "luan"}
         toks = set()
         for h in self.h2s:
             for w in re.findall(r"[a-z0-9]+", unaccent(h)):

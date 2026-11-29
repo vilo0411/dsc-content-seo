@@ -1,9 +1,9 @@
 # Banner CTA Templates — DSC
 
-> Inline style 100% (WordPress strip `<style>`). Palette, font và tương phản theo `knowledge/1-brand/DESIGN.md` v1.0 + `.agents/rules/cta-conversion.md` mục 5. Không thêm hex ngoài template.
+> Inline style 100% (WordPress strip `<style>`). Palette, font và tương phản theo `knowledge/1-brand/DESIGN.md` v1.0 + `projects/<p>/rules/cta-conversion.md` mục 5. Không thêm hex ngoài template.
 > Placeholder: `{{HEADLINE}}` `{{SUB}}` `{{BUTTON}}` `{{URL}}`. Thay hết trước khi chèn — không để placeholder sót lại trong bài.
 >
-> `{{URL}}` = `https://www.dsc.com.vn/mo-tai-khoan` (mặc định, không UTM).
+> `{{URL}}` = `{host}{cta_path}` (mặc định, không UTM).
 
 ---
 

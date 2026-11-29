@@ -8,9 +8,9 @@ description: Audit tài khoản Google Ads của DSC từ dữ liệu thật —
 `/ads-audit [số ngày | YYYY-MM]` — mặc định 30 ngày gần nhất, so với kỳ liền trước. Chỉ đọc và đề xuất; **không sửa tài khoản Ads**.
 
 ## Bước 0: Context
-`.agents/context.md` · `knowledge/5-analytics/kpi-definitions.md` · audit gần nhất trong `knowledge/4-channels/ads/` (nếu có, để biết đề xuất nào đã áp dụng).
+`projects/<p>/context.md` · `knowledge/5-analytics/kpi-definitions.md` · audit gần nhất trong `knowledge/4-channels/ads/` (nếu có, để biết đề xuất nào đã áp dụng).
 
-## Bước 1: Lấy số (MCP, `sc-domain:dsc.com.vn`, `compare_mode=prev_period`)
+## Bước 1: Lấy số (MCP, `{gsc_property}`, `compare_mode=prev_period`)
 - `get_ads_overview` — chi phí, clicks, conversions, CPA, CTR toàn tài khoản.
 - `get_ads_breakdown` — theo campaign → ad group (và device nếu tool hỗ trợ).
 - `get_ads_search_terms` — search term thật.

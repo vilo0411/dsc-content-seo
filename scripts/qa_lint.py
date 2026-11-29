@@ -47,19 +47,24 @@ if hasattr(sys.stdout, "reconfigure"):  # reconfigure in place: a new TextIOWrap
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = Path(__file__).resolve().parents[1]
-BLACKLIST_FILE = ROOT / "knowledge/1-brand/anti-ai-rules-blacklist.md"
-GLOSSARY_FILE = ROOT / "knowledge/1-brand/glossary.md"
-SITEMAP_CACHE = ROOT / ".agents/skills/link/scripts/sitemap-cache.json"
-REVISION_LOG = ROOT / "knowledge/3-seo/logs/revision-log.md"
-LINK_CLUSTERS = ROOT / "knowledge/3-seo/strategy/taxonomy.json"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import PROOT, HOST, CFG, BRAND, apply_aliases, BRAND_LOW, OWN_DOMAINS, AUTHOR, OPEN_ACCOUNT_URL, SITEMAP_CACHE, CONTENT_PATH, CTA_PATH  # noqa: E402  (active project root)
+BLACKLIST_FILE = PROOT / "knowledge/1-brand/anti-ai-rules-blacklist.md"
+GLOSSARY_FILE = PROOT / "knowledge/1-brand/glossary.md"
+REVISION_LOG = PROOT / "knowledge/3-seo/logs/revision-log.md"
+LINK_CLUSTERS = PROOT / "knowledge/3-seo/strategy/taxonomy.json"
 COUNT_WORDS_DIR = ROOT / "scripts"
 
-DSC_HOST = "https://www.dsc.com.vn"
-OPEN_ACCOUNT_URL = f"{DSC_HOST}/mo-tai-khoan"
+DSC_HOST = HOST  # project host (project.json); name kept for the rules below
+LINT_CFG = CFG.get("lint") or {}
+RELATIVE_LINKS = LINT_CFG.get("link_style") == "relative"   # site renders internal links as /path (SPA), not CMS absolute
+H1_FROM = LINT_CFG.get("h1_from")                            # H1 is rendered from this YAML key, body has none
+REQUIRE_CTA = LINT_CFG.get("require_cta", True)
+BRAND_RE_OPS = CFG.get("brand_ops_regex")
 
 MAX_TITLE = 59
 META_RANGE = (140, 160)
-MAX_SENTENCE_WORDS = 30
+MAX_SENTENCE_WORDS = int((CFG.get("lint") or {}).get("max_sentence_words", 30))
 MAX_PARA_SENTENCES = 3
 MAX_PROSE_RUN = 3
 MIN_INTERNAL_LINKS = 3
@@ -67,8 +72,7 @@ MIN_INTERNAL_LINKS = 3
 # Composite score weights (sum = 100)
 WEIGHTS = {"anti_ai": 20, "seo": 20, "readability": 15, "link": 10, "geo": 10, "coverage": 15, "trust": 10}
 SUBSTANCE = ("coverage", "trust")  # MAJOR here blocks /approve: these decide ranking, not polish
-WHITELIST_FILE = ROOT / "knowledge/1-brand/source-whitelist.md"
-AUTHOR = "Chứng khoán DSC"
+WHITELIST_FILE = PROOT / "knowledge/1-brand/source-whitelist.md"
 PENALTY = {"CRITICAL": 25, "MAJOR": 10, "MINOR": 3}
 MINOR_CAP = 30  # MINOR findings can cost a category at most this many points
 
@@ -190,7 +194,7 @@ def split_frontmatter(text: str) -> tuple[dict, int, list[str]]:
     if lines and lines[0].strip() == "---":
         for i in range(1, len(lines)):
             if lines[i].strip() == "---":
-                return fm, i + 1, lines
+                return apply_aliases(fm), i + 1, lines
             m = re.match(r"^([A-Za-z_]+)\s*:\s*(.*)$", lines[i])
             if m:
                 fm[m.group(1)] = m.group(2).strip()
@@ -301,7 +305,7 @@ def check_frontmatter(rep: Report, fm: dict, keyword: str):
         rep.add("CL1-author", "trust", "MINOR", 1, f"Author `{fm['Author']}` — bài đứng tên tổ chức: `{AUTHOR}` (--fix tự sửa)")
 
 
-def check_headings(rep: Report, lines, start, keyword):
+def check_headings(rep: Report, lines, start, keyword, fm_h1: str = ""):
     h1s, prev = [], 0
     in_fence = False
     for i in range(start, len(lines)):
@@ -320,6 +324,8 @@ def check_headings(rep: Report, lines, start, keyword):
         if prev and lvl > prev + 1:
             rep.add("CL1-hierarchy", "seo", "MAJOR", i + 1, f"Nhảy cấp heading H{prev} → H{lvl}", text)
         prev = lvl
+    if not h1s and H1_FROM and fm_h1:
+        h1s = [(start + 1, fm_h1)]
     if len(h1s) != 1:
         rep.add("CL1-h1", "seo", "CRITICAL", h1s[0][0] if h1s else start + 1,
                 f"Bài có {len(h1s)} H1 (cần đúng 1)")
@@ -410,7 +416,7 @@ def check_brand_format(rep, lines, start):
                     rep.add("CL3-rate-unit", "seo", "MINOR", i + 1, f"Lãi suất thiếu `/năm`: “{m.group(0)}”", raw)
                     break
         # DSC brand facts (CL5) — values come from knowledge/1-brand/brand-facts.json (register with owner/review date)
-        if "dsc" in low and BRAND_FACTS:
+        if BRAND_LOW and BRAND_LOW in low and BRAND_FACTS:
             for sent in split_sentences(strip_md(raw)):
                 for fact, found in fc.check_sentence(sent, BRAND_FACTS):
                     if found is not None:
@@ -516,7 +522,7 @@ def check_links(rep, lines, start, sitemap: set[str], use_sitemap: bool):
         # markdown link — without this the banner would not satisfy LINK-cta below.
         for hm in re.finditer(r'href=["\']([^"\']+)["\']', raw):
             href = hm.group(1)
-            if href.startswith(OPEN_ACCOUNT_URL) or href.startswith("/mo-tai-khoan"):
+            if OPEN_ACCOUNT_URL and (href.startswith(OPEN_ACCOUNT_URL) or href.startswith(CTA_PATH)):
                 has_open = True
         for m in re.finditer(r"(!?)\[([^\]]*)\]\(([^)\s]+)[^)]*\)", raw):
             is_img, text, url = m.group(1) == "!", m.group(2), m.group(3)
@@ -526,12 +532,14 @@ def check_links(rep, lines, start, sitemap: set[str], use_sitemap: bool):
                 rep.add("LINK-local", "link", "CRITICAL", i + 1, f"Link cục bộ / relative: {url}", raw)
                 continue
             if url.startswith("/"):
-                rep.add("LINK-relative", "link", "CRITICAL", i + 1, f"URL tương đối `{url}` — dùng {DSC_HOST}{url}", raw)
-                continue
+                if not RELATIVE_LINKS:
+                    rep.add("LINK-relative", "link", "CRITICAL", i + 1, f"URL tương đối `{url}` — dùng {DSC_HOST}{url}", raw)
+                    continue
+                url = DSC_HOST + url  # site convention: internal links are relative paths
             if url.startswith(DSC_HOST):
                 if url.startswith(OPEN_ACCOUNT_URL):
                     has_open = True
-                if "/kien-thuc/" in url:
+                if CONTENT_PATH in url:
                     internal.append((i + 1, text, url))
                     clean = url.split("?")[0].split("#")[0].rstrip("/")
                     if use_sitemap and sitemap and clean not in sitemap:
@@ -540,12 +548,12 @@ def check_links(rep, lines, start, sitemap: set[str], use_sitemap: bool):
                         rep.add("LINK-sitemap", "link", "MAJOR", i + 1, f"URL không có trong sitemap: {url}{hint}", raw)
                 if norm(text) in GENERIC_ANCHORS:
                     rep.add("LINK-anchor", "link", "MINOR", i + 1, f"Anchor text chung chung: “{text}”", raw)
-            elif "dsc.com.vn" in url:
-                rep.add("LINK-host", "link", "MAJOR", i + 1, f"URL DSC không chuẩn host `{DSC_HOST}`: {url}", raw)
-    if not has_open:
-        rep.add("LINK-cta", "link", "CRITICAL", start + 1, f"Thiếu link mở tài khoản {OPEN_ACCOUNT_URL}")
+            elif any(d in url for d in OWN_DOMAINS):
+                rep.add("LINK-host", "link", "MAJOR", i + 1, f"URL {BRAND} không chuẩn host `{DSC_HOST}`: {url}", raw)
+    if not has_open and REQUIRE_CTA and OPEN_ACCOUNT_URL:
+        rep.add("LINK-cta", "link", "CRITICAL", start + 1, f"Thiếu link chuyển đổi chính {OPEN_ACCOUNT_URL}")
     if len(internal) < MIN_INTERNAL_LINKS:
-        rep.add("LINK-count", "link", "MAJOR", start + 1, f"Chỉ có {len(internal)} internal link /kien-thuc/ (cần ≥ {MIN_INTERNAL_LINKS})")
+        rep.add("LINK-count", "link", "MAJOR", start + 1, f"Chỉ có {len(internal)} internal link {CONTENT_PATH} (cần ≥ {MIN_INTERNAL_LINKS})")
     rep.stats["internal_links"] = len(internal)
 
 
@@ -565,7 +573,7 @@ def load_link_clusters() -> list[dict]:
         return []
 
 
-DSC_OPS = re.compile(r"963369|\b024C\d|tiểu khoản đuôi|đuôi tiểu khoản|của DSC tại BIDV")
+DSC_OPS = re.compile(BRAND_RE_OPS) if BRAND_RE_OPS else None  # brand-only operating details (project.json)
 STEP_HEAD = re.compile(r"(?i)^#{2,3} .*(bước|hướng dẫn|quy trình)")
 
 
@@ -573,15 +581,15 @@ def check_brand_in_steps(rep, lines, start, fm: dict):
     """BRAND-steps: DSC-only operating details (deposit code, account format, sub-account suffix) inside
     generic how-to steps. Steps must work at any broker; DSC specifics belong in the DSC H2 / CTA
     (user feedback 2026-11-18, cach-choi-chung-khoan). Skipped for DSC-branded articles."""
-    if "DSC" in (fm.get("Title", "") + fm.get("Target_Keyword", "")):
+    if not DSC_OPS or (BRAND and BRAND in (fm.get("Title", "") + fm.get("Target_Keyword", ""))):
         return
     in_steps = False
     for i in range(start, len(lines)):
         s = lines[i].strip()
         if s.startswith("## "):
-            in_steps = bool(STEP_HEAD.match(s)) and "DSC" not in s
+            in_steps = bool(STEP_HEAD.match(s)) and BRAND not in s
             continue
-        if s.startswith("### ") and STEP_HEAD.match(s) and "DSC" not in s:
+        if s.startswith("### ") and STEP_HEAD.match(s) and BRAND not in s:
             in_steps = True
         if not in_steps:
             continue
@@ -628,16 +636,16 @@ def check_link_rules(rep, lines, start, slug: str):
                     "Câu chỉ để trỏ sang bài khác — anchor nên là một phần của lập luận", raw)
         for text, url, prose in found:
             clean = url.split("?")[0].split("#")[0].rstrip("/")
-            target = clean.rsplit("/", 1)[-1] if "/kien-thuc/" in clean else ""
+            target = clean.rsplit("/", 1)[-1] if CONTENT_PATH in clean else ""
             if target:
                 targets.add(target)
             a = norm(text)
             if a in pillar_anchor and target != pillar_anchor[a]:
                 rep.add("LINK-pillar-anchor", "link", "MAJOR", i + 1,
-                        f"Anchor “{text}” dành riêng cho pillar {DSC_HOST}/kien-thuc/{pillar_anchor[a]}", raw)
-            elif prose and clean.startswith(OPEN_ACCOUNT_URL) and "dsc" not in a:
+                        f"Anchor “{text}” dành riêng cho pillar {DSC_HOST}{CONTENT_PATH}{pillar_anchor[a]}", raw)
+            elif prose and OPEN_ACCOUNT_URL and clean.startswith(OPEN_ACCOUNT_URL) and BRAND_LOW not in a:
                 rep.add("LINK-cta-anchor", "link", "MINOR", i + 1,
-                        f"Anchor CTA “{text}” thiếu thương hiệu — dùng “mở tài khoản DSC” / “mở tài khoản tại DSC”", raw)
+                        f"Anchor CTA “{text}” thiếu thương hiệu — thêm “{BRAND}” vào anchor", raw)
 
     for c in clusters:
         for g in c["groups"]:
@@ -649,21 +657,21 @@ def check_link_rules(rep, lines, start, slug: str):
             needs_pillar = not (c.get("pillar_hubs_only") and g.get("hub") and slug != g["hub"])
             if c.get("pillar") and needs_pillar and not g.get("pillar_exempt") and c["pillar"] not in targets:
                 rep.add("LINK-pillar", "link", "MAJOR", start + 1,
-                        f"Bài thuộc cụm “{c['name']}” nhưng chưa link về pillar {DSC_HOST}/kien-thuc/{c['pillar']} "
+                        f"Bài thuộc cụm “{c['name']}” nhưng chưa link về pillar {DSC_HOST}{CONTENT_PATH}{c['pillar']} "
                         f"(anchor gợi ý: “{c['pillar_anchors'][0]}”)")
             if g.get("hub") and slug != g["hub"] and g["hub"] not in targets:
                 rep.add("LINK-hub", "link", "MINOR", start + 1,
-                        f"Spoke nhóm “{g['name']}” chưa link về hub {DSC_HOST}/kien-thuc/{g['hub']}")
+                        f"Spoke nhóm “{g['name']}” chưa link về hub {DSC_HOST}{CONTENT_PATH}{g['hub']}")
             for b in g.get("branches", []):
                 if slug in b["spokes"] and b.get("subhub") and b["subhub"] not in targets:
                     rep.add("LINK-subhub", "link", "MINOR", start + 1,
-                            f"Bài thuộc nhánh “{b['id']} {b['name']}” chưa link về sub-hub {DSC_HOST}/kien-thuc/{b['subhub']}")
+                            f"Bài thuộc nhánh “{b['id']} {b['name']}” chưa link về sub-hub {DSC_HOST}{CONTENT_PATH}{b['subhub']}")
     check_bridge(rep, start, slug, targets)
 
 
 def topic_of(slug: str) -> str:
     """Cluster code of an article from the registry (pages.csv), matching the live slug or the file slug."""
-    reg = ROOT / "knowledge/3-seo/strategy/pages.csv"
+    reg = PROOT / "knowledge/3-seo/strategy/pages.csv"
     try:
         with reg.open(encoding="utf-8-sig", newline="") as fh:
             for r in csv.DictReader(fh):
@@ -685,7 +693,7 @@ def check_bridge(rep, start, slug: str, targets: set[str]):
     bridge = t.get("bridge_to", "")
     if t.get("section") == "outer" and bridge and slug != bridge and bridge not in targets:
         rep.add("LINK-bridge", "link", "MINOR", start + 1,
-                f"Bài thuộc cụm Outer “{t.get('name')}” chưa có cầu nối về bài Core {DSC_HOST}/kien-thuc/{bridge} "
+                f"Bài thuộc cụm Outer “{t.get('name')}” chưa có cầu nối về bài Core {DSC_HOST}{CONTENT_PATH}{bridge} "
                 "— 1 đoạn nối ý bài sang việc người đọc làm tiếp, link nằm trong câu")
 
 
@@ -796,7 +804,7 @@ def check_passages(rep, lines, start):
                 rep.add("IMG-text-only", "geo", "MINOR", i + 1,
                         f"Số {', '.join(missing)} chỉ có trong ảnh/alt — viết lại bằng chữ trong đoạn văn", alt)
     for k, (ln, s) in enumerate(sents_with_line):
-        if "dsc" not in s.lower() or not PROMO_CLAIM.search(PREF_TERM.sub("", s)):
+        if BRAND_LOW not in s.lower() or not PROMO_CLAIM.search(PREF_TERM.sub("", s)):
             continue
         near = " ".join(x for _, x in sents_with_line[max(0, k - 1):k + 2])
         if not CONDITION_WORD.search(near):
@@ -1100,7 +1108,7 @@ def check_eav(rep, lines, start, outline_path: Path):
 
 # ─────────────────────────── Duplication across the corpus ───────────────────────────
 
-FINAL_DIR = ROOT / "knowledge/3-seo/content/3-finalized"
+FINAL_DIR = PROOT / "knowledge/3-seo/content/3-finalized"
 DUP_JACCARD = 0.8
 
 
@@ -1157,7 +1165,7 @@ LEGAL_REF = re.compile(r"(Thông tư|Nghị định|Quyết định)\s+(số\s+)
 ATTRIBUTION = re.compile(r"(?i)\btheo\s+(số liệu|báo cáo|thống kê|dữ liệu|công bố|quy định)\b")
 DSC_CLAIM = re.compile(r"(?i)\b(khảo sát|thống kê|số liệu|dữ liệu|ghi nhận)\s+(nội bộ\s+)?(của\s+)?DSC\b")
 ADVICE = re.compile(r"(?i)\b(khuyến nghị (mua|bán|nắm giữ)|nên mua|nên bán|giá mục tiêu|vùng mua|(?<!thời )điểm mua|chốt lời ở|cắt lỗ ở)\b")
-NOT_TICKER = {"DSC", "ETF", "NAV", "CCQ", "USD", "VND", "VNĐ", "GDP", "CPI", "FED", "ROE", "ROA", "EPS", "IPO", "HNX", "HOSE",
+NOT_TICKER = {BRAND, "ETF", "NAV", "CCQ", "USD", "VND", "VNĐ", "GDP", "CPI", "FED", "ROE", "ROA", "EPS", "IPO", "HNX", "HOSE",
               "VSD", "VSDC", "FAQ", "APP", "OTP", "KYC", "EKYC", "RSI", "EMA", "SMA", "MACD", "VAT", "ATO", "ATC", "UBCKNN",
               "NHNN", "CTCK", "BCTC", "TTCK", "UPCOM", "VN30", "VNINDEX", "T2", "FDI", "FII", "DCA", "PE", "PB"}
 DISCLAIMER = re.compile(r"(?i)(không (phải|cấu thành|được xem là|được coi là)\s+(là\s+)?(lời\s+)?(khuyến nghị|khuyên)|"
@@ -1179,7 +1187,7 @@ def check_trust(rep, lines, prose, start, fm: dict, keyword: str, path: Path):
     for i in range(start, len(lines)):
         for m in re.finditer(r"(?<!!)\[([^\]]*)\]\((https?://[^)\s]+)", lines[i]):
             host = re.sub(r"^www\.", "", m.group(2).split("/")[2].lower())
-            if host.endswith("dsc.com.vn"):
+            if any(host.endswith(d) for d in OWN_DOMAINS):
                 continue
             ok = any(host == w or host.endswith("." + w) for w in white)
             ext.append((i + 1, host, ok))
@@ -1227,7 +1235,7 @@ def check_trust(rep, lines, prose, start, fm: dict, keyword: str, path: Path):
 
 # ─────────────────────────── Answer-first (AEO) ───────────────────────────
 
-H2_SKIP = re.compile(r"(?i)faq|câu hỏi thường gặp|kết luận|dsc|lời kết")
+H2_SKIP = re.compile(r"(?i)faq|câu hỏi thường gặp|kết luận|lời kết" + (f"|{re.escape(BRAND)}" if BRAND else ""))
 META_OPENER = re.compile(r"(?i)^(trong (phần|mục|bài|nội dung) (này|dưới đây)|dưới đây là|sau đây là|trước khi|để hiểu|"
                          r"để trả lời|như đã|hãy cùng|chúng ta (hãy|sẽ)|cùng tìm hiểu|phần này)")
 H2_ANSWER_MAX = 40
@@ -1367,7 +1375,7 @@ def render(rep: Report) -> str:
     return "\n".join(out)
 
 
-CHECK_LOG = ROOT / "knowledge/3-seo/logs/qa-check-log.csv"
+CHECK_LOG = PROOT / "knowledge/3-seo/logs/qa-check-log.csv"
 
 
 def append_check_log(rep: Report, slug: str):
@@ -1389,7 +1397,7 @@ def append_check_log(rep: Report, slug: str):
             w.writerow([today, slug, "qa_lint", check, sev, n])
 
 
-SCORE_LOG = ROOT / "knowledge/3-seo/logs/qa-score-log.csv"
+SCORE_LOG = PROOT / "knowledge/3-seo/logs/qa-score-log.csv"
 SCORE_COLS = ["date", "slug", "score", "critical", "major", "minor", "anti_ai", "seo", "readability", "link", "geo", "slop",
               "coverage", "trust"]
 
@@ -1472,7 +1480,7 @@ def main() -> int:
     prose = mask_html_blocks(lines, start)
 
     check_frontmatter(rep, fm, keyword)
-    check_headings(rep, lines, start, keyword)
+    check_headings(rep, lines, start, keyword, str(fm.get(H1_FROM, "")).strip('"') if H1_FROM else "")
     check_keyword_in_sapo(rep, lines, start, keyword)
     check_anti_ai(rep, prose, start, hard, hedge, soft, forbidden)
     check_brand_format(rep, prose, start)

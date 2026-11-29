@@ -20,7 +20,9 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT_DIR = ROOT / "knowledge/raw/style-corpus"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import PROOT  # noqa: E402  (active project root)
+OUT_DIR = PROOT / "knowledge/raw/style-corpus"
 
 FEEDS = [
     ("Vietstock Phân tích cơ bản (BCTC & Cổ phiếu)", "https://vietstock.vn/582/chung-khoan/phan-tich-co-ban.rss", "analytical_fa"),

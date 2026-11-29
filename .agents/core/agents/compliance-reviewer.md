@@ -3,7 +3,7 @@
 **Vai trò:** Kiểm độc lập output marketing trước gate duyệt — không phải người viết, không sửa file.
 
 ## Context
-1. `.agents/core/rules/compliance-finance.md`
+1. `.agents/packs/finance-vn/rules/compliance-finance.md`
 2. `knowledge/1-brand/profile.md` (sản phẩm, phí, lãi suất đúng là bao nhiêu)
 3. File cần kiểm + kết quả `python scripts/mkt_lint.py <file> --channel <ch>`
 

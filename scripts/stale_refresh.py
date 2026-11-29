@@ -20,9 +20,11 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LIVE = ROOT / "knowledge/raw/live/html"
-FINAL = ROOT / "knowledge/3-seo/content/3-finalized"
-AUDITS = ROOT / "knowledge/3-seo/content/audits"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import PROOT, relp  # noqa: E402  (active project root)
+LIVE = PROOT / "knowledge/raw/live/html"
+FINAL = PROOT / "knowledge/3-seo/content/3-finalized"
+AUDITS = PROOT / "knowledge/3-seo/content/audits"
 SPECS = AUDITS / "edits"
 AUDIT_HTML = AUDITS / "stale-content-refresh-2026-11-04.html"
 INNER_TAGS = ("td", "th", "li", "p", "h2", "h3", "h4")
@@ -52,7 +54,7 @@ def heading_before(doc, pos):
 
 
 def titles():
-    with open(ROOT / "knowledge/raw/live/pages.csv", encoding="utf-8-sig") as f:
+    with open(PROOT / "knowledge/raw/live/pages.csv", encoding="utf-8-sig") as f:
         return {r["slug"]: r["title"] for r in csv.DictReader(f)}
 
 
@@ -129,7 +131,7 @@ def build(write=True):
     page = re.sub(re.escape(MARK_A) + r".*?" + re.escape(MARK_B),
                   lambda _: f"{MARK_A}const EDITS={payload};{MARK_B}", page, flags=re.S)
     AUDIT_HTML.write_text(page, encoding="utf-8")
-    print(f"OK: {n} chỗ sửa / {len(out)} bài -> {AUDIT_HTML.relative_to(ROOT)}")
+    print(f"OK: {n} chỗ sửa / {len(out)} bài -> {relp(AUDIT_HTML)}")
     return 0
 
 

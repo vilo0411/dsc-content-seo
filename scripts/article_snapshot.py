@@ -34,10 +34,12 @@ if hasattr(sys.stdout, "reconfigure"):
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import PROOT, relp  # noqa: E402  (active project root)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from activity_log import emit  # noqa: E402
-CONTENT = ROOT / "knowledge/3-seo/content"
+CONTENT = PROOT / "knowledge/3-seo/content"
 ARCHIVE = CONTENT / "archive"
-LEDGER = ROOT / "knowledge/3-seo/logs/publish-ledger.csv"
+LEDGER = PROOT / "knowledge/3-seo/logs/publish-ledger.csv"
 LEDGER_COLS = ["slug", "outline", "gate2", "final", "first_live", "backfill_done", "gsc_checked", "note",
                "qa_at_final", "gsc_result",  # scores vs real outcome, side by side (filled by weekly_review --done gsc --result)
                # /optimize rounds: latest round in its own columns, older rounds folded into optimize_history
@@ -54,7 +56,7 @@ SOURCES = {
 
 def already_live(slug: str) -> bool:
     """Live snapshot exists for the slug or for the URL in the Final's front matter (`source:` / `url:` / `Slug:`)."""
-    live = ROOT / "knowledge/raw/live/html"
+    live = PROOT / "knowledge/raw/live/html"
     names = {slug}
     final = CONTENT / "3-finalized" / f"Final-{slug}.md"
     if final.exists():
@@ -165,7 +167,7 @@ def snapshot(slug: str, stage: str) -> int:
     if is_optimize and dest.exists():
         shutil.copy2(dest, dest_dir / "final.prev.md")  # the version before this optimize round
     shutil.copy2(src, dest)
-    print(f"{stage}: {src.relative_to(ROOT)} → {dest.relative_to(ROOT)}")
+    print(f"{stage}: {relp(src)} → {relp(dest)}")
     if stage == "final":
         outline = find_source(slug, "outline")
         if outline:   # archive instead of deleting, so /optimize can re-run qa_lint --outline later
@@ -175,7 +177,7 @@ def snapshot(slug: str, stage: str) -> int:
                 shutil.copy2(target, dest_dir / "outline.prev.md")
             shutil.copy2(outline, target)
             outline.unlink()
-            print(f"outline: {outline.relative_to(ROOT)} → {target.relative_to(ROOT)} (đã chuyển khỏi 1-outlines/)")
+            print(f"outline: {relp(outline)} → {relp(target)} (đã chuyển khỏi 1-outlines/)")
             if not read_ledger().get(slug, {}).get("outline"):
                 stamp(slug, "outline")  # approved without `--stage outline`: still record that one exists
     if is_optimize:
@@ -254,7 +256,7 @@ def main() -> int:
         return 0
     if args.path:
         p = stage_file(args.slug, args.path)
-        print(p.relative_to(ROOT) if p else "")
+        print(relp(p) if p else "")
         return 0 if p else 1
     return diff(args.slug, args.a, args.b)
 

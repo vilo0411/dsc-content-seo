@@ -4,9 +4,10 @@
 # 3) headless Claude Code runs the measurement part of /weekly (read-only on articles, writes only the ledger via scripts)
 # 4) report -> knowledge/5-analytics/weekly/<date>.md, log -> scratch/weekly-auto/<date>.log, Windows notification
 #
-# Register once:   powershell -ExecutionPolicy Bypass -File scripts\weekly_auto.ps1 -Register [-At 08:30]
-# Run now (test):  powershell -ExecutionPolicy Bypass -File scripts\weekly_auto.ps1
-# Remove:          Unregister-ScheduledTask -TaskName "DSC weekly review" -Confirm:$false
+# Register once:   powershell -ExecutionPolicy Bypass -File scripts\weekly_auto.ps1 -Project <slug> -Register [-At 08:30]
+# Run now (test):  powershell -ExecutionPolicy Bypass -File scripts\weekly_auto.ps1 -Project <slug>
+# Remove:          Unregister-ScheduledTask -TaskName "<slug> weekly review" -Confirm:$false
+# One scheduled task per project (projects/<slug>/project.json gives the GSC property and article path).
 #
 # Auth: the interactive claude.ai login has a hard end date, so unattended runs use a long-lived token:
 #   claude setup-token  -> paste the printed token into .agents/config/claude-token.txt (gitignored).
@@ -15,15 +16,19 @@
 # Failure handling: not logged in -> stop before doing anything; login lost mid-run -> stop; transient errors
 # (rate limit, overload, network) -> retry once after 15 min; MCP down -> report still written, flagged on top.
 # Every failure: report file starts with "THẤT BẠI" + cause + fix, and a Windows notification pops up.
-param([switch]$Register, [string]$At = "07:00")
+param([switch]$Register, [string]$At = "07:00", [string]$Project = "")
 
 $ErrorActionPreference = "Continue"
 $Root = Split-Path -Parent $PSScriptRoot
-$TaskName = "DSC weekly review"
+if (-not $Project) { $Project = (Get-Content "$Root\.active-project" -ErrorAction SilentlyContinue | Select-Object -First 1) }
+if (-not $Project -or -not (Test-Path "$Root\projects\$Project\project.json")) { Write-Output "Thiếu -Project <slug> (xem python scripts/project.py list)"; exit 1 }
+$env:MKT_PROJECT = $Project
+$Cfg = Get-Content "$Root\projects\$Project\project.json" -Raw -Encoding UTF8 | ConvertFrom-Json
+$TaskName = "$Project weekly review"
 
 if ($Register) {
     $action = New-ScheduledTaskAction -Execute "powershell.exe" `
-        -Argument ('-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "' + $PSCommandPath + '"') `
+        -Argument ('-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "' + $PSCommandPath + '" -Project ' + $Project) `
         -WorkingDirectory $Root
     $trigger = New-ScheduledTaskTrigger -Weekly -DaysOfWeek Monday -At $At
     # StartWhenAvailable: machine off at run time -> run as soon as the user is logged on again
@@ -39,7 +44,7 @@ if ($Register) {
 Set-Location $Root
 $env:PYTHONIOENCODING = "utf-8"
 $Today = Get-Date -Format "yyyy-MM-dd"
-$ReportDir = Join-Path $Root "knowledge\5-analytics\weekly"
+$ReportDir = Join-Path $Root "projects\$Project\knowledge\5-analytics\weekly"
 $LogDir = Join-Path $Root "scratch\weekly-auto"
 New-Item -ItemType Directory -Force $ReportDir, $LogDir | Out-Null
 $Report = Join-Path $ReportDir "$Today.md"
@@ -117,7 +122,7 @@ foreach ($cmd in @("scripts/sync_live.py", "scripts/registry.py refresh")) {
 # --- 3. Headless /weekly ---
 $Prompt = @'
 Chạy /weekly ở CHẾ ĐỘ TỰ ĐỘNG (không có người ngồi trước máy, không hỏi lại).
-sync_live và registry refresh đã chạy xong, không chạy lại. Property: sc-domain:dsc.com.vn.
+Project: __PROJECT__. sync_live và registry refresh đã chạy xong, không chạy lại. Property: __PROPERTY__.
 Dùng meta.totals của MCP, không tự cộng dòng. Không lưu cache (dashboard_cache save), không gọi get_cannibalization (quá lớn).
 
 Làm:
@@ -127,7 +132,7 @@ Làm:
 4. Before → After cho bài đến hạn (nhóm 3b): query_search_analytics dimensions ["page"], page_match equals URL bài, 2 lần với start_date/end_date: before = khung script in ra; after = từ ngày script in ra đến latest_data_date, cắt bằng số ngày của before. Thêm 1 lần dimensions ["query"] cho khung after (limit 5) để biết query chính. Bài mới nhóm 3: chỉ khung after (days 14).
    Ghi sổ từng bài: python scripts/weekly_review.py --done gsc <slug> --result "before <clicks/imp/pos> → after <clicks/imp/pos> · <kết luận>".
    Khung before/after trùng Google core update (bước 2) → ghi rõ, không kết luận bài tệ đi chỉ vì số giảm; so thêm với cả site cùng kỳ (get_overview cùng 2 khung).
-5. Nội dung đang giảm: get_content_decay days 90 limit 150 → chỉ giữ URL /kien-thuc/ có total_clicks ≥ 150, lấy 10 bài giảm mạnh nhất. Thêm query_search_analytics dimensions ["page"], page_value "/kien-thuc/", days 28, compare_mode prev_period, sort_by click_change, sort_dir asc, limit 10.
+5. Nội dung đang giảm: get_content_decay days 90 limit 150 → chỉ giữ URL __CP__ có total_clicks ≥ 150, lấy 10 bài giảm mạnh nhất. Thêm query_search_analytics dimensions ["page"], page_value "__CP__", days 28, compare_mode prev_period, sort_by click_change, sort_dir asc, limit 10.
    Mỗi bài: python scripts/topic_status.py <slug> (trạng thái) và xem sổ (vừa optimize trong 30 ngày → ghi "đang chờ đo", không đề xuất lại). Đề xuất tối đa 5 bài cho /optimize, kèm lý do (mất vị trí ở query nào / mất CTR / cả site cùng giảm do core update).
 5b. Thay đổi trên site (annotations): list_annotations limit 100 → chỉ annotation có date trong 14 ngày qua.
    - Cảnh báo (ưu tiên cao): Title thành tiêu đề chung/chuyên mục (vd "Kiến thức cơ bản và nâng cao…"), 2 URL có Title giống nhau,
@@ -159,6 +164,7 @@ Output (chỉ in báo cáo markdown tiếng Việt có dấu, không lời dẫn
 ## Đối thủ tuần này (≤ 8 dòng)
 ## Lỗi khi chạy
 '@
+$Prompt = $Prompt.Replace('__PROJECT__', $Project).Replace('__PROPERTY__', $Cfg.gsc_property).Replace('__CP__', $Cfg.content_path)
 
 $Allowed = @(
     "Bash(python scripts/*)", "Bash(python .agents/skills/*)",
@@ -221,6 +227,6 @@ if ($mcp.Success) {
     ($top + (Get-Content $Report -Encoding UTF8)) | Out-File -FilePath $Report -Encoding utf8
     Show-Toast "Weekly review: thiếu số GSC" "SEO Dashboard MCP lỗi. Mở báo cáo để xem cách sửa."
 } else {
-    Show-Toast "Weekly review đã xong" "knowledge\5-analytics\weekly\$Today.md"
+    Show-Toast "Weekly review đã xong ($Project)" "projects\$Project\knowledge\5-analytics\weekly\$Today.md"
 }
 Write-Log "done"

@@ -19,7 +19,7 @@
 
 ## ⚠️ Giới hạn hiện tại: chỉ có một offer
 
-Hệ thống mới chỉ có một đích đến: `https://www.dsc.com.vn/mo-tai-khoan`. Điều này khớp tốt với P1/P2 nhưng **lệch với P3 và P4**:
+Hệ thống mới chỉ có một đích đến: `{host}{cta_path}`. Điều này khớp tốt với P1/P2 nhưng **lệch với P3 và P4**:
 
 - `personas.md` quy định CTA của P3 là *"Trao đổi với chuyên gia"*, P4 là *"Đặt lịch tư vấn"*.
 - Nút ghi "Đặt lịch tư vấn" mà dẫn tới trang mở tài khoản là **lời hứa lệch đích** — người đọc bấm vào thấy form đăng ký, thoát ngay. Hại chuyển đổi hơn là không có nút.
@@ -33,7 +33,7 @@ Hệ thống mới chỉ có một đích đến: `https://www.dsc.com.vn/mo-tai
 | P3 | Tối đa 1 banner `slim-inline`. Không dùng "ngay". Nói thẳng về phí margin / môi giới, không hứa "trao đổi chuyên gia" |
 | P4 | **Không banner.** Chỉ link text trong Product Bridge. Chờ có landing page đặt lịch tư vấn |
 
-Khi có thêm URL (đặt lịch tư vấn, trang DSC Invest, trang margin) → cập nhật `.agents/rules/cta-conversion.md` mục 1 và bảng trên.
+Khi có thêm URL (đặt lịch tư vấn, trang DSC Invest, trang margin) → cập nhật `projects/<p>/rules/cta-conversion.md` mục 1 và bảng trên.
 
 ---
 

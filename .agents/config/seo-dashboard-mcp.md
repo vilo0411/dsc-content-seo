@@ -13,7 +13,7 @@ claude plugin install seo-dashboard@seo-dashboard-ai-kit
 
 Plugin khai báo MCP server tên `gsc-dashboard` (tool `mcp__plugin_seo-dashboard_gsc-dashboard__*`) + skill `seodash-*` + lệnh `/seo-plan`, `/seo-why`, `/seo-wins`. Lần đầu: `/mcp` → `gsc-dashboard` → Authenticate.
 Không thêm server `seo-dashboard` riêng bằng `claude mcp add` — sẽ trùng tool với plugin.
-Kiểm tra: trong session, gọi `list_properties` phải thấy `sc-domain:dsc.com.vn`.
+Kiểm tra: trong session, gọi `list_properties` phải thấy `{gsc_property}`.
 
 ## Google Antigravity
 

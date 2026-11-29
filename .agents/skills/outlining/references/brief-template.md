@@ -88,9 +88,9 @@ Related_Searches:
 # Cluster
 Cluster: [...]
 Cluster_Role: Pillar | Cluster
-Internal_Links:         # (lint) 3–6 link /kien-thuc/ + mở tài khoản; mỗi link gắn với 1 ý cụ thể
+Internal_Links:         # (lint) 3–6 link {content_path} + mở tài khoản; mỗi link gắn với 1 ý cụ thể
   - anchor: "[...]"
-    url: "https://www.dsc.com.vn/kien-thuc/[slug]"
+    url: "{host}{content_path}[slug]"
     suggested_placement: "[H2/H3 nào, câu nào dẫn tới]"
 ---
 ```

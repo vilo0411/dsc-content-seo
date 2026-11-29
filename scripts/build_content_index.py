@@ -1,13 +1,19 @@
 """Build the local searchable catalog of CMS exports and audit artifacts, then the work dashboard (index.html).
 
-Usage: python scripts/build_content_index.py
+Usage:
+    python scripts/build_content_index.py                 # active project (+ portfolio/index.html)
+    python scripts/build_content_index.py --project <slug>
+    python scripts/build_content_index.py --all           # every project, then the portfolio page
 """
+import sys
 from pathlib import Path
 import json
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = ROOT / 'knowledge/3-seo/content'
-OUT = ROOT / 'knowledge/0-dashboard' / 'cms.html'
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import PROOT  # noqa: E402  (active project root)
+BASE = PROOT / 'knowledge/3-seo/content'
+OUT = PROOT / 'knowledge/0-dashboard' / 'cms.html'
 
 
 def build():
@@ -55,7 +61,32 @@ query.addEventListener('input',render);kind.addEventListener('change',render);re
     return rows
 
 
+def _run_for(slug: str) -> int:
+    """The project is resolved at import time (_common), so another project runs in a child process."""
+    import os
+    import subprocess
+    env = dict(os.environ, MKT_PROJECT=slug, MKT_NO_PORTFOLIO="1")
+    return subprocess.run([sys.executable, str(Path(__file__).resolve())], env=env).returncode
+
+
 if __name__ == '__main__':
     import argparse
-    argparse.ArgumentParser(description=__doc__).parse_args()  # --help prints usage instead of rebuilding
-    build()
+    import os
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--project', help='slug in projects/ (default: active project)')
+    ap.add_argument('--all', action='store_true', help='rebuild every project, then the portfolio')
+    ap.add_argument('--no-portfolio', action='store_true', help=argparse.SUPPRESS)
+    a = ap.parse_args()
+    from _common import PROJECT, list_projects
+    if a.all or (a.project and a.project != PROJECT):
+        rc = 0
+        for slug in (list_projects() if a.all else [a.project]):
+            print(f'── {slug}')
+            rc |= _run_for(slug)
+    else:
+        build()
+        rc = 0
+    if not a.no_portfolio and list_projects() and not os.environ.get('MKT_NO_PORTFOLIO'):
+        from build_portfolio import build as build_portfolio
+        print(f'Portfolio: {build_portfolio()}')
+    sys.exit(rc)

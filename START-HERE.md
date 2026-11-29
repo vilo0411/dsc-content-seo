@@ -1,8 +1,10 @@
-# START HERE — DSC Digital Marketing (SEO là lõi)
+# START HERE — Digital Marketing Workspace (SEO là lõi, đa project)
 
 Hướng dẫn nhanh cho lần đầu dùng hoặc sau một thời gian không đụng project. Chỉ dẫn đầy đủ: [`AGENTS.md`](AGENTS.md).
 
 **Sau khi clone:** `python scripts/link_agent_dirs.py` (để Claude Code thấy skill qua `.claude/skills`). Codex, Cursor, Antigravity, Gemini CLI đọc `AGENTS.md` + `.agents/skills/` trực tiếp.
+
+**Chọn project trước khi gõ lệnh:** `python scripts/project.py list` → `python scripts/project.py use <slug>`. Project mới: `python scripts/project.py new <slug> --name … --domain …` rồi `/setup all`. Mọi lệnh dưới đây chạy trên project đang chọn.
 
 ---
 
@@ -10,8 +12,8 @@ Hướng dẫn nhanh cho lần đầu dùng hoặc sau một thời gian không 
 
 | Mảng | Skill | Dùng khi |
 |---|---|---|
-| **0. Nền** | `.agents/context.md` (file, không phải lệnh) | Skill ngoài SEO đọc trước. Sửa khi sản phẩm, kênh hoặc KPI thay đổi |
-| | `/setup` | Build Knowledge Base lần đầu (1 lần) |
+| **0. Nền** | `projects/<p>/context.md` (file, không phải lệnh) | Skill ngoài SEO đọc trước. Sửa khi sản phẩm, kênh hoặc KPI thay đổi |
+| | `/setup` | Tạo project + build Knowledge Base lần đầu (1 lần / project) |
 | **0. Thị trường & đối thủ** | `/competitor-watch` | Tuần này đối thủ đăng gì, nhịp đăng, ai rank top keyword X |
 | | `/competitor-profile <domain>` · `/market-research` | Phân tích sâu 1 đối thủ · xu hướng, insight nhà đầu tư (theo quý) |
 | **1. SEO — kế hoạch** | `/cluster` → `/keyword-plan [N]` | Chọn bài nên viết |
@@ -29,7 +31,7 @@ Hướng dẫn nhanh cho lần đầu dùng hoặc sau một thời gian không 
 | **6. Đo lường** | `/analytics-report [YYYY-MM]` | Báo cáo tháng SEO + GA4 + Ads |
 
 ### Marketing ngoài SEO
-Đọc trước: `.agents/core/README.md` (protocol chung) · `.agents/core/rules/compliance-finance.md`.
+Đọc trước: `.agents/core/README.md` (protocol chung) · rule compliance của pack ngành đang bật (tài chính: `.agents/packs/finance-vn/rules/compliance-finance.md`).
 
 | Lệnh | Mô tả |
 |---|---|
@@ -60,10 +62,10 @@ flowchart LR
     end
     subgraph W["Hằng tuần"]
         WK["/weekly<br/>sync live · registry refresh · backfill lô · đo bài 4–8 tuần"] --> OP["/optimize bài tụt"]
-        CW["/competitor-watch<br/>bài mới đối thủ · nhịp đăng · chủ đề DSC chưa có"]
+        CW["/competitor-watch<br/>bài mới đối thủ · nhịp đăng · chủ đề brand chưa có"]
     end
     KP --> O
-    CW -. "chủ đề DSC chưa có" .-> KP
+    CW -. "chủ đề brand chưa có" .-> KP
     SY --> WK
     OP --> G2
     WK -. "lỗi lặp lại" .-> LE["/learn"]
@@ -76,7 +78,7 @@ flowchart LR
 | Hằng tuần | `/weekly` → `/optimize` cho bài tụt · `/competitor-watch` | `3-seo/links/plans/`, `2-market/competitors/watch/<tuần>.md` |
 | Khi có campaign | `/copy-landing` → `/ads-copy` → `/email-sequence` | `4-channels/landing|ads|email/` |
 | Hằng quý | `/market-research` · `/competitor-profile` · `/link` audit cấu trúc | `2-market/`, `3-seo/links/` |
-| Theo đợt | `/learn` sau đợt duyệt; audit lớn → `3-seo/content/audits/<đợt>/` | `.agents/memory/instincts.md` |
+| Theo đợt | `/learn` sau đợt duyệt; audit lớn → `3-seo/content/audits/<đợt>/` | `.agents/memory/instincts-core.md` + `projects/<p>/memory/instincts.md` |
 
 Theo dõi tiến độ: mở `knowledge/0-dashboard/index.html` (chạy `python scripts/build_content_index.py` để cập nhật).
 
@@ -99,7 +101,7 @@ AGENTS.md                ← chỉ dẫn chung (CLAUDE.md, GEMINI.md import file
 
 knowledge/
 ├── 0-dashboard/         ← bảng điều hành + tra cứu CMS (sinh tự động)
-├── 1-brand/             ← DSC + cách viết: profile, personas, brand-facts, anti-ai-rules, glossary, source-whitelist
+├── 1-brand/             ← brand + cách viết: profile, personas, brand-facts, anti-ai-rules, glossary, source-whitelist
 ├── 2-market/            ← thị trường · research/ · competitors/ (watch/, profiles/)
 ├── 3-seo/               ← TOÀN BỘ SEO
 │   ├── strategy/        ← pages.csv (registry) · taxonomy.json · opportunities · topical-map
@@ -120,9 +122,9 @@ scripts/                 ← script Python (mọi script có --help, xem scripts
 
 | File | Tác dụng |
 |---|---|
-| `.agents/context.md` | Bối cảnh chung: sản phẩm, persona, kênh, KPI, ràng buộc |
-| `knowledge/1-brand/brand-facts.json` | Nguồn duy nhất cho số liệu DSC (phí, margin, eKYC…) |
+| `projects/<p>/context.md` | Bối cảnh chung: sản phẩm, persona, kênh, KPI, ràng buộc |
+| `knowledge/1-brand/brand-facts.json` | Nguồn duy nhất cho số liệu của brand (giá, phí, thông số…) |
 | `knowledge/1-brand/anti-ai-rules.md` | Rule văn + blacklist |
 | `knowledge/1-brand/glossary.md` | Tên sản phẩm chuẩn + từ cấm |
-| `.agents/memory/instincts.md` | Lỗi đã gặp + bài học từ feedback |
+| `.agents/memory/instincts-core.md` + `projects/<p>/memory/instincts.md` | Lỗi đã gặp + bài học từ feedback |
 | `knowledge/5-analytics/kpi-definitions.md` | Định nghĩa Lead, CPL, CPA… |

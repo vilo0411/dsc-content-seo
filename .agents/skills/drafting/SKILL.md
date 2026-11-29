@@ -28,7 +28,7 @@ Chỉ đọc file **chưa có trong session** (chạy tiếp ngay sau `/outlinin
 - Quy tắc đặt link: `.agents/skills/link/references/link-rules.md` (2 KB — không cần mở cả SKILL 13 KB).
 - Lấy ứng viên: `python scripts/find_links.py "[keyword]" --top 8 --exclude [slug]` — chỉ dùng URL có Sitemap ✓.
 - Link bọc cụm từ có sẵn trong câu mang nội dung; cấm câu “… có trong bài [x]” (`LINK-pointer`, MAJOR).
-- Chèn 3–5 internal link + ít nhất 1 link mở tài khoản `https://www.dsc.com.vn/mo-tai-khoan` (Product Bridge hoặc CTA cuối bài). `qa_lint.py` bắt lỗi đặt link (`LINK-*`).
+- Chèn 3–5 internal link + ít nhất 1 link mở tài khoản `{host}{cta_path}` (Product Bridge hoặc CTA cuối bài). `qa_lint.py` bắt lỗi đặt link (`LINK-*`).
 - Banner CTA: lúc này mới mở `.agents/skills/cro/references/playbook.md` (không nạp trước), làm xong rồi mới lint.
 
 ### Bước 3: QA 3 tầng (Lint → Slop → Fact → Quality Guardian — BẮT BUỘC)

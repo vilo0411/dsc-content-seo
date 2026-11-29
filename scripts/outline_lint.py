@@ -37,6 +37,8 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import PROOT, BRAND, BRAND_LOW, CONTENT_PATH  # noqa: E402  (active project root)
 SERP_DIR = ROOT / ".agents/skills/web-serp/scripts"
 COUNT_WORDS_DIR = ROOT / "scripts"
 
@@ -49,7 +51,7 @@ INTENTS = {"Informational", "Commercial", "Transactional", "Navigational"}
 FORMAT_TO_TYPE = {"toplist": "Toplist", "howto": "How-to", "definition": "Definition",
                   "comparison": "Comparison", "review": "Review", "news": "Comprehensive Guide",
                   "guide": "Comprehensive Guide"}
-SPECIAL_H2 = re.compile(r"(faq|câu hỏi thường gặp|kết luận|dsc)", re.I)
+SPECIAL_H2 = re.compile(r"(faq|câu hỏi thường gặp|kết luận" + (f"|{re.escape(BRAND)}" if BRAND else "") + ")", re.I)
 
 
 def fold(s: str) -> str:
@@ -247,13 +249,13 @@ def pillar_conflict(kw: str, slug: str) -> str:
     k = fold(kw).strip()
     if not k:
         return ""
-    reg = ROOT / "knowledge/3-seo/strategy/taxonomy.json"
+    reg = PROOT / "knowledge/3-seo/strategy/taxonomy.json"
     if reg.exists():
         for c in json.loads(reg.read_text(encoding="utf-8")).get("clusters", []):
             owned = [c.get("pillar_keyword") or ""] + list(c.get("pillar_anchors") or [])
             if c.get("pillar") and c["pillar"] != slug and any(fold(a).strip() == k for a in owned if a):
                 return f"pillar `{c['pillar']}` (taxonomy.json)"
-    pages = ROOT / "knowledge/3-seo/strategy/pages.csv"
+    pages = PROOT / "knowledge/3-seo/strategy/pages.csv"
     if pages.exists():
         with pages.open(encoding="utf-8-sig", newline="") as f:
             for r in csv.DictReader(f):
@@ -407,12 +409,12 @@ def lint(path: Path) -> Report:
 
     # --- links
     links = re.findall(r"^\s*-\s*anchor\s*:.*\n\s*url\s*:\s*(\S+)", yaml_raw, re.M)
-    kt = [u for u in links if "/kien-thuc/" in u]
+    kt = [u for u in links if CONTENT_PATH in u]
     rep.stats["internal_links"] = len(kt)
     if len(kt) < LINK_RANGE[0]:
-        rep.add("MAJOR", "YAML-links", f"{len(kt)} link /kien-thuc/ — cần ≥ {LINK_RANGE[0]} (qa_lint draft đòi ≥ 3)")
+        rep.add("MAJOR", "YAML-links", f"{len(kt)} link {CONTENT_PATH} — cần ≥ {LINK_RANGE[0]} (qa_lint draft đòi ≥ 3)")
     elif len(kt) > LINK_RANGE[1]:
-        rep.add("MINOR", "YAML-links", f"{len(kt)} link /kien-thuc/ — quá {LINK_RANGE[1]}, chọn link gắn với ý của H2")
+        rep.add("MINOR", "YAML-links", f"{len(kt)} link {CONTENT_PATH} — quá {LINK_RANGE[1]}, chọn link gắn với ý của H2")
 
     # --- title / meta / sapo
     title, meta, sapo = field_line(body, "Title"), field_line(body, "Meta description"), field_line(body, "Sapo")
@@ -440,8 +442,8 @@ def lint(path: Path) -> Report:
         long_s = [x for ln in lines for x in re.split(r"(?<=[.!?])\s+", ln.strip()) if len(x.split()) > 30]
         if long_s:
             rep.add("MINOR", "META-sapo-sentence", f"{len(long_s)} câu sapo > 30 từ — “{long_s[0][:60]}…”")
-    if sapo and "dsc" not in sapo.lower():
-        rep.add("MAJOR", "META-sapo-dsc", "Sapo không nhắc DSC + câu dẫn vào bài (yêu cầu user 2026-11-09)")
+    if sapo and BRAND_LOW and BRAND_LOW not in sapo.lower():
+        rep.add("MAJOR", "META-sapo-dsc", f"Sapo không nhắc {BRAND} + câu dẫn vào bài (yêu cầu user 2026-11-09)")
     if ctype == "Toplist":
         if title and not re.search(r"\d", title):
             rep.add("MAJOR", "LIST-title-n", "Toplist nhưng Title không có con số N")
@@ -455,8 +457,8 @@ def lint(path: Path) -> Report:
         rep.add("MAJOR", "H2-keyword", f"Không H2 nào chứa keyword “{kw}”")
     if not any("kết luận" in t.lower() for t, _ in h2s):
         rep.add("MAJOR", "H2-conclusion", "Thiếu H2 Kết luận (tóm tắt bài rồi CTA)")
-    if not any("dsc" in t.lower() for t, _ in h2s):
-        rep.add("MAJOR", "H2-bridge", "Thiếu H2 Product Bridge có DSC")
+    if BRAND_LOW and not any(BRAND_LOW in t.lower() for t, _ in h2s):
+        rep.add("MAJOR", "H2-bridge", f"Thiếu H2 Product Bridge có {BRAND}")
     if paa_block and "placement: faq" in paa_block.group(0) and not any(
             re.search(r"faq|câu hỏi thường gặp", t, re.I) for t, _ in h2s):
         rep.add("MAJOR", "H2-faq", "Có PAA placement: faq nhưng không có H2 FAQ")

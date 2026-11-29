@@ -1,6 +1,6 @@
 ---
 name: seo-dashboard
-description: "Cách gọi SEO Dashboard MCP (GSC, GA4, Ads, cannibalization, content decay — property sc-domain:dsc.com.vn) và cache dashboard_cache.py cho agent không có MCP. Dùng khi cần số liệu traffic/ranking/query/lead của DSC hoặc tra 1 bài."
+description: "Cách gọi SEO Dashboard MCP (GSC, GA4, Ads, cannibalization, content decay — property {gsc_property}) và cache dashboard_cache.py cho agent không có MCP. Dùng khi cần số liệu traffic/ranking/query/lead của DSC hoặc tra 1 bài."
 ---
 
 # SEO Dashboard MCP — Playbook dùng chung cho mọi agent
@@ -18,8 +18,8 @@ description: "Cách gọi SEO Dashboard MCP (GSC, GA4, Ads, cannibalization, con
 Tool là **read-only**. Gọi `list_properties` 1 lần/session nếu chưa chắc property.
 
 **Hằng số DSC:**
-- `property_url`: `sc-domain:dsc.com.vn` (copy nguyên văn)
-- URL bài: `https://www.dsc.com.vn/kien-thuc/<slug>` → filter `page_value: "/kien-thuc/<slug>"`
+- `property_url`: `{gsc_property}` (copy nguyên văn)
+- URL bài: `{host}{content_path}<slug>` → filter `page_value: "{content_path}<slug>"`
 - GSC trễ 2–4 ngày. CTR trả về là **%** (0–100). Position âm ở `position_change` = lên hạng.
 - Tổng/nhóm đã tính sẵn ở `meta.totals` / `groups` — **không tự cộng rows**.
 
@@ -27,11 +27,11 @@ Tool là **read-only**. Gọi `list_properties` 1 lần/session nếu chưa ch�
 
 | Luồng | Tool + tham số | Lưu cache (bắt buộc sau khi gọi) |
 | :--- | :--- | :--- |
-| `/optimize` Bước 2.3 Part A | `query_search_analytics` · `dimensions: ["query"]` · `page_value: "/kien-thuc/<slug>"` · `days: 90` · `compare_mode: "prev_period"` · `limit: 30` | `save page-queries <slug>` → rồi `report <slug>` |
+| `/optimize` Bước 2.3 Part A | `query_search_analytics` · `dimensions: ["query"]` · `page_value: "{content_path}<slug>"` · `days: 90` · `compare_mode: "prev_period"` · `limit: 30` | `save page-queries <slug>` → rồi `report <slug>` |
 | `/optimize` Bước 1.2 (cannibalization) | `query_search_analytics` · `dimensions: ["page"]` · `query_value: "<keyword>"` · `days: 90` · `limit: 10` | không cần lưu — ghi kết luận vào Proposal |
 | `/optimize` chọn bài nào để làm | `get_content_decay` · `get_opportunities` | không cần lưu |
 | `/write`, `/outlining` trước khi tạo bài mới | `query_search_analytics` · `dimensions: ["page"]` · `query_value: "<keyword>"` · `days: 90` · `limit: 10` | không cần lưu |
-| `/gsc-sync` (thay `sync_gsc.py` khi không có credentials) | (a) `dimensions: ["page"]` · `page_value: "/kien-thuc/"` · `days: 30` · `limit: 500`; (b) `dimensions: ["page","query"]` · `page_value: "/kien-thuc/"` · `days: 30` · `limit: 500` | (a) `save pages` → `pages.csv`; (b) `save page-query` → `queries.csv`; rồi `python scripts/process_gsc.py` |
+| `/gsc-sync` (thay `sync_gsc.py` khi không có credentials) | (a) `dimensions: ["page"]` · `page_value: "{content_path}"` · `days: 30` · `limit: 500`; (b) `dimensions: ["page","query"]` · `page_value: "{content_path}"` · `days: 30` · `limit: 500` | (a) `save pages` → `pages.csv`; (b) `save page-query` → `queries.csv`; rồi `python scripts/process_gsc.py` |
 | `/gsc-sync` cannibalization | `get_cannibalization` · `days: 90` · `limit: 100` | `save cannibalization` |
 | `/keyword-plan` | `get_opportunities`, `get_topic_clusters` | không cần lưu |
 | `/link` ưu tiên trang có traffic | đọc `pages.csv` (đã có từ `/gsc-sync`) | — |

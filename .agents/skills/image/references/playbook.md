@@ -12,14 +12,16 @@
 
 ## Assets
 
+> Block prompt ảnh là của từng project: `knowledge/1-brand/image-style/` (= `projects/<p>/knowledge/1-brand/image-style/`). Project chưa có → dựng từ `brand.json` + `DESIGN.md` của project khi `/setup`, mẫu tham khảo: `projects/dsc/knowledge/1-brand/image-style/`.
+
 | File | Nội dung |
 |------|---------|
-| `assets/brand.md` | [BRAND] block — paste cố định |
-| `assets/negative.md` | [NEGATIVE] block — paste cố định |
-| `assets/styles/abstract-brand.md` | **Mặc định** — trừu tượng 3D xanh theo brand guideline (ảnh bìa không số liệu, khái niệm, vĩ mô) |
-| `assets/styles/abstract-finance.md` | Chỉ báo kỹ thuật, oscillator, chart |
-| `assets/styles/editorial-photo.md` | Phân tích, lifestyle tài chính |
-| `assets/styles/flat-illustration.md` | Hướng dẫn, checklist, step-by-step |
+| `knowledge/1-brand/image-style/brand.md` | [BRAND] block — paste cố định |
+| `knowledge/1-brand/image-style/negative.md` | [NEGATIVE] block — paste cố định |
+| `knowledge/1-brand/image-style/styles/abstract-brand.md` | **Mặc định** — trừu tượng 3D xanh theo brand guideline (ảnh bìa không số liệu, khái niệm, vĩ mô) |
+| `knowledge/1-brand/image-style/styles/abstract-finance.md` | Chỉ báo kỹ thuật, oscillator, chart |
+| `knowledge/1-brand/image-style/styles/editorial-photo.md` | Phân tích, lifestyle tài chính |
+| `knowledge/1-brand/image-style/styles/flat-illustration.md` | Hướng dẫn, checklist, step-by-step |
 | `assets/templates/featured.md` | [IMAGE] block — 1200×630 |
 | `assets/templates/inline.md` | [IMAGE] block — 800×450 |
 | `assets/templates/infographic.md` | [IMAGE] block — 800×1200 |
@@ -46,11 +48,11 @@
 
 Cấu trúc cố định — theo thứ tự:
 ```
-[BRAND]    ← assets/brand.md
+[BRAND]    ← knowledge/1-brand/image-style/brand.md
 [IMAGE]    ← assets/templates/[type].md (điền {{SECTION_NAME}} nếu inline)
-[STYLE]    ← assets/styles/[style].md
+[STYLE]    ← knowledge/1-brand/image-style/styles/[style].md
 [SCENE]    ← điền theo bài (xem schema bên dưới)
-[NEGATIVE] ← assets/negative.md
+[NEGATIVE] ← knowledge/1-brand/image-style/negative.md
 ```
 
 **Bước 4 — Save + show**

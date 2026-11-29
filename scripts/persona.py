@@ -12,9 +12,9 @@ import argparse
 import re
 import sys
 
-from _common import ROOT, setup_utf8, unaccent
+from _common import ROOT, setup_utf8, unaccent, PROOT
 
-PERSONAS = ROOT / "knowledge/1-brand/personas.md"
+PERSONAS = PROOT / "knowledge/1-brand/personas.md"
 
 
 def sections(lines: list[str], level: str):

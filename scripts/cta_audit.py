@@ -33,13 +33,14 @@ if hasattr(sys.stdout, "buffer"):
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 
 ROOT = Path(__file__).resolve().parents[1]
-FINALIZED_DIR = ROOT / "knowledge/3-seo/content/3-finalized"
-LIVE_HTML = ROOT / "knowledge/raw/live/html"  # shared snapshot written by sync_live.py
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import PROOT, relp, HOST, OPEN_ACCOUNT_URL, CTA_PATH, KB_URL  # noqa: E402  (active project root)
+FINALIZED_DIR = PROOT / "knowledge/3-seo/content/3-finalized"
+LIVE_HTML = PROOT / "knowledge/raw/live/html"  # shared snapshot written by sync_live.py
 
-DSC_HOST = "https://www.dsc.com.vn"
-OPEN_ACCOUNT_URL = f"{DSC_HOST}/mo-tai-khoan"
+DSC_HOST = HOST  # project host (project.json)
 
-BRAND_FILE = ROOT / "knowledge/1-brand/brand.json"
+BRAND_FILE = PROOT / "knowledge/1-brand/brand.json"
 
 
 def _brand_hexes() -> tuple[set[str], set[str]]:
@@ -152,7 +153,7 @@ def find_banners(lines: list[str], start: int) -> list[dict]:
                 break
         html = "\n".join(block)
         # Only the conversion URL counts — article URLs like /kien-thuc/cach-mo-tai-khoan-... do not.
-        m = re.search(r'href=["\']((?:' + re.escape(OPEN_ACCOUNT_URL) + r'|/mo-tai-khoan)[^"\']*)["\']', html)
+        m = re.search(r'href=["\']((?:' + re.escape(OPEN_ACCOUNT_URL or "#none") + r'|' + re.escape(CTA_PATH or "#none") + r')[^"\']*)["\']', html)
         # A banner is a *styled* block, not any wrapper div that happens to contain the link.
         # Live pages (Next.js) nest dozens of layout divs around ordinary text links.
         styled = re.search(r'<div\b[^>]*style=["\'][^"\']*(background|border-left)', block[0], re.I)
@@ -219,7 +220,7 @@ def html_to_markdown(html: str) -> str:
 
     body = re.sub(
         r'(?is)<div\b[^>]*style="[^"]*(?:background|border-left)[^"]*"[^>]*>'
-        r'(?:(?!<div\b).)*?href="[^"]*mo-tai-khoan[^"]*".*?</div>',
+        r'(?:(?!<div\b).)*?href="[^"]*' + re.escape(CTA_PATH.strip("/") or "#none") + r'[^"]*".*?</div>',
         stash, body)
 
     body = re.sub(r"(?is)<h([1-6])[^>]*>(.*?)</h\1>",
@@ -255,7 +256,7 @@ def resolve_target(arg: str, refresh: bool = False) -> tuple[str, Path, str, str
     if local.exists():
         return local.read_text(encoding="utf-8"), local, slug, "local"
 
-    url = arg if arg.startswith("http") else f"{DSC_HOST}/kien-thuc/{slug}"
+    url = arg if arg.startswith("http") else f"{KB_URL}{slug}"
     return html_to_markdown(fetch_live(url, refresh)), Path(url), slug, "live"
 
 
@@ -401,9 +402,9 @@ def print_table(arts: list[Article], traffic: dict[str, int] | None) -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("file", nargs="?", help="File .md, slug, hoặc URL bài trên dsc.com.vn")
+    ap.add_argument("file", nargs="?", help="File .md, slug, hoặc URL bài trên site của project")
     ap.add_argument("--refresh", action="store_true", help="Sync lại trang live vào snapshot trước khi audit")
-    ap.add_argument("--all", action="store_true", help=f"Quét toàn bộ {FINALIZED_DIR.relative_to(ROOT)}")
+    ap.add_argument("--all", action="store_true", help=f"Quét toàn bộ {relp(FINALIZED_DIR)}")
     ap.add_argument("--ga4", help="CSV export GA4 landing page để xếp hạng theo traffic thực")
     ap.add_argument("--json", action="store_true", help="Xuất JSON")
     args = ap.parse_args()
