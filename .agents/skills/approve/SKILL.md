@@ -1,6 +1,7 @@
 ---
 name: approve
 description: "Duyệt giai đoạn hiện tại của bài SEO (Outline → Draft → Final, hoặc proposal /optimize): kiểm trạng thái, ghi revision-log, chuyển file, cập nhật topic_status. Dùng khi user gõ /approve, 'duyệt', 'ok chốt', 'approve outline/draft'."
+model: sonnet
 ---
 
 # Phê duyệt giai đoạn hiện tại

@@ -1,6 +1,7 @@
 ---
 name: drafting
 description: "Phase 3: biến outline ĐÃ DUYỆT (Outline-Approved) thành Draft + internal link + ảnh + qa_gate. Dùng khi user gõ /drafting <slug> hoặc 'viết bài từ outline'. Chưa có outline → /outlining; cả pipeline → /write."
+model: opus
 ---
 
 # Drafting
@@ -12,7 +13,7 @@ Dùng sau khi Outline đã được `/approve`. Chỉ thực hiện Phase 3 (Dra
 
 ### 🔄 Bước 0: Context Load (BẮT BUỘC)
 Chỉ đọc file **chưa có trong session** (chạy tiếp ngay sau `/outlining` thì bộ context và outline đã có — không đọc lại):
-1. Bộ context bắt buộc ở `AGENTS.md` §Mandatory Context Protocol.
+1. Bộ context bắt buộc ở `AGENTS.md` §3 + rule định dạng của project: `python scripts/rules.py formatting` (đọc các file nó trả về, file trên thắng).
 2. `knowledge/3-seo/content/1-outlines/[slug].md` — Outline đã approve.
 3. `knowledge/1-brand/service-operations.md` + `knowledge/1-brand/writers/[Writer_Profile].md` (theo field `Writer_Profile` của outline; không có → `educational`).
 
@@ -21,7 +22,8 @@ Chỉ đọc file **chưa có trong session** (chạy tiếp ngay sau `/outlinin
 ### Bước 1: Drafting
 - Theo `.agents/skills/drafting/references/playbook.md` Step 1: giao đủ 5 lời hứa của outline (Thesis, Information_Gain, Entities, PAA, bảng dữ liệu có link nguồn) + câu đầu mỗi H2 trả lời ngay.
 - Sapo dùng nguyên văn bản đã duyệt trong outline; bước how-to viết chung cho mọi CTCK (chi tiết riêng DSC ở H2 DSC/CTA).
-- Ảnh vẽ ngay ở bước này theo `.agents/skills/image/references/image-design-system.md` (bìa 1000×600, trong bài 800×500), ảnh chụp app lấy từ site rồi ghép khung — xem `drafting/references/playbook.md` Step 1 mục 5.
+- Ảnh vẽ ngay ở bước này theo `.agents/skills/image/references/image-design-system.md` (bìa 1000×600, trong bài 800×500), ảnh chụp app lấy từ site rồi ghép khung — xem `drafting/references/playbook.md` Step 1 mục 5. **Outline có `Visual_Plan` đã duyệt → vẽ đúng danh sách đó** (id, H2, component, chữ, số, alt, nguồn, tên file); muốn thêm/bớt/đổi ảnh thì ghi lý do trong phần trình Gate 2, không tự đổi.
+- `Tool_Plan` đã duyệt: `python scripts/tool_embed.py <slug>` dựng đoạn HTML tự chạy cho từng tool (`4-cms/tools/<slug>-<id>.html`: style inline + 1 script nhỏ, kết quả ví dụ đã tính sẵn nên CMS bỏ `<script>` vẫn hiện đúng ví dụ). Trong draft, tại H2 của tool: 1 dòng `<!-- TOOL: <id> — <name> -->` (md_to_cms_html tự thay bằng đoạn HTML) + phương án `fallback` (bảng / ví dụ tính dùng số `default`) dạng chữ để Google/AI đọc được. Không viết tay HTML/JS của tool.
 - Lưu bản nháp tại: `knowledge/3-seo/content/2-drafts/Draft-[slug].md`. YAML đầu file giữ `Created:` (ngày tạo draft) + `Updated:` (YYYY-MM-DD).
 
 ### Bước 2: Internal Linking

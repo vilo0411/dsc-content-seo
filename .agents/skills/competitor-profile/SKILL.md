@@ -1,6 +1,7 @@
 ---
 name: competitor-profile
 description: "Phân tích sâu 1 đối thủ (theo quý hoặc khi đối thủ vượt DSC): định vị, sản phẩm & phí, content hub (số bài, khuôn bài, độ dài, nhịp đăng), keyword họ thắng DSC, internal link, điểm mạnh/yếu và việc DSC nên làm. Dùng khi hỏi 'phân tích đối thủ X', 'vì sao VPBankS rank hơn', competitor analysis, competitor profile."
+model: opus
 ---
 
 # Competitor Profile

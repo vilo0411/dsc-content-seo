@@ -56,5 +56,6 @@
     "h1_from": "title",
     "require_cta": false,
     "max_sentence_words": 25
-  }
+  },
+  "output": {"format": "markdown", "publish": "json-content", "language": "vi", "market": "VN", "rules": {}}
 }

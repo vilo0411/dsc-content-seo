@@ -31,8 +31,8 @@ from _common import KB, PACKS, setup_utf8  # noqa: E402
 from activity_log import emit  # noqa: E402
 import qa_lint as ql  # noqa: E402
 
-CHANNELS = ("facebook", "zalo", "linkedin", "meta-ad", "landing")
-MKT_DOMAIN = {"meta-ad": "ads-meta", "landing": "landing"}  # activity-log domain; others = social
+CHANNELS = ("facebook", "zalo", "linkedin", "meta-ad", "landing", "video")
+MKT_DOMAIN = {"meta-ad": "ads-meta", "landing": "landing", "video": "video"}  # others = social
 SEVERITIES = ("CRITICAL", "MAJOR", "MINOR", "INFO")
 
 # body_max = (MINOR threshold, MAJOR threshold or None); hook = chars visible before "Xem thêm"
@@ -42,6 +42,7 @@ LIMITS = {
     "linkedin": {"body_max": (2500, 3000), "hook": 210, "tags": 5},
     "meta-ad": {"primary": (125, 500), "headline": (40, 255), "description": (30, 255), "tags": 0},
     "landing": {},
+    "video": {},
 }
 
 PROMISE = re.compile(
@@ -226,7 +227,7 @@ def check_format(rep: Report, name: str, block: str, channel: str) -> None:
         if tags:
             rep.add("TAG-count", "MINOR", name, f"Ad copy có {len(tags)} hashtag — thường bỏ để giữ chỗ cho thông điệp")
         return
-    if channel == "landing":
+    if channel in ("landing", "video"):
         return
     body = HASHTAG.sub("", block).strip()
     _len_check(rep, name, "LEN-body", "Thân bài", body, lim["body_max"])
@@ -245,7 +246,12 @@ def lint(path: Path, channel: str) -> Report:
     rep = Report(str(path), channel)
     hard, _hedge, _soft = ql.load_blacklist()
     forbidden = ql.load_forbidden_terms()
-    variants = split_variants(text)
+    if channel == "video" and path.suffix == ".json":
+        data = json.loads(text)
+        variants = [("Video", "\n".join(str(scene.get(k, "")) for scene in data.get("scenes", [])
+                                        for k in ("heading", "text", "narration")))]
+    else:
+        variants = split_variants(text)
     rep.variants = len(variants)
     for name, block in variants:
         check_compliance(rep, name, block, channel)

@@ -1,6 +1,7 @@
 ---
 name: weekly
 description: "Việc sau publish gom 1 lần/tuần: sync live, backfill link theo lô, đo GSC bài live ≥ 14 ngày (→ /optimize), dọn log (weekly_review.py). Dùng khi /weekly, 'việc tuần này', 'kiểm tra bài mới publish'."
+model: sonnet
 ---
 
 # /weekly — Rà soát sau publish (chạy mỗi tuần, ~15 phút)

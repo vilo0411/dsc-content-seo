@@ -1,6 +1,7 @@
 ---
 name: social-post
 description: Viết post Facebook Fanpage / Zalo OA / LinkedIn từ 1 bài đã live hoặc 1 chủ đề — tối đa 3 biến thể/kênh, QA compliance, brief hình. Không tự đăng.
+model: sonnet
 ---
 
 # /social-post <slug|chủ đề> [--channel facebook,zalo,linkedin] [--job CMP-…] [--variants N]

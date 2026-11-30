@@ -1,6 +1,7 @@
 ---
 name: analytics-report
 description: Báo cáo marketing tháng hoặc tuần cho DSC (SEO + GA4 + Google Ads + AI traffic), so kỳ trước, giải thích nguyên nhân và đề xuất việc làm tiếp. Dùng khi cần báo cáo KPI, báo cáo tháng, monthly report, weekly report, lead, CPL, CPA, traffic theo kênh.
+model: sonnet
 ---
 
 # Analytics Report

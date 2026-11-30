@@ -1,6 +1,6 @@
 # Marketing Context — {{name}}
 
-> Agent đọc file này cho mọi skill ngoài SEO (AGENTS.md §4). Cấu hình máy đọc: `projects/{{slug}}/project.json`.
+> Agent đọc file này cho mọi skill ngoài SEO (AGENTS.md §3). Cấu hình máy đọc: `projects/{{slug}}/project.json`.
 
 ## Doanh nghiệp
 - Tên: {{name}} (gọi tắt: {{brand}}) · ngành: {{industry}}
@@ -16,6 +16,7 @@
 ## Kênh đang chạy
 - SEO: {{host}}{{content_path}}
 - Fanpage / Zalo / Ads: [ ]
+- Video: [ ] — `/video`, job theo project; duyệt kịch bản và MP4 riêng.
 
 ## Mục tiêu & KPI
 - [ ]

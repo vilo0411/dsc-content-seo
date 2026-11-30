@@ -1,6 +1,12 @@
+---
+topic: workflow
+mode: extend
+description: Gate không được bỏ, YMYL wiki-yte
+---
+
 # Workflow Integrity Rules
 
-Áp dụng cho mọi workflow trong `.agents/workflows/`.
+Áp dụng cho mọi skill trong `.agents/skills/` khi chạy trên project này.
 
 ## Context bắt buộc trước khi bắt đầu
 
@@ -16,7 +22,7 @@ Các bước sau **luôn** phải dừng lại chờ người dùng xác nhận 
 - Proposal trước khi Rewrite (mọi workflow sửa nội dung đã publish hoặc gần publish).
 - Outline trước khi Drafting (`/outlining` → `/write`).
 - Draft trước khi Approve (`/drafting` → `/approve`).
-- Diff cuối cùng (Self-check) trước khi chạy `/approve` publish JSON (`/seo-optimize` Bước 5) — không tự chuyển `2-draft` → `3-finalized` → publish liền mạch trong cùng 1 lượt chỉ vì đã trình bày xong, phải có phản hồi xác nhận rõ ràng của người dùng ở giữa.
+- Diff cuối cùng (Self-check) trước khi chạy `/approve` publish JSON (`/optimize` Bước 5) — không tự chuyển `2-draft` → `3-finalized` → publish liền mạch trong cùng 1 lượt chỉ vì đã trình bày xong, phải có phản hồi xác nhận rõ ràng của người dùng ở giữa.
 
 "Dừng lại chờ xác nhận" nghĩa là kết thúc lượt trả lời tại đó và đợi người dùng trả lời ở lượt sau — không phải trình bày rồi tự tiếp tục các bước kế tiếp trong cùng 1 câu trả lời.
 
@@ -34,8 +40,8 @@ Không workflow nào (kể cả `/write` chạy full pipeline tự động) đư
 
 ## Một nguồn sự thật
 
-Không sao chép nội dung rule/workflow giữa `.claude/commands/`, `.antigravity/`, và `.agents/`. Các adapter platform chỉ trỏ tới `.agents/` — khi cần sửa logic, sửa ở `.agents/`, không sửa ở file adapter.
+Không sao chép nội dung rule/workflow giữa `.claude/skills` (junction), `.antigravity/` và `.agents/`. Các adapter platform chỉ trỏ tới `.agents/` — khi cần sửa logic, sửa ở `.agents/`, không sửa ở file adapter.
 
 ## Ghi nhận sau khi hoàn thành
 
-Sau khi 1 workflow hoàn tất và người dùng xác nhận kết quả tốt, nếu có bài học cụ thể rút ra (không phải điều đã có sẵn trong rules), gợi ý người dùng chạy `/learn` để ghi vào `projects/duoc-lieu/memory/learning-loop.md`.
+Sau khi 1 workflow hoàn tất và người dùng xác nhận kết quả tốt, nếu có bài học cụ thể rút ra (không phải điều đã có sẵn trong rules), gợi ý người dùng chạy `/learn` để ghi vào `projects/duoc-lieu/memory/instincts.md`.

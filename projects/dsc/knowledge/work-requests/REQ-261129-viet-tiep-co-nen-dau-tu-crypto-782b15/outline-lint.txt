@@ -1,0 +1,6 @@
+# OUTLINE LINT — projects/dsc/knowledge/3-seo/content/1-outlines/co-nen-dau-tu-crypto.md
+**Kết quả:** PASS · CRITICAL 0 · MAJOR 0 · MINOR 1
+Stats: information_gain=2, eav=3, entity_coverage=100% (4/4), paa_in_cache=0, serp_format=toplist 9% HỖN HỢP, content_type=Review, paa=3, internal_links=3, data_rows=4
+
+## MINOR (1)
+- [FMT-mismatch] SERP HỖN HỢP khung `toplist` (9%) nhưng Content_Type = `Review`. Đổi sang `Toplist` hoặc điền Format_Deviation (lý do) và báo user

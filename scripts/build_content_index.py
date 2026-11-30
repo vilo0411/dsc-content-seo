@@ -76,6 +76,8 @@ if __name__ == '__main__':
     ap.add_argument('--project', help='slug in projects/ (default: active project)')
     ap.add_argument('--all', action='store_true', help='rebuild every project, then the portfolio')
     ap.add_argument('--no-portfolio', action='store_true', help=argparse.SUPPRESS)
+    ap.add_argument('--html', action='store_true',
+                    help='also rebuild the read-only HTML reader (studio-html) for review on machines without Studio')
     a = ap.parse_args()
     from _common import PROJECT, list_projects
     if a.all or (a.project and a.project != PROJECT):
@@ -86,6 +88,11 @@ if __name__ == '__main__':
     else:
         build()
         rc = 0
+        if a.html and PROJECT:
+            import subprocess
+            # Gate review copy for the office machine: same export as Studio's "Xuất bản HTML mới".
+            rc = subprocess.run([sys.executable, str(Path(__file__).resolve().parent / 'studio_export.py'),
+                                 '--project', PROJECT]).returncode
     if not a.no_portfolio and list_projects() and not os.environ.get('MKT_NO_PORTFOLIO'):
         from build_portfolio import build as build_portfolio
         print(f'Portfolio: {build_portfolio()}')

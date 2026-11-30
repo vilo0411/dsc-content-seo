@@ -33,6 +33,7 @@ Status: Brief
 | Social | | `/social-post` | social/ | |
 | Ads | | `/meta-ads-copy` | ads/ | |
 | Landing | | `/landing` | landing/ | |
+| Video (nếu chọn) | | `/video` | video/ | |
 
 ## 5. Đo lường
 - Nguồn số: GSC (SEO Dashboard MCP), Meta Ads MCP, `syndication/ledger.csv`

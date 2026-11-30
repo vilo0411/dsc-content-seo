@@ -1,8 +1,14 @@
+---
+topic: formatting
+mode: extend
+description: Format Final ↔ JSON site: heading/marker đúng từng ký tự; thắng engine khi mâu thuẫn (H1 lấy từ title)
+---
+
 # Định dạng Markdown của bài (knowledge/3-seo/content) — ánh xạ 1-1 sang JSON của site
 
 > **Từ 2026-11-29:** chuyển đổi 2 chiều là tự động — `python scripts/site_sync.py push <id>` (Final → `content/*.json` của repo site, sau `/approve`) và `pull <id>` (site → Final). File Final dùng đúng format dưới đây + có thể thêm key riêng workspace (`Target_Keyword`, `Status`, `site_collection`…), script bỏ qua khi xuất. Mục `## Nguồn tham khảo` (`- [tiêu đề](url) — nhà xuất bản`) map sang `sources[]`. `preview-content.ps1` không cần nữa.
 
-Từ nay bài **mới** (`/drafting`) và bài **audit lại** (`/seo-optimize`) đều soạn/sửa ở dạng
+Từ nay bài **mới** (`/drafting`) và bài **audit lại** (`/optimize`) đều soạn/sửa ở dạng
 Markdown trong `knowledge/3-seo/content/2-drafts/` và `3-finalized/`, KHÔNG sửa thẳng JSON.
 JSON chỉ được ghi (hoặc ghi đè) vào `content/wiki/` hoặc `content/wiki-hub/` ở bước cuối
 của `/approve` (finalized → publish). File `.md` không phải là nguồn xuất bản — chỉ là
@@ -119,7 +125,7 @@ Phát hiện thực tế (2026-08-20, xem `projects/duoc-lieu/memory/DECISIONS.m
 ngẫu nhiên do các cây có đặc điểm tương tự.
 
 Khi viết `## Sâu bệnh` và `## Tiêu chuẩn theo giai đoạn` cho 1 hub mới (hoặc audit lại hub cũ qua
-`/seo-optimize`):
+`/optimize`):
 - **`pests[]` phải là sâu bệnh đặc trưng thật của loài cây đó** (tra cứu SERP/tài liệu khuyến nông cho đúng
   cây, không copy từ hub khác). Chỉ dùng "Bệnh thối rễ/héo rũ" hoặc "Sâu ăn lá" nếu đây thực sự là vấn đề
   chính của cây đó VÀ mô tả triệu chứng/cách xử lý viết riêng theo điều kiện của cây (đất, vùng trồng, mùa vụ) — không copy nguyên văn.

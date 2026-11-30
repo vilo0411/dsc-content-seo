@@ -1,3 +1,9 @@
+---
+topic: anti-ai
+mode: extend
+description: Giọng tác giả, ranh giới chủ đề chỉ dược liệu, YMYL
+---
+
 # Anti-AI & Voice Rules — thu mua dược liệu blog
 
 ## Persona

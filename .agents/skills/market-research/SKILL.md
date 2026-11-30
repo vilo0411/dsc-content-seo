@@ -1,6 +1,7 @@
 ---
 name: market-research
 description: "Nghiên cứu thị trường chứng khoán / nhà đầu tư cá nhân cho DSC: quy mô & xu hướng (số tài khoản, thanh khoản, quy định mới), mối quan tâm và nỗi lo của nhà đầu tư theo persona, bản đồ đối thủ. Dùng khi hỏi market research, xu hướng thị trường, insight khách hàng, cập nhật market landscape, chuẩn bị kế hoạch quý."
+model: opus
 ---
 
 # Market Research

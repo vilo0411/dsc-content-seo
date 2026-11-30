@@ -1,6 +1,7 @@
 ---
 name: copy-landing
 description: Viết hoặc viết lại copy landing page cho DSC (mở tài khoản, margin, môi giới 1:1, DSC Invest, landing cho campaign Ads) theo persona — hero, lợi ích, xử lý lo ngại, bằng chứng, FAQ, CTA — kèm đề xuất A/B. Dùng khi cần landing page copy, trang đích, CTA trang, tối ưu trang chuyển đổi.
+model: sonnet
 ---
 
 # Copy Landing

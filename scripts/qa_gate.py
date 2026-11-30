@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""One-command QA gate for a draft: tầng A (qa_lint) → tầng B (slop_check) → tầng dữ liệu (market_facts --verify).
+"""QA gate for outlines (outline_lint) and drafts: tầng A (qa_lint) → tầng B (slop_check) → tầng dữ liệu (market_facts --verify)
+→ G golden_compare (advisory, khi project có golden.json).
 
     python scripts/qa_gate.py <Draft-slug.md> [--cta] [--fix] [--all] [--no-facts]
     python scripts/qa_gate.py <Draft-slug.md> --changed      # đoạn đã sửa kể từ lần Quality Guardian duyệt trước
@@ -132,6 +133,17 @@ def tier_facts(draft: Path) -> bool:
     return not hard
 
 
+def tier_golden(draft: Path) -> None:
+    """Advisory: draft shape vs the project's golden articles (golden_compare.py). Never blocks."""
+    code, d, err = run_json([str(SCRIPTS / "golden_compare.py"), str(draft), "--json"], timeout=60)
+    if not d or not d.get("golden"):
+        return
+    off = [m for m in d["metrics"] if m["status"] != "ok"]
+    print(f"G · golden ({d['golden']} bài mẫu): {'khớp khung' if not off else f'{len(off)} chỉ số lệch'} (advisory)")
+    for m in off[:6]:
+        print(f"    {m['label']}: {m['draft']} — {m['status']} so với mẫu {m['golden_min']}–{m['golden_max']}")
+
+
 # ─────────────────────────── Quality Guardian snapshot ───────────────────────────
 
 def qg_path(slug: str) -> Path:
@@ -193,6 +205,11 @@ def main() -> int:
     if not draft.exists():
         print(f"Không thấy {draft}")
         return 2
+    if draft.resolve().is_relative_to((CONTENT / "1-outlines").resolve()):
+        print(f"# QA outline · {draft.name} · dùng outline_lint; QA bản nháp áp dụng sau khi có draft", flush=True)
+        result = subprocess.run([sys.executable, str(SCRIPTS / "outline_lint.py"), str(draft)], cwd=ROOT)
+        emit("seo", "qa", slug_of(draft), skill="qa_gate", result="PASS" if result.returncode == 0 else "FAIL", path=draft, note="outline_lint")
+        return result.returncode
     if a.changed:
         return changed(draft)
     if a.mark_qg:
@@ -204,6 +221,7 @@ def main() -> int:
         ok = tier_slop(draft) and ok
     if (ok or a.all) and not a.no_facts:
         ok = tier_facts(draft) and ok
+    tier_golden(draft)
     emit("seo", "qa", slug_of(draft), skill="qa_gate", result="PASS" if ok else "FAIL", path=draft)
     print("→ PASS: chuyển tầng C (Quality Guardian)" if ok else
           "→ FAIL: sửa đúng các dòng trên rồi chạy lại lệnh này (tối đa 2 vòng)")

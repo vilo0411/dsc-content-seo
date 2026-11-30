@@ -62,7 +62,7 @@ def main() -> int:
             and path.exists() and path.stat().st_size > GENERIC_LIMIT:
         print(f"Blocked full read of {rel} ({path.stat().st_size // 1024} KB > "
               f"{GENERIC_LIMIT // 1000} KB). Use grep -n to find the part you need, then Read with "
-              f"offset/limit, or a script from AGENTS.md §5.", file=sys.stderr)
+              f"offset/limit, or a script from .agents/docs/lookup.md.", file=sys.stderr)
         return 2
     return 0
 

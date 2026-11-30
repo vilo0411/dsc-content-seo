@@ -22,15 +22,16 @@ from __future__ import annotations
 import argparse
 import csv
 import html as html_module
-import io
 import json
 import re
 import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
-if hasattr(sys.stdout, "buffer"):
-    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
+# reconfigure in place: wrapping sys.stdout.buffer in a new TextIOWrapper closes the original
+# stream when the old wrapper is collected, breaking any module that imports this one.
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))

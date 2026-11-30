@@ -139,6 +139,12 @@ def convert(lines: list[str]) -> tuple[str, str]:
             flush_para()
             i += 1
             continue
+        if s.startswith("<!--") and s.endswith("-->"):
+            # Single-line HTML comment (e.g. <!-- TOOL: … --> marker for dev) stays a hidden comment in the CMS HTML.
+            flush_para()
+            out.append(s)
+            i += 1
+            continue
         # Raw HTML block (banner): copy until the opening tags are closed.
         if re.match(rf"<({BLOCK_TAGS})\b", s, re.I):
             flush_para()
@@ -147,7 +153,9 @@ def convert(lines: list[str]) -> tuple[str, str]:
                 t = lines[i]
                 depth += len(re.findall(rf"<({BLOCK_TAGS})\b", t, re.I))
                 depth -= len(re.findall(rf"</({BLOCK_TAGS})>", t, re.I))
-                out.append(t.rstrip())
+                # Same mobile letterbox issue as standalone images: drop width/height on <img> inside blocks.
+                out.append(re.sub(r"<img\b[^>]*>", lambda mm: re.sub(
+                    r'\s+(?:width|height)\s*=\s*"[^"]*"', "", mm.group(0), flags=re.I), t.rstrip(), flags=re.I))
                 i += 1
                 if depth <= 0:
                     break
@@ -208,6 +216,21 @@ def relativize_uploads(body: str) -> str:
     return UPLOADS_ABS.sub("/uploads/", body)
 
 
+def embed_tools(lines: list[str], slug: str) -> tuple[list[str], list[str]]:
+    """Replace `<!-- TOOL: <id> … -->` with the snippet built by tool_embed.py (4-cms/tools/<slug>-<id>.html)."""
+    out, missing = [], []
+    for line in lines:
+        m = re.fullmatch(r"\s*<!--\s*TOOL:\s*([A-Za-z0-9_-]+).*-->\s*", line)
+        snip = OUT_DIR / "tools" / f"{slug}-{m.group(1)}.html" if m else None
+        if snip and snip.exists():
+            out += ["", line.strip(), *snip.read_text(encoding="utf-8").rstrip("\n").split("\n"), ""]
+        else:
+            if m:
+                missing.append(m.group(1))
+            out.append(line)
+    return out, missing
+
+
 def resolve(arg: str) -> Path:
     p = Path(arg)
     if p.suffix == ".md" and p.exists():
@@ -227,7 +250,12 @@ def main() -> int:
     path = resolve(args.article)
     fm, lines = split_frontmatter(path.read_text(encoding="utf-8").replace("\r\n", "\n"))
     slug = fm.get("Slug") or re.sub(r"^(Final|Draft|Optimize)-", "", path.stem)
+    lines, missing_tools = embed_tools(lines, slug)
     h1, body = convert(lines)
+    # Articles imported from the live site use lowercase keys (title / description) and no H1.
+    title = fm.get("Title") or fm.get("title", "").strip('"')
+    meta = fm.get("Meta_Description") or fm.get("description", "").strip('"')
+    h1 = h1 or title
 
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -243,9 +271,11 @@ def main() -> int:
     build()
     print(f"HTML  : {relp(out)}  ({len(body):,} ký tự, không gồm H1)")
     print(f"Slug  : {slug}")
-    print(f"Title : {fm.get('Title', '')}  ({len(fm.get('Title', ''))} ký tự)")
-    print(f"Meta  : {fm.get('Meta_Description', '')}  ({len(fm.get('Meta_Description', ''))} ký tự)")
+    print(f"Title : {title}  ({len(title)} ký tự)")
+    print(f"Meta  : {meta}  ({len(meta)} ký tự)")
     print(f"H1    : {h1}")
+    for tid in missing_tools:
+        print(f"⚠️  Tool {tid}: chưa có đoạn HTML — chạy `python scripts/tool_embed.py {slug}` rồi xuất lại")
     for src in sorted(set(re.findall(r'<img[^>]*src="([^"]+)"', body, re.I))):
         size = img_size(src)
         if size and size not in IMG_SIZES:

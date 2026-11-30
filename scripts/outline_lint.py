@@ -10,7 +10,7 @@ Checks (deterministic, offline):
     LIST-*     Toplist: Title/H1 carry the number N, outline has >= median list items of competitors
     YAML-*     required fields, enums, Thesis, SERP_Status, internal-link count
     WC-sum     sum of section Target/Max vs Word_Count_Target
-    META-*     Title <= 59 chars, Meta 140-160 chars, Sapo mentions DSC
+    META-*     Title <= 680 px (serp_pixel), Meta 140-160 chars, Sapo mentions DSC
     H2-*       keyword in an H2, Kết luận H2, Product Bridge H2, FAQ H2, per-H2 reader question + takeaway
     DATA-*     [CẦN XÁC NHẬN] left in the outline, no current-year data, template placeholders left,
                data rows without a source URL
@@ -18,6 +18,9 @@ Checks (deterministic, offline):
                PAA labelled as Google's but absent from the SERP cache
     ENT-*      terms used by >= 3 ranking pages (serp_research.topic_coverage) must be in the outline
     IG-*       Information_Gain is a list of claims, each with the H2 that delivers it and a checkable proof
+    VIS-*      Visual_Plan (images) / Tool_Plan (calculators): shape, H2 that carries them, every number drawn
+               in an image already present in the outline body, tool formulas computable from their inputs,
+               a fallback for tools in case the CMS cannot embed them
     EAV-*      (only when the outline has an `EAV:` block) every row has value + source; root attributes that
                >= 60% of competitors cover (serp_research.eav_candidates) are planned; >= 1 rare/unique row
 Exit 1 when any CRITICAL/MAJOR finding exists.
@@ -42,7 +45,7 @@ from _common import PROOT, BRAND, BRAND_LOW, CONTENT_PATH  # noqa: E402  (active
 SERP_DIR = ROOT / ".agents/skills/web-serp/scripts"
 COUNT_WORDS_DIR = ROOT / "scripts"
 
-MAX_TITLE = 59
+from serp_pixel import TITLE_LIMIT_PX, title_px  # noqa: E402  (Google cuts titles by px, not chars)
 META_RANGE = (140, 160)
 LINK_RANGE = (3, 6)  # /kien-thuc links; /mo-tai-khoan not counted
 CONTENT_TYPES = {"Toplist", "How-to", "Definition", "Comparison", "Review", "Comprehensive Guide"}
@@ -237,6 +240,94 @@ EAV_TYPES = {"root", "rare", "unique"}
 EAV_SOURCE = re.compile(r"(?i)^(brand-facts:\S+|market_facts|https?://\S+|dsc nội bộ|calc)")
 EAV_MIN_ROOT = 0.7
 IG_TYPES = {"calc", "dsc-data", "regulation", "screenshot", "comparison"}
+VIS_KINDS = {"cover", "infographic", "screenshot"}
+VIS_COMPONENTS = {"steps", "stat", "bars", "compare", "split", "table", "screenshot", "cover"}
+VIS_REQUIRED_FROM = "2026-11-30"   # outlines created before this date only get a MINOR reminder
+NUM_TOKEN = re.compile(r"\d[\d.,]*(?:\s*(?:%|triệu|tỷ|nghìn|ngàn|đồng|VNĐ|năm|tháng|ngày|lần))?", re.I)
+TOOL_FUNCS = {"min": min, "max": max, "round": round, "abs": abs}
+
+
+def data_numbers(text: str) -> list[str]:
+    """Figures that need a source: skip bare counts like "3 việc" / "5 bước" (integer <= 20, no unit)."""
+    return [t.strip() for t in NUM_TOKEN.findall(text) if not re.fullmatch(r"\d{1,2}", t.strip()) or int(t.strip()) > 20]
+
+
+def tool_eval(formula: str, values: dict) -> float:
+    """Arithmetic only: numbers, input keys, + - * /, parentheses, min/max/round/abs (same as the Studio preview)."""
+    import ast
+    import operator as op
+    ops = {ast.Add: op.add, ast.Sub: op.sub, ast.Mult: op.mul, ast.Div: op.truediv, ast.USub: op.neg, ast.UAdd: op.pos}
+
+    def ev(n):
+        if isinstance(n, ast.Expression): return ev(n.body)
+        if isinstance(n, ast.Constant) and isinstance(n.value, (int, float)) and not isinstance(n.value, bool): return n.value
+        if isinstance(n, ast.Name):
+            if n.id not in values: raise ValueError(f"không có ô nhập `{n.id}`")
+            return values[n.id]
+        if isinstance(n, ast.BinOp) and type(n.op) in ops: return ops[type(n.op)](ev(n.left), ev(n.right))
+        if isinstance(n, ast.UnaryOp) and type(n.op) in ops: return ops[type(n.op)](ev(n.operand))
+        if isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and n.func.id in TOOL_FUNCS and not n.keywords:
+            return TOOL_FUNCS[n.func.id](*[ev(a) for a in n.args])
+        raise ValueError("chỉ dùng số, ô nhập, + - * / ( ) và min/max/round/abs")
+    return float(ev(ast.parse(str(formula), mode="eval")))
+
+
+def lint_visuals(rep, fm_full: dict, body: str, created: str) -> None:
+    """Visual_Plan + Tool_Plan: what each image / tool shows, where, with which (existing) numbers."""
+    h2s = [t for lvl, t, _ in headings(body) if lvl == "H2"]
+    has_h2 = lambda name: bool(name) and any(fold(name) == fold(h) or fold(name) in fold(h) or fold(h) in fold(name) for h in h2s)
+    body_low = body.lower()
+    visuals = fm_full.get("Visual_Plan") or []
+    tools = fm_full.get("Tool_Plan") or []
+    rep.stats["visuals"], rep.stats["tools"] = len(visuals) if isinstance(visuals, list) else 0, len(tools) if isinstance(tools, list) else 0
+    if not visuals:
+        sev = "MAJOR" if str(created) >= VIS_REQUIRED_FROM else "MINOR"
+        rep.add(sev, "VIS-missing", "Chưa có `Visual_Plan` — mô tả từng ảnh (bìa + infographic/ảnh chụp app): H2, bố cục, chữ trên ảnh, số liệu, alt")
+    if not isinstance(visuals, list) or not isinstance(tools, list):
+        rep.add("MAJOR", "VIS-shape", "`Visual_Plan` / `Tool_Plan` phải là danh sách `- id: …`"); return
+    ids = set()
+    for i, v in enumerate(visuals, 1):
+        if not isinstance(v, dict):
+            rep.add("MAJOR", "VIS-shape", f"Visual_Plan mục {i} không phải dạng `key: value`"); continue
+        vid = str(v.get("id") or f"#{i}")
+        if vid in ids: rep.add("MAJOR", "VIS-shape", f"Trùng id ảnh `{vid}`")
+        ids.add(vid)
+        lack = [k for k in ("id", "kind", "component", "title", "alt") if not str(v.get(k) or "").strip()]
+        if lack: rep.add("MAJOR", "VIS-shape", f"Ảnh {vid} thiếu {', '.join(lack)}")
+        if v.get("kind") and v["kind"] not in VIS_KINDS: rep.add("MAJOR", "VIS-shape", f"Ảnh {vid} kind `{v['kind']}` — chọn {sorted(VIS_KINDS)}")
+        if v.get("component") and v["component"] not in VIS_COMPONENTS: rep.add("MAJOR", "VIS-shape", f"Ảnh {vid} component `{v['component']}` — chọn {sorted(VIS_COMPONENTS)}")
+        if v.get("kind") != "cover" and not has_h2(str(v.get("h2") or "")):
+            rep.add("MAJOR", "VIS-h2", f"Ảnh {vid}: h2 “{v.get('h2') or 'trống'}” không khớp H2 nào trong cấu trúc")
+        items = v.get("items") or []
+        if v.get("kind") != "cover" and not items: rep.add("MAJOR", "VIS-shape", f"Ảnh {vid} chưa có `items` (nội dung từng card / bước / cột)")
+        if v.get("kind") == "screenshot" and not str(v.get("screen") or "").strip():
+            rep.add("MAJOR", "VIS-shape", f"Ảnh {vid} là ảnh chụp app nhưng chưa ghi `screen` (màn hình cần chụp)")
+        texts = [str(v.get("title") or "")] + [str(x.get(k) or "") for x in items if isinstance(x, dict) for k in ("label", "value", "note")]
+        unknown = sorted({t for txt in texts for t in data_numbers(txt) if t.lower() not in body_low})
+        if unknown:
+            rep.add("MAJOR", "VIS-number", f"Ảnh {vid} có số chưa xuất hiện trong outline: {', '.join(unknown)} — đưa vào bảng dữ liệu mục 3 / H2 hoặc bỏ khỏi ảnh")
+        if any(data_numbers(t) for t in texts) and not str(v.get("source") or "").strip():
+            rep.add("MAJOR", "VIS-source", f"Ảnh {vid} có số liệu nhưng chưa ghi `source` (footer ảnh)")
+    if visuals and not any(isinstance(v, dict) and v.get("kind") == "cover" for v in visuals):
+        rep.add("MINOR", "VIS-cover", "Visual_Plan chưa có ảnh bìa (kind: cover)")
+    for i, t in enumerate(tools, 1):
+        if not isinstance(t, dict):
+            rep.add("MAJOR", "VIS-tool", f"Tool_Plan mục {i} không phải dạng `key: value`"); continue
+        tid = str(t.get("id") or f"#{i}")
+        lack = [k for k in ("id", "name", "h2", "inputs", "outputs", "fallback") if not t.get(k)]
+        if lack: rep.add("MAJOR", "VIS-tool", f"Tool {tid} thiếu {', '.join(lack)}" + (" (fallback = nội dung thay thế khi CMS không nhúng được tool)" if "fallback" in lack else ""))
+        if t.get("h2") and not has_h2(str(t["h2"])): rep.add("MAJOR", "VIS-h2", f"Tool {tid}: h2 “{t['h2']}” không khớp H2 nào")
+        values = {}
+        for x in t.get("inputs") or []:
+            key = str((x or {}).get("key") or "")
+            if not re.fullmatch(r"[A-Za-z_]\w*", key):
+                rep.add("MAJOR", "VIS-tool", f"Tool {tid}: key ô nhập `{key or 'trống'}` phải là chữ không dấu/gạch dưới"); continue
+            try: values[key] = float(x.get("default"))
+            except (TypeError, ValueError): rep.add("MAJOR", "VIS-tool", f"Tool {tid}: ô `{key}` cần `default` là số (ví dụ trong bài)")
+        for o in t.get("outputs") or []:
+            try: tool_eval((o or {}).get("formula", ""), values)
+            except (ValueError, SyntaxError, ZeroDivisionError, TypeError) as e:
+                rep.add("MAJOR", "VIS-tool", f"Tool {tid}: công thức “{(o or {}).get('formula')}” lỗi — {e}")
 ENT_MIN_COVERAGE = 0.7
 
 
@@ -315,6 +406,16 @@ def lint(path: Path) -> Report:
             rep.add("MINOR", "EAV-type", f"EAV “{name}” type `{it['type']}` — chọn root / rare / unique")
     if eav and not any(it["type"] in ("rare", "unique") for it in eav):
         rep.add("MAJOR", "EAV-no-gain", "EAV chỉ có thuộc tính root — cần ≥ 1 dòng rare / unique (thứ đối thủ ít hoặc không có)")
+    # --- images and tools described at outline stage (full YAML parse: nested lists of dicts)
+    try:
+        import yaml
+        fm_full = yaml.safe_load(yaml_raw) or {}
+    except Exception as e:  # noqa: BLE001 — any YAML error is reported, not raised
+        fm_full = {}
+        if re.search(r"^(Visual_Plan|Tool_Plan):", yaml_raw, re.M):
+            rep.add("MAJOR", "VIS-shape", f"YAML Visual_Plan/Tool_Plan không đọc được: {str(e)[:120]}")
+    if isinstance(fm_full, dict):
+        lint_visuals(rep, fm_full, body, str(fm_full.get("Created") or fm.get("Created") or ""))
     if ctype and ctype not in CONTENT_TYPES:
         rep.add("MAJOR", "YAML-enum", f"Content_Type `{ctype}` không thuộc {sorted(CONTENT_TYPES)}")
     if fm.get("Featured_Snippet") and fm["Featured_Snippet"] not in SNIPPETS:
@@ -421,8 +522,8 @@ def lint(path: Path) -> Report:
     h1 = field_line(body, "H1") or next((t for lvl, t, _ in headings(body) if lvl == "H1"), "")
     if not title:
         rep.add("MAJOR", "META-title", "Thiếu Title")
-    elif len(title) > MAX_TITLE:
-        rep.add("MAJOR", "META-title", f"Title {len(title)} ký tự (> {MAX_TITLE})")
+    elif title_px(title) > TITLE_LIMIT_PX:
+        rep.add("MAJOR", "META-title", f"Title {title_px(title):.0f} px / {len(title)} ký tự — Google cắt (> {TITLE_LIMIT_PX} px)")
     if title and kw and fold(kw) not in fold(title):
         rep.add("MAJOR", "META-title-kw", "Title không chứa nguyên keyword")
     if not meta:

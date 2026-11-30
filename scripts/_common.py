@@ -72,6 +72,27 @@ def cfg(key: str, default=None):
     return CFG.get(key, default)
 
 
+OUTPUT_FORMATS = ("markdown", "json-content")
+
+
+def output_profile(c: dict | None = None) -> dict:
+    """project.json `output` block with defaults filled in.
+
+    format   = format agents write in the workspace (drafts / Final), publish = what leaves the workspace
+    (cms-html: 4-cms export, json-content: site_sync to the site repo), rules = topic -> project rule file."""
+    c = CFG if c is None else c
+    o = dict(c.get("output") or {})
+    site = c.get("site") or {}
+    o.setdefault("format", "markdown")
+    o.setdefault("publish", site.get("adapter") or "cms-html")
+    o.setdefault("language", c.get("language", "vi"))
+    o.setdefault("market", "VN" if o["language"] == "vi" else "")
+    o.setdefault("voice", "knowledge/1-brand/profile.md")
+    o.setdefault("golden", "knowledge/1-brand/golden.json")
+    o.setdefault("rules", {})
+    return o
+
+
 def rel(p: Path | str) -> str:
     """POSIX path for display / logs: knowledge files as `knowledge/...` (project-relative, matches the
     root `knowledge` link), engine files repo-relative."""

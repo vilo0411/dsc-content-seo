@@ -1,6 +1,7 @@
 ---
 name: creative
 description: Dựng ảnh quảng cáo Meta / post social / carousel từ file copy đã lint — design.json → PNG đúng brand (chữ tiếng Việt thật, logo, màu), QA máy + QA mắt, duyệt theo version. Tự chạy trong /meta-ads-copy và /social-post.
+model: sonnet
 ---
 
 # /creative <file copy | design.json> [--only id,id] [--bump]

@@ -577,3 +577,9 @@ File này ghi lại các chỉnh sửa thực tế mà người dùng thực hi�
 - **Pattern:** img googleusercontent
 - **Rule học được:** Ảnh sơ đồ chữ nhỏ/mờ/có logo đối thủ: vẽ lại theo image-design-system, không giữ ảnh Google Docs
 - **Scope:** image
+
+### [2026-12-01] - cac-loai-tai-khoan-chung-khoan-pho-bien-tai-viet-nam
+- **Lỗi đã sửa:** Xoá widget 'Bài viết nhiều người xem' cào từ site ở cuối bài
+- **Pattern:** Bài viết nhiều người xem + thẻ [![thumbnail](..) tiêu đề · N lượt xem](url)
+- **Rule học được:** Bài import từ live phải bỏ widget giao diện (bài liên quan, lượt xem) trước khi Finalize
+- **Scope:** import

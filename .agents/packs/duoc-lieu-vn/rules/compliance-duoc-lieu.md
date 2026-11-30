@@ -1,3 +1,9 @@
+---
+topic: compliance
+mode: extend
+description: Compliance dược liệu: YMYL, công dụng, nguồn
+---
+
 # Compliance — nội dung dược liệu (pack duoc-lieu-vn)
 
 Áp cho bài SEO, post social, ads, landing của project bật pack này. Vi phạm mục 1–2 = **chặn `/approve`**.

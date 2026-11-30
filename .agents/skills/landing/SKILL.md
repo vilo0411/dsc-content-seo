@@ -1,6 +1,7 @@
 ---
 name: landing
 description: Viết copy và dựng landing page HTML 1 trang theo brand.json cho 1 chiến dịch / sản phẩm DSC; QA copy bằng mkt_lint, CTA theo cta-conversion. Không publish lên CMS.
+model: sonnet
 ---
 
 # /landing <job|sản phẩm> [--persona P<n>]

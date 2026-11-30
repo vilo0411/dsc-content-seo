@@ -25,7 +25,7 @@ OPTIONAL = {".agents/config/gsc-credentials.json", ".agents/config/gsc-token.jso
             ".agents/memory/instincts-archive.proposed.md", "knowledge/3-seo/cta-variants.md",
             "knowledge/raw/ga4/landing-pages.csv", "knowledge/raw/serp/",
             "knowledge/raw/gsc/queries.csv", "knowledge/raw/gsc/pages.csv",
-            "knowledge/raw/gsc/cache-meta.json"}
+            "knowledge/raw/gsc/cache-meta.json", "knowledge/1-brand/golden.json"}
 PATH_RE = re.compile(r"`((?:\.agents|knowledge|scripts|tests|projects/<p>)/[^`\s]+?)`")
 
 try:

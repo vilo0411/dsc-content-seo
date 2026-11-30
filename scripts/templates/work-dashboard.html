@@ -77,9 +77,9 @@ summary{cursor:pointer;color:var(--pine);font-size:13px}#files td{overflow-wrap:
 </div>
 
 <div class="panel" id="p-approve" hidden>
- <h2>Chờ duyệt</h2><p class="lead">Proposal, outline và bản viết lại đang chờ <code>/approve</code>. Bấm vào bài để đọc ngay tại đây.</p>
+ <h2>Chờ duyệt</h2><p class="lead">Bài SEO duyệt bằng <code>/approve</code>; video duyệt kịch bản và MP4 bằng <code>/video approve</code>. Bấm vào bài để đọc hoặc mở bản review video.</p>
  <div class="toolbar"><input id="aq" type="search" placeholder="Tìm slug, từ khóa, đợt, nội dung…" aria-label="Tìm bài chờ duyệt"><select id="agate" aria-label="Gate"><option value="">Mọi trạng thái</option><option value="Gate 1">Gate 1</option><option value="Gate 2">Gate 2</option><option value="Đang làm">Đang làm (chưa tới gate)</option></select><label><input id="abody" type="checkbox"> Tìm cả trong nội dung</label><label><input id="arecent" type="checkbox"> Chỉ bài cập nhật trong 30 ngày</label></div>
- <p id="acount" aria-live="polite" class="lead"></p><div id="approvals"></div>
+ <p id="acount" aria-live="polite" class="lead"></p><div id="approvals"></div><div id="videoapprovals"></div>
 </div>
 
 <div class="panel" id="p-channels" hidden>
@@ -165,7 +165,7 @@ for(const s of (W.backfill||[]))rows.push({o:5,job:'Backfill link',slug:s,cmd:'/
 for(const s of (W.gsc_due||[]))rows.push({o:5,job:'Đo GSC (live ≥ 14 ngày)',slug:s,cmd:'/weekly'});
 for(const c of (TD.campaigns||[]))rows.push({o:5,job:'Chiến dịch: '+c.status,slug:c.id,cmd:'/mkt-status'});
 const DL=(D.activity||{}).labels||{};
-for(const p of (D.channel_pending||[]))rows.push({o:3,job:'Duyệt '+(DL[p.domain]||p.domain)+' ('+p.stage+')',slug:p.name,kw:p.job||'',d:p.updated,cmd:'',note:p.file});
+for(const p of (D.channel_pending||[]))rows.push({o:3,job:'Duyệt '+(DL[p.domain]||p.domain)+' ('+p.stage+')',slug:p.name,kw:p.job||'',d:p.updated,cmd:p.cmd||'',note:p.file});
 rows.sort((x,y)=>x.o-y.o||String(x.d||'9').localeCompare(String(y.d||'9')));
 let showAll=false;
 function renderTodo(){const tb=$('todo');tb.replaceChildren();const list=showAll?rows:rows.slice(0,14);
@@ -233,6 +233,7 @@ for(const c of D.channels||[]){const box=el('div','card'),h=el('h3'),a=el('a',nu
  h.append(a,el('span','age',c.last?'gần nhất '+c.last:'chưa có hoạt động'));box.append(h);
  const mt=el('div','mt');for(const [l,v] of [...c.metrics,['Việc 7 ngày',c.d7],['Việc 30 ngày',c.d30]]){const s=el('span');s.append(el('b',null,String(v)),l);mt.append(s)}box.append(mt);
  if(c.items.length){const u=el('ul');for(const x of c.items)u.append(el('li',null,x));if(c.more)u.append(el('li','age',`… +${c.more} mục`));box.append(u)}
+ for(const r of c.reviews||[]){const p=el('p');p.append(link(r.path,r.label+' · Xem kịch bản / video'));box.append(p)}
  if(c.cmd)box.append(el('div','age','Lệnh: '+c.cmd));$('cards').append(box)}
 
 /* ---------- Hoạt động ---------- */
@@ -275,7 +276,10 @@ function approvals(){const box=$('approvals');box.replaceChildren();const q=$('a
   bar.append(copyBtn('/approve '+a.slug,'Copy /approve'));if(a.final)bar.append(link(a.final,'Bản Final hiện tại'));
   h.onclick=()=>{const open=bar.hidden;bar.hidden=doc.hidden=!open;if(open&&!doc.innerHTML&&a.docs.length)show(a.docs[0],bar.querySelector('button.tab'))};
   box1.append(bar,doc);box.append(box1)}
- $('acount').textContent=`${rs.length}/${A.length} bài · Gate 1: ${g1.length} · Gate 2: ${g2.length}. Cập nhật mới nhất ở trên; ngày theo YAML Updated.`}
+ const videoBox=$('videoapprovals');videoBox.replaceChildren();
+ const vs=(D.channel_pending||[]).filter(p=>p.domain==='video'&&(!$('arecent').checked||p.updated>=cut)&&matches([p.name,p.job,p.stage].join(' '),q)&&(!g||(g==='Gate 1'&&p.cmd.includes('--stage script'))||(g==='Gate 2'&&p.cmd.includes('--stage video'))));
+ for(const p of vs){const b=el('div','ap'),h=el('header');h.append(tag('Video · '+p.stage),el('b',null,p.name),ageEl(p.updated));const bar=el('div','bar');bar.append(link(p.file,'Xem storyboard / preview / MP4'),copyBtn(p.cmd,'Copy /video approve'));b.append(h,bar);videoBox.append(b)}
+ $('acount').textContent=`${rs.length}/${A.length} bài · Gate 1: ${g1.length} · Gate 2: ${g2.length} · ${vs.length} video chờ duyệt. Cập nhật mới nhất ở trên; ngày theo YAML Updated.`}
 for(const id of ['aq','agate','abody','arecent'])$(id).addEventListener('input',approvals);
 approvals();
 </script></html>

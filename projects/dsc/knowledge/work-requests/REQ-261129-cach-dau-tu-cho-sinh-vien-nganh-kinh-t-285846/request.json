@@ -1,0 +1,17 @@
+{
+  "id": "REQ-261129-cach-dau-tu-cho-sinh-vien-nganh-kinh-t-285846",
+  "project": "dsc",
+  "title": "cách đầu tư cho sinh viên ngành kinh tế",
+  "kind": "seo",
+  "skill": "write",
+  "brief": "Nghiên cứu keyword và tạo outline, kiểm tra rồi dừng chờ user duyệt.",
+  "channel_id": "",
+  "platforms": [
+    "website"
+  ],
+  "campaign_id": "",
+  "target": "",
+  "status": "Hoàn tất lượt agent",
+  "created": "2026-11-29T18:08:02+07:00",
+  "updated": "2026-11-29T18:09:10+07:00"
+}

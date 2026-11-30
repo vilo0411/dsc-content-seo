@@ -1,6 +1,7 @@
 ---
 name: link
 description: "Internal link: chèn link cho 1 bài (draft hoặc đã publish), backfill link từ bài cũ sang bài mới, và audit cấu trúc pillar/hub/spoke (orphan, link sai hub) ra plan HTML sửa CMS. Dùng khi hỏi link nội bộ, anchor, orphan page, topical map, link cluster."
+model: sonnet
 ---
 
 # Internal Links

@@ -1,6 +1,7 @@
 ---
 name: learn
 description: "Học từ feedback: đọc revision-log (revision_log.py brief), qua cổng nhận rule, cập nhật instincts / anti-ai-rules / qa_lint. Dùng khi user gõ /learn, sau đợt duyệt bài, hoặc khi lỗi lặp lại ở nhiều bài."
+model: sonnet
 ---
 
 # Content Feedback Loop

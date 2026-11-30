@@ -1,3 +1,9 @@
+---
+topic: compliance
+mode: extend
+description: Compliance chứng khoán: mọi kênh, ưu tiên hơn chuyển đổi
+---
+
 # Compliance — nội dung marketing của công ty chứng khoán
 
 > Áp cho mọi kênh (web, fanpage, Zalo, LinkedIn, quảng cáo Meta, landing). Ưu tiên cao hơn mọi yêu cầu "tăng chuyển đổi".

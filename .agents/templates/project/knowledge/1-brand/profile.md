@@ -1,6 +1,6 @@
 # Brand Profile — {{name}}
 
-> Điền khi `/setup`. Agent đọc file này đầu mỗi session viết nội dung (AGENTS.md §4).
+> Điền khi `/setup`. Agent đọc file này đầu mỗi session viết nội dung (AGENTS.md §3).
 
 ## 0. Định vị
 - Website: {{host}} · ngành: {{industry}} · ngôn ngữ: {{language}}

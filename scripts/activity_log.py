@@ -36,11 +36,11 @@ from _common import LOGS_DIR, ROOT, setup_utf8, PROOT  # noqa: E402
 ACTIVITY_DIR = Path(os.environ.get("MKT_ACTIVITY_DIR") or os.environ.get("DSC_ACTIVITY_DIR")
                     or PROOT / "knowledge/logs/activity")
 FIELDS = ("ts", "actor", "domain", "skill", "action", "target", "status_from", "status_to", "path", "result", "note", "src")
-DOMAINS = ("seo", "ads-google", "ads-meta", "social", "email", "landing", "creative", "campaign", "analytics", "market", "system")
+DOMAINS = ("seo", "ads-google", "ads-meta", "social", "email", "landing", "creative", "video", "campaign", "analytics", "market", "system")
 ACTIONS = ("create", "status", "qa", "approve", "publish", "revise", "report", "learn", "sync", "run", "link", "export")
 DOMAIN_LABEL = {"seo": "SEO", "ads-google": "Google Ads", "ads-meta": "Meta Ads", "social": "Social", "email": "Email",
                 "landing": "Landing", "creative": "Creative", "campaign": "Campaign", "analytics": "Analytics",
-                "market": "Thị trường", "system": "Hệ thống"}
+                "market": "Thị trường", "system": "Hệ thống", "video": "Video"}
 # Unit tests import scripts that call emit(); keep the real log clean unless a test opts in.
 FORCE = False
 _actor_cache: str | None = None
@@ -142,7 +142,7 @@ def recent_has(path, minutes: int = 10) -> bool:
 # ─────────────────────────── path → domain ───────────────────────────
 
 CAMPAIGN_RE = re.compile(r"knowledge/6-campaigns/(CMP-[^/]+)/(?:([^/]+)/)?")
-CAMPAIGN_CH = {"social": "social", "ads": "ads-meta", "landing": "landing", "seo": "seo", "email": "email"}
+CAMPAIGN_CH = {"social": "social", "ads": "ads-meta", "landing": "landing", "seo": "seo", "email": "email", "video": "video"}
 
 
 def classify(path) -> tuple[str, str] | None:
@@ -155,6 +155,7 @@ def classify(path) -> tuple[str, str] | None:
         return CAMPAIGN_CH.get(m.group(2) or "", "campaign"), m.group(1)
     stem = Path(rel).stem
     for prefix, dom in (("knowledge/4-channels/ads/", "ads-google"), ("knowledge/4-channels/email/", "email"),
+                        ("knowledge/4-channels/video/", "video"),
                         ("knowledge/4-channels/landing/", "landing"), ("knowledge/4-channels/social/", "social"),
                         ("knowledge/5-analytics/", "analytics"), ("knowledge/2-market/", "market"),
                         ("knowledge/3-seo/content/", "seo")):

@@ -1,6 +1,7 @@
 ---
 name: revise
 description: "Sửa đoạn / câu / section cụ thể trong bài theo yêu cầu chat của user, có ghi revision-log và chạy qa_gate. Dùng khi 'sửa đoạn này', 'viết lại câu', 'đổi H2'. Làm lại cả bài theo dữ liệu thì /optimize."
+model: sonnet
 ---
 
 # Chỉnh Sửa Bài Viết (Revise)

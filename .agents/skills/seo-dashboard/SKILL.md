@@ -1,6 +1,7 @@
 ---
 name: seo-dashboard
 description: "Cách gọi SEO Dashboard MCP (GSC, GA4, Ads, cannibalization, content decay — property {gsc_property}) và cache dashboard_cache.py cho agent không có MCP. Dùng khi cần số liệu traffic/ranking/query/lead của DSC hoặc tra 1 bài."
+model: haiku
 ---
 
 # SEO Dashboard MCP — Playbook dùng chung cho mọi agent

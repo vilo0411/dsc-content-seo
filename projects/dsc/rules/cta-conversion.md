@@ -1,3 +1,9 @@
+---
+topic: cta
+mode: extend
+description: Nguồn sự thật duy nhất về CTA / banner
+---
+
 # Rule: CTA & Conversion (CRO)
 
 > **Phạm vi:** Mọi bài trong `knowledge/3-seo/content/`. Áp dụng cho `/cro`, `/write`, `/optimize`, `/link`, `/drafting`.

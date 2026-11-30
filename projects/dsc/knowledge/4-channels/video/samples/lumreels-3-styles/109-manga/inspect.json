@@ -1,0 +1,1072 @@
+{
+  "ok": true,
+  "issues": [],
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "15.000000"
+    }
+  },
+  "loudness": {
+    "lufs": -13.43,
+    "truePeak": -1.49,
+    "lra": 3.8
+  },
+  "samples": [
+    {
+      "time": 0.6,
+      "text": [
+        {
+          "text": "Trước khi đặt lệnh",
+          "kind": "heading",
+          "caption": false,
+          "left": 115,
+          "right": 865,
+          "top": 365,
+          "bottom": 597.1875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Trước khi đặt lệnh, hãy kiểm tra.",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Dành thời gian kiểm tra thông tin",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 2,
+      "text": [
+        {
+          "text": "Trước khi đặt lệnh",
+          "kind": "heading",
+          "caption": false,
+          "left": 115,
+          "right": 865,
+          "top": 365,
+          "bottom": 597.1875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Trước khi đặt lệnh, hãy kiểm tra.",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Dành thời gian kiểm tra thông tin",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 3.9,
+      "text": [
+        {
+          "text": "Trước khi đặt lệnh",
+          "kind": "heading",
+          "caption": false,
+          "left": 115,
+          "right": 865,
+          "top": 365,
+          "bottom": 597.1875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Dành thời gian kiểm tra thông tin",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 4.6,
+      "text": [
+        {
+          "text": "Kiểm tra thông tin",
+          "kind": "heading",
+          "caption": false,
+          "left": 115,
+          "right": 865,
+          "top": 365,
+          "bottom": 597.1875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Đọc lại giá và khối lượng.",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Mã chứng khoán · Giá · Khối lượng",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 6,
+      "text": [
+        {
+          "text": "Kiểm tra thông tin",
+          "kind": "heading",
+          "caption": false,
+          "left": 115,
+          "right": 865,
+          "top": 365,
+          "bottom": 597.1875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Đọc lại giá và khối lượng.",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Mã chứng khoán · Giá · Khối lượng",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 7.9,
+      "text": [
+        {
+          "text": "Kiểm tra thông tin",
+          "kind": "heading",
+          "caption": false,
+          "left": 115,
+          "right": 865,
+          "top": 365,
+          "bottom": 597.1875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Mã chứng khoán · Giá · Khối lượng",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 8.6,
+      "text": [
+        {
+          "text": "Cân nhắc rủi ro",
+          "kind": "heading",
+          "caption": false,
+          "left": 115,
+          "right": 865,
+          "top": 365,
+          "bottom": 481.09375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Chọn mức vốn phù hợp.",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Chọn mức vốn phù hợp với kế hoạch",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 10,
+      "text": [
+        {
+          "text": "Cân nhắc rủi ro",
+          "kind": "heading",
+          "caption": false,
+          "left": 115,
+          "right": 865,
+          "top": 365,
+          "bottom": 481.09375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Chọn mức vốn phù hợp với kế hoạch",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 11.9,
+      "text": [
+        {
+          "text": "Cân nhắc rủi ro",
+          "kind": "heading",
+          "caption": false,
+          "left": 115,
+          "right": 865,
+          "top": 365,
+          "bottom": 481.09375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Chọn mức vốn phù hợp với kế hoạch",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 12.6,
+      "text": [
+        {
+          "text": "Tìm hiểu cùng DSC",
+          "kind": "heading",
+          "caption": false,
+          "left": 115,
+          "right": 865,
+          "top": 365,
+          "bottom": 597.1875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Tìm hiểu cùng DSC.",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "https://www.dsc.com.vn/mo-tai-khoan",
+          "kind": "cta",
+          "caption": false,
+          "left": 110,
+          "right": 870,
+          "top": 1470,
+          "bottom": 1512,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 28,
+          "overflow": false,
+          "color": "rgb(29, 65, 48)"
+        },
+        {
+          "text": "Xem thông tin trên website",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 13.5,
+      "text": [
+        {
+          "text": "Tìm hiểu cùng DSC",
+          "kind": "heading",
+          "caption": false,
+          "left": 115,
+          "right": 865,
+          "top": 365,
+          "bottom": 597.1875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Tìm hiểu cùng DSC.",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "https://www.dsc.com.vn/mo-tai-khoan",
+          "kind": "cta",
+          "caption": false,
+          "left": 110,
+          "right": 870,
+          "top": 1470,
+          "bottom": 1512,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 28,
+          "overflow": false,
+          "color": "rgb(29, 65, 48)"
+        },
+        {
+          "text": "Xem thông tin trên website",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 14.9,
+      "text": [
+        {
+          "text": "Tìm hiểu cùng DSC",
+          "kind": "heading",
+          "caption": false,
+          "left": 115,
+          "right": 865,
+          "top": 365,
+          "bottom": 597.1875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "https://www.dsc.com.vn/mo-tai-khoan",
+          "kind": "cta",
+          "caption": false,
+          "left": 110,
+          "right": 870,
+          "top": 1470,
+          "bottom": 1512,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 28,
+          "overflow": false,
+          "color": "rgb(29, 65, 48)"
+        },
+        {
+          "text": "Xem thông tin trên website",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 0.2,
+      "text": [
+        {
+          "text": "Trước khi đặt lệnh",
+          "kind": "heading",
+          "caption": false,
+          "left": 115.40019989013672,
+          "right": 865.7488327026367,
+          "top": 363.8712158203125,
+          "bottom": 597.1873779296875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Trước khi đặt lệnh, hãy kiểm tra.",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Dành thời gian kiểm tra thông tin",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 0.7,
+      "text": [
+        {
+          "text": "Trước khi đặt lệnh",
+          "kind": "heading",
+          "caption": false,
+          "left": 115,
+          "right": 865,
+          "top": 365,
+          "bottom": 597.1875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Trước khi đặt lệnh, hãy kiểm tra.",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Dành thời gian kiểm tra thông tin",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 4.2,
+      "text": [
+        {
+          "text": "Kiểm tra thông tin",
+          "kind": "heading",
+          "caption": false,
+          "left": 115.40019989013672,
+          "right": 865.7488327026367,
+          "top": 363.8712158203125,
+          "bottom": 597.1873779296875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Đọc lại giá và khối lượng.",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Mã chứng khoán · Giá · Khối lượng",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 4.7,
+      "text": [
+        {
+          "text": "Kiểm tra thông tin",
+          "kind": "heading",
+          "caption": false,
+          "left": 115,
+          "right": 865,
+          "top": 365,
+          "bottom": 597.1875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Đọc lại giá và khối lượng.",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Mã chứng khoán · Giá · Khối lượng",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 8.2,
+      "text": [
+        {
+          "text": "Cân nhắc rủi ro",
+          "kind": "heading",
+          "caption": false,
+          "left": 115.4875717163086,
+          "right": 865.6614608764648,
+          "top": 363.87115478515625,
+          "bottom": 481.09368896484375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Chọn mức vốn phù hợp.",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Chọn mức vốn phù hợp với kế hoạch",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 8.7,
+      "text": [
+        {
+          "text": "Cân nhắc rủi ro",
+          "kind": "heading",
+          "caption": false,
+          "left": 115,
+          "right": 865,
+          "top": 365,
+          "bottom": 481.09375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Chọn mức vốn phù hợp.",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Chọn mức vốn phù hợp với kế hoạch",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 12.2,
+      "text": [
+        {
+          "text": "Tìm hiểu cùng DSC",
+          "kind": "heading",
+          "caption": false,
+          "left": 115.40019989013672,
+          "right": 865.7488327026367,
+          "top": 363.8712158203125,
+          "bottom": 597.1873779296875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Tìm hiểu cùng DSC.",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "https://www.dsc.com.vn/mo-tai-khoan",
+          "kind": "cta",
+          "caption": false,
+          "left": 110,
+          "right": 870,
+          "top": 1470,
+          "bottom": 1512,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 28,
+          "overflow": false,
+          "color": "rgb(29, 65, 48)"
+        },
+        {
+          "text": "Xem thông tin trên website",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 12.7,
+      "text": [
+        {
+          "text": "Tìm hiểu cùng DSC",
+          "kind": "heading",
+          "caption": false,
+          "left": 115,
+          "right": 865,
+          "top": 365,
+          "bottom": 597.1875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 86,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "Tìm hiểu cùng DSC.",
+          "kind": "",
+          "caption": true,
+          "left": 100,
+          "right": 875,
+          "top": 1550,
+          "bottom": 1600,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 30,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        },
+        {
+          "text": "https://www.dsc.com.vn/mo-tai-khoan",
+          "kind": "cta",
+          "caption": false,
+          "left": 110,
+          "right": 870,
+          "top": 1470,
+          "bottom": 1512,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 28,
+          "overflow": false,
+          "color": "rgb(29, 65, 48)"
+        },
+        {
+          "text": "Xem thông tin trên website",
+          "kind": "body",
+          "caption": false,
+          "left": 110,
+          "right": 860,
+          "top": 1378,
+          "bottom": 1425.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(39, 45, 43)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    }
+  ],
+  "fonts": {
+    "ok": true,
+    "issues": [],
+    "lines": [],
+    "errors": []
+  },
+  "upstreamLint": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_timeline_registered_before_async_build",
+        "severity": "error",
+        "message": "window.__timelines is assigned BEFORE the timeline is built inside document.fonts.ready or document.fonts.load(). An empty timeline registered early gets nested empty when this composition is used as a sub-composition (the readiness gate treats \"key present\" as \"ready\" and never re-nests), so the animation renders blank.",
+        "fixHint": "Move the `window.__timelines[id] = tl;` assignment to the END of the font-ready callback, after the tweens are added. Optionally call window.__hfForceTimelineRebind() right after, to re-nest the populated timeline.",
+        "file": "/Users/nguyenvietloc/Documents/dsc-content-seo/projects/dsc/knowledge/4-channels/video/samples/lumreels-3-styles/109-manga/scene/index.html"
+      }
+    ],
+    "filesScanned": 1,
+    "unmountedCompositions": [],
+    "_meta": {
+      "version": "0.9.102",
+      "latestVersion": "0.9.104",
+      "updateAvailable": true,
+      "checkedAt": "2026-11-29T03:06:58.002Z"
+    }
+  },
+  "advisories": [
+    {
+      "code": "gsap_timeline_registered_before_async_build",
+      "note": "Known false positive in pinned LumReels runtime; tween is built synchronously before registration, seek parity checked."
+    }
+  ]
+}

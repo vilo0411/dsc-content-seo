@@ -1,6 +1,7 @@
 ---
 name: syndicate
 description: "Phân phối bài SEO đã live lên social/kênh ngoài (Facebook, LinkedIn, Zalo, Pinterest, Medium…): soạn pack theo kênh, ảnh, đồng bộ ledger với Google Sheet Publishing. Dùng khi /syndicate, 'đăng lại bài lên social', 'repurpose'."
+model: sonnet
 ---
 
 # Syndicate

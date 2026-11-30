@@ -62,7 +62,7 @@ H1_FROM = LINT_CFG.get("h1_from")                            # H1 is rendered fr
 REQUIRE_CTA = LINT_CFG.get("require_cta", True)
 BRAND_RE_OPS = CFG.get("brand_ops_regex")
 
-MAX_TITLE = 59
+from serp_pixel import TITLE_LIMIT_PX, title_px, title_visible  # noqa: E402  (Google cuts titles by px, not chars)
 META_RANGE = (140, 160)
 MAX_SENTENCE_WORDS = int((CFG.get("lint") or {}).get("max_sentence_words", 30))
 MAX_PARA_SENTENCES = 3
@@ -284,9 +284,12 @@ def check_frontmatter(rep: Report, fm: dict, keyword: str):
     if not title:
         rep.add("CL1-title", "seo", "CRITICAL", 1, "Thiếu Title trong front matter")
     else:
-        if len(title) > MAX_TITLE:
+        px = title_px(title)
+        rep.stats["title_px"] = px
+        if px > TITLE_LIMIT_PX:
             rep.add("CL1-title", "seo", "CRITICAL", 2,
-                    f"Title dài {len(title)} ký tự (tối đa {MAX_TITLE})", title)
+                    f"Title {px:.0f} px / {len(title)} ký tự — Google cắt (tối đa {TITLE_LIMIT_PX} px), còn hiện: "
+                    f"“{title_visible(title)}”", title)
         if keyword and norm(keyword) not in norm(title):
             rep.add("CL1-title", "seo", "MAJOR", 2, "Title không chứa target keyword", title)
     if not meta:

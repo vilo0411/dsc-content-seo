@@ -1,6 +1,7 @@
 ---
 name: ads-copy
 description: Viết quảng cáo Google Ads (Responsive Search Ads, sitelink, callout) cho DSC theo persona và keyword, đúng giới hạn ký tự và ràng buộc quảng cáo tài chính. Dùng khi cần ad copy, RSA, headline quảng cáo, viết lại quảng cáo CTR thấp.
+model: sonnet
 ---
 
 # Ads Copy

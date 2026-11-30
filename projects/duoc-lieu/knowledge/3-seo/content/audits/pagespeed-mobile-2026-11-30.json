@@ -1,0 +1,324 @@
+[
+ {
+  "url": "https://duoclieu.nguyenvietloc.com/",
+  "scores": [
+   70,
+   71,
+   74
+  ],
+  "score": 71,
+  "lab": {
+   "LCP": {
+    "value": 10415.0,
+    "good": false,
+    "limit": 2500
+   },
+   "TBT": {
+    "value": 91.0,
+    "good": true,
+    "limit": 200
+   },
+   "CLS": {
+    "value": 0,
+    "good": true,
+    "limit": 0.1
+   },
+   "FCP": {
+    "value": 1051.0,
+    "good": true,
+    "limit": 1800
+   },
+   "SI": {
+    "value": 4481.0,
+    "good": false,
+    "limit": 3400
+   }
+  },
+  "field": {},
+  "field_scope": "",
+  "fixes": [
+   {
+    "id": "unused-javascript",
+    "title": "Reduce unused JavaScript",
+    "saving_ms": 1470,
+    "saving_kb": 304,
+    "display": "Est savings of 304 KiB",
+    "items": [
+     "https://www.googletagmanager.com/gtm.js?id=GTM-PNKJQHNP",
+     "https://www.googletagmanager.com/gtag/js?id=G-83WW3N1HYH&cx=c&gtm=4e68j0h1",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-PNKJQHNP"
+    ]
+   },
+   {
+    "id": "uses-responsive-images",
+    "title": "Properly size images",
+    "saving_ms": 630,
+    "saving_kb": 1262,
+    "display": "Est savings of 1,262 KiB",
+    "items": [
+     "https://images.unsplash.com/photo-1599940824399-b87987ceb72a?q=80&w=1200&auto=format&fit=crop",
+     "https://duoclieu.nguyenvietloc.com/images/cay/ba-kich.webp",
+     "https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?q=80&w=1600&auto=format&fit=crop"
+    ]
+   },
+   {
+    "id": "largest-contentful-paint-element",
+    "title": "Largest Contentful Paint element",
+    "saving_ms": 0,
+    "saving_kb": 0,
+    "display": "10,420 ms",
+    "items": []
+   },
+   {
+    "id": "render-blocking-resources",
+    "title": "Eliminate render-blocking resources",
+    "saving_ms": 0,
+    "saving_kb": 0,
+    "display": "Est savings of 0 ms",
+    "items": [
+     "https://duoclieu.nguyenvietloc.com/assets/index-H99UVTz8.css"
+    ]
+   }
+  ]
+ },
+ {
+  "url": "https://duoclieu.nguyenvietloc.com/kien-thuc",
+  "scores": [
+   78,
+   78,
+   81
+  ],
+  "score": 78,
+  "lab": {
+   "LCP": {
+    "value": 4986.0,
+    "good": false,
+    "limit": 2500
+   },
+   "TBT": {
+    "value": 50.0,
+    "good": true,
+    "limit": 200
+   },
+   "CLS": {
+    "value": 0,
+    "good": true,
+    "limit": 0.1
+   },
+   "FCP": {
+    "value": 1693.0,
+    "good": true,
+    "limit": 1800
+   },
+   "SI": {
+    "value": 2271.0,
+    "good": true,
+    "limit": 3400
+   }
+  },
+  "field": {},
+  "field_scope": "",
+  "fixes": [
+   {
+    "id": "render-blocking-resources",
+    "title": "Eliminate render-blocking resources",
+    "saving_ms": 334,
+    "saving_kb": 0,
+    "display": "Est savings of 330 ms",
+    "items": [
+     "https://duoclieu.nguyenvietloc.com/assets/index-H99UVTz8.css"
+    ]
+   },
+   {
+    "id": "server-response-time",
+    "title": "Initial server response time was short",
+    "saving_ms": 216,
+    "saving_kb": 0,
+    "display": "Root document took 320 ms",
+    "items": [
+     "https://duoclieu.nguyenvietloc.com/kien-thuc"
+    ]
+   },
+   {
+    "id": "unused-javascript",
+    "title": "Reduce unused JavaScript",
+    "saving_ms": 200,
+    "saving_kb": 429,
+    "display": "Est savings of 429 KiB",
+    "items": [
+     "https://www.googletagmanager.com/gtag/js?id=G-83WW3N1HYH&cx=c&gtm=4e6bh1",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-PNKJQHNP",
+     "https://www.googletagmanager.com/gtag/js?id=G-83WW3N1HYH&cx=c&gtm=4e68j0h1"
+    ]
+   },
+   {
+    "id": "largest-contentful-paint-element",
+    "title": "Largest Contentful Paint element",
+    "saving_ms": 0,
+    "saving_kb": 0,
+    "display": "5,620 ms",
+    "items": []
+   }
+  ]
+ },
+ {
+  "url": "https://duoclieu.nguyenvietloc.com/kien-thuc/ky-thuat-trong-atiso",
+  "scores": [
+   78,
+   75,
+   78
+  ],
+  "score": 78,
+  "lab": {
+   "LCP": {
+    "value": 5932.0,
+    "good": false,
+    "limit": 2500
+   },
+   "TBT": {
+    "value": 50.0,
+    "good": true,
+    "limit": 200
+   },
+   "CLS": {
+    "value": 0,
+    "good": true,
+    "limit": 0.1
+   },
+   "FCP": {
+    "value": 1505.0,
+    "good": true,
+    "limit": 1800
+   },
+   "SI": {
+    "value": 2721.0,
+    "good": true,
+    "limit": 3400
+   }
+  },
+  "field": {},
+  "field_scope": "",
+  "fixes": [
+   {
+    "id": "uses-responsive-images",
+    "title": "Properly size images",
+    "saving_ms": 410,
+    "saving_kb": 84,
+    "display": "Est savings of 84 KiB",
+    "items": [
+     "https://duoclieu.nguyenvietloc.com/images/cay/atiso.webp"
+    ]
+   },
+   {
+    "id": "unused-javascript",
+    "title": "Reduce unused JavaScript",
+    "saving_ms": 230,
+    "saving_kb": 425,
+    "display": "Est savings of 425 KiB",
+    "items": [
+     "https://www.googletagmanager.com/gtag/js?id=G-83WW3N1HYH&cx=c&gtm=4e6bh1",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-PNKJQHNP",
+     "https://www.googletagmanager.com/gtag/js?id=G-83WW3N1HYH&cx=c&gtm=4e68j0h1"
+    ]
+   },
+   {
+    "id": "render-blocking-resources",
+    "title": "Eliminate render-blocking resources",
+    "saving_ms": 182,
+    "saving_kb": 0,
+    "display": "Est savings of 180 ms",
+    "items": [
+     "https://duoclieu.nguyenvietloc.com/assets/index-H99UVTz8.css"
+    ]
+   },
+   {
+    "id": "largest-contentful-paint-element",
+    "title": "Largest Contentful Paint element",
+    "saving_ms": 0,
+    "saving_kb": 0,
+    "display": "5,930 ms",
+    "items": []
+   }
+  ]
+ },
+ {
+  "url": "https://duoclieu.nguyenvietloc.com/kien-thuc/ky-thuat-trong-ba-kich",
+  "scores": [
+   78,
+   75,
+   74
+  ],
+  "score": 75,
+  "lab": {
+   "LCP": {
+    "value": 6939.0,
+    "good": false,
+    "limit": 2500
+   },
+   "TBT": {
+    "value": 126.0,
+    "good": true,
+    "limit": 200
+   },
+   "CLS": {
+    "value": 0,
+    "good": true,
+    "limit": 0.1
+   },
+   "FCP": {
+    "value": 1343.0,
+    "good": true,
+    "limit": 1800
+   },
+   "SI": {
+    "value": 1740.0,
+    "good": true,
+    "limit": 3400
+   }
+  },
+  "field": {},
+  "field_scope": "",
+  "fixes": [
+   {
+    "id": "uses-responsive-images",
+    "title": "Properly size images",
+    "saving_ms": 1340,
+    "saving_kb": 242,
+    "display": "Est savings of 242 KiB",
+    "items": [
+     "https://duoclieu.nguyenvietloc.com/images/cay/ba-kich.webp"
+    ]
+   },
+   {
+    "id": "unused-javascript",
+    "title": "Reduce unused JavaScript",
+    "saving_ms": 380,
+    "saving_kb": 301,
+    "display": "Est savings of 301 KiB",
+    "items": [
+     "https://www.googletagmanager.com/gtm.js?id=GTM-PNKJQHNP",
+     "https://www.googletagmanager.com/gtag/js?id=G-83WW3N1HYH&cx=c&gtm=4e68j0h1",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-PNKJQHNP"
+    ]
+   },
+   {
+    "id": "render-blocking-resources",
+    "title": "Eliminate render-blocking resources",
+    "saving_ms": 160,
+    "saving_kb": 0,
+    "display": "Est savings of 160 ms",
+    "items": [
+     "https://duoclieu.nguyenvietloc.com/assets/index-H99UVTz8.css"
+    ]
+   },
+   {
+    "id": "largest-contentful-paint-element",
+    "title": "Largest Contentful Paint element",
+    "saving_ms": 0,
+    "saving_kb": 0,
+    "display": "6,940 ms",
+    "items": []
+   }
+  ]
+ }
+]

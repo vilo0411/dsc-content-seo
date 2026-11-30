@@ -1,3 +1,9 @@
+---
+topic: naming
+mode: extend
+description: id / slug / tên file JSON của site
+---
+
 # File Naming Standards
 
 ## Slug / filename
@@ -14,4 +20,4 @@
 
 ## Không đổi tên khi optimize
 
-`/seo-optimize` chỉ sửa nội dung field bên trong file đã publish, **không** đổi tên file, không đổi `id`, không đổi `slug` trừ khi người dùng yêu cầu rõ ràng (đổi slug ảnh hưởng URL đã index, cần cân nhắc redirect — ngoài phạm vi workflow này).
+`/optimize` chỉ sửa nội dung field bên trong file đã publish, **không** đổi tên file, không đổi `id`, không đổi `slug` trừ khi người dùng yêu cầu rõ ràng (đổi slug ảnh hưởng URL đã index, cần cân nhắc redirect — ngoài phạm vi workflow này).

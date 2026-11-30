@@ -1,6 +1,7 @@
 ---
 name: ads-brief
 description: Brief quảng cáo Meta — mục tiêu, objective, persona, offer, KPI, audience, tham khảo Ad Library đối thủ. Chỉ đọc, không tạo gì trên Meta.
+model: sonnet
 ---
 
 # /ads-brief <mục tiêu> [--job CMP-…] [--product eKYC|brokerage|invest|margin]

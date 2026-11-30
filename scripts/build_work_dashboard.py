@@ -455,6 +455,19 @@ def channels_view(approvals, act):
                      + f" · đã duyệt {len(d.get('approved') or [])} lần")
     card('creative', items, [('Bộ creative', n_sets), ('Lần duyệt', n_appr)], '/creative')
 
+    # Video has versioned manifests and two approvals; generated files are not separate drafts.
+    import video
+    videos = video.summary()
+    for row in videos:
+        if row.get('stage'):
+            pending.append(dict(domain='video', job=row['id'], file=row['review'], name=row.get('title', row['id']),
+                                stage=row['status'], updated=row.get('updated', '')[:10],
+                                cmd=f"/video approve {row['id']} --stage {row['stage']}"))
+    card('video', [f"{r['status']} · {r['id']} · v{r.get('version', '?')}" for r in videos],
+         [('Video', len(videos)), ('Chờ duyệt', sum(bool(r.get('stage')) for r in videos))], '/video')
+    cards[-1]['reviews'] = [dict(path=r['review'], label=f"{r['id']} · v{r['version']}")
+                            for r in videos if r.get('review')]
+
     # Analytics + market
     reps = sorted((PROOT / 'knowledge/5-analytics/reports').glob('20*.md'))
     weekly = sorted((PROOT / 'knowledge/5-analytics/weekly').glob('20*.md'))

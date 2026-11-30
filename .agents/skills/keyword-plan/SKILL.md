@@ -1,6 +1,7 @@
 ---
 name: keyword-plan
 description: "Chọn N việc SEO nên làm tiếp (bài mới + làm lại bài cũ) theo chiến lược cụm (core/outer, thuộc tính còn thiếu), queue toàn site, tín hiệu GSC và SERP → ghi Planned vào registry. Dùng khi hỏi 'viết gì tiếp', 'kế hoạch nội dung', 'chọn keyword'."
+model: sonnet
 ---
 
 # Lập Kế Hoạch Từ Khóa (Keyword Plan)

@@ -1,6 +1,7 @@
 ---
 name: campaign-brief
 description: Khởi tạo chiến dịch marketing đa kênh — tạo job folder CMP-YYMMDD-slug, điền brief (mục tiêu, persona, thông điệp, kênh) và tách việc con cho /write, /social-post, /ads-brief, /landing.
+model: sonnet
 ---
 
 # /campaign-brief <tên chiến dịch> [--channels seo,social,ads,landing]
@@ -21,4 +22,6 @@ In ra đường dẫn job; brief.md sinh từ `.agents/domains/campaign/referenc
 - Bảng việc con: mỗi kênh 1–3 việc, ghi lệnh sẽ chạy. SEO: kiểm keyword đã có URL DSC rank chưa (`python scripts/find_links.py "<kw>"`) trước khi đề xuất bài mới.
 
 ## Bước 3 — Gate
+Có video: thêm `video` trong --channels và tạo bằng `/video … --campaign <CMP-id>`; video có hai gate kịch bản/MP4 riêng.
+
 Trình bày brief ≤ 25 dòng + đường dẫn. Dừng chờ duyệt. Duyệt → `python scripts/campaign.py set <slug> --status "Đang làm"` rồi chạy việc con theo thứ tự: landing (đích của ads) → ads → social → SEO.

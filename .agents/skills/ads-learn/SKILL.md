@@ -1,6 +1,7 @@
 ---
 name: ads-learn
 description: Rút bài học từ kết quả quảng cáo Meta (angle, khung copy, creative, audience thắng/thua) vào learnings.md của domain ads. Chỉ ghi điều có số đo.
+model: sonnet
 ---
 
 # /ads-learn [job|--since YYYY-MM-DD]

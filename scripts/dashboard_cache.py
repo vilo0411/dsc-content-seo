@@ -27,7 +27,7 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-from _common import ROOT, setup_utf8, PROOT, relp, KB_URL, CONTENT_PATH, BRAND
+from _common import ROOT, setup_utf8, PROOT, relp, KB_URL, CONTENT_PATH, BRAND, CFG
 from activity_log import emit
 
 GSC_DIR = PROOT / "knowledge/raw/gsc"
@@ -82,6 +82,9 @@ def cmd_save(a):
     if a.kind == "page-queries" and not a.slug:
         sys.exit("[ERROR] page-queries cần <slug>.")
     data = load_payload(a.file)
+    expected = CFG.get("gsc_property")
+    if not expected or data.get("meta", {}).get("property_url") != expected:
+        sys.exit("[ERROR] Property trong dữ liệu MCP không khớp gsc_property của project active; không ghi cache.")
     data["_cached_at"] = datetime.now().isoformat(timespec="seconds")
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     out = cache_path(a.kind, a.slug if a.kind == "page-queries" else None)

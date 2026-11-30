@@ -1,6 +1,7 @@
 ---
 name: web-serp
 description: "SERP Google VN qua DataForSEO + trích nội dung đối thủ + Topic Coverage, có cache (serp_research.py). Dùng cho mọi nghiên cứu SERP/đối thủ/PAA thay vì browser hay WebSearch."
+model: haiku
 ---
 
 # Skill: Web SERP (Fast Research Layer)

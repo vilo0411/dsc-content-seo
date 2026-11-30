@@ -1,3 +1,9 @@
+---
+topic: site
+mode: extend
+description: Giới hạn field JSON của site (title/seoTitle/excerpt), chỉ cần khi kiểm site_sync
+---
+
 # SEO Formatting Rules — JSON content (thu mua dược liệu)
 
 Nội dung site này là **JSON**, không phải Markdown thô. Không dùng cú pháp `#`/`##`/`**bold**` — các field dưới đây render trực tiếp thành HTML theo template cố định (`src/pages/WikiArticlePage.tsx`, `src/lib/data/schema.ts`). Chỉ chỉnh sửa giá trị field, giữ nguyên tên field và cấu trúc mảng.

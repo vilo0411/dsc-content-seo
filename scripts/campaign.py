@@ -25,7 +25,8 @@ from activity_log import emit  # noqa: E402
 
 CAMPAIGNS_DIR = PROOT / "knowledge/6-campaigns"
 TEMPLATE = ROOT / ".agents/domains/campaign/references/brief-template.md"
-CHANNELS = ("seo", "social", "ads", "landing")
+CHANNELS = ("seo", "social", "ads", "landing", "video")
+DEFAULT_CHANNELS = ("seo", "social", "ads", "landing")
 STATUSES = ("Brief", "Đang làm", "Chờ duyệt", "Approved", "Live", "Đo kết quả", "Đóng")
 STATUS_RE = re.compile(r"(?m)^Status:\s*(.*)$")
 
@@ -88,6 +89,8 @@ def summary(base: Path | None = None) -> list[dict]:
         if not job.is_dir():
             continue
         counts = {ch: len([f for f in (job / ch).glob("*") if f.is_file()]) for ch in CHANNELS if (job / ch).is_dir()}
+        if (job / "video").is_dir():
+            counts["video"] = len(list((job / "video").glob("VID-*/job.json")))
         rows.append({"id": job.name, "status": read_status(job), "files": counts,
                      "approved": len([f for f in (job / "approved").glob("*") if f.is_file()]) if (job / "approved").is_dir() else 0,
                      "report": (job / "report.md").exists()})
@@ -101,7 +104,7 @@ def main(argv=None) -> int:
     p = sub.add_parser("new")
     p.add_argument("slug")
     p.add_argument("--title", required=True)
-    p.add_argument("--channels", default=",".join(CHANNELS))
+    p.add_argument("--channels", default=",".join(DEFAULT_CHANNELS))
     p.add_argument("--date")
     p = sub.add_parser("status")
     p.add_argument("--json", action="store_true")

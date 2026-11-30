@@ -1,6 +1,7 @@
 ---
 name: email-sequence
 description: Soạn chuỗi email cho DSC (chào mừng sau mở tài khoản, kích hoạt nạp tiền / giao dịch đầu tiên, nuôi dưỡng lead, win-back) theo persona, kèm subject, preheader, lịch gửi và điều kiện dừng. Dùng khi cần email marketing, email automation, drip, onboarding email, nurture.
+model: sonnet
 ---
 
 # Email Sequence

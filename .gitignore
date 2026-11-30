@@ -11,6 +11,21 @@ projects/*/config/*.json
 .active-project
 /knowledge
 scratch/
+# Video engine / TTS live in scratch; preserve job scripts and manifests, ignore generated media.
+projects/*/cache/video/
+projects/*/cache/studio/
+projects/*/knowledge/4-channels/video/**/.hyperframes/
+projects/*/knowledge/4-channels/video/**/.audio/
+projects/*/knowledge/4-channels/video/**/scene/lib/
+projects/*/knowledge/4-channels/video/**/*.mp4
+projects/*/knowledge/4-channels/video/**/*.mp3
+projects/*/knowledge/4-channels/video/**/*.wav
+projects/*/knowledge/6-campaigns/*/video/**/.hyperframes/
+projects/*/knowledge/6-campaigns/*/video/**/.audio/
+projects/*/knowledge/6-campaigns/*/video/**/scene/lib/
+projects/*/knowledge/6-campaigns/*/video/**/*.mp4
+projects/*/knowledge/6-campaigns/*/video/**/*.mp3
+projects/*/knowledge/6-campaigns/*/video/**/*.wav
 .claude/skills
 .antigravity/brain/
 
@@ -20,6 +35,8 @@ projects/*/knowledge/raw/gsc/queries.csv
 projects/*/knowledge/raw/gsc/pages.csv
 projects/*/knowledge/raw/gsc/cache-meta.json
 projects/*/knowledge/raw/gsc/dashboard/
+projects/*/knowledge/raw/gsc/studio-reports/
+projects/*/knowledge/0-dashboard/studio-html/
 # SERP cache (DataForSEO, serp_research.py) và audit export
 projects/*/knowledge/raw/serp/
 projects/*/knowledge/raw/audit/
@@ -49,3 +66,9 @@ temp_qa.py
 __pycache__/
 *.bak
 .DS_Store
+
+# ── Trạng thái agent theo máy (token / handoff / quyền chéo project / subagent sinh từ model-tiers.json) ──
+.cross-project
+.claude/agents/
+projects/*/memory/handoff.md
+projects/*/knowledge/logs/usage/

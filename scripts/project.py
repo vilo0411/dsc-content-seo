@@ -5,7 +5,8 @@
     python scripts/project.py current                   # active slug (env MKT_PROJECT > .active-project > only one)
     python scripts/project.py use <slug>                # make <slug> active: .active-project + root `knowledge` link
     python scripts/project.py new <slug> --name "Tên brand" --domain example.vn [--industry retail] [--packs a,b]
-    python scripts/project.py check [<slug>]            # project.json fields + required folders
+    python scripts/project.py check [<slug>]            # project.json fields + required folders (+ ⚠ output/golden/brand kit)
+    python scripts/project.py allow <slug> [--minutes 60] [--off]   # cross-project access for the guard hook
 
 Layout of one project (see .agents/templates/project/):
     projects/<slug>/project.json   machine-read config (host, GSC property, brand regex, packs…)
@@ -43,9 +44,13 @@ KNOWLEDGE_DIRS = (
     "3-seo/strategy", "3-seo/content/0-sources", "3-seo/content/1-outlines", "3-seo/content/2-drafts",
     "3-seo/content/3-finalized", "3-seo/content/4-cms", "3-seo/content/images", "3-seo/content/archive",
     "3-seo/links/plans", "3-seo/logs", "4-channels/ads", "4-channels/email", "4-channels/landing",
-    "4-channels/social", "5-analytics/reports", "6-campaigns", "logs/activity", "raw/serp", "raw/live",
+    "4-channels/social", "4-channels/video", "5-analytics/reports", "6-campaigns", "logs/activity", "raw/serp", "raw/live",
 )
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,40}$")
+CROSS_FILE = ROOT / ".cross-project"   # read by scripts/hooks/guard_project.py
+PUBLISH_TARGETS = ("cms-html", "json-content", "markdown")
+# lint defaults per publish target (qa_lint reads project.json `lint`)
+LINT_DEFAULTS = {"json-content": {"link_style": "relative", "h1_from": "title"}}
 
 
 def projects() -> list[str]:
@@ -168,6 +173,11 @@ def cmd_new(a) -> int:
         "gsc_property": f"sc-domain:{bare}", "gsc_site": f"{host}/",
         "created": date.today().isoformat(),
     }
+    publish = getattr(a, "publish", None) or "cms-html"
+    cfg["output"] = {"format": "markdown", "publish": publish, "language": a.language,
+                     "market": getattr(a, "market", None) or ("VN" if a.language == "vi" else ""), "rules": {}}
+    if publish in LINT_DEFAULTS:
+        cfg["lint"] = dict(LINT_DEFAULTS[publish])
     ctx = {**cfg, "today": cfg["created"], "packs_list": ", ".join(packs) or "(không)"}
     shutil.copytree(TEMPLATE, dest)
     for f in dest.rglob("*"):
@@ -200,14 +210,59 @@ def check_one(slug: str) -> list[str]:
     return errs
 
 
+def warn_one(slug: str) -> list[str]:
+    """Not blocking: what makes output generic instead of project-specific."""
+    root = PROJECTS_DIR / slug
+    try:
+        cfg = json.loads((root / "project.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return []
+    warns = []
+    out = cfg.get("output")
+    if not out:
+        warns.append("chưa khai khối `output` (format / publish / market / rules) — đang dùng mặc định")
+    elif out.get("publish") and out["publish"] not in PUBLISH_TARGETS:
+        warns.append(f"output.publish `{out['publish']}` không thuộc {', '.join(PUBLISH_TARGETS)}")
+    golden = root / ((out or {}).get("golden") or "knowledge/1-brand/golden.json")
+    if not golden.exists():
+        warns.append("chưa có bài mẫu golden (python scripts/golden_compare.py --pick)")
+    for f in ("knowledge/1-brand/brand.json", "knowledge/1-brand/DESIGN.md"):
+        if not (root / f).exists():
+            warns.append(f"thiếu brand kit {f} — mọi thiết kế phải hỏi user")
+    try:
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import rules
+        warns += [f"rule: {x}" for x in rules.check(slug) if f"projects/{slug}/" in x or "project.json" in x]
+    except Exception:  # noqa: BLE001
+        pass
+    return warns
+
+
 def cmd_check(a) -> int:
     names = [a.slug] if a.slug else projects()
     bad = 0
     for n in names:
         errs = check_one(n)
-        print(f"{'FAIL' if errs else 'OK  '} {n}" + "".join(f"\n     - {e}" for e in errs))
+        warns = warn_one(n)
+        print(f"{'FAIL' if errs else 'OK  '} {n}" + "".join(f"\n     - {e}" for e in errs)
+              + "".join(f"\n     ⚠ {w}" for w in warns))
         bad += bool(errs)
     return 1 if bad else 0
+
+
+def cmd_allow(a) -> int:
+    """Open cross-project access for the guard hook — only when the user explicitly asks."""
+    import time
+    if a.slug not in projects():
+        print(f"Không có project '{a.slug}'.", file=sys.stderr)
+        return 1
+    if a.off:
+        CROSS_FILE.unlink(missing_ok=True)
+        print("Đã đóng truy cập chéo project.")
+        return 0
+    CROSS_FILE.write_text(json.dumps({"slug": a.slug, "until": time.time() + a.minutes * 60}) + "\n", encoding="utf-8")
+    print(f"Cho phép chạm projects/{a.slug}/ trong {a.minutes} phút (hook guard_project). Tắt: project.py allow {a.slug} --off")
+    return 0
 
 
 def main() -> int:
@@ -230,7 +285,13 @@ def main() -> int:
     n.add_argument("--content-path", default="/blog/", help="thư mục URL bài SEO (mặc định /blog/)")
     n.add_argument("--cta-path", help="URL chuyển đổi chính, vd /dang-ky")
     n.add_argument("--language", default="vi")
+    n.add_argument("--publish", choices=PUBLISH_TARGETS, default="cms-html",
+                   help="bài rời workspace ở dạng nào: cms-html (dán CMS), json-content (site_sync), markdown")
+    n.add_argument("--market", help="thị trường, vd VN (mặc định VN khi --language vi)")
     n.set_defaults(fn=cmd_new)
+    al = sub.add_parser("allow", help="mở truy cập chéo 1 project cho hook (chỉ khi user yêu cầu rõ)")
+    al.add_argument("slug"); al.add_argument("--minutes", type=int, default=60); al.add_argument("--off", action="store_true")
+    al.set_defaults(fn=cmd_allow)
     c = sub.add_parser("check"); c.add_argument("slug", nargs="?"); c.set_defaults(fn=cmd_check)
     a = ap.parse_args()
     return a.fn(a)

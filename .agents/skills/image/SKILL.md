@@ -1,6 +1,7 @@
 ---
 name: image
 description: "Ảnh cho bài SEO: chọn ảnh cần có, vẽ infographic/ảnh bìa bằng code theo image-design-system, hoặc viết Gemini prompt theo brand DSC. Dùng khi hỏi ảnh bìa, infographic, ảnh minh hoạ, alt text cho 1 bài."
+model: sonnet
 ---
 
 # Chiến lược hình ảnh & Gemini Prompts (DSC Brand Standard)

@@ -1,6 +1,7 @@
 ---
 name: ads-audit
 description: Audit tài khoản Google Ads của DSC từ dữ liệu thật — campaign/ad group kém, search term lãng phí, negative keyword nên thêm, chỗ trả tiền cho query đã rank top organic. Dùng khi hỏi về Google Ads, PPC, SEM, chi phí quảng cáo, CPA cao, search terms, negative keywords.
+model: sonnet
 ---
 
 # Ads Audit

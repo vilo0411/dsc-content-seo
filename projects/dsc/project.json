@@ -17,5 +17,6 @@
   "brand_regex": "(App\\s+)?(Chứng khoán\\s+)?DSC(\\s+(Trading|Invest|Smart\\w*))?|Môi giới 1:1",
   "brand_ops_regex": "963369|\\b024C\\d|tiểu khoản đuôi|đuôi tiểu khoản|của DSC tại BIDV",
   "fee_note": "Theo biểu phí hiện hành của Chứng khoán DSC",
-  "creative_subject": "Chung khoan DSC, a Vietnamese securities company"
+  "creative_subject": "Chung khoan DSC, a Vietnamese securities company",
+  "output": {"format": "markdown", "publish": "cms-html", "language": "vi", "market": "VN", "rules": {}}
 }

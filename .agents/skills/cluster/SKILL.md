@@ -1,6 +1,7 @@
 ---
 name: cluster
 description: "Gom keyword từ file CSV thành Topic Cluster map (hub & spoke) → dòng mới trong registry pages.csv (topic_status --add). Dùng khi có file keyword mới cần phân nhóm. Chọn bài để viết tiếp thì dùng /keyword-plan."
+model: opus
 ---
 
 # Topic Clustering

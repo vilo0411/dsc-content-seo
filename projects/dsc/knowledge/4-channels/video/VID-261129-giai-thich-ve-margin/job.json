@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "VID-261129-giai-thich-ve-margin",
+  "project": "dsc",
+  "title": "Margin là gì? Hiểu khoản vay trước khi dùng",
+  "campaign": null,
+  "source": "knowledge/work-requests/REQ-261129-giai-thich-ve-margin-fed965/brief.md",
+  "source_sha256": "10287a41996df478c5a666c19dafa30d0bcdf6728c2a45971a9f14010b4dec2c",
+  "duration": 45,
+  "style": "explainer",
+  "aspect": "9:16",
+  "fps": 30,
+  "version": 1,
+  "status": "Chờ duyệt kịch bản",
+  "created": "2026-11-29T11:43:09+07:00",
+  "tts": {
+    "provider": "edge",
+    "voice": "vi-VN-NamMinhNeural",
+    "language": "vi"
+  },
+  "script_approval": null,
+  "video_approval": null,
+  "qa_rounds": {
+    "script": 2,
+    "video": 0
+  },
+  "updated": "2026-11-29T11:44:04+07:00"
+}

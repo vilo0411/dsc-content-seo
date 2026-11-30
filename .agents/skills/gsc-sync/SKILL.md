@@ -1,6 +1,7 @@
 ---
 name: gsc-sync
 description: "Đồng bộ Google Search Console (ưu tiên SEO Dashboard MCP) → knowledge/3-seo/strategy/gsc-opportunities.md: keyword ngủ quên, CTR thấp, trang tụt. Dùng khi cần làm mới danh sách cơ hội SEO. Báo cáo KPI tháng thì dùng /analytics-report."
+model: haiku
 ---
 
 # Fetch GSC Data & Opportunity Report

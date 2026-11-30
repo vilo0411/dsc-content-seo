@@ -33,7 +33,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'scripts'))
 from _common import PROOT, relp, KB_URL, BRAND, CONTENT_PATH  # noqa: E402  (active project root)
 LIVE = PROOT / "knowledge/raw/live"
 IL = PROOT / "knowledge/3-seo/links"
-CLUSTERS = IL / "taxonomy.json"
+CLUSTERS = PROOT / "knowledge/3-seo/strategy/taxonomy.json"
 GSC_PAGES = PROOT / "knowledge/raw/gsc/pages.csv"
 OUT_MD = IL / "dashboard.md"
 OUT_HTML = IL / "link-graph.html"

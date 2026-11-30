@@ -1,6 +1,7 @@
 ---
 name: cro
 description: "Tầng chuyển đổi TRONG bài SEO: audit CTA, dựng Product Bridge, chèn banner mở tài khoản đúng persona, biến thể A/B (--audit-all, --apply). Dùng khi hỏi CTA/banner/chuyển đổi của bài viết. Viết cả trang đích thì dùng /copy-landing."
+model: sonnet
 ---
 
 # Tối Ưu Chuyển Đổi (CRO)
