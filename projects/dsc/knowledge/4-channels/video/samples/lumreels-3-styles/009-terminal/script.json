@@ -1,0 +1,30 @@
+{
+  "title": "Kiểm tra trước khi đặt lệnh",
+  "cta_url": "https://www.dsc.com.vn/mo-tai-khoan",
+  "scenes": [
+    {
+      "heading": "Trước khi đặt lệnh",
+      "text": "Dành thời gian kiểm tra thông tin",
+      "narration": "Trước khi đặt lệnh, hãy kiểm tra.",
+      "duration": 4
+    },
+    {
+      "heading": "Kiểm tra thông tin",
+      "text": "Mã chứng khoán · Giá · Khối lượng",
+      "narration": "Đọc lại giá và khối lượng.",
+      "duration": 4
+    },
+    {
+      "heading": "Cân nhắc rủi ro",
+      "text": "Chọn mức vốn phù hợp với kế hoạch",
+      "narration": "Chọn mức vốn phù hợp.",
+      "duration": 4
+    },
+    {
+      "heading": "Tìm hiểu cùng DSC",
+      "text": "Xem thông tin trên website",
+      "narration": "Tìm hiểu cùng DSC.",
+      "duration": 3
+    }
+  ]
+}

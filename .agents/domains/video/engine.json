@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/lumtekvn/lumreels.git",
+  "revision": "f92512c32b3240f5f80c4d4622222471e6d4df3b",
+  "hyperframes": "0.9.102",
+  "patch": "project-fonts-v1",
+  "node_min": 22
+}

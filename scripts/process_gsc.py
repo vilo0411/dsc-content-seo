@@ -12,15 +12,19 @@ import json
 from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
+import sys
 
-CACHE_DIR = Path("knowledge/raw/gsc")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import CONTENT_PATH, KB_URL, PROOT  # noqa: E402
+
+CACHE_DIR = PROOT / "knowledge/raw/gsc"
 QUERIES_CSV = CACHE_DIR / "queries.csv"
 PAGES_CSV = CACHE_DIR / "pages.csv"
 META_FILE = CACHE_DIR / "cache-meta.json"
-OUTPUT_FILE = Path("knowledge/3-seo/strategy/gsc-opportunities.md")
-REGISTRY = Path("knowledge/3-seo/strategy/pages.csv")
+OUTPUT_FILE = PROOT / "knowledge/3-seo/strategy/gsc-opportunities.md"
+REGISTRY = PROOT / "knowledge/3-seo/strategy/pages.csv"
 
-BASE_URL = "https://www.dsc.com.vn/kien-thuc/"
+BASE_URL = KB_URL
 
 
 def load_csv(filepath):
@@ -100,7 +104,7 @@ def find_backfill_candidates(pages, anchor_slugs, top_n=20):
     candidates = [
         p for p in pages
         if int(p["clicks"]) >= 30
-        and "kien-thuc" in p["page"]
+        and CONTENT_PATH in p["page"]
     ]
     candidates.sort(key=lambda x: int(x["clicks"]), reverse=True)
     return candidates[:top_n]

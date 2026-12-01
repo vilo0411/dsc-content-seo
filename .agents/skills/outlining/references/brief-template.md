@@ -88,16 +88,59 @@ Related_Searches:
 # Cluster
 Cluster: [...]
 Cluster_Role: Pillar | Cluster
-Internal_Links:         # (lint) 3–6 link /kien-thuc/ + mở tài khoản; mỗi link gắn với 1 ý cụ thể
+Internal_Links:         # (lint) 3–6 link {content_path} + mở tài khoản; mỗi link gắn với 1 ý cụ thể
   - anchor: "[...]"
-    url: "https://www.dsc.com.vn/kien-thuc/[slug]"
+    url: "{host}{content_path}[slug]"
     suggested_placement: "[H2/H3 nào, câu nào dẫn tới]"
+
+# Ảnh & tool (duyệt cùng outline — Studio vẽ phác thảo bố cục + chạy thử tool từ khối này; drafting làm đúng theo đây)
+Visual_Plan:            # (lint VIS-*) 1 ảnh bìa + mỗi ảnh trong bài 1 mục. Mọi số trên ảnh PHẢI có sẵn trong outline (mục 3 / H2)
+  - id: IMG1
+    kind: cover                         # cover | infographic | screenshot
+    component: cover                    # cover | steps | stat | bars | compare | split | table | screenshot (= component trong image-design-system)
+    eyebrow: "[nhãn nhỏ trên ảnh]"
+    title: "[chữ tiêu đề trên ảnh]"
+    message: "[1 câu: người xem phải hiểu gì sau 3 giây]"
+    items:                              # bìa: 3 stat; steps: từng bước; compare: 2 kịch bản; bars/split/table: từng dòng
+      - label: "[nhãn]"
+        value: "[số + đơn vị, đúng như trong bài]"
+        note: "[chú thích ngắn — tuỳ chọn]"
+    phone: "[mockup điện thoại hiển thị gì — chỉ ảnh bìa]"
+    alt: "[alt chứa keyword, mô tả đúng nội dung ảnh]"
+    source: "[nguồn ghi ở footer — bắt buộc khi ảnh có số liệu]"
+    file: "[slug]-featured.jpg"
+  - id: IMG2
+    kind: infographic
+    component: compare
+    h2: "[H2 đặt ảnh — đúng tên H2 trong mục 5]"
+    title: "[...]"
+    subtitle: "[điều kiện của số liệu, vd mô phỏng 10 triệu, chưa tính phí]"
+    message: "[...]"
+    items:
+      - {label: "[kịch bản 1]", value: "[...]", note: "[...]", trend: up}
+      - {label: "[kịch bản 2]", value: "[...]", note: "[...]", trend: down}
+    alt: "[...]"
+    source: "[...]"
+    file: "[slug]-[chu-de].jpg"
+  # Ảnh chụp app: kind: screenshot, component: screenshot, screen: "[màn hình cần chụp]", items = các bước đánh số trên ảnh
+Tool_Plan: []           # tuỳ chọn — chỉ khi người đọc cần TỰ TÍNH với số của mình. Mẫu 1 tool:
+#  - id: TOOL1
+#    name: "[tên tool]"
+#    h2: "[H2 đặt tool]"
+#    purpose: "[người đọc nhập gì, nhận được gì]"
+#    inputs:                            # key: chữ không dấu; default: số dùng làm ví dụ trong bài
+#      - {key: loss, label: "Số tiền chấp nhận mất", unit: "VNĐ", default: 2000000}
+#    outputs:                           # formula: chỉ số, key, + - * / ( ), min/max/round/abs
+#      - {label: "Vốn tối đa", formula: "loss / (drop / 100)", unit: "VNĐ"}
+#    note: "[lưu ý hiển thị / miễn trừ]"
+#    fallback: "[bảng / ví dụ tính bằng chữ đặt cạnh tool — Google/AI đọc được, và là bản thay thế nếu CMS bỏ script]"   # bắt buộc
+#  Drafting: scripts/tool_embed.py dựng đoạn HTML nhúng CMS từ khối này (không viết tay).
 ---
 ```
 
 # SEO Content Outline: [Tên bài]
 
-- **Title:** [≤ 59 ký tự, chứa nguyên keyword. Toplist → có số N]
+- **Title:** [≤ 680 px — đo `python3 scripts/serp_pixel.py "<title>"` (~60–68 ký tự), chứa nguyên keyword. Toplist → có số N]
 - **H1:** [chứa keyword. Toplist → có số N]
 - **Sapo (viết nguyên văn, duyệt cùng outline — I105):**
   - Đoạn 1: [trả lời thẳng keyword theo loại bài + 1 con số]
@@ -187,7 +230,7 @@ Internal_Links:         # (lint) 3–6 link /kien-thuc/ + mở tài khoản; m�
 - **External links:** [URL nguồn gốc lấy từ bảng mục 3 — chỉ domain trong source-whitelist.md; đặt tại câu trích]
 - **Bằng chứng thực tế (first-hand):** [ảnh chụp màn hình app / bảng phí thật / phép tính riêng. Bài hướng dẫn thao tác, đánh giá app: liệt kê từng `[ẢNH THỰC TẾ: màn hình cần chụp]`]
 - **Spin-off candidates:** [keyword → đã có bài / ghi vào serp-opportunities]
-- **Yếu tố trực quan:** [bảng / ví dụ tính / banner]
+- **Yếu tố trực quan:** [bảng / ví dụ tính / banner trong thân bài. Ảnh và tool mô tả ở `Visual_Plan` / `Tool_Plan` trên YAML, không lặp lại ở đây]
 
 ## 7. Revision Log
 - **v1.0 ([YYYY-MM-DD]):** [nguồn SERP, số đối thủ extract, ghi chú]

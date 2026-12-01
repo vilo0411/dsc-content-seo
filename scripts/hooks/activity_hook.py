@@ -24,7 +24,7 @@ SKIP = re.compile(r"(/creatives/v\d+/|/assets/|/archive/|README\.md$|\.(png|jpe?
 
 
 def on_write(data: dict) -> int:
-    import activity_log as al
+    import activity_log as al  # resolves the active project (raises if none can be chosen)
     raw = (data.get("tool_input") or {}).get("file_path") or ""
     if not raw:
         return 0
@@ -35,6 +35,8 @@ def on_write(data: dict) -> int:
         rel = path.resolve().relative_to(ROOT.resolve()).as_posix()
     except (ValueError, OSError):
         return 0
+    if rel.startswith("projects/") and not rel.startswith(f"projects/{al.PROOT.name}/"):
+        return 0  # file of another project: its log lives there, skip rather than mis-file it
     hit = al.classify(path)
     if not hit or SKIP.search(rel):
         return 0
@@ -44,7 +46,7 @@ def on_write(data: dict) -> int:
     if not created:
         # one "revise" per file per session — edits come in bursts
         session = re.sub(r"[^\w-]", "", str(data.get("session_id") or "nosession"))[:64]
-        state = Path(tempfile.gettempdir()) / f"dsc-activity-{session}.txt"
+        state = Path(tempfile.gettempdir()) / f"mkt-activity-{session}.txt"
         seen = set(state.read_text(encoding="utf-8").splitlines()) if state.exists() else set()
         if rel in seen:
             return 0
@@ -60,12 +62,14 @@ def on_write(data: dict) -> int:
 def on_stop() -> int:
     import activity_log as al
     logs = list(al.ACTIVITY_DIR.glob("*.jsonl")) if al.ACTIVITY_DIR.is_dir() else []
-    index = ROOT / "knowledge/0-dashboard/index.html"
+    index = al.PROOT / "knowledge/0-dashboard/index.html"
     if not logs or (index.exists() and index.stat().st_mtime >= max(f.stat().st_mtime for f in logs)):
         return 0
     # ~15 s: run detached so the session does not wait for the dashboard
     flags = (subprocess.DETACHED_PROCESS | subprocess.CREATE_NEW_PROCESS_GROUP) if sys.platform == "win32" else 0
-    subprocess.Popen([sys.executable, str(ROOT / "scripts/build_content_index.py")], cwd=ROOT,
+    import os
+    env = dict(os.environ, MKT_PROJECT=al.PROOT.name) if al.PROOT != ROOT else None  # same project as the log
+    subprocess.Popen([sys.executable, str(ROOT / "scripts/build_content_index.py")], cwd=ROOT, env=env,
                      stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
                      creationflags=flags, start_new_session=sys.platform != "win32")
     return 0

@@ -1,6 +1,7 @@
 ---
 name: ads-copy
 description: Viết quảng cáo Google Ads (Responsive Search Ads, sitelink, callout) cho DSC theo persona và keyword, đúng giới hạn ký tự và ràng buộc quảng cáo tài chính. Dùng khi cần ad copy, RSA, headline quảng cáo, viết lại quảng cáo CTR thấp.
+model: sonnet
 ---
 
 # Ads Copy
@@ -8,7 +9,7 @@ description: Viết quảng cáo Google Ads (Responsive Search Ads, sitelink, ca
 `/ads-copy [campaign | ad group | keyword] [--variants N]` — chỉ soạn bản nháp, không đẩy lên tài khoản.
 
 ## Bước 0: Context
-1. `.agents/context.md` (mục 5 Ràng buộc là bắt buộc)
+1. `projects/<p>/context.md` (mục 5 Ràng buộc là bắt buộc)
 2. `knowledge/1-brand/brand-facts.json` — số nào đưa vào ad phải có ở đây với `status: verified`
 3. `knowledge/1-brand/anti-ai-rules-blacklist.md` · `knowledge/1-brand/glossary.md`
 4. Persona & VoC thật: `python scripts/persona.py --matrix` → chọn 1 persona theo keyword; đọc `knowledge/2-market/research/voc-objections.md` để lấy ngôn ngữ khách hàng & rào cản thật cho 2 headline xử lý lo ngại

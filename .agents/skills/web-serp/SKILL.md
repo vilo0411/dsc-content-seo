@@ -1,6 +1,7 @@
 ---
 name: web-serp
 description: "SERP Google VN qua DataForSEO + trích nội dung đối thủ + Topic Coverage, có cache (serp_research.py). Dùng cho mọi nghiên cứu SERP/đối thủ/PAA thay vì browser hay WebSearch."
+model: haiku
 ---
 
 # Skill: Web SERP (Fast Research Layer)
@@ -71,10 +72,10 @@ python .agents/skills/web-serp/scripts/serp_research.py "{keyword}" --top 10 --e
 1. `### SERP Results` — *từ 11/2026 DataForSEO trả URL dạng `google.com/goto?url=…`; script tự giải ra URL thật (miễn phí, ~10s, Google bắt chờ vài giây sau vài lượt). Không giải được thì lấy domain từ breadcrumb, đánh dấu `[chỉ biết domain]` và bỏ qua extract.* — top URLs: rank / title / URL / description (đã lọc google, facebook, youtube, tiktok, mạng xã hội)
 1b. `### SERP Format & Intent` — mỗi kết quả được gán khung bài (toplist / comparison / howto / definition / review / news / guide) theo tiêu đề + heading đánh số, kèm số mục và số từ. Tỷ trọng tính top 3 ×2 → **khung thống trị** + verdict `BẮT BUỘC` (≥50%) / `NGHIÊNG VỀ` (35–50%) / `HỖN HỢP`, intent gợi ý, và cảnh báo `⚠️ SERP_STATUS: degraded` khi < 5 organic hoặc nguồn fallback. Outline phải theo khung này (`outline_lint.py` tự tính lại từ cache). `--json` có key `format_summary`.
 2. `### Featured Snippet` — nếu Google đang hiện (domain + đoạn text) → quyết định Featured Snippet target
-3. `### People Also Ask (N)` — mỗi câu kèm: `Google answer (domain)` = đoạn Google đang hiển thị dưới câu hỏi (chuẩn độ dài/format cần vượt; `⚑ DSC đang giữ` nếu nguồn là dsc.com.vn) và `Heading khớp ở:` = đối thủ nào (trong số đã `--extract`) có heading trả lời câu đó theo heuristic bigram. "không đối thủ nào" = gap tiềm năng → ưu tiên đưa vào thân bài. *Cache cũ (trước 2026-09-18) chỉ có câu hỏi, không có Google answer.*
+3. `### People Also Ask (N)` — mỗi câu kèm: `Google answer (domain)` = đoạn Google đang hiển thị dưới câu hỏi (chuẩn độ dài/format cần vượt; `⚑ DSC đang giữ` nếu nguồn là {domain}) và `Heading khớp ở:` = đối thủ nào (trong số đã `--extract`) có heading trả lời câu đó theo heuristic bigram. "không đối thủ nào" = gap tiềm năng → ưu tiên đưa vào thân bài. *Cache cũ (trước 2026-09-18) chỉ có câu hỏi, không có Google answer.*
 4. `### Related Searches` — tách `same_intent` (→ Secondary/LSI) và `spin_off` (khác intent → bài mới / internal link), không nhồi hết vào 1 bài
 4b. `### AI Overview` — khi API trả về: đoạn Google AI đang trả lời + domain được trích → mẫu câu trả lời cần vượt và nguồn Google đang tin.
-5. `### Topic Coverage` (khi `--extract`) — **gộp từ mọi đối thủ hợp lệ** (đã loại trang lỗi / trang chặn bot / trang < 300 từ / trang dsc.com.vn):
+5. `### Topic Coverage` (khi `--extract`) — **gộp từ mọi đối thủ hợp lệ** (đã loại trang lỗi / trang chặn bot / trang < 300 từ / trang {domain}):
    - `Thuật ngữ BẮT BUỘC phủ`: cụm 2–4 từ mà ≥ 3 đối thủ cùng dùng, đã lọc từ vựng chung và cụm cụt → vào `Entities:` của outline. `outline_lint` (`ENT-outline`) và `qa_lint` (`ENT-missing`) tính lại đúng danh sách này từ cache.
    - `Chủ đề con nhiều đối thủ cùng có`: H2/H3 trùng ý ở ≥ 2 đối thủ → bài phải có chỗ cho từng chủ đề.
    - `Nguồn đối thủ trích`: domain họ link ra → gợi ý nguồn gốc cho bảng dữ liệu.

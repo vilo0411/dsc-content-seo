@@ -9,6 +9,7 @@ knowledge/6-campaigns/CMP-YYMMDD-<slug>/
 ├── social/         # post, calendar
 ├── ads/            # brief, copy-v<n>, review-<date>
 ├── landing/        # copy-v<n>.md, landing-v<n>.html
+├── video/          # VID-*/v<n>/ — kịch bản, cảnh, MP4 và gate riêng
 ├── approved/       # bản đã duyệt — không sửa, sửa = v mới
 └── report.md       # /campaign-report
 ```
@@ -20,8 +21,9 @@ knowledge/6-campaigns/CMP-YYMMDD-<slug>/
 | `/landing <job\|sản phẩm>` | Copy + HTML 1 trang theo `brand.json` |
 | `/campaign-report <job>` | Gộp GSC + Meta + syndication → report |
 | `/mkt-status` | Bảng job theo trạng thái |
+| `/video` | Tạo video từ nội dung; `--campaign <CMP-id>` gắn job video với chiến dịch |
 
 ## Context riêng
 - `references/brief-template.md` (dùng bởi `campaign.py new`)
 - `references/landing-structure.md`
-- `.agents/rules/cta-conversion.md` (CTA, persona → sản phẩm)
+- `projects/<p>/rules/cta-conversion.md` (CTA, persona → sản phẩm)

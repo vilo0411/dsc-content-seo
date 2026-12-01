@@ -1,0 +1,34 @@
+{
+  "_doc": "Tier model theo việc. Nguồn duy nhất — `python scripts/link_agent_dirs.py` ghi `model:` vào SKILL.md + sinh .claude/agents/<role>.md cho Claude Code. Agent khác: chọn model theo bảng `agents` khi mở skill.",
+  "tiers": {
+    "light": "chạy script / tra số / tổng hợp ngắn, không viết nội dung cuối",
+    "standard": "viết copy ngắn, sửa đoạn, review theo checklist",
+    "heavy": "viết / làm lại cả bài, phân tích chiến lược, nhiều nguồn"
+  },
+  "agents": {
+    "claude-code": {"light": "haiku", "standard": "sonnet", "heavy": "opus"},
+    "gemini-cli": {"light": "gemini-flash", "standard": "gemini-pro", "heavy": "gemini-pro"},
+    "codex": {"light": "gpt-mini", "standard": "gpt-codex", "heavy": "gpt-codex (reasoning high)"},
+    "antigravity": {"light": "Gemini Flash", "standard": "Gemini Pro / Claude Sonnet", "heavy": "Claude Opus / Gemini Pro (thinking)"}
+  },
+  "_agents_doc": "Tên model cho agent ngoài Claude Code chỉ là nhãn gợi ý để user đổi tay (/model); sửa theo tên đúng trong tool bạn dùng. claude-code: tự đổi qua `model:` trong SKILL.md.",
+  "default": "standard",
+  "skills": {
+    "write": "heavy", "outlining": "heavy", "drafting": "heavy", "optimize": "heavy",
+    "market-research": "heavy", "competitor-profile": "heavy", "cluster": "heavy",
+    "mkt-status": "light", "seo-dashboard": "light", "gsc-sync": "light", "competitor-watch": "light",
+    "web-serp": "light"
+  },
+  "roles": {
+    "seo-collector": {"file": ".agents/skills/outlining/references/seo-collector.md", "tier": "standard",
+                      "description": "SEO Collector: SERP, đối thủ, PAA, entity cho outline (Step 1–3 playbook). Dùng ở /outlining, /write."},
+    "brand-guardian": {"file": ".agents/skills/qa-qc/references/brand-guardian.md", "tier": "standard",
+                       "description": "Brand Guardian: writer profile, tone, USP, lỗi cũ → mục Brand Context của outline."},
+    "quality-guardian": {"file": ".agents/skills/qa-qc/references/quality-guardian.md", "tier": "standard",
+                         "description": "Quality Guardian: QA độc lập draft sau khi qa_gate PASS (tầng C)."},
+    "research-agent": {"file": ".agents/skills/setup/references/research-agent.md", "tier": "standard",
+                       "description": "Research Agent: nghiên cứu brand / thị trường khi /setup project mới."},
+    "visual-architect": {"file": ".agents/skills/image/references/visual-architect.md", "tier": "standard",
+                         "description": "Visual Architect: brief ảnh bài viết đúng brand kit (/image)."}
+  }
+}

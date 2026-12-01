@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bảng điều hành Marketing — Chứng khoán DSC</title>
+<title>Bảng điều hành Marketing — __NAME__</title>
 <style>
 /* Brand: knowledge/1-brand/DESIGN.md — Plus Jakarta Sans; gunmetal / pine teal on white, lime for marks only, no red */
 @font-face{font-family:"Plus Jakarta Sans";src:url("../1-brand/assets/fonts/PlusJakartaSans-VF.ttf") format("truetype");font-weight:200 800;font-display:swap}
@@ -58,7 +58,7 @@ summary{cursor:pointer;color:var(--pine);font-size:13px}#files td{overflow-wrap:
 .doc{border-top:1px solid var(--line);padding:8px 28px 24px;max-height:75vh;overflow:auto}.doc img{max-width:100%}.doc table{margin:10px 0}.doc td,.doc th{border:1px solid var(--line)}.doc pre{max-height:none}mark{background:var(--mint)}
 </style>
 <div class="wrap">
-<header><img src="../1-brand/assets/logos/logo-for-light-bg.png" alt="Chứng khoán DSC"><h1>Bảng điều hành Marketing</h1><div class="gen" id="gen"></div></header>
+<header><img src="../1-brand/assets/logos/logo-for-light-bg.png" alt="__NAME__" onerror="this.remove()"><h1>Bảng điều hành Marketing</h1><a class="gen" href="../../../../portfolio/index.html">← mọi project</a><div class="gen" id="gen"></div></header>
 <nav id="tabs"><a href="#today">Hôm nay</a><a href="#approve">Chờ duyệt</a><a href="#channels">Kênh</a><a href="#activity">Hoạt động</a><a href="#strategy">Chiến lược</a><a href="#work">Công việc</a><a href="#library">Tài liệu</a><a href="../3-seo/strategy/topical-map.html">Topical map ↗</a><a href="cms.html">HTML CMS ↗</a></nav>
 
 <div class="panel" id="p-today">
@@ -69,7 +69,7 @@ summary{cursor:pointer;color:var(--pine);font-size:13px}#files td{overflow-wrap:
   <div class="more" id="todomore"></div></section>
  <section class="blk" id="cleanup"></section>
  <div class="grid2">
-  <section class="blk"><h2>Clicks theo cụm /kien-thuc</h2><p class="lead" id="mvlead"></p><table id="moves"></table></section>
+  <section class="blk"><h2>Clicks theo cụm __CP__</h2><p class="lead" id="mvlead"></p><table id="moves"></table></section>
   <section class="blk"><h2>Mất clicks nhiều nhất</h2><p class="lead">Bài có nhãn rank-drop, so với 90 ngày trước.</p><table id="drops"></table></section>
  </div>
  <section class="blk"><h2>Làm lại bài cũ</h2><p class="lead" id="qlead"></p>
@@ -77,9 +77,9 @@ summary{cursor:pointer;color:var(--pine);font-size:13px}#files td{overflow-wrap:
 </div>
 
 <div class="panel" id="p-approve" hidden>
- <h2>Chờ duyệt</h2><p class="lead">Proposal, outline và bản viết lại đang chờ <code>/approve</code>. Bấm vào bài để đọc ngay tại đây.</p>
+ <h2>Chờ duyệt</h2><p class="lead">Bài SEO duyệt bằng <code>/approve</code>; video duyệt kịch bản và MP4 bằng <code>/video approve</code>. Bấm vào bài để đọc hoặc mở bản review video.</p>
  <div class="toolbar"><input id="aq" type="search" placeholder="Tìm slug, từ khóa, đợt, nội dung…" aria-label="Tìm bài chờ duyệt"><select id="agate" aria-label="Gate"><option value="">Mọi trạng thái</option><option value="Gate 1">Gate 1</option><option value="Gate 2">Gate 2</option><option value="Đang làm">Đang làm (chưa tới gate)</option></select><label><input id="abody" type="checkbox"> Tìm cả trong nội dung</label><label><input id="arecent" type="checkbox"> Chỉ bài cập nhật trong 30 ngày</label></div>
- <p id="acount" aria-live="polite" class="lead"></p><div id="approvals"></div>
+ <p id="acount" aria-live="polite" class="lead"></p><div id="approvals"></div><div id="videoapprovals"></div>
 </div>
 
 <div class="panel" id="p-channels" hidden>
@@ -100,11 +100,11 @@ summary{cursor:pointer;color:var(--pine);font-size:13px}#files td{overflow-wrap:
  <h2>Chiến lược nội dung</h2><p class="lead">Một nơi sửa cho mỗi phần: định vị ở <code>knowledge/1-brand/profile.md</code> §0 · khu vực site và cụm ở <code>knowledge/3-seo/strategy/taxonomy.json</code> (<code>site</code>, <code>topics</code>) · thuật ngữ ở <a href="../README.md">knowledge/README.md</a>. Bản đồ trực quan: <a href="../3-seo/strategy/topical-map.html">Topical map</a>.</p>
  <div class="pos" id="pos"></div>
  <div id="warns"></div>
- <h3>Khu vực trên dsc.com.vn</h3><p class="lead" id="sitelead"></p>
+ <h3>Khu vực trên __DOMAIN__</h3><p class="lead" id="sitelead"></p>
  <table><thead><tr><th>Khu vực</th><th>Vai trò</th><th class="n">Clicks</th><th class="n">So kỳ trước</th><th class="n">% site</th><th class="n">URL</th><th>Ghi chú</th></tr></thead><tbody id="site"></tbody></table>
- <h3>Cụm /kien-thuc</h3><p class="lead">Thanh xám = % clicks, thanh xanh = % key events (xem trang MTK + điền form + gửi form). Core nên có thanh xanh dài; Outer kéo traffic và phải dẫn về trang ở cột "Dẫn về".</p>
+ <h3>Cụm __CP__</h3><p class="lead">Thanh xám = % clicks, thanh xanh = % key events (xem trang MTK + điền form + gửi form). Core nên có thanh xanh dài; Outer kéo traffic và phải dẫn về trang ở cột "Dẫn về".</p>
  <table><thead><tr><th>Cụm</th><th>Vai trò</th><th>Thực thể</th><th>Clicks / key events</th><th class="n">Clicks</th><th class="n">Qua pipeline</th><th class="n">Thuộc tính</th><th>Dẫn về</th></tr></thead><tbody id="strat"></tbody></table>
- <div class="note" style="margin-top:18px"><b>Vai trò:</b> <span class="tag t-core">core</span> trang chuyển đổi / phục vụ khách · <span class="tag t-outer">outer</span> kéo traffic, xây thẩm quyền, phải dẫn về Core · <span class="tag t-trust">trust</span> chứng minh DSC là ai · <span class="tag t-off">off</span> ngoài định vị: giữ bài đang có traffic, không viết thêm, không xoá.</div>
+ <div class="note" style="margin-top:18px"><b>Vai trò:</b> <span class="tag t-core">core</span> trang chuyển đổi / phục vụ khách · <span class="tag t-outer">outer</span> kéo traffic, xây thẩm quyền, phải dẫn về Core · <span class="tag t-trust">trust</span> chứng minh brand là ai · <span class="tag t-off">off</span> ngoài định vị: giữ bài đang có traffic, không viết thêm, không xoá.</div>
 </div>
 
 <div class="panel" id="p-work" hidden>
@@ -147,9 +147,9 @@ $('gen').textContent='Cập nhật '+D.generated_at.replace('T',' ').slice(0,16)
 
 /* ---------- Hôm nay ---------- */
 const T=D.today||{},F=T.fresh||{},M=(T.metrics||{}).total||{},TD=T.todo||{},W=TD.weekly||{},A=D.approvals||[];
-$('fresh').append('Số liệu: GSC/GA4 bài /kien-thuc ',el('b',null,F.audit||'chưa có'),' · GSC toàn site ',el('b',null,F.site||'chưa có'),' · web live ',el('b',null,(D.snapshot||'').slice(0,10)),' · SERP ',el('b',null,F.serp||'—'),'. Làm mới số bằng ',el('code',null,'/analytics-report'),'; làm mới bảng bằng ',el('code',null,'python scripts/build_content_index.py'),'.');
+$('fresh').append('Số liệu: GSC/GA4 bài __CP__ ',el('b',null,F.audit||'chưa có'),' · GSC toàn site ',el('b',null,F.site||'chưa có'),' · web live ',el('b',null,(D.snapshot||'').slice(0,10)),' · SERP ',el('b',null,F.serp||'—'),'. Làm mới số bằng ',el('code',null,'/analytics-report'),'; làm mới bảng bằng ',el('code',null,'python scripts/build_content_index.py'),'.');
 const g1=A.filter(a=>a.gate.startsWith('Gate 1')),g2=A.filter(a=>a.gate.startsWith('Gate 2'));
-for(const [v,l,x] of [[fmt(M.clicks),'clicks /kien-thuc, 90 ngày',delta(M.clicks,M.prev)],[fmt(M.ke),'key events từ bài /kien-thuc'],[`${g2.length} · ${g1.length}`,'chờ duyệt bài · outline/proposal'],[(TD.doing||[]).length,'bài đang trong pipeline']]){
+for(const [v,l,x] of [[fmt(M.clicks),'clicks __CP__, 90 ngày',delta(M.clicks,M.prev)],[fmt(M.ke),'key events từ bài __CP__'],[`${g2.length} · ${g1.length}`,'chờ duyệt bài · outline/proposal'],[(TD.doing||[]).length,'bài đang trong pipeline']]){
  const k=el('div','kpi'),vv=el('div','v',String(v));if(x){vv.append(' ');x.style.fontSize='14px';vv.append(x)}k.append(vv,el('div','l',l));$('kpis').append(k)}
 
 const bySlug=Object.fromEntries(A.map(a=>[a.slug,a]));
@@ -165,7 +165,7 @@ for(const s of (W.backfill||[]))rows.push({o:5,job:'Backfill link',slug:s,cmd:'/
 for(const s of (W.gsc_due||[]))rows.push({o:5,job:'Đo GSC (live ≥ 14 ngày)',slug:s,cmd:'/weekly'});
 for(const c of (TD.campaigns||[]))rows.push({o:5,job:'Chiến dịch: '+c.status,slug:c.id,cmd:'/mkt-status'});
 const DL=(D.activity||{}).labels||{};
-for(const p of (D.channel_pending||[]))rows.push({o:3,job:'Duyệt '+(DL[p.domain]||p.domain)+' ('+p.stage+')',slug:p.name,kw:p.job||'',d:p.updated,cmd:'',note:p.file});
+for(const p of (D.channel_pending||[]))rows.push({o:3,job:'Duyệt '+(DL[p.domain]||p.domain)+' ('+p.stage+')',slug:p.name,kw:p.job||'',d:p.updated,cmd:p.cmd||'',note:p.file});
 rows.sort((x,y)=>x.o-y.o||String(x.d||'9').localeCompare(String(y.d||'9')));
 let showAll=false;
 function renderTodo(){const tb=$('todo');tb.replaceChildren();const list=showAll?rows:rows.slice(0,14);
@@ -197,7 +197,7 @@ for(const q of T.queue||[]){const tr=el('tr');const t=cell(tr,'');t.append(el('b
 /* ---------- Chiến lược ---------- */
 const ST=T.strategy||{},SITE=ST.site||{sections:[]};
 for(const [l,v] of [['Định vị nội dung',ST.positioning||'chưa ghi ở profile.md §0'],['Thực thể trung tâm',ST.entity||'chưa ghi']]){const d=el('div');d.append(el('b',null,l),v);$('pos').append(d)}
-$('pos').append(el('div','age','Áp cho toàn site dsc.com.vn, không chỉ /kien-thuc.'));
+$('pos').append(el('div','age','Áp cho toàn site __DOMAIN__, không chỉ __CP__.'));
 if((ST.warnings||[]).length){const w=el('div','note');w.append(el('b',null,`Cần xem (${ST.warnings.length})`));const u=el('ul');for(const x of ST.warnings)u.append(el('li',null,x));w.append(u);$('warns').append(w)}
 const stot=(SITE.totals||{}).clicks||1;
 $('sitelead').textContent=`GSC toàn domain ${SITE.start||''} → ${SITE.end||''} (snapshot ${SITE.date||'chưa có'}), tổng ${fmt(stot)} clicks. Kiến thức chia tiếp theo cụm ở bảng dưới.`;
@@ -233,6 +233,7 @@ for(const c of D.channels||[]){const box=el('div','card'),h=el('h3'),a=el('a',nu
  h.append(a,el('span','age',c.last?'gần nhất '+c.last:'chưa có hoạt động'));box.append(h);
  const mt=el('div','mt');for(const [l,v] of [...c.metrics,['Việc 7 ngày',c.d7],['Việc 30 ngày',c.d30]]){const s=el('span');s.append(el('b',null,String(v)),l);mt.append(s)}box.append(mt);
  if(c.items.length){const u=el('ul');for(const x of c.items)u.append(el('li',null,x));if(c.more)u.append(el('li','age',`… +${c.more} mục`));box.append(u)}
+ for(const r of c.reviews||[]){const p=el('p');p.append(link(r.path,r.label+' · Xem kịch bản / video'));box.append(p)}
  if(c.cmd)box.append(el('div','age','Lệnh: '+c.cmd));$('cards').append(box)}
 
 /* ---------- Hoạt động ---------- */
@@ -275,7 +276,10 @@ function approvals(){const box=$('approvals');box.replaceChildren();const q=$('a
   bar.append(copyBtn('/approve '+a.slug,'Copy /approve'));if(a.final)bar.append(link(a.final,'Bản Final hiện tại'));
   h.onclick=()=>{const open=bar.hidden;bar.hidden=doc.hidden=!open;if(open&&!doc.innerHTML&&a.docs.length)show(a.docs[0],bar.querySelector('button.tab'))};
   box1.append(bar,doc);box.append(box1)}
- $('acount').textContent=`${rs.length}/${A.length} bài · Gate 1: ${g1.length} · Gate 2: ${g2.length}. Cập nhật mới nhất ở trên; ngày theo YAML Updated.`}
+ const videoBox=$('videoapprovals');videoBox.replaceChildren();
+ const vs=(D.channel_pending||[]).filter(p=>p.domain==='video'&&(!$('arecent').checked||p.updated>=cut)&&matches([p.name,p.job,p.stage].join(' '),q)&&(!g||(g==='Gate 1'&&p.cmd.includes('--stage script'))||(g==='Gate 2'&&p.cmd.includes('--stage video'))));
+ for(const p of vs){const b=el('div','ap'),h=el('header');h.append(tag('Video · '+p.stage),el('b',null,p.name),ageEl(p.updated));const bar=el('div','bar');bar.append(link(p.file,'Xem storyboard / preview / MP4'),copyBtn(p.cmd,'Copy /video approve'));b.append(h,bar);videoBox.append(b)}
+ $('acount').textContent=`${rs.length}/${A.length} bài · Gate 1: ${g1.length} · Gate 2: ${g2.length} · ${vs.length} video chờ duyệt. Cập nhật mới nhất ở trên; ngày theo YAML Updated.`}
 for(const id of ['aq','agate','abody','arecent'])$(id).addEventListener('input',approvals);
 approvals();
 </script></html>

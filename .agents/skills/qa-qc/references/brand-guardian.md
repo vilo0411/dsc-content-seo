@@ -10,7 +10,7 @@ description: Establishes style and USPs for content. Supports new posts or re-op
 
 - [ ] Chạy **inline trong session chính** (không spawn sub-agent riêng: việc này chỉ lọc rule từ context đã có). `anti-ai-rules.md` đã load ở Step 0 → không đọc thêm `anti-ai-rules-blacklist.md` (lint đã đọc file đó). Chạy độc lập ngoài pipeline mới đọc blacklist thay cho bản đầy đủ.
 - [ ] Lỗi cũ: **không đọc `revision-log.md`** (~95 KB). Bài học dùng lại được đã nằm trong `instincts.md`; cần thêm thì `grep -rn "<từ khoá chủ đề>" knowledge/3-seo/logs/revision-log*` hoặc `python scripts/optimize_instincts.py --show <slug|tag>`
-- [ ] _(Nếu chạy độc lập)_ `knowledge/1-brand/profile.md`, `knowledge/1-brand/glossary.md`, `.agents/memory/instincts.md`
+- [ ] _(Nếu chạy độc lập)_ `knowledge/1-brand/profile.md`, `knowledge/1-brand/glossary.md`, `.agents/memory/instincts-core.md` + `projects/<p>/memory/instincts.md`
 
 ---
 

@@ -36,33 +36,31 @@ import sys
 from difflib import SequenceMatcher
 from pathlib import Path
 
-from _common import FINAL_DIR, ROOT, STRATEGY_DIR, setup_utf8, unaccent
-
+from _common import FINAL_DIR, ROOT, STRATEGY_DIR, setup_utf8, unaccent, PROOT, relp, KB_URL, CONTENT_PATH, SITEMAP_CACHE
 REGISTRY = STRATEGY_DIR / "pages.csv"
 TAXONOMY = STRATEGY_DIR / "taxonomy.json"
 PAGE_GROUPS = STRATEGY_DIR / "page-groups.csv"
 PAGE_AUDIT = STRATEGY_DIR / "page-audit.csv"
-BRAND_FACTS = ROOT / "knowledge/1-brand/brand-facts.json"
+BRAND_FACTS = PROOT / "knowledge/1-brand/brand-facts.json"
 SECTIONS = ("core", "outer", "off")                              # /kien-thuc topics
 SITE_SECTIONS = ("core", "outer", "trust", "off", "topics")      # site areas; "topics" = split by taxonomy topics
-SITEMAP_CACHE = ROOT / ".agents/skills/link/scripts/sitemap-cache.json"
 LEGACY = {  # only read by `build`
-    "anchor_index": ROOT / "knowledge/3-seo/links/anchor-index.md",
-    "anchor_keys": ROOT / "knowledge/3-seo/links/anchor-keys.csv",
+    "anchor_index": PROOT / "knowledge/3-seo/links/anchor-index.md",
+    "anchor_keys": PROOT / "knowledge/3-seo/links/anchor-keys.csv",
     "topic_clusters": STRATEGY_DIR / "topic-clusters.md",
 }
 FIELDS = ["slug", "file_slug", "live", "status", "title", "cluster", "cluster_name", "subgroup", "subgroup_name",
           "role", "hub", "anchor", "key_chinh", "key_phu", "keywords", "merged_into", "legacy_cluster", "note"]
 STATUSES = ["Planned", "Outlining", "Outline-Pending", "In Progress", "Outline-Approved", "Optimizing",
             "Finalized", "Merged", "Live"]
-BASE_URL = "https://www.dsc.com.vn/kien-thuc/"
+BASE_URL = KB_URL
 
 
 # ---------------------------------------------------------------- shared API (used by other scripts)
 
 def load() -> list[dict]:
     if not REGISTRY.exists():
-        sys.exit(f"Chưa có {REGISTRY.relative_to(ROOT)} — chạy: python scripts/registry.py build")
+        sys.exit(f"Chưa có {relp(REGISTRY)} — chạy: python scripts/registry.py build")
     with REGISTRY.open(encoding="utf-8-sig", newline="") as f:
         return [{k: (r.get(k) or "") for k in FIELDS} for r in csv.DictReader(f)]
 
@@ -128,7 +126,7 @@ def _md_rows(path: Path):
         if not line.startswith("|"):
             continue
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        m = re.search(r"/kien-thuc/([a-z0-9-]+)", " ".join(cells[:2]))
+        m = re.search(re.escape(CONTENT_PATH) + r"([a-z0-9-]+)", " ".join(cells[:2]))
         if m and len(cells) >= 4:
             yield section, m.group(1), cells
 
@@ -136,7 +134,7 @@ def _md_rows(path: Path):
 def _sitemap() -> set[str]:
     """Live slugs: sitemap + pages sync_live fetched directly (CMS leaves some articles out of the sitemap;
     sync_live deletes the snapshot of a removed / 301 page, so a snapshot on disk means the URL is live)."""
-    live = {f.stem for f in (ROOT / "knowledge/raw/live/html").glob("*.html")}
+    live = {f.stem for f in (PROOT / "knowledge/raw/live/html").glob("*.html")}
     if not SITEMAP_CACHE.exists():
         return live
     return live | {u.rstrip("/").rsplit("/", 1)[-1] for u in json.loads(SITEMAP_CACHE.read_text(encoding="utf-8")).get("urls", [])}
@@ -230,7 +228,7 @@ def _apply_structure(row: dict, groups: dict, roles: dict) -> None:
 
 def cmd_build(a) -> int:
     if REGISTRY.exists() and not a.force:
-        print(f"{REGISTRY.relative_to(ROOT)} đã có — dùng `refresh`, hoặc --force để dựng lại từ file cũ (mất sửa tay).")
+        print(f"{relp(REGISTRY)} đã có — dùng `refresh`, hoặc --force để dựng lại từ file cũ (mất sửa tay).")
         return 1
     sitemap, groups, roles, titles = _sitemap(), _groups(), _taxonomy_roles(), _final_titles()
     live_titles = {s: g.get("title", "") for s, g in groups.items()}
@@ -458,7 +456,7 @@ def cmd_cluster(a) -> int:
 
 def positioning() -> dict:
     """The two bold lines of profile.md §0 (single source for Định vị nội dung / Thực thể trung tâm)."""
-    text = (ROOT / "knowledge/1-brand/profile.md").read_text(encoding="utf-8")
+    text = (PROOT / "knowledge/1-brand/profile.md").read_text(encoding="utf-8")
     out = {}
     for key, label in (("positioning", "Định vị nội dung"), ("entity", "Thực thể trung tâm")):
         m = re.search(rf"^- \*\*{label}:\*\*\s*(.+)$", text, re.M)

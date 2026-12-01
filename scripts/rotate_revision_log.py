@@ -19,9 +19,11 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = Path(__file__).resolve().parents[1]
-LOG = ROOT / "knowledge/3-seo/logs/revision-log.md"
-ARCH = ROOT / "knowledge/3-seo/logs/revision-log"
-SCORE_CSV = ROOT / "knowledge/3-seo/logs/qa-score-log.csv"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import PROOT  # noqa: E402  (active project root)
+LOG = PROOT / "knowledge/3-seo/logs/revision-log.md"
+ARCH = PROOT / "knowledge/3-seo/logs/revision-log"
+SCORE_CSV = PROOT / "knowledge/3-seo/logs/qa-score-log.csv"
 SCORE_COLS = ["date", "slug", "score", "critical", "major", "minor", "anti_ai", "seo", "readability", "link", "geo", "slop"]
 ENTRY = re.compile(r"^### \[(\d{4})-(\d{2})-(\d{2})\]")
 KEEP_DAYS = 30

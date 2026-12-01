@@ -1,0 +1,57 @@
+{
+  "duration": 15,
+  "segments": [
+    {
+      "file": "scene/assets/voice-0.mp3",
+      "duration": 2.832,
+      "provider": "gtts",
+      "voice": "translate-default",
+      "language": "vi",
+      "text": "Trước khi đặt lệnh, hãy kiểm tra.",
+      "cache_key": "6df9b3b27dde2f7f26da1ee06606af8b78d8b0afd6ad7b5fcae0e2eb84826c18",
+      "t": 0,
+      "end": 2.832
+    },
+    {
+      "file": "scene/assets/voice-1.mp3",
+      "duration": 2.256,
+      "provider": "gtts",
+      "voice": "translate-default",
+      "language": "vi",
+      "text": "Đọc lại giá và khối lượng.",
+      "cache_key": "07fe141a00c1afdac15cfb000a68b74d55607d567d62562d32373e22b8bdca90",
+      "t": 4,
+      "end": 6.256
+    },
+    {
+      "file": "scene/assets/voice-2.mp3",
+      "duration": 1.944,
+      "provider": "gtts",
+      "voice": "translate-default",
+      "language": "vi",
+      "text": "Chọn mức vốn phù hợp.",
+      "cache_key": "9e7831b12baf1f9a0be8fad8b3334eee203bde4a26427e59e796672e44eea8aa",
+      "t": 8,
+      "end": 9.943999999999999
+    },
+    {
+      "file": "scene/assets/voice-3.mp3",
+      "duration": 2.424,
+      "provider": "gtts",
+      "voice": "translate-default",
+      "language": "vi",
+      "text": "Tìm hiểu cùng DSC.",
+      "cache_key": "8ff83245ffdae7bfd0cb4c0cf715d7d428cdfc345a3837186ed94b9177662cb9",
+      "t": 12,
+      "end": 14.424
+    }
+  ],
+  "engine": {
+    "repository": "https://github.com/lumtekvn/lumreels.git",
+    "revision": "f92512c32b3240f5f80c4d4622222471e6d4df3b",
+    "hyperframes": "0.9.102",
+    "patch": "project-fonts-v1",
+    "node_min": 22
+  },
+  "script_hash": "ae0b62bdf1b0a5c2d39e21fc511bc69cff40a897d2a6a0f541c3128bad8ffbf4"
+}

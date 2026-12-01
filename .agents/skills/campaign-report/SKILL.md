@@ -1,6 +1,7 @@
 ---
 name: campaign-report
 description: Báo cáo kết quả 1 chiến dịch đa kênh — gộp GSC (SEO), Meta Ads, social/syndication vào report.md so với KPI trong brief; đề xuất bước tiếp.
+model: sonnet
 ---
 
 # /campaign-report <job> [--date YYYY-MM-DD]

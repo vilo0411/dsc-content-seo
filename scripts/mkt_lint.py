@@ -11,7 +11,8 @@ Không có `## ` nào → cả file là 1 biến thể. Với meta-ad, mỗi bi�
     Description: …    (hoặc "Mô tả:")
 
 Rule:
-    COMP-*  compliance tài chính (.agents/core/rules/compliance-finance.md)
+    COMP-*  compliance quảng cáo; nhóm tài chính (mã CK, margin, hiệu quả quá khứ, lãi/phí) chỉ chạy khi project bật
+            pack finance-vn (.agents/packs/finance-vn/rules/compliance-finance.md)
     AI-*    cụm cấm trong knowledge/1-brand/anti-ai-rules-blacklist.md + glossary Từ bị cấm
     LEN-*, TAG-*, CTA-*, FIELD-*  hình thức theo kênh (giới hạn biên tập, không phải giới hạn kỹ thuật chắc chắn)
 Exit 1 nếu có CRITICAL hoặc MAJOR.
@@ -26,12 +27,12 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import setup_utf8  # noqa: E402
+from _common import KB, PACKS, setup_utf8  # noqa: E402
 from activity_log import emit  # noqa: E402
 import qa_lint as ql  # noqa: E402
 
-CHANNELS = ("facebook", "zalo", "linkedin", "meta-ad", "landing")
-MKT_DOMAIN = {"meta-ad": "ads-meta", "landing": "landing"}  # activity-log domain; others = social
+CHANNELS = ("facebook", "zalo", "linkedin", "meta-ad", "landing", "video")
+MKT_DOMAIN = {"meta-ad": "ads-meta", "landing": "landing", "video": "video"}  # others = social
 SEVERITIES = ("CRITICAL", "MAJOR", "MINOR", "INFO")
 
 # body_max = (MINOR threshold, MAJOR threshold or None); hook = chars visible before "Xem thêm"
@@ -41,6 +42,7 @@ LIMITS = {
     "linkedin": {"body_max": (2500, 3000), "hook": 210, "tags": 5},
     "meta-ad": {"primary": (125, 500), "headline": (40, 255), "description": (30, 255), "tags": 0},
     "landing": {},
+    "video": {},
 }
 
 PROMISE = re.compile(
@@ -55,7 +57,21 @@ PAST_PERF = re.compile(r"(?i)(hiệu quả|lợi nhuận|sinh lời|tăng trư�
 PAST_DISCLAIMER = re.compile(r"(?i)quá khứ\s+không\s+(đảm bảo|phản ánh|bảo đảm)")
 LEVERAGE = re.compile(r"(?i)\b(margin|ký quỹ|phái sinh|đòn bẩy)\b")
 VIEW = re.compile(r"(?i)\b(tăng giá|giảm giá|bứt phá|triển vọng|định giá rẻ|tiềm năng tăng|sắp tăng)\b")
-COMPETITOR = re.compile(r"\b(VPS|TCBS|SSI|VNDirect|VNDIRECT|MBS|HSC|VCBS|Vietcap|VPBankS)\b")
+FINANCE = "finance-vn" in PACKS  # securities-specific checks (tickers, margin, past performance, rate conditions)
+
+
+def _competitor_names() -> list[str]:
+    names = ["VPS", "TCBS", "SSI", "VNDirect", "VNDIRECT", "MBS", "HSC", "VCBS", "Vietcap", "VPBankS"] if FINANCE else []
+    try:
+        names += [c["name"] for c in json.loads((KB / "2-market/competitors/competitors.json").read_text(encoding="utf-8"))
+                  .get("competitors", []) if c.get("name")]
+    except (OSError, ValueError, AttributeError):
+        pass
+    return sorted(set(names), key=len, reverse=True)
+
+
+_NAMES = _competitor_names()
+COMPETITOR = re.compile(r"\b(" + "|".join(map(re.escape, _NAMES)) + r")\b" if _NAMES else r"(?!x)x")
 NEGATIVE = re.compile(r"(?i)\b(kém|tệ|lừa|chậm hơn|đắt hơn|thua xa|không bằng)\b")
 FOMO = re.compile(r"(?i)(cơ hội cuối cùng|đừng bỏ lỡ|nhanh tay|kẻo lỡ|siêu cổ|duy nhất hôm nay|chỉ còn \d+ (giờ|phút))")
 CTA = re.compile(r"(?i)(https?://|mở tài khoản|đăng ký|tìm hiểu|xem chi tiết|đọc (thêm|bài)|liên hệ|tải app|nhắn tin|inbox|bình luận)")
@@ -142,7 +158,7 @@ def check_compliance(rep: Report, name: str, block: str, channel: str) -> None:
         rep.add("COMP-no-risk", "MAJOR", name, "Hàm ý đầu tư không rủi ro — đổi thành mô tả rủi ro cụ thể", m.group(0))
     has_disclaimer = bool(ql.DISCLAIMER.search(block))
     for s in sentences(block):
-        tickers = [t for t in TICKER.findall(s) if t not in ql.NOT_TICKER and not COMPETITOR.fullmatch(t)]
+        tickers = [t for t in TICKER.findall(s) if t not in ql.NOT_TICKER and not COMPETITOR.fullmatch(t)] if FINANCE else []
         if tickers and ql.ADVICE.search(s):
             sev = "MAJOR" if channel == "landing" else "CRITICAL"
             rep.add("COMP-advice", sev, name, f"Khuyến nghị mua/bán mã cụ thể ({', '.join(tickers)}) trên kênh quảng bá", s)
@@ -154,6 +170,12 @@ def check_compliance(rep: Report, name: str, block: str, channel: str) -> None:
                 rep.add("COMP-competitor", "MAJOR", name, "So sánh hạ thấp đích danh đối thủ", s)
             else:
                 rep.add("COMP-competitor", "MINOR", name, "Nhắc tên đối thủ — chỉ so sánh khách quan, có nguồn + mốc thời gian", s)
+    if not FINANCE:
+        for m in FOMO.finditer(block):
+            rep.add("COMP-fomo", "MINOR", name, "Giật tít FOMO, lệch giọng thương hiệu", m.group(0))
+        if LEGAL_TAG in block:
+            rep.add("COMP-legal-review", "INFO", name, "Có claim chờ pháp chế duyệt — không đăng trước khi duyệt")
+        return
     rate = RATE.search(block)
     if rate and not (RATE_CONDITION.search(block) or ql.TEMPORAL_MARKER.search(block)):
         rep.add("COMP-rate-condition", "MAJOR", name, "Nêu phí / lãi suất nhưng thiếu điều kiện hoặc mốc áp dụng", rate.group(0))
@@ -205,7 +227,7 @@ def check_format(rep: Report, name: str, block: str, channel: str) -> None:
         if tags:
             rep.add("TAG-count", "MINOR", name, f"Ad copy có {len(tags)} hashtag — thường bỏ để giữ chỗ cho thông điệp")
         return
-    if channel == "landing":
+    if channel in ("landing", "video"):
         return
     body = HASHTAG.sub("", block).strip()
     _len_check(rep, name, "LEN-body", "Thân bài", body, lim["body_max"])
@@ -224,7 +246,12 @@ def lint(path: Path, channel: str) -> Report:
     rep = Report(str(path), channel)
     hard, _hedge, _soft = ql.load_blacklist()
     forbidden = ql.load_forbidden_terms()
-    variants = split_variants(text)
+    if channel == "video" and path.suffix == ".json":
+        data = json.loads(text)
+        variants = [("Video", "\n".join(str(scene.get(k, "")) for scene in data.get("scenes", [])
+                                        for k in ("heading", "text", "narration")))]
+    else:
+        variants = split_variants(text)
     rep.variants = len(variants)
     for name, block in variants:
         check_compliance(rep, name, block, channel)

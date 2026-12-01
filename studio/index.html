@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Marketing Studio</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <button id="mobile-toggle" class="mobile-toggle" aria-label="Mở menu">☰</button>
+  <aside class="sidebar" id="sidebar">
+    <a class="wordmark" href="#overview"><span class="mark">m<span></span></span><span>marketing<span class="wordmark-sub">STUDIO</span></span></a>
+    <div class="workspace-label">KHÔNG GIAN LÀM VIỆC</div>
+    <label class="project-picker"><span id="project-avatar">M</span><select id="project-select" aria-label="Chọn project"></select><span class="chevron">⌄</span></label>
+    <nav id="nav" aria-label="Điều hướng chính"></nav>
+    <div class="sidebar-bottom"><span class="local-dot"></span><div>Studio trên máy của bạn<small>Nội dung và dữ liệu theo project</small></div></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div class="breadcrumb"><span id="brand-name">Workspace</span><span>/</span><strong id="page-name">Tổng quan</strong></div><div class="top-actions"><label class="search"><span id="search-icon"></span><input id="search" type="search" placeholder="Tìm nội dung, từ khóa…" aria-label="Tìm kiếm"></label><button class="button" id="production-notifications" data-act="production-inbox">Thông báo</button><button class="icon-button" id="refresh" title="Dựng lại dữ liệu" aria-label="Dựng lại dữ liệu"></button><button class="button primary" id="new-work">＋ Tạo nội dung</button></div></header>
+    <main id="main" aria-live="polite"><div class="loading"><span class="spinner"></span>Đang mở không gian làm việc…</div></main>
+    <footer class="app-footer"><span id="sync-state">Dữ liệu từ workspace</span><button id="show-operations" class="text-button">Tác vụ nền <span id="operation-count"></span></button></footer>
+  </div>
+  <dialog id="dialog"><div id="dialog-content"></div></dialog>
+  <div id="toasts" role="status" aria-live="polite"></div>
+  <script src="/review-views.js"></script>
+  <script src="/editor.js"></script>
+  <script src="/advanced.js"></script>
+  <script src="/production.js"></script>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

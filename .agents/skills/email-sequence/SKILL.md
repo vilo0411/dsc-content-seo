@@ -1,6 +1,7 @@
 ---
 name: email-sequence
 description: Soạn chuỗi email cho DSC (chào mừng sau mở tài khoản, kích hoạt nạp tiền / giao dịch đầu tiên, nuôi dưỡng lead, win-back) theo persona, kèm subject, preheader, lịch gửi và điều kiện dừng. Dùng khi cần email marketing, email automation, drip, onboarding email, nurture.
+model: sonnet
 ---
 
 # Email Sequence
@@ -8,7 +9,7 @@ description: Soạn chuỗi email cho DSC (chào mừng sau mở tài khoản, k
 `/email-sequence [welcome | activate | nurture | winback] [P1-P4]` — chỉ soạn nội dung + kịch bản; không gửi, không cấu hình công cụ email.
 
 ## Bước 0: Context
-1. `.agents/context.md`
+1. `projects/<p>/context.md`
 2. `knowledge/1-brand/service-operations.md` — bước thật sau khi mở tài khoản (nạp tiền, tiểu khoản, app); email hướng dẫn phải khớp file này
 3. `knowledge/1-brand/brand-facts.json` · `knowledge/1-brand/anti-ai-rules.md` · `glossary.md`
 4. Persona: `python scripts/persona.py P<n>` (tone, trigger sợ / kỳ vọng, CTA)
@@ -26,7 +27,7 @@ Gợi ý khung:
 - Thân 80–150 từ, 1 CTA chính (nút) + tối đa 1 link phụ. Câu ≤ 25 từ, đoạn ≤ 3 câu.
 - Mở bằng việc của người đọc, không mở bằng "DSC xin trân trọng…". Ký tên người thật (môi giới / đội CSKH) nếu user cung cấp.
 - Số liệu sản phẩm chỉ từ brand-facts `verified`. Không hứa lợi nhuận. Nhận định thị trường → câu miễn trừ.
-- Link nội bộ tuyệt đối `https://www.dsc.com.vn/...`. Không gắn UTM trừ khi user yêu cầu.
+- Link nội bộ tuyệt đối `{host}/...`. Không gắn UTM trừ khi user yêu cầu.
 
 ## Bước 3: Tự kiểm
 Soát blacklist (`knowledge/1-brand/anti-ai-rules-blacklist.md`), độ dài subject/preheader (đếm bằng script), mỗi email đúng 1 mục tiêu, bước hướng dẫn khớp `service-operations.md`.

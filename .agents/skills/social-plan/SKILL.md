@@ -1,6 +1,7 @@
 ---
 name: social-plan
 description: Lập lịch nội dung tháng cho Fanpage / Zalo OA / LinkedIn theo 4 pillar, lấy chất liệu từ bài SEO đã live + tin thị trường. Ra file CSV, không viết post.
+model: sonnet
 ---
 
 # /social-plan [YYYY-MM] [--channels facebook,zalo,linkedin]

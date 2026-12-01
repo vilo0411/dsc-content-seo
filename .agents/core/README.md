@@ -9,7 +9,7 @@
 |---|---|---|
 | 1 | `knowledge/1-brand/profile.md` | mọi domain |
 | 2 | `knowledge/1-brand/brand.json` | domain có hình / landing / ads (màu, logo, font, tone máy đọc được) |
-| 3 | `.agents/core/rules/compliance-finance.md` | mọi domain — bắt buộc |
+| 3 | `.agents/packs/finance-vn/rules/compliance-finance.md` | mọi domain — bắt buộc |
 | 4 | `knowledge/1-brand/anti-ai-rules-blacklist.md` | mọi output có chữ; SEO đọc thêm `anti-ai-rules.md` |
 | 5 | Persona: `python scripts/persona.py P<n> [--part tone\|bridge]` | khi output nhắm 1 persona |
 | 6 | `.agents/domains/<domain>/README.md` + `learnings.md` | domain đang làm |
@@ -33,6 +33,7 @@ brief → draft (v1, v2…) → QA máy → Self-Audit → GATE: user duyệt �
 | Bài SEO | `python scripts/qa_gate.py <file>` (như cũ) |
 | Post social, ad copy, landing copy | `python scripts/mkt_lint.py <file> --channel <facebook\|zalo\|linkedin\|meta-ad\|landing>` |
 | Ảnh quảng cáo / post / carousel | `python scripts/creative.py render <design.json>` (QA máy) + agent `creative-qa` (QA mắt) — xem `.agents/core/creative/README.md` |
+| Video từ nội dung | `python3 scripts/video.py qa <VID-id> --stage script\|video` + xem/nghe MP4. Hai gate riêng `/video approve`; chi tiết `.agents/domains/video/README.md` |
 
 Vòng lặp QA tối đa 2 vòng; vẫn FAIL → dừng, trình bày `⚠️ Remaining issues`.
 

@@ -1,4 +1,6 @@
 ---
+topic: formatting
+mode: extend
 description: Quy định bắt buộc về cấu trúc và định dạng cho mọi bài viết SEO.
 ---
 

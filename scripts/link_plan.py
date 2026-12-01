@@ -45,14 +45,14 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import ROOT, setup_utf8  # noqa: E402
+from _common import ROOT, setup_utf8, PROOT, relp, KB_URL, USER_AGENT, CONTENT_PATH  # noqa: E402
 
-LIVE = ROOT / "knowledge/raw/live"
+LIVE = PROOT / "knowledge/raw/live"
 LIVE_HTML = LIVE / "html"
-CLUSTERS = ROOT / "knowledge/3-seo/strategy/taxonomy.json"
-GSC_PAGES = ROOT / "knowledge/raw/gsc/pages.csv"
-KB = "https://www.dsc.com.vn/kien-thuc/"
-UA = "Mozilla/5.0 (compatible; DSC-content-snapshot/1.0)"
+CLUSTERS = PROOT / "knowledge/3-seo/strategy/taxonomy.json"
+GSC_PAGES = PROOT / "knowledge/raw/gsc/pages.csv"
+KB = KB_URL
+UA = USER_AGENT
 
 
 # ──────────────────────────── data ────────────────────────────
@@ -100,7 +100,7 @@ def cmd_candidates(args) -> None:
     for s, n in missing.most_common():
         st, final, art = resolve(KB + s)
         kind = ("DANH MỤC" if not art and final.rstrip("/") == (KB + s).rstrip("/") else
-                "CHẾT→/kien-thuc" if final.rstrip("/") + "/" == KB else
+                f"CHẾT→{CONTENT_PATH}" if final.rstrip("/") + "/" == KB else
                 "REDIRECT" if slug_of(final) != s else ("OK-ngoài-sitemap" if art else "?"))
         print(f"- {s} ×{n} [{kind}] {st} → {final}")
         for l in kt:
@@ -338,7 +338,7 @@ def cmd_build(args) -> None:
                                                    ensure_ascii=False).replace("</", "<\\/"))
     out.write_text(page, encoding="utf-8")
     n = sum(len(a["items"]) for a in arts)
-    print(f"✓ {out.resolve().relative_to(ROOT)} — {len(arts)} bài, {n} block, {sum(len(i['links']) for a in arts for i in a['items'])} thay đổi"
+    print(f"✓ {relp(out)} — {len(arts)} bài, {n} block, {sum(len(i['links']) for a in arts for i in a['items'])} thay đổi"
           + (f", {len(errors)} lỗi" if errors else ""))
     if errors:
         sys.exit(1)

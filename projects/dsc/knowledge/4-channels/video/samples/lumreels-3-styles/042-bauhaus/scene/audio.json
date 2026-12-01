@@ -1,0 +1,28 @@
+{
+  "music": {
+    "style": "playful",
+    "gain": -18
+  },
+  "sfx": [
+    {
+      "name": "stamp",
+      "t": 0.8,
+      "gain": -6
+    },
+    {
+      "name": "stamp",
+      "t": 4.8,
+      "gain": -6
+    },
+    {
+      "name": "stamp",
+      "t": 8.8,
+      "gain": -6
+    },
+    {
+      "name": "stamp",
+      "t": 12.8,
+      "gain": -6
+    }
+  ]
+}

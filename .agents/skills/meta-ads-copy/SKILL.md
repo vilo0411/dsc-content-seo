@@ -1,6 +1,7 @@
 ---
 name: meta-ads-copy
 description: Viết biến thể ad copy Meta (primary text / headline / description) + creative brief từ ads brief đã duyệt; QA bằng mkt_lint + Compliance Reviewer. Không đẩy lên Meta.
+model: sonnet
 ---
 
 # /meta-ads-copy <job|brief> [--variants N] [--frameworks PAS,Proof,…]

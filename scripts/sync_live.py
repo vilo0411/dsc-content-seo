@@ -46,18 +46,17 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = Path(__file__).resolve().parents[1]
-SITEMAP_CACHE = ROOT / ".agents/skills/link/scripts/sitemap-cache.json"
-CLUSTERS = ROOT / "knowledge/3-seo/strategy/taxonomy.json"
-OUT = ROOT / "knowledge/raw/live"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import PROOT, relp, HOST, KB_URL, CONTENT_PATH, CTA_PATH, USER_AGENT, SITEMAP_CACHE, domain_re  # noqa: E402  (active project root)
+CLUSTERS = PROOT / "knowledge/3-seo/strategy/taxonomy.json"
+OUT = PROOT / "knowledge/raw/live"
 HTML_DIR = OUT / "html"
 PAGES_CSV = OUT / "pages.csv"
 LINKS_CSV = OUT / "links.csv"
 META = OUT / "_meta.json"
 
-HOST = "https://www.dsc.com.vn"
-KB = HOST + "/kien-thuc/"
+KB = KB_URL
 CONTENT_CLASS = "COSVFIRFRK"  # hashed by the site build — structural fallback below if it changes
-USER_AGENT = "Mozilla/5.0 (compatible; DSC-content-snapshot/1.0)"
 
 PAGE_FIELDS = ["slug", "title", "words", "out_kt", "out_kt_unique", "out_contextual", "out_xem_them",
                "out_cta", "out_external", "in_kt", "in_contextual", "sha", "last_changed"]
@@ -230,14 +229,14 @@ def canon(href: str) -> str | None:
     elif href.startswith("/"):
         href = HOST + href
     href = href.split("#")[0].split("?")[0]
-    href = re.sub(r"^https?://(www\.)?dsc\.com\.vn", HOST, href)
+    href = re.sub(domain_re(), HOST, href)
     return href.rstrip("/") if href != HOST + "/" else href
 
 
 def classify(url: str, xem: bool) -> str:
     if not url.startswith(HOST):
         return "external"
-    if url == HOST + "/mo-tai-khoan" or url.startswith(HOST + "/mo-tai-khoan/"):
+    if CTA_PATH and (url == HOST + CTA_PATH or url.startswith(HOST + CTA_PATH + "/")):
         return "cta"
     if url.startswith(KB):
         return "xem-them" if xem else "contextual"
@@ -279,7 +278,7 @@ def write_csv(path: Path, fields: list[str], rows: list[dict]) -> None:
 
 def sitemap_urls() -> list[str]:
     data = json.loads(SITEMAP_CACHE.read_text(encoding="utf-8"))
-    urls = {u.rstrip("/") for u in (data["urls"] if isinstance(data, dict) else data) if "/kien-thuc/" in u}
+    urls = {u.rstrip("/") for u in (data["urls"] if isinstance(data, dict) else data) if CONTENT_PATH in u}
     # Cluster members are tracked even when the CMS left them out of the sitemap
     # (e.g. huong-dan-mo-tai-khoan-chung-chi-quy) — otherwise the audit can't see them.
     if CLUSTERS.exists():
@@ -427,12 +426,12 @@ def load_sf(path: Path) -> dict[str, str]:
         if not col:
             sys.exit(f"{path}: không thấy cột 'Extractor …' (custom extraction HTML)")
         for r in reader:
-            if "/kien-thuc/" in r.get("Address", "") and r.get(col):
+            if CONTENT_PATH in r.get("Address", "") and r.get(col):
                 out[r["Address"].rstrip("/")] = r[col]
     return out
 
 
-FINALIZED = ROOT / "knowledge/3-seo/content/3-finalized"
+FINALIZED = PROOT / "knowledge/3-seo/content/3-finalized"
 
 
 def compare(slug: str) -> int:
@@ -449,7 +448,7 @@ def compare(slug: str) -> int:
     if not snap.exists():
         sys.exit(f"Chưa có snapshot — chạy: python scripts/sync_live.py --only {slug}")
     if final is None:
-        print(f"Không có Final-*.md cho '{slug}' — bài chỉ có trên live, lấy {snap.relative_to(ROOT)} làm bản gốc.")
+        print(f"Không có Final-*.md cho '{slug}' — bài chỉ có trên live, lấy {relp(snap)} làm bản gốc.")
         return 0
     md = final.read_text(encoding="utf-8")
     md_links = {canon(u) for u in re.findall(r"\]\((https?://[^)\s]+)", md) + re.findall(r'href="([^"]+)"', md)}
@@ -477,7 +476,7 @@ def compare(slug: str) -> int:
     for u in removed:
         print(f"  - {u}")
     if added or ratio < 0.9:
-        print(f"\n→ Bản gốc để optimize = live: {snap.relative_to(ROOT)} (Final đã cũ).")
+        print(f"\n→ Bản gốc để optimize = live: {relp(snap)} (Final đã cũ).")
     return 0
 
 

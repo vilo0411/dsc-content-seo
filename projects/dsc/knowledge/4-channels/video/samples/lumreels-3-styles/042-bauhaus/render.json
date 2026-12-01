@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "file": "/Users/nguyenvietloc/Documents/dsc-content-seo/projects/dsc/knowledge/4-channels/video/samples/lumreels-3-styles/042-bauhaus/out.mp4",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "15.000000"
+    }
+  },
+  "audio": {
+    "ok": true,
+    "lufs": -13.54,
+    "truePeak": -1.49,
+    "lra": 4.3,
+    "warnings": []
+  }
+}

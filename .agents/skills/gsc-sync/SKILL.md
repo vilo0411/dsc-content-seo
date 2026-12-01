@@ -1,6 +1,7 @@
 ---
 name: gsc-sync
 description: "Đồng bộ Google Search Console (ưu tiên SEO Dashboard MCP) → knowledge/3-seo/strategy/gsc-opportunities.md: keyword ngủ quên, CTR thấp, trang tụt. Dùng khi cần làm mới danh sách cơ hội SEO. Báo cáo KPI tháng thì dùng /analytics-report."
+model: haiku
 ---
 
 # Fetch GSC Data & Opportunity Report
@@ -23,7 +24,7 @@ Sync data từ Google Search Console API, phân tích cơ hội, và xuất báo
 
 ### Bước 1: Fetch GSC Data
 
-**Nguồn A (SEO Dashboard MCP):** gọi 2 lần `query_search_analytics` với `property_url: "sc-domain:dsc.com.vn"`, `page_value: "/kien-thuc/"`, `days: [days]`, `limit: 500`:
+**Nguồn A (SEO Dashboard MCP):** gọi 2 lần `query_search_analytics` với `property_url: "{gsc_property}"`, `page_value: "{content_path}"`, `days: [days]`, `limit: 500`:
 1. `dimensions: ["page"]` → ghi nguyên JSON vào `scratch/dashboard-pages.json` → `python scripts/dashboard_cache.py save pages --file scratch/dashboard-pages.json`
 2. `dimensions: ["page", "query"]` → `scratch/dashboard-pq-all.json` → `python scripts/dashboard_cache.py save page-query --file scratch/dashboard-pq-all.json`
 3. (Tùy chọn) `get_cannibalization` (`days: 90`, `limit: 100`) → `save cannibalization`

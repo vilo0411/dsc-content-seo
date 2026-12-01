@@ -1,6 +1,7 @@
 ---
 name: ads-review
 description: Đọc hiệu quả quảng cáo Meta (account / campaign / job), chẩn đoán theo phễu, đề xuất việc cần làm. Read-only — không sửa campaign.
+model: sonnet
 ---
 
 # /ads-review [job|campaign_id|account] [--days 7|14|30]

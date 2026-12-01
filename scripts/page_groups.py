@@ -29,14 +29,13 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from _common import PIPELINE_DIR, ROOT, setup_utf8, unaccent
-
-LIVE_PAGES = ROOT / "knowledge/raw/live/pages.csv"
+from _common import PIPELINE_DIR, ROOT, setup_utf8, unaccent, PROOT, relp, PROJECT_CACHE, CONTENT_PATH
+LIVE_PAGES = PROOT / "knowledge/raw/live/pages.csv"
 LINK_CLUSTERS = PIPELINE_DIR / "strategy/taxonomy.json"
 TICKER_SECTOR = PIPELINE_DIR / "strategy/ticker-sector.csv"
 OVERRIDES = PIPELINE_DIR / "strategy/page-groups-overrides.csv"
 OUT_GROUPS = PIPELINE_DIR / "strategy/page-groups.csv"
-AUDIT_DIR = ROOT / "knowledge/raw/audit"
+AUDIT_DIR = PROOT / "knowledge/raw/audit"
 OUT_AUDIT = PIPELINE_DIR / "strategy/page-audit.csv"
 OUT_REPORT = PIPELINE_DIR / "strategy/group-performance.md"
 
@@ -219,7 +218,7 @@ def read_csv(path: Path) -> list[dict]:
 
 
 def load_symbols() -> set[str]:
-    cache = ROOT / "scripts/market-cache.json"
+    cache = PROJECT_CACHE / "market-cache.json"
     try:
         return set(json.loads(cache.read_text(encoding="utf-8"))["symbols"]["data"])
     except (OSError, KeyError, ValueError):
@@ -334,7 +333,7 @@ def cmd_build(a):
         print(f"-- {len(sel)} bài")
         return 0
     write_csv(OUT_GROUPS, rows, FIELDS)
-    print(f"[OK] {OUT_GROUPS.relative_to(ROOT)} ({len(rows)} bài)")
+    print(f"[OK] {relp(OUT_GROUPS)} ({len(rows)} bài)")
     print_taxonomy(rows)
     return 0
 
@@ -363,7 +362,7 @@ def cmd_taxonomy(a):
 def slug_of(url: str) -> str:
     """Slug of a canonical /kien-thuc/<slug> URL; '' for /en/, nested or other paths."""
     path = re.sub(r"^https?://[^/]+", "", (url or "").strip()).split("?")[0].split("#")[0].rstrip("/")
-    m = re.fullmatch(r"/kien-thuc/([a-z0-9-]+)", path)
+    m = re.fullmatch(re.escape(CONTENT_PATH) + r"([a-z0-9-]+)", path)
     return m.group(1) if m else ""
 
 
@@ -457,7 +456,7 @@ def load_ga4_csv(path: Path) -> dict[str, dict]:
     for r in rows[hi + 1:]:
         if len(r) <= pcol:
             continue
-        s = slug_of("/" + r[pcol].lstrip("/")) if "/kien-thuc/" in r[pcol] else ""
+        s = slug_of("/" + r[pcol].lstrip("/")) if CONTENT_PATH in r[pcol] else ""
         if not s:
             continue
         sess = num(r[cols["sessions"]]) if cols["sessions"] is not None else 0
@@ -586,9 +585,9 @@ def cmd_report(a):
                        "section", "pipeline", "action"]
     rows.sort(key=lambda r: (sg_key(r["subgroup"]), -float(r["priority"])))
     write_csv(OUT_AUDIT, rows, fields)
-    print(f"[OK] {OUT_AUDIT.relative_to(ROOT)} ({len(rows)} bài)")
+    print(f"[OK] {relp(OUT_AUDIT)} ({len(rows)} bài)")
     OUT_REPORT.write_text(render_report(rows, d, ga4_src, bool(q), bool(scroll)), encoding="utf-8")
-    print(f"[OK] {OUT_REPORT.relative_to(ROOT)}")
+    print(f"[OK] {relp(OUT_REPORT)}")
     # URLs Google still shows that are not live articles: renamed/deleted slugs (typo variants with ~1 impr are noise)
     orphans = sorted(((s, r) for s, r in gsc.items() if s not in groups
                       and max(r.get("impressions", 0), r.get("prev_impressions", 0)) >= 50),
@@ -686,9 +685,9 @@ def render_report(rows: list[dict], d: Path, ga4_src: str, has_q: bool, has_scro
     by_sg = defaultdict(list)
     for r in rows:
         by_sg[r["subgroup"] or "–"].append(r)
-    L = [f"# Performance theo nhóm bài /kien-thuc",
+    L = [f"# Performance theo nhóm bài {CONTENT_PATH}",
          f"",
-         f"Nguồn: `{d.relative_to(ROOT)}` · GA4: {ga4_src} · ranking query: {'có' if has_q else 'chưa có (thiếu gsc-pq-*.json)'} · "
+         f"Nguồn: `{relp(d)}` · GA4: {ga4_src} · ranking query: {'có' if has_q else 'chưa có (thiếu gsc-pq-*.json)'} · "
          f"sinh bởi `python scripts/page_groups.py report`. Chi tiết từng bài: `knowledge/3-seo/strategy/page-audit.csv`.",
          "",
          "Lưu ý số liệu: GSC 90 ngày so 90 ngày trước. Chỉ số query (top 10, striking) tính trên tối đa 500 cặp page×query "

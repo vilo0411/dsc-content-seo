@@ -1,0 +1,28 @@
+{
+  "music": {
+    "style": "upbeat",
+    "gain": -18
+  },
+  "sfx": [
+    {
+      "name": "typing",
+      "t": 0.8,
+      "gain": -6
+    },
+    {
+      "name": "typing",
+      "t": 4.8,
+      "gain": -6
+    },
+    {
+      "name": "typing",
+      "t": 8.8,
+      "gain": -6
+    },
+    {
+      "name": "typing",
+      "t": 12.8,
+      "gain": -6
+    }
+  ]
+}

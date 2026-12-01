@@ -36,12 +36,13 @@ def main() -> int:
         rel = path.resolve().relative_to(ROOT.resolve()).as_posix()
     except (ValueError, OSError):
         return 0
-    cmd = next((c.format(rel=rel) for pat, c in RULES if pat.match(rel)), None)
+    key = re.sub(r"^projects/[^/]+/", "", rel)  # match project files whatever the active project
+    cmd = next((c.format(rel=rel) for pat, c in RULES if pat.match(key)), None)
     if not cmd:
         return 0
 
     session = re.sub(r"[^\w-]", "", str(data.get("session_id") or "nosession"))[:64]
-    state = Path(tempfile.gettempdir()) / f"dsc-qa-reminder-{session}.txt"
+    state = Path(tempfile.gettempdir()) / f"mkt-qa-reminder-{session}.txt"
     seen = set(state.read_text(encoding="utf-8").splitlines()) if state.exists() else set()
     if rel in seen:
         return 0

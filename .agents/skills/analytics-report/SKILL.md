@@ -1,6 +1,7 @@
 ---
 name: analytics-report
 description: Báo cáo marketing tháng hoặc tuần cho DSC (SEO + GA4 + Google Ads + AI traffic), so kỳ trước, giải thích nguyên nhân và đề xuất việc làm tiếp. Dùng khi cần báo cáo KPI, báo cáo tháng, monthly report, weekly report, lead, CPL, CPA, traffic theo kênh.
+model: sonnet
 ---
 
 # Analytics Report
@@ -8,11 +9,11 @@ description: Báo cáo marketing tháng hoặc tuần cho DSC (SEO + GA4 + Googl
 `/analytics-report [YYYY-MM | YYYY-Www] [--compare ly]` — mặc định: tháng trước, so với tháng liền trước.
 
 ## Bước 0: Context
-1. `.agents/context.md`
+1. `projects/<p>/context.md`
 2. `knowledge/5-analytics/kpi-definitions.md` (công thức + nguồn MCP của từng chỉ số)
 3. Báo cáo kỳ trước trong `knowledge/5-analytics/reports/` nếu có — để nối tiếp việc đã đề xuất.
 
-## Bước 1: Lấy số (SEO Dashboard MCP, `property_url = sc-domain:dsc.com.vn`)
+## Bước 1: Lấy số (SEO Dashboard MCP, `property_url = {gsc_property}`)
 Dùng `start_date`/`end_date` đúng kỳ, `compare_mode=prev_period` (hoặc `same_period_ly` khi `--compare ly`). Gọi song song:
 - `get_data_freshness` — kỳ chưa đủ dữ liệu thì ghi rõ trong báo cáo, không ngoại suy.
 - SEO: `get_overview`, `get_brand_split`, `get_rank_changes`, `get_new_lost_rankings`, `get_pages` (top + giảm mạnh).

@@ -31,15 +31,16 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import LOGS_DIR, ROOT, setup_utf8  # noqa: E402
+from _common import LOGS_DIR, ROOT, setup_utf8, PROOT  # noqa: E402
 
-ACTIVITY_DIR = Path(os.environ.get("DSC_ACTIVITY_DIR") or ROOT / "knowledge/logs/activity")
+ACTIVITY_DIR = Path(os.environ.get("MKT_ACTIVITY_DIR") or os.environ.get("DSC_ACTIVITY_DIR")
+                    or PROOT / "knowledge/logs/activity")
 FIELDS = ("ts", "actor", "domain", "skill", "action", "target", "status_from", "status_to", "path", "result", "note", "src")
-DOMAINS = ("seo", "ads-google", "ads-meta", "social", "email", "landing", "creative", "campaign", "analytics", "market", "system")
+DOMAINS = ("seo", "ads-google", "ads-meta", "social", "email", "landing", "creative", "video", "campaign", "analytics", "market", "system")
 ACTIONS = ("create", "status", "qa", "approve", "publish", "revise", "report", "learn", "sync", "run", "link", "export")
 DOMAIN_LABEL = {"seo": "SEO", "ads-google": "Google Ads", "ads-meta": "Meta Ads", "social": "Social", "email": "Email",
                 "landing": "Landing", "creative": "Creative", "campaign": "Campaign", "analytics": "Analytics",
-                "market": "Thị trường", "system": "Hệ thống"}
+                "market": "Thị trường", "system": "Hệ thống", "video": "Video"}
 # Unit tests import scripts that call emit(); keep the real log clean unless a test opts in.
 FORCE = False
 _actor_cache: str | None = None
@@ -48,7 +49,7 @@ _actor_cache: str | None = None
 def _actor() -> str:
     global _actor_cache
     if _actor_cache is None:
-        name = os.environ.get("DSC_ACTOR", "")
+        name = os.environ.get("MKT_ACTOR") or os.environ.get("DSC_ACTOR", "")
         if not name:
             try:
                 name = subprocess.run(["git", "config", "user.name"], cwd=ROOT, capture_output=True, text=True,
@@ -63,10 +64,19 @@ def _rel(path) -> str:
     if not path:
         return ""
     p = Path(path)
+    cands = [p.absolute()]
     try:
-        return p.resolve().relative_to(ROOT).as_posix()
-    except (ValueError, OSError):
-        return p.as_posix()
+        cands.append(p.resolve())
+    except OSError:
+        pass
+    for c in cands:  # module globals (not _common.rel) so tests can point PROOT / ROOT at a temp dir
+        for base in (PROOT, ROOT):
+            for b in {base, base.resolve()}:
+                try:
+                    return c.relative_to(b).as_posix()
+                except ValueError:
+                    continue
+    return p.as_posix()
 
 
 def _file_for(ts: str) -> Path:
@@ -132,7 +142,7 @@ def recent_has(path, minutes: int = 10) -> bool:
 # ─────────────────────────── path → domain ───────────────────────────
 
 CAMPAIGN_RE = re.compile(r"knowledge/6-campaigns/(CMP-[^/]+)/(?:([^/]+)/)?")
-CAMPAIGN_CH = {"social": "social", "ads": "ads-meta", "landing": "landing", "seo": "seo", "email": "email"}
+CAMPAIGN_CH = {"social": "social", "ads": "ads-meta", "landing": "landing", "seo": "seo", "email": "email", "video": "video"}
 
 
 def classify(path) -> tuple[str, str] | None:
@@ -145,6 +155,7 @@ def classify(path) -> tuple[str, str] | None:
         return CAMPAIGN_CH.get(m.group(2) or "", "campaign"), m.group(1)
     stem = Path(rel).stem
     for prefix, dom in (("knowledge/4-channels/ads/", "ads-google"), ("knowledge/4-channels/email/", "email"),
+                        ("knowledge/4-channels/video/", "video"),
                         ("knowledge/4-channels/landing/", "landing"), ("knowledge/4-channels/social/", "social"),
                         ("knowledge/5-analytics/", "analytics"), ("knowledge/2-market/", "market"),
                         ("knowledge/3-seo/content/", "seo")):
@@ -168,8 +179,8 @@ LEDGER_STAGES = (("outline", "approve", "Outline-Approved", "approve"), ("gate2"
 def _git_added() -> dict[str, str]:
     """repo path → date the file was first committed (one git call). Empty when git is unavailable."""
     try:
-        out = subprocess.run(["git", "log", "--diff-filter=A", "--name-only", "--format=@%as", "--", "knowledge"],
-                             cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=60).stdout
+        out = subprocess.run(["git", "log", "--relative", "--diff-filter=A", "--name-only", "--format=@%as", "--", "knowledge"],
+                             cwd=PROOT, capture_output=True, text=True, encoding="utf-8", timeout=60).stdout
     except Exception:
         return {}
     added, day = {}, ""
@@ -214,7 +225,7 @@ def _backfill_events() -> list[dict]:
                     add(ts=r["date"][:10] + "T00:00:00", domain="seo", action="qa", target=r.get("slug", ""),
                         skill="qa_lint", result=f"score {r.get('score', '')}", path="knowledge/3-seo/logs/qa-score-log.csv")
 
-    camp = ROOT / "knowledge/6-campaigns"
+    camp = PROOT / "knowledge/6-campaigns"
     for log in camp.glob("CMP-*/**/creatives/generate-log.jsonl"):
         job = log.relative_to(camp).parts[0]
         for line in log.read_text(encoding="utf-8").splitlines():
@@ -237,8 +248,8 @@ def _backfill_events() -> list[dict]:
                     note=f"v{a.get('v', '')} {', '.join(map(str, a.get('ids') or []))}", path=design)
 
     # Output files with no log of their own: one "create" event at the file's Created:/mtime date.
-    roots = [camp, ROOT / "knowledge/4-channels/ads", ROOT / "knowledge/4-channels/email",
-             ROOT / "knowledge/4-channels/landing", ROOT / "knowledge/5-analytics", ROOT / "knowledge/2-market"]
+    roots = [camp, PROOT / "knowledge/4-channels/ads", PROOT / "knowledge/4-channels/email",
+             PROOT / "knowledge/4-channels/landing", PROOT / "knowledge/5-analytics", PROOT / "knowledge/2-market"]
     added = _git_added()
     for base in roots:
         for f in base.rglob("*.md"):

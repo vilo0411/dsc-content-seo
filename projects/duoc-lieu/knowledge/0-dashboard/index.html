@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bảng điều hành Marketing — Thư Viện Dược Liệu</title>
+<style>
+/* Brand: knowledge/1-brand/DESIGN.md — Plus Jakarta Sans; gunmetal / pine teal on white, lime for marks only, no red */
+@font-face{font-family:"Plus Jakarta Sans";src:url("../1-brand/assets/fonts/PlusJakartaSans-VF.ttf") format("truetype");font-weight:200 800;font-display:swap}
+:root{--gunmetal:#272D2B;--pine:#1D4130;--lime:#2AD03D;--emerald:#1BBE72;--mint:#8CFFCC;--ink2:#4A524F;--ink3:#666F6C;--line:#DCE5E0;--track:#E8F0EC;--neutral:#B9C3BF;--mint50:#F2FBF6;--mint100:#DDF7EA}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 "Plus Jakarta Sans","Be Vietnam Pro",system-ui,sans-serif;color:var(--gunmetal);background:#fff}
+.wrap{max-width:1320px;margin:0 auto;padding:0 28px 56px}
+header{display:flex;align-items:center;gap:16px;padding:18px 0 14px;border-bottom:1px solid var(--line)}
+header img{height:30px}header h1{font-size:20px;font-weight:700;margin:0}header .gen{margin-left:auto;color:var(--ink3);font-size:13px;text-align:right}
+nav{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:22px;overflow-x:auto}
+nav a{padding:12px 14px;color:var(--ink3);text-decoration:none;font-weight:600;font-size:14px;border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
+nav a.on{color:var(--pine);border-bottom-color:var(--lime)}nav a:hover{color:var(--gunmetal)}
+h2{font-size:18px;font-weight:700;margin:0 0 4px}h3{font-size:15px;font-weight:700;margin:18px 0 6px}
+p.lead{color:var(--ink3);margin:0 0 14px;font-size:14px}
+a{color:var(--pine)}code{font-family:ui-monospace,Consolas,monospace;font-size:12.5px;background:var(--track);padding:1px 5px;border-radius:4px}
+.panel[hidden]{display:none}
+section.blk{margin-bottom:34px}
+.data{font-size:13px;color:var(--ink3);margin-bottom:18px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:10px;margin-bottom:30px}
+.kpi{padding:14px 18px;border-left:1px solid var(--line)}.kpi:first-child{border-left:0}
+.kpi .v{font-size:26px;font-weight:700;line-height:1.2}.kpi .l{color:var(--ink3);font-size:13px}
+@media(max-width:900px){.kpis{grid-template-columns:1fr 1fr}.kpi:nth-child(3){border-left:0}.grid2{grid-template-columns:1fr!important}}
+.up{color:var(--pine);font-weight:600}.down{color:var(--ink2);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-size:12px;font-weight:600;color:var(--ink3);text-transform:uppercase;letter-spacing:.03em;padding:8px 10px;border-bottom:1px solid var(--line)}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td .sub{display:block;color:var(--ink3);font-size:12.5px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--mint100);color:var(--gunmetal);white-space:nowrap}
+.t-core{background:var(--pine);color:#fff}.t-outer{background:var(--mint100)}.t-trust{background:var(--track)}.t-off{background:#fff;border:1px solid var(--neutral);color:var(--ink3)}
+.t-old{background:#fff;border:1px solid var(--gunmetal)}
+.age{color:var(--ink3);font-size:12.5px;white-space:nowrap}.age.old{color:var(--gunmetal);font-weight:600}
+button{font:inherit;font-size:12.5px;font-weight:600;padding:4px 11px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--pine);cursor:pointer;white-space:nowrap}
+button:hover{border-color:var(--pine)}button.done{background:var(--mint100);border-color:var(--mint100)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.note{background:var(--mint50);border-left:3px solid var(--pine);padding:10px 14px;font-size:13.5px;margin:10px 0}
+.note ul{margin:4px 0;padding-left:18px}
+.bars{width:130px}.bars i{display:block;height:6px;border-radius:3px;margin:3px 0;background:var(--track);position:relative}
+.bars i b{display:block;height:100%;border-radius:3px}.bars .c b{background:var(--neutral)}.bars .k b{background:var(--lime)}
+.more{margin-top:8px}
+.pos{border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:18px}.pos div{margin:3px 0}.pos b{display:inline-block;min-width:170px}
+/* legacy panels */
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+input[type=search],select{font:inherit;font-size:14px;padding:7px 11px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--gunmetal)}input[type=search]{width:min(440px,90%)}
+label{font-size:14px}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:300px;overflow:auto;background:var(--mint50);padding:10px;font-size:12.5px}
+summary{cursor:pointer;color:var(--pine);font-size:13px}#files td{overflow-wrap:anywhere}
+.ap{border:1px solid var(--line);border-radius:10px;margin:10px 0}.ap>header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 16px;cursor:pointer;border:0}
+.ap>header b{font-size:15px}.ap .meta{color:var(--ink3);font-size:13px}.ap .bar{display:flex;flex-wrap:wrap;gap:8px;padding:0 16px 12px}
+.ap .bar button.on{background:var(--pine);color:#fff;border-color:var(--pine)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:10px;padding:14px 18px}.card h3{margin:0 0 2px;display:flex;gap:8px;align-items:baseline}.card h3 a{text-decoration:none;color:var(--gunmetal)}
+.card .mt{display:flex;flex-wrap:wrap;gap:6px 16px;margin:8px 0;font-size:13px;color:var(--ink3)}.card .mt b{color:var(--gunmetal);font-size:15px;margin-right:3px}
+.card ul{margin:6px 0 0;padding-left:18px;font-size:13px}.card li{overflow-wrap:anywhere}
+.d-seo{background:var(--pine);color:#fff}.d-campaign{background:var(--gunmetal);color:#fff}
+.doc{border-top:1px solid var(--line);padding:8px 28px 24px;max-height:75vh;overflow:auto}.doc img{max-width:100%}.doc table{margin:10px 0}.doc td,.doc th{border:1px solid var(--line)}.doc pre{max-height:none}mark{background:var(--mint)}
+</style>
+<div class="wrap">
+<header><img src="../1-brand/assets/logos/logo-for-light-bg.png" alt="Thư Viện Dược Liệu" onerror="this.remove()"><h1>Bảng điều hành Marketing</h1><a class="gen" href="../../../../portfolio/index.html">← mọi project</a><div class="gen" id="gen"></div></header>
+<nav id="tabs"><a href="#today">Hôm nay</a><a href="#approve">Chờ duyệt</a><a href="#channels">Kênh</a><a href="#activity">Hoạt động</a><a href="#strategy">Chiến lược</a><a href="#work">Công việc</a><a href="#library">Tài liệu</a><a href="../3-seo/strategy/topical-map.html">Topical map ↗</a><a href="cms.html">HTML CMS ↗</a></nav>
+
+<div class="panel" id="p-today">
+ <div class="data" id="fresh"></div>
+ <div class="kpis" id="kpis"></div>
+ <section class="blk"><h2>Cần làm</h2><p class="lead">Sắp theo mức gấp, trong mỗi nhóm việc để lâu nhất lên trước. Ngày lấy từ <code>Created</code> / <code>Updated</code> trong YAML của file (không có thì lấy ngày sửa file).</p>
+  <table><thead><tr><th>Việc</th><th>Bài</th><th>Cập nhật</th><th></th></tr></thead><tbody id="todo"></tbody></table>
+  <div class="more" id="todomore"></div></section>
+ <section class="blk" id="cleanup"></section>
+ <div class="grid2">
+  <section class="blk"><h2>Clicks theo cụm /kien-thuc/</h2><p class="lead" id="mvlead"></p><table id="moves"></table></section>
+  <section class="blk"><h2>Mất clicks nhiều nhất</h2><p class="lead">Bài có nhãn rank-drop, so với 90 ngày trước.</p><table id="drops"></table></section>
+ </div>
+ <section class="blk"><h2>Làm lại bài cũ</h2><p class="lead" id="qlead"></p>
+  <table><thead><tr><th>Bài</th><th>Việc</th><th>Cụm</th><th class="n">Ưu tiên</th><th>Lý do</th><th></th></tr></thead><tbody id="queue"></tbody></table></section>
+</div>
+
+<div class="panel" id="p-approve" hidden>
+ <h2>Chờ duyệt</h2><p class="lead">Proposal, outline và bản viết lại đang chờ <code>/approve</code>. Bấm vào bài để đọc ngay tại đây.</p>
+ <div class="toolbar"><input id="aq" type="search" placeholder="Tìm slug, từ khóa, đợt, nội dung…" aria-label="Tìm bài chờ duyệt"><select id="agate" aria-label="Gate"><option value="">Mọi trạng thái</option><option value="Gate 1">Gate 1</option><option value="Gate 2">Gate 2</option><option value="Đang làm">Đang làm (chưa tới gate)</option></select><label><input id="abody" type="checkbox"> Tìm cả trong nội dung</label><label><input id="arecent" type="checkbox"> Chỉ bài cập nhật trong 30 ngày</label></div>
+ <p id="acount" aria-live="polite" class="lead"></p><div id="approvals"></div>
+</div>
+
+<div class="panel" id="p-channels" hidden>
+ <h2>Kênh</h2><p class="lead">Mỗi kênh một thẻ: đang làm gì, chờ duyệt gì, hoạt động gần nhất. Số hoạt động lấy từ <code>knowledge/logs/activity/</code>; bấm vào tên kênh để lọc tab Hoạt động.</p>
+ <div class="cards" id="cards"></div>
+</div>
+
+<div class="panel" id="p-activity" hidden>
+ <h2>Hoạt động</h2><p class="lead">Mọi việc của mọi kênh, mới nhất ở trên. Script tự ghi khi đổi trạng thái / QA / duyệt / xuất CMS; skill làm tay ghi bằng <code>python scripts/activity_log.py add …</code>. Dòng <i>backfill</i> là lịch sử dựng lại từ ledger và log cũ.</p>
+ <div class="kpis" id="akpis"></div>
+ <div class="toolbar"><input id="evq" type="search" placeholder="Tìm slug, job, ghi chú…" aria-label="Tìm hoạt động"><select id="evdom" aria-label="Kênh"><option value="">Mọi kênh</option></select><select id="evact" aria-label="Loại việc"><option value="">Mọi loại việc</option></select><select id="evwho" aria-label="Người làm"><option value="">Mọi người</option></select><select id="evdays" aria-label="Khoảng ngày"><option value="7">7 ngày</option><option value="30" selected>30 ngày</option><option value="90">90 ngày</option><option value="180">180 ngày</option></select><label><input id="evbf" type="checkbox" checked> Gồm lịch sử backfill</label></div>
+ <p id="evcount" aria-live="polite" class="lead"></p>
+ <table><thead><tr><th>Thời gian</th><th>Kênh</th><th>Việc</th><th>Đối tượng</th><th>Chi tiết</th><th>Người</th></tr></thead><tbody id="events"></tbody></table>
+ <div class="more" id="evmore"></div>
+</div>
+
+<div class="panel" id="p-strategy" hidden>
+ <h2>Chiến lược nội dung</h2><p class="lead">Một nơi sửa cho mỗi phần: định vị ở <code>knowledge/1-brand/profile.md</code> §0 · khu vực site và cụm ở <code>knowledge/3-seo/strategy/taxonomy.json</code> (<code>site</code>, <code>topics</code>) · thuật ngữ ở <a href="../README.md">knowledge/README.md</a>. Bản đồ trực quan: <a href="../3-seo/strategy/topical-map.html">Topical map</a>.</p>
+ <div class="pos" id="pos"></div>
+ <div id="warns"></div>
+ <h3>Khu vực trên duoclieu.nguyenvietloc.com</h3><p class="lead" id="sitelead"></p>
+ <table><thead><tr><th>Khu vực</th><th>Vai trò</th><th class="n">Clicks</th><th class="n">So kỳ trước</th><th class="n">% site</th><th class="n">URL</th><th>Ghi chú</th></tr></thead><tbody id="site"></tbody></table>
+ <h3>Cụm /kien-thuc/</h3><p class="lead">Thanh xám = % clicks, thanh xanh = % key events (xem trang MTK + điền form + gửi form). Core nên có thanh xanh dài; Outer kéo traffic và phải dẫn về trang ở cột "Dẫn về".</p>
+ <table><thead><tr><th>Cụm</th><th>Vai trò</th><th>Thực thể</th><th>Clicks / key events</th><th class="n">Clicks</th><th class="n">Qua pipeline</th><th class="n">Thuộc tính</th><th>Dẫn về</th></tr></thead><tbody id="strat"></tbody></table>
+ <div class="note" style="margin-top:18px"><b>Vai trò:</b> <span class="tag t-core">core</span> trang chuyển đổi / phục vụ khách · <span class="tag t-outer">outer</span> kéo traffic, xây thẩm quyền, phải dẫn về Core · <span class="tag t-trust">trust</span> chứng minh brand là ai · <span class="tag t-off">off</span> ngoài định vị: giữ bài đang có traffic, không viết thêm, không xoá.</div>
+</div>
+
+<div class="panel" id="p-work" hidden>
+ <h2>Công việc và tiến độ</h2><p class="lead">Nhịp: đầu tháng báo cáo → ads → cơ hội SEO → kế hoạch bài · mỗi bài outline → draft → duyệt → CMS → link → syndicate · hằng tuần /weekly + /competitor-watch.</p>
+ <div class="note" id="freshness"></div>
+ <div class="toolbar"><input id="q" type="search" placeholder="Tìm tên đợt, slug, trạng thái…" aria-label="Tìm công việc"><select id="group" aria-label="Nhóm việc"><option value="">Tất cả nhóm</option></select><label><input id="remaining" type="checkbox"> Ẩn đợt đạt trong snapshot</label></div>
+ <p id="count" aria-live="polite" class="lead"></p>
+ <table><thead><tr><th>Công việc</th><th>Trạng thái</th><th>Bằng chứng</th><th>Bước tiếp theo</th></tr></thead><tbody id="tasks"></tbody></table>
+</div>
+
+<div class="panel" id="p-library" hidden>
+ <h2>Tài liệu</h2><p class="lead">Internal link, stale, content audit, QA, GSC, ledger, báo cáo cũ và HTML CMS.</p>
+ <div class="toolbar"><input id="fq" type="search" placeholder="Tìm đường dẫn hoặc tên file…" aria-label="Tìm file"><label><input id="archive" type="checkbox"> Hiện tài liệu lưu trữ</label></div>
+ <p id="filecount" aria-live="polite" class="lead"></p><table><thead><tr><th>Nhóm</th><th>Tài liệu / đường dẫn</th></tr></thead><tbody id="files"></tbody></table>
+</div>
+</div>
+<script>
+const D={"generated_at": "2026-11-29T09:35:11+07:00", "snapshot": "Không rõ", "snapshot_mode": null, "tasks": [{"name": "Theo dõi đối thủ", "group": "Đối thủ", "source": "knowledge/2-market/competitors/competitors.json", "state": "Chưa chạy tuần này", "evidence": "Báo cáo gần nhất: chưa có · 0 bài mới của đối thủ tuần 2026-W48.", "next_step": "/competitor-watch (competitor_watch.py run → report), rồi đưa chủ đề \"Thư Viện Dược Liệu chưa có\" vào /keyword-plan."}, {"name": "Báo cáo tháng 2026-10", "group": "Đo lường", "source": "knowledge/5-analytics/kpi-definitions.md", "state": "Đến hạn", "evidence": "Lead, CPL SEO, CPA Ads theo kpi-definitions.md.", "next_step": "/analytics-report 2026-10"}, {"name": "Bản nháp kênh khác chờ duyệt", "group": "Kênh khác", "source": "knowledge/4-channels/README.md", "state": "Đạt trong snapshot", "evidence": "Ads / email / landing / social có Status: Draft.", "next_step": "Duyệt → đổi Status: Approved; agent không tự đăng / gửi.", "details": ""}, {"name": "Bản Final chưa ghi nhận live", "group": "Sau publish", "source": "knowledge/3-seo/logs/publish-ledger.csv", "state": "Không có mục thiếu mốc", "evidence": "0 bài thiếu mốc first_live trong ledger; seed là mốc nhập lịch sử.", "next_step": "Đối chiếu CMS, publish rồi sync; Finalized chưa có nghĩa là đã lên web.", "details": ""}, {"name": "Bài live chưa ghi nhận backfill", "group": "Sau publish", "source": "knowledge/3-seo/logs/publish-ledger.csv", "state": "Không có mục thiếu mốc", "evidence": "0 bài thiếu mốc backfill_done trong ledger; seed là mốc nhập lịch sử.", "next_step": "Gom backfill bằng /weekly, xác minh rồi ghi nhận vào ledger.", "details": ""}, {"name": "Bài live chưa ghi nhận kiểm tra GSC", "group": "Sau publish", "source": "knowledge/3-seo/logs/publish-ledger.csv", "state": "Không có mục thiếu mốc", "evidence": "0 bài thiếu mốc gsc_checked trong ledger; seed là mốc nhập lịch sử.", "next_step": "Chạy /weekly để lọc bài đến hạn 28–56 ngày; danh sách này gồm cả bài chưa đến hạn.", "details": ""}, {"name": "Content audit: xóa / sửa / gộp", "group": "Content audit", "source": "knowledge/3-seo/content/audits/content-audit-2026-11-05/tracker.html", "state": "Tiến độ ở trình duyệt", "evidence": "Tracker lưu localStorage và có Xuất/Nhập tiến độ; chưa có bản xuất chung trong repo.", "next_step": "Mở tracker trên trình duyệt đã dùng; xuất tiến độ để đối chiếu. Chưa suy ra hoàn tất từ file báo cáo."}, {"name": "Registry bài viết", "group": "Dữ liệu", "source": "knowledge/3-seo/strategy/pages.csv", "state": "Đạt trong snapshot", "evidence": "166 URL · 165 live · 1 bài Final chờ đăng · 0 Finalized không có file Final · 0 key chính trùng · 0 chưa có cluster.", "next_step": "Chờ đăng: xem mục \"Chờ publish\" của weekly_review.py. Lỗi dữ liệu: python scripts/registry.py check → sửa slug / status / cluster; trùng key → cân nhắc gộp (301).", "details": "chờ đăng: ky-thuat-trong-actiso"}, {"name": "Backlog có trạng thái lệch nguồn chính", "group": "Dữ liệu tiến độ", "source": "knowledge/3-seo/strategy/sprint-backlog.md", "state": "Không thấy lệch ở từ khóa khớp chính xác", "evidence": "0 từ khóa khớp chính xác nhưng khác trạng thái. Nguồn trạng thái bài: strategy/pages.csv (topic_status.py).", "next_step": "Tra trạng thái bằng python scripts/topic_status.py \u003cslug>; backlog cũ chỉ để tham khảo.", "details": ""}], "catalog": [{"path": "knowledge/3-seo/strategy/Keyword_Mindmap_Structured.xlsx", "name": "Keyword_Mindmap_Structured.xlsx", "group": "SEO strategy", "archived": false}, {"path": "knowledge/3-seo/strategy/anchor-index.md", "name": "anchor-index.md", "group": "SEO strategy", "archived": false}, {"path": "knowledge/3-seo/strategy/pages.csv", "name": "pages.csv", "group": "SEO strategy", "archived": false}, {"path": "knowledge/3-seo/strategy/published-content-index.md", "name": "published-content-index.md", "group": "SEO strategy", "archived": false}, {"path": "knowledge/3-seo/strategy/rules-summary.md", "name": "rules-summary.md", "group": "SEO strategy", "archived": false}, {"path": "knowledge/3-seo/strategy/sprint-backlog.md", "name": "sprint-backlog.md", "group": "SEO strategy", "archived": false}, {"path": "knowledge/3-seo/strategy/taxonomy.json", "name": "taxonomy.json", "group": "SEO strategy", "archived": false}, {"path": "knowledge/3-seo/strategy/topical-map-duoc-lieu.csv", "name": "topical-map-duoc-lieu.csv", "group": "SEO strategy", "archived": false}, {"path": "knowledge/3-seo/strategy/topical_map_analysis.md", "name": "topical_map_analysis.md", "group": "SEO strategy", "archived": false}, {"path": "knowledge/3-seo/logs/progress-log.md", "name": "progress-log.md", "group": "Log", "archived": false}, {"path": "knowledge/3-seo/logs/revision-log.md", "name": "revision-log.md", "group": "Log", "archived": false}, {"path": "knowledge/3-seo/logs/site-sync.json", "name": "site-sync.json", "group": "Log", "archived": false}, {"path": "knowledge/2-market/competitor-landscape.md", "name": "competitor-landscape.md", "group": "Thị trường & đối thủ", "archived": false}, {"path": "knowledge/2-market/competitors/competitors.json", "name": "competitors.json", "group": "Thị trường & đối thủ", "archived": false}, {"path": "knowledge/logs/activity/2026-11.jsonl", "name": "2026-11.jsonl", "group": "Log", "archived": false}, {"path": "knowledge/3-seo/strategy/pages.csv", "name": "pages.csv", "group": "Nội dung", "archived": false}, {"path": "knowledge/3-seo/strategy/sprint-backlog.md", "name": "sprint-backlog.md", "group": "Nội dung", "archived": false}, {"path": "knowledge/0-dashboard/cms.html", "name": "cms.html", "group": "Nội dung", "archived": false}], "stats": {"in_progress": 0, "competitor_new": 0, "channel_drafts": 0, "approvals": 0, "channel_pending": 0}, "activity_recent": [{"ts": "2026-11-29T09:31:42", "actor": "Lộc Nguyễn", "domain": "seo", "skill": "site_sync", "action": "sync", "target": "benh-kham-la", "path": "knowledge/3-seo/logs/site-sync.json", "note": "pull 1 bài"}, {"ts": "2026-11-29T09:31:32", "actor": "Lộc Nguyễn", "domain": "seo", "skill": "site_sync", "action": "sync", "target": "benh-kham-la", "path": "knowledge/3-seo/logs/site-sync.json", "note": "pull 1 bài"}, {"ts": "2026-11-29T09:31:20", "actor": "Lộc Nguyễn", "domain": "seo", "skill": "site_sync", "action": "publish", "target": "benh-kham-la", "path": "knowledge/3-seo/logs/site-sync.json", "note": "push 1 bài"}, {"ts": "2026-11-29T09:29:30", "actor": "Lộc Nguyễn", "domain": "seo", "skill": "qa_gate", "action": "qa", "target": "benh-kham-la", "path": "knowledge/3-seo/content/3-finalized/Final-benh-kham-la.md", "result": "FAIL"}, {"ts": "2026-11-29T09:28:50", "actor": "Lộc Nguyễn", "domain": "seo", "skill": "qa_gate", "action": "qa", "target": "benh-kham-la", "path": "knowledge/3-seo/content/3-finalized/Final-benh-kham-la.md", "result": "FAIL"}, {"ts": "2026-11-29T09:28:34", "actor": "Lộc Nguyễn", "domain": "seo", "skill": "site_sync", "action": "sync", "target": "bao-quan-duoc-lieu,benh-dom-la,benh-heo-xanh-heo-vang,benh-kham-la,benh-lo-co-re-thoi-re,benh-moc-suong,benh-moc-xam-muoi-den,benh-nut-than-xi-mu,benh-phan-trang,benh-ri-sat,benh-than-thu,cac-loai-dat", "path": "knowledge/3-seo/logs/site-sync.json", "note": "pull 166 bài"}], "activity_counts": {"seo": {"d7": 6, "d30": 6, "last": "2026-11-29T09:31:42"}}, "channels": [{"domain": "seo", "label": "SEO", "metrics": [["Đang làm", 0], ["Chờ duyệt outline", 0], ["Chờ duyệt bài", 0], ["Live", 165]], "items": [], "more": 0, "d7": 6, "d30": 6, "last": "2026-11-29 09:31", "cmd": "/write · /approve"}, {"domain": "campaign", "label": "Campaign", "metrics": [["Job", 0], ["Chờ duyệt", 0], ["Live", 0], ["Nháp trong job", 0]], "items": [], "more": 0, "d7": 0, "d30": 0, "last": "", "cmd": "/campaign-brief · /mkt-status"}, {"domain": "ads-meta", "label": "Meta Ads", "metrics": [["Nháp chờ duyệt", 0], ["Review", 0]], "items": [], "more": 0, "d7": 0, "d30": 0, "last": "", "cmd": "/ads-brief → /meta-ads-copy · /ads-review"}, {"domain": "ads-google", "label": "Google Ads", "metrics": [["File kênh", 0], ["Nháp", 0]], "items": [], "more": 0, "d7": 0, "d30": 0, "last": "", "cmd": "/ads-audit · /ads-copy"}, {"domain": "email", "label": "Email", "metrics": [["File kênh", 0], ["Nháp", 0]], "items": [], "more": 0, "d7": 0, "d30": 0, "last": "", "cmd": "/email-sequence"}, {"domain": "landing", "label": "Landing", "metrics": [["File kênh", 0], ["Nháp", 0]], "items": [], "more": 0, "d7": 0, "d30": 0, "last": "", "cmd": "/landing · /copy-landing"}, {"domain": "social", "label": "Social", "metrics": [["Syndication", 0], ["Post trong job", 0]], "items": [], "more": 0, "d7": 0, "d30": 0, "last": "", "cmd": "/social-post · /syndicate"}, {"domain": "creative", "label": "Creative", "metrics": [["Bộ creative", 0], ["Lần duyệt", 0]], "items": [], "more": 0, "d7": 0, "d30": 0, "last": "", "cmd": "/creative"}, {"domain": "analytics", "label": "Analytics", "metrics": [["Báo cáo tháng mới nhất", "—"], ["Weekly mới nhất", "—"]], "items": [], "more": 0, "d7": 0, "d30": 0, "last": "", "cmd": "/analytics-report · /weekly"}, {"domain": "market", "label": "Thị trường", "metrics": [["Watch mới nhất", "—"], ["Profile", 0], ["Research", 0]], "items": [], "more": 0, "d7": 0, "d30": 0, "last": "", "cmd": "/competitor-watch · /market-research"}], "channel_pending": [], "approvals": [], "today": {"fresh": {"audit": "", "site": "", "audit_built": "", "serp": ""}, "todo": {"gate1": [], "gate2": [], "doing": [], "cleanup": {"leftovers": [{"file": "knowledge/3-seo/content/1-outlines/Proposal-benh-moc-xam-muoi-den.md", "slug": "benh-moc-xam-muoi-den", "updated": "2026-08-21"}, {"file": "knowledge/3-seo/content/1-outlines/Proposal-benh-nut-than-xi-mu.md", "slug": "benh-nut-than-xi-mu", "updated": "2026-08-21"}, {"file": "knowledge/3-seo/content/1-outlines/Proposal-benh-phan-trang.md", "slug": "benh-phan-trang", "updated": "2026-08-21"}, {"file": "knowledge/3-seo/content/1-outlines/Proposal-benh-ri-sat.md", "slug": "benh-ri-sat", "updated": "2026-08-21"}, {"file": "knowledge/3-seo/content/1-outlines/Proposal-benh-than-thu.md", "slug": "benh-than-thu", "updated": "2026-08-21"}, {"file": "knowledge/3-seo/content/1-outlines/Proposal-cac-loai-dat-trong-cay.md", "slug": "cac-loai-dat-trong-cay", "updated": "2026-08-21"}, {"file": "knowledge/3-seo/content/1-outlines/Proposal-dat-cat-trong-cay-gi.md", "slug": "dat-cat-trong-cay-gi", "updated": "2026-08-21"}, {"file": "knowledge/3-seo/content/1-outlines/Proposal-dat-man-trong-cay-gi.md", "slug": "dat-man-trong-cay-gi", "updated": "2026-08-21"}, {"file": "knowledge/3-seo/content/1-outlines/Proposal-dat-phen-trong-cay-gi.md", "slug": "dat-phen-trong-cay-gi", "updated": "2026-08-21"}, {"file": "knowledge/3-seo/content/1-outlines/Proposal-dat-phu-sa-trong-cay-gi.md", "slug": "dat-phu-sa-trong-cay-gi", "updated": "2026-08-21"}, {"file": "knowledge/3-seo/content/2-drafts/Optimize-benh-phan-trang.md", "slug": "benh-phan-trang", "updated": "2026-08-21"}, {"file": "knowledge/3-seo/content/2-drafts/Optimize-benh-ri-sat.md", "slug": "benh-ri-sat", "updated": "2026-08-21"}, {"file": "knowledge/3-seo/content/2-drafts/Optimize-benh-than-thu.md", "slug": "benh-than-thu", "updated": "2026-08-21"}, {"file": "knowledge/3-seo/content/2-drafts/Optimize-cac-loai-dat-trong-cay.md", "slug": "cac-loai-dat-trong-cay", "updated": "2026-08-21"}, {"file": "knowledge/3-seo/content/2-drafts/Optimize-dat-cat-trong-cay-gi.md", "slug": "dat-cat-trong-cay-gi", "updated": "2026-08-21"}, {"file": "knowledge/3-seo/content/2-drafts/Optimize-dat-man-trong-cay-gi.md", "slug": "dat-man-trong-cay-gi", "updated": "2026-08-21"}, {"file": "knowledge/3-seo/content/2-drafts/Optimize-dat-phen-trong-cay-gi.md", "slug": "dat-phen-trong-cay-gi", "updated": "2026-08-21"}, {"file": "knowledge/3-seo/content/2-drafts/Optimize-dat-phu-sa-trong-cay-gi.md", "slug": "dat-phu-sa-trong-cay-gi", "updated": "2026-08-21"}], "mismatch": []}, "weekly": {"unpublished": [], "backfill": [], "gsc_due": []}, "campaigns": []}, "metrics": {"total": {"clicks": 0, "prev": 0, "impr": 0, "ke": 0, "sess": 0}, "drops": []}, "queue": [], "queue_counts": {}, "strategy": {"positioning": "", "entity": "", "clusters": [], "warnings": [], "site": {"date": "", "start": "", "end": "", "totals": {}, "sections": [], "unmapped": []}}}, "activity": {"events": [{"ts": "2026-11-29T09:31:42", "actor": "Lộc Nguyễn", "domain": "seo", "skill": "site_sync", "action": "sync", "target": "benh-kham-la", "path": "knowledge/3-seo/logs/site-sync.json", "note": "pull 1 bài"}, {"ts": "2026-11-29T09:31:32", "actor": "Lộc Nguyễn", "domain": "seo", "skill": "site_sync", "action": "sync", "target": "benh-kham-la", "path": "knowledge/3-seo/logs/site-sync.json", "note": "pull 1 bài"}, {"ts": "2026-11-29T09:31:20", "actor": "Lộc Nguyễn", "domain": "seo", "skill": "site_sync", "action": "publish", "target": "benh-kham-la", "path": "knowledge/3-seo/logs/site-sync.json", "note": "push 1 bài"}, {"ts": "2026-11-29T09:29:30", "actor": "Lộc Nguyễn", "domain": "seo", "skill": "qa_gate", "action": "qa", "target": "benh-kham-la", "path": "knowledge/3-seo/content/3-finalized/Final-benh-kham-la.md", "result": "FAIL"}, {"ts": "2026-11-29T09:28:50", "actor": "Lộc Nguyễn", "domain": "seo", "skill": "qa_gate", "action": "qa", "target": "benh-kham-la", "path": "knowledge/3-seo/content/3-finalized/Final-benh-kham-la.md", "result": "FAIL"}, {"ts": "2026-11-29T09:28:34", "actor": "Lộc Nguyễn", "domain": "seo", "skill": "site_sync", "action": "sync", "target": "bao-quan-duoc-lieu,benh-dom-la,benh-heo-xanh-heo-vang,benh-kham-la,benh-lo-co-re-thoi-re,benh-moc-suong,benh-moc-xam-muoi-den,benh-nut-than-xi-mu,benh-phan-trang,benh-ri-sat,benh-than-thu,cac-loai-dat", "path": "knowledge/3-seo/logs/site-sync.json", "note": "pull 166 bài"}], "counts": {"seo": {"d7": 6, "d30": 6, "last": "2026-11-29T09:31:42"}}, "labels": {"seo": "SEO", "ads-google": "Google Ads", "ads-meta": "Meta Ads", "social": "Social", "email": "Email", "landing": "Landing", "creative": "Creative", "campaign": "Campaign", "analytics": "Analytics", "market": "Thị trường", "system": "Hệ thống"}, "total": 6}};
+const $=id=>document.getElementById(id);
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d');
+const fmt=n=>Math.round(n||0).toLocaleString('vi-VN');
+const pct=x=>Math.round((x||0)*100)+'%';
+const TODAY=new Date(D.generated_at.slice(0,10));
+const days=d=>d?Math.round((TODAY-new Date(d))/864e5):null;
+function delta(cur,prev){if(!prev)return el('span','age','—');const d=(cur-prev)/prev;return el('span',d>=0?'up':'down',(d>=0?'▲ +':'▼ ')+Math.round(d*100)+'%')}
+function ageEl(d){const n=days(d);if(n===null)return el('span','age','—');return el('span','age'+(n>=30?' old':''),d+' · '+(n===0?'hôm nay':n+' ngày'))}
+function cell(tr,text,cls){const td=document.createElement('td');if(cls)td.className=cls;if(text!=null)td.textContent=text;tr.append(td);return td}
+function link(path,label){const a=document.createElement('a');a.href='../../'+path;a.textContent=label;return a}
+function matches(text,q){return norm(q).split(/\s+/).filter(Boolean).every(t=>norm(text).includes(t))}
+function copyBtn(text,label){const b=el('button',null,label||'Copy');b.title=text;b.onclick=()=>{navigator.clipboard.writeText(text);b.textContent='Đã copy';b.classList.add('done')};return b}
+function tag(text,cls){return el('span','tag '+(cls||''),text)}
+
+/* tabs */
+function showTab(){const id=(location.hash||'#today').slice(1),p=$('p-'+id)?id:'today';
+ for(const x of document.querySelectorAll('.panel'))x.hidden=x.id!=='p-'+p;
+ for(const a of $('tabs').querySelectorAll('a'))a.classList.toggle('on',a.getAttribute('href')==='#'+p)}
+addEventListener('hashchange',showTab);showTab();
+$('gen').textContent='Cập nhật '+D.generated_at.replace('T',' ').slice(0,16);
+
+/* ---------- Hôm nay ---------- */
+const T=D.today||{},F=T.fresh||{},M=(T.metrics||{}).total||{},TD=T.todo||{},W=TD.weekly||{},A=D.approvals||[];
+$('fresh').append('Số liệu: GSC/GA4 bài /kien-thuc/ ',el('b',null,F.audit||'chưa có'),' · GSC toàn site ',el('b',null,F.site||'chưa có'),' · web live ',el('b',null,(D.snapshot||'').slice(0,10)),' · SERP ',el('b',null,F.serp||'—'),'. Làm mới số bằng ',el('code',null,'/analytics-report'),'; làm mới bảng bằng ',el('code',null,'python scripts/build_content_index.py'),'.');
+const g1=A.filter(a=>a.gate.startsWith('Gate 1')),g2=A.filter(a=>a.gate.startsWith('Gate 2'));
+for(const [v,l,x] of [[fmt(M.clicks),'clicks /kien-thuc/, 90 ngày',delta(M.clicks,M.prev)],[fmt(M.ke),'key events từ bài /kien-thuc/'],[`${g2.length} · ${g1.length}`,'chờ duyệt bài · outline/proposal'],[(TD.doing||[]).length,'bài đang trong pipeline']]){
+ const k=el('div','kpi'),vv=el('div','v',String(v));if(x){vv.append(' ');x.style.fontSize='14px';vv.append(x)}k.append(vv,el('div','l',l));$('kpis').append(k)}
+
+const bySlug=Object.fromEntries(A.map(a=>[a.slug,a]));
+const rows=[];
+for(const a of g2)rows.push({o:1,job:'Duyệt bài (Gate 2)',slug:a.slug,kw:a.keyword,d:a.updated,c:a.created,cmd:'/approve '+a.slug,note:a.final_date?'Final hiện tại '+a.final_date:''});
+for(const a of g1)rows.push({o:2,job:a.gate.includes('Proposal')?'Duyệt Proposal':'Duyệt outline',slug:a.slug,kw:a.keyword,d:a.updated,c:a.created,cmd:'/approve '+a.slug,note:a.final_date?'Final hiện tại '+a.final_date:''});
+for(const d of (TD.doing||[])){ if(bySlug[d.slug])continue;
+ const job={'Outline-Approved':'Viết draft','Optimizing':'Hoàn tất làm lại','Outlining':'Hoàn tất outline','Outline-Pending':'Hoàn tất outline','In Progress':'Kiểm tra trạng thái','Planned':'Lên outline'}[d.status]||d.status;
+ const cmd=d.status==='Outline-Approved'?'/drafting '+d.slug:d.status==='Planned'?'/outlining '+(d.keyword||d.slug):'';
+ rows.push({o:d.status==='Outline-Approved'?3:d.status==='Planned'?6:4,job,slug:d.slug,kw:d.keyword,d:d.updated,c:d.created,cmd,note:d.status})}
+for(const s of (W.unpublished||[]))rows.push({o:5,job:'Đăng lên CMS',slug:s,cmd:'',note:'Final chưa thấy trên web'});
+for(const s of (W.backfill||[]))rows.push({o:5,job:'Backfill link',slug:s,cmd:'/weekly'});
+for(const s of (W.gsc_due||[]))rows.push({o:5,job:'Đo GSC (live ≥ 14 ngày)',slug:s,cmd:'/weekly'});
+for(const c of (TD.campaigns||[]))rows.push({o:5,job:'Chiến dịch: '+c.status,slug:c.id,cmd:'/mkt-status'});
+const DL=(D.activity||{}).labels||{};
+for(const p of (D.channel_pending||[]))rows.push({o:3,job:'Duyệt '+(DL[p.domain]||p.domain)+' ('+p.stage+')',slug:p.name,kw:p.job||'',d:p.updated,cmd:'',note:p.file});
+rows.sort((x,y)=>x.o-y.o||String(x.d||'9').localeCompare(String(y.d||'9')));
+let showAll=false;
+function renderTodo(){const tb=$('todo');tb.replaceChildren();const list=showAll?rows:rows.slice(0,14);
+ for(const r of list){const tr=el('tr');cell(tr,r.job);const b=cell(tr,'');b.append(el('b',null,r.kw||r.slug));if(r.kw)b.append(el('span','sub',r.slug));if(r.note)b.append(el('span','sub',r.note));
+  const dc=cell(tr,'');dc.append(ageEl(r.d));if(r.c&&r.c!==r.d)dc.append(el('span','sub','tạo '+r.c));
+  const cc=cell(tr,'');if(r.cmd)cc.append(copyBtn(r.cmd,r.cmd.split(' ')[0]));tb.append(tr)}
+ $('todomore').replaceChildren();if(rows.length>14){const b=el('button',null,showAll?'Thu gọn':`Xem tất cả ${rows.length} việc`);b.onclick=()=>{showAll=!showAll;renderTodo()};$('todomore').append(b)}}
+renderTodo();
+
+const CU=TD.cleanup||{};
+if((CU.leftovers||[]).length||(CU.mismatch||[]).length){const s=$('cleanup');s.append(el('h2',null,'Dọn dẹp file'),el('p','lead','Bài đã Finalized nhưng outline / draft / proposal vẫn nằm trong thư mục làm việc. Không xoá: lệnh chuyển vào archive/<slug>/.'));
+ if(CU.leftovers.length){const n=el('div','note');n.append(el('b',null,`${CU.leftovers.length} file tồn đọng `),copyBtn('python scripts/topic_status.py --stale --apply','Copy lệnh chuyển vào archive'));const d=el('details'),sm=el('summary',null,'Xem danh sách');d.append(sm);const u=el('ul');for(const f of CU.leftovers)u.append(el('li',null,f.file+' · '+f.updated));d.append(u);n.append(d);s.append(n)}
+ if(CU.mismatch.length){const n=el('div','note');n.append(el('b',null,'Trạng thái lệch: đã có Final nhưng registry chưa Finalized'));const u=el('ul');const seen=new Set();for(const f of CU.mismatch){if(seen.has(f.slug))continue;seen.add(f.slug);const l=el('li',null,`${f.slug} · registry: ${f.status} `);l.append(copyBtn(`python scripts/topic_status.py ${f.slug} --set Finalized`,'Copy lệnh'));u.append(l)}n.append(u);s.append(n)}}
+
+const S=(T.strategy||{}).clusters||[];
+$('mvlead').textContent='90 ngày so với 90 ngày trước · cột cuối = key events.';
+$('moves').innerHTML='<thead><tr><th>Cụm</th><th class="n">Clicks</th><th class="n">So kỳ trước</th><th class="n">Key events</th></tr></thead>';
+{const tb=el('tbody');for(const c of [...S].sort((a,b)=>b.clicks-a.clicks)){const tr=el('tr');const n=cell(tr,'');n.append(`${c.code}. ${c.name} `,tag(c.section,'t-'+c.section));cell(tr,fmt(c.clicks),'n');cell(tr,'','n').append(delta(c.clicks,c.prev));cell(tr,fmt(c.ke),'n');tb.append(tr)}$('moves').append(tb)}
+$('drops').innerHTML='<thead><tr><th>Bài</th><th class="n">Clicks</th><th class="n">Thay đổi</th><th></th></tr></thead>';
+{const tb=el('tbody');for(const d of (T.metrics||{}).drops||[]){const tr=el('tr');cell(tr,d.slug);cell(tr,fmt(d.clicks),'n');cell(tr,'','n').append(el('span','down','▼ '+fmt(Math.abs(d.change))));cell(tr,'').append(copyBtn('/optimize '+d.slug,'/optimize'));tb.append(tr)}$('drops').append(tb)}
+
+const QC=T.queue_counts||{};
+$('qlead').textContent=`Từ page-audit.csv, top ${(T.queue||[]).length} theo ưu tiên (clicks mất + clicks lấy lại được). Tổng: làm lại ${QC.refresh||0} · thêm cầu nối ${QC.bridge||0} · cân nhắc gộp/301 ${QC['prune?']||0}. Làm lại = /optimize · thêm cầu nối về trang Core = /cro.`;
+const ACT={refresh:'Làm lại',bridge:'Thêm cầu nối','prune?':'Cân nhắc gộp'};
+for(const q of T.queue||[]){const tr=el('tr');const t=cell(tr,'');t.append(el('b',null,q.slug),el('span','sub',q.pipeline==='Live'?'chưa qua pipeline':q.pipeline));
+ cell(tr,'').append(tag(ACT[q.action]||q.action));const c=cell(tr,'');c.append(q.cluster+' ',tag(q.section,'t-'+q.section));
+ cell(tr,fmt(q.priority),'n');cell(tr,q.labels);cell(tr,'').append(copyBtn(q.cmd,q.cmd.split(' ')[0]));$('queue').append(tr)}
+
+/* ---------- Chiến lược ---------- */
+const ST=T.strategy||{},SITE=ST.site||{sections:[]};
+for(const [l,v] of [['Định vị nội dung',ST.positioning||'chưa ghi ở profile.md §0'],['Thực thể trung tâm',ST.entity||'chưa ghi']]){const d=el('div');d.append(el('b',null,l),v);$('pos').append(d)}
+$('pos').append(el('div','age','Áp cho toàn site duoclieu.nguyenvietloc.com, không chỉ /kien-thuc/.'));
+if((ST.warnings||[]).length){const w=el('div','note');w.append(el('b',null,`Cần xem (${ST.warnings.length})`));const u=el('ul');for(const x of ST.warnings)u.append(el('li',null,x));w.append(u);$('warns').append(w)}
+const stot=(SITE.totals||{}).clicks||1;
+$('sitelead').textContent=`GSC toàn domain ${SITE.start||''} → ${SITE.end||''} (snapshot ${SITE.date||'chưa có'}), tổng ${fmt(stot)} clicks. Kiến thức chia tiếp theo cụm ở bảng dưới.`;
+for(const s of SITE.sections||[]){const tr=el('tr');const n=cell(tr,'');n.append(el('b',null,s.name),el('span','sub',s.folders.join(' ')));
+ cell(tr,'').append(tag(s.section==='topics'?'theo cụm':s.section,'t-'+s.section));cell(tr,fmt(s.clicks),'n');cell(tr,'','n').append(delta(s.clicks,s.prev));
+ cell(tr,pct(s.clicks/stot),'n');cell(tr,fmt(s.urls),'n');cell(tr,s.note).style.fontSize='13px';$('site').append(tr)}
+for(const c of S){const tr=el('tr');const n=cell(tr,'');n.append(el('b',null,`${c.code}. ${c.name}`),el('span','sub',`${c.pages} bài`));
+ const s=cell(tr,'');s.append(tag(c.section,'t-'+c.section));if(c.suggested!==c.section&&c.section!=='off')s.append(el('span','sub','dữ liệu gợi ý: '+c.suggested));
+ cell(tr,c.entity);const b=cell(tr,'');const bars=el('div','bars');for(const [k,v] of [['c',c.clicks_share],['k',c.ke_share]]){const i=el('i',k),bb=el('b');bb.style.width=Math.max(v*100,1)+'%';i.append(bb);bars.append(i)}b.append(bars,el('span','sub',`${pct(c.clicks_share)} clicks · ${pct(c.ke_share)} KE`));
+ const cl=cell(tr,fmt(c.clicks)+' ','n');cl.append(delta(c.clicks,c.prev));cell(tr,pct(c.pipeline),'n');cell(tr,c.attrs?`${c.attrs_covered}/${c.attrs}`:'chưa khai','n');
+ cell(tr,c.bridge_to||(c.section==='core'?'— (core)':'chưa đặt'));$('strat').append(tr)}
+
+/* ---------- Công việc / Tài liệu ---------- */
+$('freshness').textContent=`Snapshot web live: ${D.snapshot} (${D.snapshot_mode}). Đây là đối chiếu dữ liệu đã lưu, không phải kiểm tra website trực tiếp. Dấu tick trong tracker cũ chỉ lưu tại trình duyệt.`;
+for(const g of [...new Set(D.tasks.map(t=>t.group))])$('group').add(new Option(g,g));
+function render(){$('tasks').replaceChildren();
+ const rs=D.tasks.filter(t=>(!$('group').value||t.group===$('group').value)&&(!$('remaining').checked||t.state!=='Đạt trong snapshot')&&matches(JSON.stringify(t),$('q').value));
+ for(const t of rs){const tr=el('tr'),name=cell(tr,'');name.append(link(t.source,t.name),el('span','sub',t.group));
+  const st=cell(tr,'');st.append(tag(t.state,t.state==='Đạt trong snapshot'?'':'t-old'));
+  if(t.total){const p=document.createElement('progress');p.max=t.total;p.value=t.done;st.append(document.createElement('br'),p)}
+  const pr=cell(tr,t.evidence);if(t.details){const d=el('details'),s=el('summary',null,'Xem chi tiết'),pre=el('pre',null,t.details);d.append(s,pre);pr.append(d)}if(t.spec)pr.append(document.createElement('br'),link(t.spec,'Dữ liệu gốc'));
+  cell(tr,t.next_step);$('tasks').append(tr)}
+ $('count').textContent=`${rs.length}/${D.tasks.length} đầu việc / đợt. Các đợt có thể trùng hoặc thay thế nhau.`}
+function files(){$('files').replaceChildren();const rs=D.catalog.filter(r=>($('archive').checked||!r.archived)&&matches(r.path,$('fq').value));
+ for(const r of rs){const tr=el('tr');cell(tr,r.group+(r.archived?' / lưu trữ':''));cell(tr,'').append(link(r.path,r.path));$('files').append(tr)}$('filecount').textContent=`${rs.length}/${D.catalog.length} tài liệu`}
+for(const id of ['q','group','remaining'])$(id).addEventListener('input',render);
+for(const id of ['fq','archive'])$(id).addEventListener('input',files);
+render();files();
+
+/* ---------- Kênh ---------- */
+const AV=D.activity||{events:[],counts:{},labels:{}},EV=AV.events||[];
+for(const c of D.channels||[]){const box=el('div','card'),h=el('h3'),a=el('a',null,c.label);a.href='#activity';a.onclick=()=>{$('evdom').value=c.domain;evRender()};
+ h.append(a,el('span','age',c.last?'gần nhất '+c.last:'chưa có hoạt động'));box.append(h);
+ const mt=el('div','mt');for(const [l,v] of [...c.metrics,['Việc 7 ngày',c.d7],['Việc 30 ngày',c.d30]]){const s=el('span');s.append(el('b',null,String(v)),l);mt.append(s)}box.append(mt);
+ if(c.items.length){const u=el('ul');for(const x of c.items)u.append(el('li',null,x));if(c.more)u.append(el('li','age',`… +${c.more} mục`));box.append(u)}
+ if(c.cmd)box.append(el('div','age','Lệnh: '+c.cmd));$('cards').append(box)}
+
+/* ---------- Hoạt động ---------- */
+const ACTL={create:'Tạo',status:'Đổi trạng thái',qa:'QA',approve:'Duyệt',publish:'Lên live',revise:'Sửa',report:'Báo cáo',learn:'Học rule',sync:'Đồng bộ',run:'Chạy',link:'Link',export:'Xuất CMS'};
+{const cut7=new Date(TODAY-7*864e5).toISOString().slice(0,10);const e7=EV.filter(e=>e.ts>=cut7),real7=e7.filter(e=>e.src!=='backfill');
+ const doms=Object.entries(AV.counts||{}).sort((a,b)=>b[1].d7-a[1].d7);
+ for(const [v,l] of [[e7.length,'việc 7 ngày qua'],[real7.length,'trong đó ghi trực tiếp'],[doms.filter(d=>d[1].d7).length,'kênh có hoạt động 7 ngày'],[new Set(e7.map(e=>e.actor)).size,'người làm 7 ngày']]){const k=el('div','kpi');k.append(el('div','v',String(v)),el('div','l',l));$('akpis').append(k)}
+ for(const [d] of doms)$('evdom').add(new Option(AV.labels[d]||d,d));
+ for(const a of [...new Set(EV.map(e=>e.action))].sort())$('evact').add(new Option(ACTL[a]||a,a));
+ for(const w of [...new Set(EV.map(e=>e.actor).filter(Boolean))].sort())$('evwho').add(new Option(w,w))}
+let evAll=false;
+function evRender(){const tb=$('events');tb.replaceChildren();const cut=new Date(TODAY-(+$('evdays').value)*864e5).toISOString().slice(0,10);
+ const rs=EV.filter(e=>e.ts>=cut&&(!$('evdom').value||e.domain===$('evdom').value)&&(!$('evact').value||e.action===$('evact').value)&&(!$('evwho').value||e.actor===$('evwho').value)&&($('evbf').checked||e.src!=='backfill')&&matches([e.target,e.note,e.result,e.skill,e.path,e.status_to].join(' '),$('evq').value));
+ for(const e of (evAll?rs:rs.slice(0,200))){const tr=el('tr');const t=e.ts.slice(0,16).replace('T',' ');cell(tr,e.ts.slice(11,16)==='00:00'?e.ts.slice(0,10):t).className='age';
+  cell(tr,'').append(tag(AV.labels[e.domain]||e.domain,'d-'+e.domain));
+  const a=cell(tr,ACTL[e.action]||e.action);if(e.skill)a.append(el('span','sub',e.skill));
+  const g=cell(tr,'');g.append(el('b',null,e.target||'—'));if(e.status_to)g.append(el('span','sub',(e.status_from?e.status_from+' → ':'→ ')+e.status_to));
+  const dt=cell(tr,[e.result,e.note].filter(Boolean).join(' · '));if(e.path){dt.append(document.createElement('br'));dt.append(link(e.path,e.path.split('/').pop()))}
+  const w=cell(tr,e.actor||'');if(e.src==='backfill')w.append(el('span','sub','backfill'));tb.append(tr)}
+ $('evcount').textContent=`${rs.length} hoạt động · tổng ${AV.total||EV.length} trong 180 ngày`;
+ $('evmore').replaceChildren();if(rs.length>200){const b=el('button',null,evAll?'Thu gọn':`Xem tất cả ${rs.length}`);b.onclick=()=>{evAll=!evAll;evRender()};$('evmore').append(b)}}
+for(const id of ['evq','evdom','evact','evwho','evdays','evbf'])$(id).addEventListener('input',evRender);
+evRender();
+
+/* ---------- Chờ duyệt ---------- */
+const strip=h=>h.replace(/<[^>]+>/g,' ');
+for(const q of A)q._text=norm([q.slug,q.keyword,q.title,q.wave,q.status,q.gate].join(' '));
+function approvals(){const box=$('approvals');box.replaceChildren();const q=$('aq').value,g=$('agate').value,body=$('abody').checked;
+ const cut=new Date(TODAY-30*864e5).toISOString().slice(0,10);
+ const rs=A.filter(a=>(!$('arecent').checked||a.updated>=cut)&&(!g||a.gate.startsWith(g))&&(!q||norm(q).split(/\s+/).filter(Boolean).every(t=>a._text.includes(t)||(body&&a.docs.some(d=>norm(strip(d.html)).includes(t))))));
+ for(const a of rs){const box1=el('div','ap'),h=el('header');
+  h.append(tag(a.gate,a.gate.startsWith('Gate 2')?'t-core':a.gate.startsWith('Gate 1')?'':'t-trust'),el('b',null,a.slug));
+  h.append(el('span','meta',[a.keyword&&'KW: '+a.keyword,a.status,a.wave,a.created&&'tạo '+a.created].filter(Boolean).join(' · ')));
+  h.append(ageEl(a.updated));if(a.final_date)h.append(el('span','meta','· Final '+a.final_date));box1.append(h);
+  const bar=el('div','bar'),doc=el('div','doc');bar.hidden=doc.hidden=true;
+  const show=(d,btn)=>{doc.innerHTML=d.html;const p=el('p');p.append(link(d.path,'Mở file: '+d.path));doc.prepend(p);
+   bar.querySelectorAll('button.tab').forEach(b=>b.classList.toggle('on',b===btn));
+   if(q&&body)for(const t of norm(q).split(/\s+/).filter(Boolean)){const w=document.createTreeWalker(doc,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const i=norm(n.data).indexOf(t);if(i>=0){const r=document.createRange();r.setStart(n,i);r.setEnd(n,i+t.length);const m=document.createElement('mark');r.surroundContents(m);m.scrollIntoView({block:'center'});break}}}};
+  for(const d of a.docs){const b=el('button','tab',d.kind);b.onclick=()=>show(d,b);bar.append(b)}
+  bar.append(copyBtn('/approve '+a.slug,'Copy /approve'));if(a.final)bar.append(link(a.final,'Bản Final hiện tại'));
+  h.onclick=()=>{const open=bar.hidden;bar.hidden=doc.hidden=!open;if(open&&!doc.innerHTML&&a.docs.length)show(a.docs[0],bar.querySelector('button.tab'))};
+  box1.append(bar,doc);box.append(box1)}
+ $('acount').textContent=`${rs.length}/${A.length} bài · Gate 1: ${g1.length} · Gate 2: ${g2.length}. Cập nhật mới nhất ở trên; ngày theo YAML Updated.`}
+for(const id of ['aq','agate','abody','arecent'])$(id).addEventListener('input',approvals);
+approvals();
+</script></html>

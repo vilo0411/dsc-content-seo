@@ -1,6 +1,7 @@
 ---
 name: image
 description: "Ảnh cho bài SEO: chọn ảnh cần có, vẽ infographic/ảnh bìa bằng code theo image-design-system, hoặc viết Gemini prompt theo brand DSC. Dùng khi hỏi ảnh bìa, infographic, ảnh minh hoạ, alt text cho 1 bài."
+model: sonnet
 ---
 
 # Chiến lược hình ảnh & Gemini Prompts (DSC Brand Standard)
@@ -16,7 +17,7 @@ Output: Gemini prompts + Hình ảnh trực tiếp chuẩn Brand DNA DSC.
    - Điểm nhấn: Lime Green `#2AD03D` (chính) · Emerald `#1BBE72` (phụ) · Frosted Mint `#8CFFCC` (glow trên nền tối)
    - Gradient: Primary `#61CC6C` ➔ `#14A46E` · Ambient `#156A1F → #31AE40 → #156A1F` / `#354D38 → #2C7B50 → #7D9E9F → #B6C7AF`
    - Nền Tối/Sáng: Gunmetal `#272D2B` hoặc Pine Teal `#1D4130` / White `#FFFFFF` hoặc mint nhạt `#F2FBF6`
-   - Phong cách mặc định cho ảnh AI: **trừu tượng 3D xanh** (dải lụa/kính, khối mềm, vệt sáng) — mô tả đủ bằng chữ ở `assets/styles/abstract-brand.md` (không cần mở ảnh gốc `guideline/20-abstract.png`). Hex trong `assets/styles/*.md` là bản chép để dán vào prompt — đổi màu brand thì sửa `brand.json` trước rồi cập nhật các style này.
+   - Phong cách mặc định cho ảnh AI: **trừu tượng 3D xanh** (dải lụa/kính, khối mềm, vệt sáng) — mô tả đủ bằng chữ ở `knowledge/1-brand/image-style/styles/abstract-brand.md` (không cần mở ảnh gốc `guideline/20-abstract.png`). Hex trong `knowledge/1-brand/image-style/styles/*.md` là bản chép để dán vào prompt — đổi màu brand thì sửa `brand.json` trước rồi cập nhật các style này.
 2. **Ngăn chặn chữ rác (Strict No-Text Rule)**: 
    - AI Image Generator **tuyệt đối không sinh chữ tiếng Anh rác, chữ ngẫu nhiên, hoặc font tiếng Việt bị méo**.
    - Thêm câu chốt bắt buộc ở cuối mọi prompt: `Absolutely NO TEXT, NO WORDS, NO LETTERS, NO NUMBERS, NO ENGLISH LABELS.`
@@ -41,7 +42,7 @@ Output: Gemini prompts + Hình ảnh trực tiếp chuẩn Brand DNA DSC.
 ## 🛠️ Quy trình thực thi & Tối ưu
 
 ### 🔄 Bước 0: Context Load
-0. **Ảnh có chữ/số liệu (infographic, biểu đồ, ảnh bìa có tiêu đề):** không dùng AI sinh ảnh — vẽ bằng code theo `.agents/skills/image/references/image-design-system.md` (`scripts/images/dsc_design.py`, mẫu: `generate_cach_choi_chung_khoan_images.py`). Template AI bên dưới chỉ cho ảnh minh họa không chữ.
+0. **Ảnh có chữ/số liệu (infographic, biểu đồ, ảnh bìa có tiêu đề):** không dùng AI sinh ảnh — vẽ bằng code theo `.agents/skills/image/references/image-design-system.md` (`projects/<p>/scripts/images/<brand>_design.py`, mẫu: `generate_cach_choi_chung_khoan_images.py`). Template AI bên dưới chỉ cho ảnh minh họa không chữ.
 1. `knowledge/1-brand/profile.md` & `DESIGN.md` (màu, font, phong cách ảnh, logo, khổ ảnh blog, điều cấm).
 2. `knowledge/3-seo/content/3-finalized/Final-[slug].md` — Ưu tiên file final.
 3. Nếu chưa final: `knowledge/3-seo/content/2-drafts/Draft-[slug].md` hoặc `Optimize-[slug].md`.

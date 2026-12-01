@@ -27,9 +27,9 @@ from datetime import date, datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import ROOT, setup_utf8  # noqa: E402
+from _common import ROOT, setup_utf8, PROOT, relp  # noqa: E402
 
-LIB = ROOT / "knowledge/1-brand/assets/library"
+LIB = PROOT / "knowledge/1-brand/assets/library"
 SPEC = LIB / "spec.json"
 INDEX = LIB / "index.json"
 MASTER = {"tall": (1080, 1920), "wide": (1920, 1080), "square": (1440, 1440)}
@@ -189,7 +189,7 @@ def build_codex(a: dict, dry: bool) -> dict:
         size = fit_master(raw, dst, "square")
     else:
         size = fit_master(raw, dst, a["master"])
-    res.update(file=str(dst.relative_to(ROOT)), size=list(size), prompt=prompt,
+    res.update(file=str(relp(dst)), size=list(size), prompt=prompt,
                source={"type": "codex", "license": "tạo bởi AI cho DSC"})
     return res
 
@@ -225,7 +225,7 @@ def build_unsplash(a: dict, dry: bool) -> dict:
     raw.write_bytes(http_get(url, timeout=60))
     dst = folder / f"{a['id']}.png"
     fit_master(raw, dst, a["master"])
-    return {"status": "ok", "file": str(dst.relative_to(ROOT)), "size": [w, h], "source": {"type": "unsplash", **info}}
+    return {"status": "ok", "file": str(relp(dst)), "size": [w, h], "source": {"type": "unsplash", **info}}
 
 
 def stock_preview(aid: str, query: str | None = None, n: int = 8) -> Path:
@@ -273,7 +273,7 @@ def build(only=None, kind=None, source=None, limit=None, dry=False, force=False)
             continue
         if kind and a["kind"] != kind or source and a["source"] != source:
             continue
-        if a["id"] in idx["assets"] and (ROOT / idx["assets"][a["id"]]["file"]).exists() and not force:
+        if a["id"] in idx["assets"] and (PROOT / idx["assets"][a["id"]]["file"]).exists() and not force:
             continue
         if limit and n >= limit:
             break
@@ -323,7 +323,7 @@ def record_use(aid: str, job: str, creative_id: str) -> None:
 
 def path_of(aid: str) -> Path | None:
     v = index()["assets"].get(aid)
-    return ROOT / v["file"] if v and (ROOT / v["file"]).exists() else None
+    return PROOT / v["file"] if v and (PROOT / v["file"]).exists() else None
 
 
 def add(file: Path, aid: str, kind: str, theme: str, side: str, master: str, tags: list[str], season: str) -> Path:
@@ -333,7 +333,7 @@ def add(file: Path, aid: str, kind: str, theme: str, side: str, master: str, tag
     size = fit_master(file, dst, master) if kind == "bg" else chroma_key(file, dst)
     idx = index()
     idx["assets"][aid] = {"kind": kind, "theme": theme, "side": side, "master": master, "season": season, "tags": tags,
-                          "file": str(dst.relative_to(ROOT)), "size": list(size),
+                          "file": str(relp(dst)), "size": list(size),
                           "source": {"type": "import", "from": str(file)}, "created": datetime.now().isoformat(timespec="seconds"),
                           "used": [], "status": "active"}
     save_index(idx)
@@ -354,7 +354,7 @@ def sheet() -> Path:
     S = Image.new("RGB", (cols * (cell + 10) + 10, rows * (cell + 34) + 10), (228, 230, 229))
     d = ImageDraw.Draw(S)
     for i, (k, v) in enumerate(items):
-        im = Image.open(ROOT / v["file"])
+        im = Image.open(PROOT / v["file"])
         if im.mode == "RGBA":
             bg = Image.new("RGBA", im.size, (40, 48, 44, 255))
             bg.alpha_composite(im)

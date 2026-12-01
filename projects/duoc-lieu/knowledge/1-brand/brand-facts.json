@@ -1,0 +1,4 @@
+{
+  "_doc": "Register fact của Thư Viện Dược Liệu: mọi con số về sản phẩm/giá/phí trong bài phải lấy từ đây (qa_lint CL5-fact, fact_consistency.py). status: verified | unverified.",
+  "facts": []
+}

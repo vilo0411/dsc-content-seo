@@ -12,10 +12,10 @@ description: >
 
 ### 🎯 Quy tắc Bắt buộc: Mandatory Conversion Link (Mở tài khoản DSC)
 - **100% bài viết trong toàn bộ hệ thống** bắt buộc phải có ít nhất **01 link chuyển đổi** dẫn trực tiếp về trang **Mở tài khoản chứng khoán DSC**:
-  - **URL mục tiêu chính thức:** `https://www.dsc.com.vn/mo-tai-khoan`
+  - **URL mục tiêu chính thức:** `{host}{cta_path}`
   - **Vị trí đặt:** Phần Product Bridge (H2 giải pháp DSC) hoặc đoạn Kết luận (Call to Action).
   - **Anchor text BẮT BUỘC có "DSC":** `mở tài khoản DSC`, `mở tài khoản tại DSC`, `mở tài khoản eKYC tại DSC`, `mở tài khoản DSC online`. Đổi anchor cũ: có "DSC" thì bỏ "chứng khoán" (`mở tài khoản chứng khoán tại DSC` → `mở tài khoản tại DSC`); không có "DSC" thì thay bằng DSC (`mở tài khoản chứng khoán` → `mở tài khoản DSC`). *(qa_lint `LINK-cta-anchor`; nút banner HTML không áp dụng.)*
-  *(Lý do: anchor đúng từ khóa "cách mở tài khoản chứng khoán" dành cho bài pillar `/kien-thuc/cach-mo-tai-khoan-chung-khoan` — link landing mà dùng anchor từ khóa sẽ tranh tín hiệu với pillar.)*
+  *(Lý do: anchor đúng từ khóa "cách mở tài khoản chứng khoán" dành cho bài pillar `{content_path}cach-mo-tai-khoan-chung-khoan` — link landing mà dùng anchor từ khóa sẽ tranh tín hiệu với pillar.)*
 
 ### 📐 Quy tắc đặt link trong bài
 Nằm ở [`references/link-rules.md`](references/link-rules.md) (2 KB, nguồn duy nhất) — viết / sửa bài chỉ cần đọc file đó.
@@ -26,7 +26,7 @@ Nằm ở [`references/link-rules.md`](references/link-rules.md) (2 KB, nguồn 
    - Tuyệt đối KHÔNG tự suy đoán slug hoặc đoán định dạng URL.
    - Tuyệt đối KHÔNG tự thêm dấu gạch nối cuối `/` nếu URL trên sitemap không có.
    - Tuyệt đối KHÔNG sử dụng đường dẫn cục bộ (dạng `file:///...` hoặc `Final-[slug].md`).
-   - 100% URL internal link phải khớp chính xác từng ký tự với URL trên sitemap live (ví dụ: `https://www.dsc.com.vn/kien-thuc/chi-so-ebit-la-gi` thay vì `/ebit-la-gi/`).
+   - 100% URL internal link phải khớp chính xác từng ký tự với URL trên sitemap live (ví dụ: `{host}{content_path}chi-so-ebit-la-gi` thay vì `/ebit-la-gi/`).
 3. **Chọn Anchor Text Tự nhiên:** Chọn từ khóa đại diện chuẩn cho bài viết đích, xuất hiện tự nhiên trong mạch văn mà không gây gượng ép.
 
 ### Mode: Contextual Insertion (During Drafting & Optimization)
@@ -88,8 +88,8 @@ git diff --word-diff knowledge/raw/live/html/<slug>.html   # so bản live mới
 
 ## 🚦 Success Assertions
 - [ ] Mỗi bài viết có tối thiểu 3 - 5 internal links trỏ tới các bài viết liên quan trong hệ sinh thái DSC.
-- [ ] **BẮT BUỘC:** Có ít nhất 01 internal link dẫn về trang mở tài khoản chứng khoán DSC (`https://www.dsc.com.vn/mo-tai-khoan`).
-- [ ] **BẮT BUỘC:** 100% internal links và conversion links trong bài viết phải dùng **Absolute URL đầy đủ** (`https://www.dsc.com.vn/kien-thuc/[slug]` hoặc `https://www.dsc.com.vn/mo-tai-khoan`).
+- [ ] **BẮT BUỘC:** Có ít nhất 01 internal link dẫn về trang mở tài khoản chứng khoán DSC (`{host}{cta_path}`).
+- [ ] **BẮT BUỘC:** 100% internal links và conversion links trong bài viết phải dùng **Absolute URL đầy đủ** (`{host}{content_path}[slug]` hoặc `{host}{cta_path}`).
 - [ ] 100% URL internal link được đối soát và khớp từng ký tự với `sitemap-cache.json` / `sitemap_knowledge.xml`.
 - [ ] Không có link gãy (404), anchor text phong phú.
 - [ ] Định dạng CMS chuẩn: Tuyệt đối không dùng lưu đồ ASCII Art (`+---+`) hoặc LaTeX formulas trong bài viết.
@@ -98,6 +98,6 @@ git diff --word-diff knowledge/raw/live/html/<slug>.html   # so bản live mới
 
 ## ⚠️ Gotchas
 - **Tự đoán Slug/URL:** Tự bịa slug hoặc dùng slug khác với URL thực tế trên sitemap.
-- **Tự thêm dấu `/` ở cuối URL:** Sitemap của DSC chuẩn không có `/` ở cuối các đường dẫn `/kien-thuc/[slug]`.
-- **Dùng Relative Path:** Dùng dạng `/kien-thuc/...` hoặc `/mo-tai-khoan` thay vì Absolute URL đầy đủ `https://www.dsc.com.vn/...`.
+- **Tự thêm dấu `/` ở cuối URL:** Sitemap của DSC chuẩn không có `/` ở cuối các đường dẫn `{content_path}[slug]`.
+- **Dùng Relative Path:** Dùng dạng `{content_path}...` hoặc `{cta_path}` thay vì Absolute URL đầy đủ `{host}/...`.
 - **Thiếu link Mở tài khoản:** Quên chèn link mở tài khoản ở phần kết/CTA. *Đây là conversion path bắt buộc của mọi bài SEO.*

@@ -5,7 +5,7 @@ Usage:
     python scripts/sync_gsc.py              # fetch 30 days, skip if cache < 7 days
     python scripts/sync_gsc.py --days=90   # fetch 90 days
     python scripts/sync_gsc.py --force     # ignore cache TTL
-    python scripts/sync_gsc.py --site https://www.dsc.com.vn/
+    python scripts/sync_gsc.py --site https://www.example.com/   (mặc định: gsc_site trong project.json)
 """
 
 import argparse
@@ -17,15 +17,19 @@ import time
 from datetime import datetime, timedelta
 from pathlib import Path
 
-CREDENTIALS_PATH = Path(".agents/config/gsc-credentials.json")
-TOKEN_PATH = Path(".agents/config/gsc-token.json")
-CACHE_DIR = Path("knowledge/raw/gsc")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import GSC_SITE, PROOT, ROOT  # noqa: E402
+
+# OAuth client + token are shared by every project (one Google account, many properties)
+CREDENTIALS_PATH = ROOT / ".agents/config/gsc-credentials.json"
+TOKEN_PATH = ROOT / ".agents/config/gsc-token.json"
+CACHE_DIR = PROOT / "knowledge/raw/gsc"
 QUERIES_CSV = CACHE_DIR / "queries.csv"
 PAGES_CSV = CACHE_DIR / "pages.csv"
 META_FILE = CACHE_DIR / "cache-meta.json"
 
 CACHE_TTL_HOURS = 168  # 7 days
-DEFAULT_SITE = os.environ.get("GSC_SITE", "https://www.dsc.com.vn/")
+DEFAULT_SITE = os.environ.get("GSC_SITE") or GSC_SITE
 SCOPES = ["https://www.googleapis.com/auth/webmasters.readonly"]
 
 

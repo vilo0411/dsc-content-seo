@@ -47,10 +47,14 @@ if hasattr(sys.stdout, "buffer"):
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 
 ROOT = Path(__file__).resolve().parents[1]
-ARCHIVE = ROOT / ".agents/memory/instincts-archive.md"
-CORE = ROOT / ".agents/memory/instincts.md"
-SCOPE_DIR = ROOT / ".agents/memory/instincts-by-scope"
-CHECK_LOG = ROOT / "knowledge/3-seo/logs/qa-check-log.csv"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import PROJECT_MEMORY, PROOT, relp  # noqa: E402  (active project root)
+# Instincts are learnt per project (projects/<slug>/memory/). Rules true for every project are promoted by
+# hand to .agents/memory/instincts-core.md, which agents read next to the project's instincts.md.
+ARCHIVE = PROJECT_MEMORY / "instincts-archive.md"
+CORE = PROJECT_MEMORY / "instincts.md"
+SCOPE_DIR = PROJECT_MEMORY / "instincts-by-scope"
+CHECK_LOG = PROOT / "knowledge/3-seo/logs/qa-check-log.csv"
 
 DEDUPE_THRESHOLD = 0.5
 MAX_CHARS = 450              # a rule longer than this is reported, never cut
@@ -318,7 +322,7 @@ def audit(all_inst, active, core, scope_texts, max_chars) -> list[tuple[str, str
 
 def stats(active) -> int:
     if not CHECK_LOG.exists():
-        print(f"Chưa có {CHECK_LOG.relative_to(ROOT)} — chạy `qa_lint.py <Final> --log` khi /approve để bắt đầu đo.")
+        print(f"Chưa có {relp(CHECK_LOG)} — chạy `qa_lint.py <Final> --log` khi /approve để bắt đầu đo.")
         return 0
     rows = list(csv.DictReader(CHECK_LOG.open(encoding="utf-8")))
     articles = {(r["date"], r["slug"]) for r in rows}

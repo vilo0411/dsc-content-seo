@@ -24,6 +24,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 import time
 import unicodedata
 import urllib.error
@@ -43,15 +44,16 @@ JINA_TIMEOUT = 40
 LOCAL_TIMEOUT = 20
 LOCAL_MIN_WORDS = 300  # below this the page is probably JS-rendered -> fall back to Jina
 MAX_WORDS = 2000       # keep only the first N words of each competitor page
-OWN_DOMAIN = "dsc.com.vn"  # flag PAA answers Google already takes from our site
 PAA_MAX_DEPTH = 4      # DataForSEO people_also_ask_click_depth upper bound
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), "..", "..", "..", ".."))
-CACHE_DIR = os.path.join(ROOT, "knowledge", "raw", "serp")
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'scripts'))
+from _common import PROOT, OWN_DOMAIN, BRAND, PROJECT_CACHE, PACKS_DIR, PACKS  # noqa: E402  (active project root)
+CACHE_DIR = os.path.join(PROOT, "knowledge", "raw", "serp")
 # Keyword plans: an API call is only made for keywords listed here unless --force is passed.
 PLAN_FILES = (
-    os.path.join(ROOT, "knowledge", "3-seo", "strategy", "pages.csv"),
-    os.path.join(ROOT, "knowledge", "3-seo", "strategy", "sprint-backlog.md"),
+    os.path.join(PROOT, "knowledge", "3-seo", "strategy", "pages.csv"),
+    os.path.join(PROOT, "knowledge", "3-seo", "strategy", "sprint-backlog.md"),
 )
 
 # Domains that are never useful as competitor references.
@@ -707,7 +709,7 @@ def usable_competitors(competitors):
     """Extracted pages worth comparing against: no errors, no bot-check pages, no stubs, not our own site."""
     out = []
     for c in competitors or []:
-        if c.get("error") or OWN_DOMAIN in (c.get("domain") or ""):
+        if c.get("error") or (OWN_DOMAIN and OWN_DOMAIN in (c.get("domain") or "")):
             continue
         if (c.get("word_count") or 0) < MIN_COMPETITOR_WORDS:
             continue
@@ -732,8 +734,10 @@ def _term_counts(text):
     return counts
 
 
-BACKGROUND_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "term-background.json")
-LIVE_HTML_DIR = os.path.join(ROOT, "knowledge", "raw", "live", "html")
+# generic vocabulary of the project niche: project cache, else the first enabled pack that ships one
+BACKGROUND_FILE = str(next((f for f in [PROJECT_CACHE / "term-background.json", *(PACKS_DIR / p / "term-background.json" for p in PACKS)]
+                            if f.exists()), PROJECT_CACHE / "term-background.json"))
+LIVE_HTML_DIR = os.path.join(PROOT, "knowledge", "raw", "live", "html")
 GENERIC_SHARE = {"serp": 0.30, "live": 0.25}  # share of pages a term must reach to count as generic vocabulary
 _BG = None
 
@@ -1388,7 +1392,7 @@ def print_text(keyword, data, from_cache, full=False):
         for q, hit in paa_coverage(paa, comps):
             print("- Q: %s" % q["question"])
             if q.get("answer_snippet"):
-                own = "  ⚑ DSC đang giữ PAA này" if OWN_DOMAIN in q.get("source_domain", "") else ""
+                own = f"  ⚑ {BRAND} đang giữ PAA này" if OWN_DOMAIN and OWN_DOMAIN in q.get("source_domain", "") else ""
                 print("  Google answer (%s):%s" % (q.get("source_domain") or "?", own))
                 print("    %s" % q["answer_snippet"][:250])
             if comps:
@@ -1405,7 +1409,7 @@ def print_text(keyword, data, from_cache, full=False):
         if full:
             print("## Competitor Gap Synthesis: %s\n" % keyword)
             print("### Gaps — tất cả/hầu hết competitors đều bỏ qua:\n1. \n2. \n")
-            print("### Unique angles DSC có thể khai thác:\n- \n")
+            print(f"### Unique angles {BRAND} có thể khai thác:\n- \n")
             print("### Content format gaps:\n- \n")
             print("### Recommended Featured Snippet target:\n- Dạng: [Paragraph | List | Table | None]\n- Lý do: \n")
             print("### PAA plan:\n- Thân bài (H2/H3): \n- FAQ: \n- Spin-off từ Related Searches: \n")

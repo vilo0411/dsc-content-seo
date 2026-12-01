@@ -37,18 +37,18 @@ from html import unescape
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import REGISTRY, ROOT, setup_utf8, unaccent  # noqa: E402
+from _common import REGISTRY, ROOT, setup_utf8, unaccent, PROOT, relp, OWN_DOMAINS, USER_AGENT, BRAND  # noqa: E402
 from activity_log import emit  # noqa: E402
 
-CONFIG = ROOT / "knowledge/2-market/competitors/competitors.json"
-WATCH_DIR = ROOT / "knowledge/2-market/competitors/watch"
-VELOCITY = ROOT / "knowledge/2-market/competitors/velocity.csv"
-SNAP_DIR = ROOT / "knowledge/raw/competitors"
-SERP_DIR = ROOT / "knowledge/raw/serp"
-OWN = ("dsc.com.vn",)
+CONFIG = PROOT / "knowledge/2-market/competitors/competitors.json"
+WATCH_DIR = PROOT / "knowledge/2-market/competitors/watch"
+VELOCITY = PROOT / "knowledge/2-market/competitors/velocity.csv"
+SNAP_DIR = PROOT / "knowledge/raw/competitors"
+SERP_DIR = PROOT / "knowledge/raw/serp"
+OWN = OWN_DOMAINS
 SKIP_DOMAINS = ("google.", "facebook.", "youtube.", "tiktok.", "wikipedia.", "linkedin.", "x.com", "twitter.",
                 "instagram.", "pinterest.", "reddit.", "quora.")
-UA = {"User-Agent": "Mozilla/5.0 (compatible; dsc-competitor-watch/1.0)"}
+UA = {"User-Agent": USER_AGENT}
 SNAP_FIELDS = ["url", "first_seen", "baseline", "lastmod", "published", "title", "words", "h2", "subgroup", "fetched"]
 CATEGORY_SLUGS = {"kien-thuc-chung", "webinar", "tin-chung-khoan", "tat-ca", "video", "podcast", "tin-tuc", "kien-thuc",
                   "blog", "hoc", "category", "page", "tag", "tin-moi", "thong-bao"}
@@ -259,14 +259,14 @@ def cmd_discover(a) -> int:
                               "hub": dirs[dom].most_common(1)[0][0], "listing": "", "source": "serp",
                               "added": date.today().isoformat()})
         save_config(comps)
-        print(f"\nĐã ghi {CONFIG.relative_to(ROOT)} ({len(comps)} đối thủ). Kiểm tra cột hub rồi chạy `run`.")
+        print(f"\nĐã ghi {relp(CONFIG)} ({len(comps)} đối thủ). Kiểm tra cột hub rồi chạy `run`.")
     return 0
 
 
 def cmd_run(a) -> int:
     comps = [c for c in load_config() if (not a.only or a.only in c["domain"]) and not c.get("disabled")]
     if not comps:
-        print(f"Chưa có đối thủ trong {CONFIG.relative_to(ROOT)} — chạy `discover --add N` hoặc thêm tay.")
+        print(f"Chưa có đối thủ trong {relp(CONFIG)} — chạy `discover --add N` hoặc thêm tay.")
         return 1
     classify, _ = classifier()
     today = date.today().isoformat()
@@ -376,7 +376,7 @@ def cmd_report(a) -> int:
         out += [f"## {comp['name']} — `{comp['domain']}{comp.get('hub') or ''}`", "",
                 "Nhịp đăng 12 tuần: " + " ".join(f"{x[-3:]}:{per_week[x]}" for x in weeks), ""]
         if this:
-            out += ["| Ngày | Bài | Nhóm | Số từ | DSC đã có |", "|---|---|---|---|---|"]
+            out += [f"| Ngày | Bài | Nhóm | Số từ | {BRAND} đã có |", "|---|---|---|---|---|"]
             for r in sorted(this, key=event_date, reverse=True):
                 slug = r["url"].rsplit("/", 1)[-1]
                 pr = bool(PR_RX.match(unaccent(r.get("title", ""))))
@@ -391,7 +391,7 @@ def cmd_report(a) -> int:
     out[4:4] = ["## Tóm tắt", "", "| Đối thủ | Bài mới tuần này | TB 4 tuần | Tổng URL theo dõi | Nhóm chủ đề 4 tuần gần nhất |",
                 "|---|---|---|---|---|", *summary, ""]
     if gaps:
-        out += ["## Chủ đề đối thủ vừa đăng mà DSC chưa có bài → xem xét ở `/keyword-plan`", ""]
+        out += [f"## Chủ đề đối thủ vừa đăng mà {BRAND} chưa có bài → xem xét ở `/keyword-plan`", ""]
         out += [f"- {r.get('title') or r['url']} — {name} · nhóm {r.get('subgroup') or '?'} · {r['url']}" for name, r in gaps]
     WATCH_DIR.mkdir(parents=True, exist_ok=True)
     path = WATCH_DIR / f"{week}.md"
@@ -405,9 +405,9 @@ def cmd_report(a) -> int:
         wr.writeheader()
         wr.writerows(old + vel_rows)
     print("\n".join(out[:8 + len(summary)]))
-    print(f"\n→ {path.relative_to(ROOT)} · {len(gaps)} chủ đề DSC chưa có")
+    print(f"\n→ {relp(path)} · {len(gaps)} chủ đề {BRAND} chưa có")
     emit("market", "report", week, skill="competitor-watch", path=path,
-         result=f"{sum(int(r['new']) for r in vel_rows)} bài mới đối thủ · {len(gaps)} chủ đề DSC chưa có")
+         result=f"{sum(int(r['new']) for r in vel_rows)} bài mới đối thủ · {len(gaps)} chủ đề {BRAND} chưa có")
     return 0
 
 
@@ -422,8 +422,8 @@ def cmd_gap(a) -> int:
             rows.append((int(theirs["rank"]), d.get("keyword") or f.stem, theirs["url"],
                          int(ours["rank"]) if ours else None, ours["url"] if ours else "", d.get("fetched_at", "")[:10]))
     rows.sort(key=lambda r: (r[3] is not None, r[0]))
-    print(f"# {a.domain} hơn DSC trên {len(rows)} SERP đã cache (DSC vắng mặt trước)\n")
-    print("| Keyword | Hạng họ | URL họ | Hạng DSC | URL DSC | SERP ngày |\n|---|---|---|---|---|---|")
+    print(f"# {a.domain} hơn {BRAND} trên {len(rows)} SERP đã cache ({BRAND} vắng mặt trước)\n")
+    print(f"| Keyword | Hạng họ | URL họ | Hạng {BRAND} | URL {BRAND} | SERP ngày |\n|---|---|---|---|---|---|")
     for r, kw, u, dr, du, at in rows[: a.top]:
         print(f"| {kw} | {r} | {u} | {dr or '—'} | {du or '—'} | {at} |")
     return 0

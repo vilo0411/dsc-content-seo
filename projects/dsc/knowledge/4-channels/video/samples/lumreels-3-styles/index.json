@@ -1,0 +1,52 @@
+{
+  "title": "Ba phong cách video DSC",
+  "created": "2026-11-29",
+  "approved": false,
+  "samples": [
+    {
+      "id": "009-terminal",
+      "duration": 15,
+      "qa": {
+        "passed": true,
+        "issues": [],
+        "loudness": {
+          "lufs": -13.39,
+          "truePeak": -1.41,
+          "lra": 4.8
+        },
+        "technical_demo": true,
+        "approved": false
+      }
+    },
+    {
+      "id": "042-bauhaus",
+      "duration": 15,
+      "qa": {
+        "passed": true,
+        "issues": [],
+        "loudness": {
+          "lufs": -13.54,
+          "truePeak": -1.49,
+          "lra": 4.3
+        },
+        "technical_demo": true,
+        "approved": false
+      }
+    },
+    {
+      "id": "109-manga",
+      "duration": 15,
+      "qa": {
+        "passed": true,
+        "issues": [],
+        "loudness": {
+          "lufs": -13.43,
+          "truePeak": -1.49,
+          "lra": 3.8
+        },
+        "technical_demo": true,
+        "approved": false
+      }
+    }
+  ]
+}

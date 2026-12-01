@@ -29,13 +29,15 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = Path(__file__).resolve().parents[4]
-LIVE = ROOT / "knowledge/raw/live"
-IL = ROOT / "knowledge/3-seo/links"
-CLUSTERS = IL / "taxonomy.json"
-GSC_PAGES = ROOT / "knowledge/raw/gsc/pages.csv"
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'scripts'))
+from _common import PROOT, relp, KB_URL, BRAND, CONTENT_PATH  # noqa: E402  (active project root)
+LIVE = PROOT / "knowledge/raw/live"
+IL = PROOT / "knowledge/3-seo/links"
+CLUSTERS = PROOT / "knowledge/3-seo/strategy/taxonomy.json"
+GSC_PAGES = PROOT / "knowledge/raw/gsc/pages.csv"
 OUT_MD = IL / "dashboard.md"
 OUT_HTML = IL / "link-graph.html"
-KB = "https://www.dsc.com.vn/kien-thuc/"
+KB = KB_URL
 STALE_DAYS = 7
 
 
@@ -189,7 +191,7 @@ def write_md(d: dict) -> None:
 
 HTML = r"""<!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Internal link live — DSC /kien-thuc</title>
+<title>Internal link live — __BRAND__ __CP__</title>
 <style>
 .viz-root{--surface-1:#fcfcfb;--surface-2:#f3f2ee;--text-primary:#0b0b0b;--text-secondary:#52514e;--muted:#898781;
   --grid:#e1e0d9;--ring:rgba(11,11,11,.10);--s1:#2a78d6;--s2:#eb6834;--edge:rgba(82,81,78,.16);--edge-hi:#0b0b0b}
@@ -227,7 +229,7 @@ td.n,th.n{text-align:right}tr:hover td{background:var(--surface-2)}
 @media (max-width:1000px){.wrap{grid-template-columns:1fr}#panel{height:auto}}
 </style></head>
 <body><div class="viz-root">
-<h1>Internal link — site live (/kien-thuc)</h1>
+<h1>Internal link — site live (__CP__)</h1>
 <p class="sub" id="sub"></p>
 <div class="tiles" id="tiles"></div>
 <div class="bar">
@@ -245,7 +247,7 @@ td.n,th.n{text-align:right}tr:hover td{background:var(--surface-2)}
 </div>
 <script>
 const D=__DATA__;
-const N=D.nodes,E=D.edges,KB="https://www.dsc.com.vn/kien-thuc/";
+const N=D.nodes,E=D.edges,KB=__KB__;
 const CL=["Ngoài cụm",...D.clusters.map(c=>c.name)];
 const root=document.querySelector(".viz-root"),cv=document.getElementById("cv"),ctx=cv.getContext("2d"),tip=document.getElementById("tip");
 const css=v=>getComputedStyle(root).getPropertyValue(v).trim();
@@ -396,7 +398,8 @@ resize();refresh(true);
 def write_html(d: dict) -> None:
     data = {"nodes": d["nodes"], "edges": d["edges"], "clusters": d["clusters"], "meta": d["meta"]}
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    OUT_HTML.write_text(HTML.replace("__DATA__", js), encoding="utf-8", newline="\n")
+    OUT_HTML.write_text(HTML.replace("__DATA__", js).replace("__KB__", json.dumps(KB_URL)).replace("__BRAND__", BRAND)
+                        .replace("__CP__", CONTENT_PATH), encoding="utf-8", newline="\n")
 
 
 def main() -> int:
@@ -408,7 +411,7 @@ def main() -> int:
     write_md(d)
     write_html(d)
     N = d["nodes"]
-    print(f"✓ {len(N)} bài · {len(d['edges'])} link giữa các bài → {OUT_MD.relative_to(ROOT)} · {OUT_HTML.relative_to(ROOT)}")
+    print(f"✓ {len(N)} bài · {len(d['edges'])} link giữa các bài → {relp(OUT_MD)} · {relp(OUT_HTML)}")
     if a.orphans:
         for n in sorted((n for n in N if n["ic"] == 0), key=lambda n: -(n["k"] or 0)):
             print(f"  {n['s']}  (clicks {n['k'] if n['k'] is not None else '-'}, in Xem thêm {n['ix']})")

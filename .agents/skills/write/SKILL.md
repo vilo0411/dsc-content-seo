@@ -1,6 +1,7 @@
 ---
 name: write
 description: "Cả pipeline bài SEO mới từ keyword: outline → duyệt → draft → QA → duyệt → finalize (--step, --auto, --no-serp, --sprint). Dùng khi /write <keyword> hoặc 'viết bài về …'. Chỉ một phase thì /outlining hoặc /drafting."
+model: opus
 ---
 
 # /write — cả pipeline bài SEO
@@ -14,7 +15,7 @@ description: "Cả pipeline bài SEO mới từ keyword: outline → duyệt →
 | 3. Finalize | `.agents/skills/approve/SKILL.md` mục B | — |
 
 ## Bước 0 (1 lần)
-1. Context theo `AGENTS.md` §4. Outline / draft vừa viết trong session → không mở lại file.
+1. Context theo `AGENTS.md` §3. Outline / draft vừa viết trong session → không mở lại file.
 2. `python scripts/topic_status.py --find "<keyword>"` — đã có bài cùng intent → dừng, đề xuất `/optimize`. Chưa có dòng → `topic_status.py <slug> --add --keyword "<kw>" --cluster "<cluster>" --set Outlining`.
 3. Mở `outlining/SKILL.md` ngay; `drafting/SKILL.md` chỉ mở sau Gate 1.
 

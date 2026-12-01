@@ -29,6 +29,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sync_live as sl  # noqa: E402
+from _common import relp  # noqa: E402
 from snapshot_security import redact_google_api_keys
 
 ROOT = sl.ROOT
@@ -190,7 +191,7 @@ def write_graph(out: Path, host: str, prefix: str, label: str) -> Path:
     la.OUT_HTML = out / "link-graph.html"
     la.HTML = (la.HTML.replace('"https://www.dsc.com.vn/kien-thuc/"', json.dumps(kb))
                .replace("DSC /kien-thuc", label).replace("site live (/kien-thuc)", label)
-               .replace("knowledge/raw/live (sync_live.py)", str(out.relative_to(ROOT)).replace("\\", "/")))
+               .replace("knowledge/raw/live (sync_live.py)", str(relp(out)).replace("\\", "/")))
     d = la.build()
     d["meta"] = {"last_run": time.strftime("%Y-%m-%dT%H:%M")}
     la.write_html(d)
@@ -210,10 +211,10 @@ def main() -> int:
     a = ap.parse_args()
 
     setup(a.host, a.prefix)
-    out = ROOT / a.out
+    out = sl.PROOT / a.out
     label = a.host.split("//")[-1].replace("www.", "") + a.prefix.rstrip("/")
     if a.graph_only:
-        print(f"graph -> {write_graph(out, a.host, a.prefix, label).relative_to(ROOT)}")
+        print(f"graph -> {relp(write_graph(out, a.host, a.prefix, label))}")
         return 0
     (out / "html").mkdir(parents=True, exist_ok=True)
     all_urls = sitemap(a.host)
@@ -232,8 +233,8 @@ def main() -> int:
     sl.write_csv(out / "links.csv", sl.LINK_FIELDS, links)
     (out / "outlines.json").write_text(json.dumps([o for _, _, o in results], ensure_ascii=False, indent=1),
                                        encoding="utf-8")
-    print(f"ok {len(pages)}/{len(urls)} pages, {len(links)} links -> {out.relative_to(ROOT)}")
-    print(f"graph -> {write_graph(out, a.host, a.prefix, label).relative_to(ROOT)}")
+    print(f"ok {len(pages)}/{len(urls)} pages, {len(links)} links -> {relp(out)}")
+    print(f"graph -> {relp(write_graph(out, a.host, a.prefix, label))}")
 
     if a.inlink_sample:
         rows = sample_inlinks(a.host, a.prefix, all_urls, a.inlink_sample, a.delay)

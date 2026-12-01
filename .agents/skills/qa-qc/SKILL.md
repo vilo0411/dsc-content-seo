@@ -1,6 +1,7 @@
 ---
 name: qa-qc
 description: "QA độc lập cuối (Quality Guardian + Brand Guardian): ngữ nghĩa, persona, fact, nguồn — chỉ chạy SAU khi python scripts/qa_gate.py đã PASS. Dùng trước khi trình draft để duyệt hoặc khi user yêu cầu review chất lượng bài."
+model: sonnet
 ---
 
 # Skill: Independent Quality Assurance (QA/QC)

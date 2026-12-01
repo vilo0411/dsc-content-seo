@@ -33,15 +33,17 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = snap.ROOT
-LIVE = ROOT / "knowledge/raw/live/html"
-FINAL = ROOT / "knowledge/3-seo/content/3-finalized"
-DRAFTS = ROOT / "knowledge/3-seo/content/2-drafts"
-CMS = ROOT / "knowledge/3-seo/content/4-cms"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import PROOT, relp, KB_URL, GSC_PROPERTY, CONTENT_PATH  # noqa: E402  (active project root)
+LIVE = PROOT / "knowledge/raw/live/html"
+FINAL = PROOT / "knowledge/3-seo/content/3-finalized"
+DRAFTS = PROOT / "knowledge/3-seo/content/2-drafts"
+CMS = PROOT / "knowledge/3-seo/content/4-cms"
 GSC_FROM = 14                      # days after first seen live (also the GSC window measured)
 STALE_DRAFT_DAYS = 30
 UPCOMING_DAYS = 7
-PLANS = ROOT / "knowledge/3-seo/links/plans"
-REPORTS = ROOT / "knowledge/5-analytics/weekly"
+PLANS = PROOT / "knowledge/3-seo/links/plans"
+REPORTS = PROOT / "knowledge/5-analytics/weekly"
 STAGE_LABEL = {"outline": "duyệt outline", "gate2": "trình draft", "final": "chốt Final", "first_live": "lên live",
                "backfill_done": "backfill link", "gsc_checked": "đo GSC", "optimized": "chốt bản optimize",
                "optimize_live": "bản optimize lên live", "optimize_gsc_checked": "đo GSC sau optimize"}
@@ -173,14 +175,14 @@ def seed() -> int:
         rows[slug] = row
         added += 1
     snap.write_ledger(rows)
-    print(f"Seed: thêm {added} bài vào {snap.LEDGER.relative_to(ROOT)} (bài đã live trước đây đánh dấu `seed`, "
+    print(f"Seed: thêm {added} bài vào {relp(snap.LEDGER)} (bài đã live trước đây đánh dấu `seed`, "
           "không vào hàng đợi; bài cũ cần đo dùng MCP get_content_decay).")
     return 0
 
 
 def qa_scores(slug: str) -> str:
     """Latest qa-score-log row of the article: "score 96 · coverage 84 · trust 87 · slop 97"."""
-    log = snap.ROOT / "knowledge/3-seo/logs/qa-score-log.csv"
+    log = snap.PROOT / "knowledge/3-seo/logs/qa-score-log.csv"
     if not log.exists():
         return ""
     import csv
@@ -259,7 +261,7 @@ def last_week(rows: dict, today: date) -> None:
     prev = sorted(REPORTS.glob("*.md"))[-2:] if REPORTS.exists() else []
     prev = [f for f in prev if f.stem < today.isoformat()]
     if prev:
-        print(f"- Báo cáo tuần trước: `{prev[-1].relative_to(ROOT)}` → đối chiếu mục \"Cần làm tuần này\": việc nào đã xong / còn tồn")
+        print(f"- Báo cáo tuần trước: `{relp(prev[-1])}` → đối chiếu mục \"Cần làm tuần này\": việc nào đã xong / còn tồn")
     print()
 
 
@@ -308,10 +310,10 @@ def report() -> int:
     print(f"## 1. Chờ publish / chưa thấy trên live ({len(pending) + len(opt_unpublished)})")
     for s in pending:
         cms = CMS / f"{s}.html"
-        print(f"- {s} · final {rows[s]['final']} · HTML: {cms.relative_to(ROOT) if cms.exists() else '(chưa có — chạy md_to_cms_html.py)'}")
+        print(f"- {s} · final {rows[s]['final']} · HTML: {relp(cms) if cms.exists() else '(chưa có — chạy md_to_cms_html.py)'}")
     if old_unpublished:
         print(f"- (+ {len(old_unpublished)} bài Final cũ, trước khi có sổ, chưa thấy trên snapshot live — "
-              "`python scripts/weekly_review.py --unpublished` để xem; có thể nằm ngoài /kien-thuc hoặc chưa đăng)")
+              "`python scripts/weekly_review.py --unpublished` để xem; có thể nằm ngoài {CONTENT_PATH} hoặc chưa đăng)")
     for s in opt_unpublished:
         print(f"- {s} · **optimize** {rows[s]['optimized']} · bản live chưa đổi từ ngày đó")
     if opt_unpublished:
@@ -331,9 +333,9 @@ def report() -> int:
 
     print(f"## 3. Đo GSC sau publish ({len(gsc_due)})")
     for s, days in sorted(gsc_due, key=lambda x: -x[1]):
-        print(f"- {s} · live {days} ngày · https://www.dsc.com.vn/kien-thuc/{live_slug(s)}")
+        print(f"- {s} · live {days} ngày · {KB_URL}{live_slug(s)}")
     if gsc_due:
-        print("\nVới từng bài: MCP `query_search_analytics` (property `sc-domain:dsc.com.vn`, dimensions [\"query\"], "
+        print("\nVới từng bài: MCP `query_search_analytics` (property `{GSC_PROPERTY}`, dimensions [\"query\"], "
               "page = URL trên, days 14) → `python scripts/dashboard_cache.py save page-queries <slug>`.\n"
               "Quyết định: impressions có nhưng CTR < 1% ở vị trí 1–10 → `/optimize` Title/Meta · vị trí 11–30 → `/optimize` nội dung "
               "(query thiếu trong H2/FAQ) · < 50 impressions sau 8 tuần → kiểm index/cannibalization (`get_cannibalization`) · còn lại OK.\n"

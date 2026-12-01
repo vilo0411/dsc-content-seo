@@ -15,15 +15,15 @@ class ActivityLogTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         root = Path(self.tmp.name)
-        self._orig = (al.ACTIVITY_DIR, al.LOGS_DIR, al.ROOT, al.FORCE)
+        self._orig = (al.ACTIVITY_DIR, al.LOGS_DIR, al.ROOT, al.PROOT, al.FORCE)
         al.ACTIVITY_DIR = root / "activity"
         al.LOGS_DIR = root / "logs"
-        al.ROOT = root
+        al.ROOT = al.PROOT = root
         al.FORCE = True
         al.LOGS_DIR.mkdir()
 
     def tearDown(self):
-        al.ACTIVITY_DIR, al.LOGS_DIR, al.ROOT, al.FORCE = self._orig
+        al.ACTIVITY_DIR, al.LOGS_DIR, al.ROOT, al.PROOT, al.FORCE = self._orig
         self.tmp.cleanup()
 
     def test_emit_writes_monthly_jsonl_with_schema(self):

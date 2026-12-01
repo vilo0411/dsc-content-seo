@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "issues": [],
+  "loudness": {
+    "lufs": -13.54,
+    "truePeak": -1.49,
+    "lra": 4.3
+  },
+  "technical_demo": true,
+  "approved": false
+}

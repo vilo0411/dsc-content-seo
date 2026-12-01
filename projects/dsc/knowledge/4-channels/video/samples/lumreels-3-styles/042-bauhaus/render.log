@@ -1,0 +1,13 @@
+preview: /Users/nguyenvietloc/Documents/dsc-content-seo/projects/dsc/knowledge/4-channels/video/samples/lumreels-3-styles/042-bauhaus/preview.jpg  (16 khung: 0s … 14.063s)
+  Lint: 1 error(s), 0 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+render 5% compile
+render 10% extract_video
+render 20% process_audio
+render 31% capture 61/450
+render 41% capture 156/450
+render 51% capture 257/450
+render 60% capture 354/450
+render 70% capture 450/450
+render 90% encode 450/450
+out: /Users/nguyenvietloc/Documents/dsc-content-seo/projects/dsc/knowledge/4-channels/video/samples/lumreels-3-styles/042-bauhaus/silent.mp4  h264 1080x1920 30/1 15.00s

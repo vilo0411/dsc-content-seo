@@ -1,0 +1,51 @@
+{
+  "title": "Margin là gì? Hiểu khoản vay trước khi dùng",
+  "cta_url": "https://www.dsc.com.vn/mo-tai-khoan",
+  "scenes": [
+    {
+      "duration": 6,
+      "heading": "Sức mua tăng từ đâu?",
+      "text": "Margin là khoản vay, có tính lãi.",
+      "narration": "Sức mua tăng nhờ margin? Đó là tiền vay, có tính lãi.",
+      "sources": [
+        "https://www.dsc.com.vn/kien-thuc/margin-la-gi"
+      ]
+    },
+    {
+      "duration": 9,
+      "heading": "Vay thêm để mua cổ phiếu",
+      "text": "Vốn tự có + tiền vay → sức mua",
+      "narration": "Margin là vay tiền từ công ty chứng khoán để mua cổ phiếu vượt vốn tự có.",
+      "sources": [
+        "https://www.dsc.com.vn/kien-thuc/margin-la-gi"
+      ]
+    },
+    {
+      "duration": 9,
+      "heading": "Đòn bẩy tác động hai chiều",
+      "text": "Rủi ro đòn bẩy: lãi và lỗ đều có thể tăng.",
+      "narration": "Khoản vay có thể giúp tăng lãi khi giá tăng, nhưng cũng khuếch đại lỗ khi giá giảm.",
+      "sources": [
+        "https://www.dsc.com.vn/kien-thuc/margin-la-gi"
+      ]
+    },
+    {
+      "duration": 13,
+      "heading": "Hiểu Call Margin",
+      "text": "Có thể phải nộp thêm tiền hoặc bán bớt cổ phiếu.",
+      "narration": "Khi tỷ lệ ký quỹ xuống dưới ngưỡng duy trì, bạn có thể bị Call Margin: yêu cầu nộp thêm tiền hoặc bán bớt cổ phiếu.",
+      "sources": [
+        "https://www.dsc.com.vn/kien-thuc/margin-la-gi"
+      ]
+    },
+    {
+      "duration": 8,
+      "heading": "Tìm hiểu trước khi vay",
+      "text": "Đọc thêm tại DSC · Thông tin tham khảo, không phải khuyến nghị đầu tư.",
+      "narration": "Đọc thêm về margin tại DSC. Thông tin tham khảo, không phải khuyến nghị đầu tư.",
+      "sources": [
+        "https://www.dsc.com.vn/kien-thuc/margin-la-gi"
+      ]
+    }
+  ]
+}

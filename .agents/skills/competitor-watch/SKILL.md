@@ -1,6 +1,7 @@
 ---
 name: competitor-watch
 description: "Theo dõi content đối thủ hằng tuần: tuần này đối thủ đăng bài gì, nhịp đăng (bài/tuần, 12 tuần), chủ đề nào, DSC đã có bài chưa; tìm đối thủ đang rank tốt cho keyword của DSC. Dùng khi hỏi 'đối thủ tuần này lên content gì', 'mật độ đăng bài', 'ai đang rank top keyword X', competitor monitoring."
+model: haiku
 ---
 
 # Competitor Watch

@@ -14,7 +14,7 @@ description: Audits errors and Fact-checks articles. Final gatekeeper before pub
 - Output `qa_gate.py` vừa chạy (đã ở trong hội thoại) — không chạy lại lint.
 - Outline: `knowledge/3-seo/content/1-outlines/[slug].md` (bài optimize: Content Strategy Header của Proposal). Vừa viết trong session thì không mở lại.
 
-**Được spawn thành sub-agent riêng (context trống):** người gọi phải đưa trong brief: đường dẫn draft + outline, nguyên output `qa_gate.py`, persona (P1–P4). Sub-agent chỉ đọc thêm: file này, `.agents/memory/instincts.md`, `knowledge/1-brand/anti-ai-rules.md` (CL2/CL9 dẫn chiếu §), `knowledge/1-brand/glossary.md`, và `python scripts/persona.py P<n>`. **Không** mở `personas.md`, `profile.md`, `AGENTS.md` bảng script, `revision-log`. Vòng 2: brief gồm danh sách lỗi vòng 1 + output `python scripts/qa_gate.py <draft> --changed`; không đọc lại bài.
+**Được spawn thành sub-agent riêng (context trống):** người gọi phải đưa trong brief: đường dẫn draft + outline, nguyên output `qa_gate.py`, persona (P1–P4). Sub-agent chỉ đọc thêm: file này, `.agents/memory/instincts-core.md` + `projects/<p>/memory/instincts.md`, `knowledge/1-brand/anti-ai-rules.md` (CL2/CL9 dẫn chiếu §), `knowledge/1-brand/glossary.md`, và `python scripts/persona.py P<n>`. **Không** mở `personas.md`, `profile.md`, `AGENTS.md` bảng script, `revision-log`. Vòng 2: brief gồm danh sách lỗi vòng 1 + output `python scripts/qa_gate.py <draft> --changed`; không đọc lại bài.
 
 ---
 

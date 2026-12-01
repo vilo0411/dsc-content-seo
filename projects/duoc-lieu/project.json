@@ -1,0 +1,61 @@
+{
+  "slug": "duoc-lieu",
+  "name": "Thư Viện Dược Liệu",
+  "brand": "Thư Viện Dược Liệu",
+  "author": "Nguyễn Viết Lộc",
+  "industry": "duoc-lieu-vn",
+  "packs": [
+    "duoc-lieu-vn"
+  ],
+  "language": "vi",
+  "host": "https://duoclieu.nguyenvietloc.com",
+  "own_domains": [
+    "duoclieu.nguyenvietloc.com"
+  ],
+  "content_path": "/kien-thuc/",
+  "primary_cta_path": "/lien-he",
+  "sitemap_url": "https://duoclieu.nguyenvietloc.com/sitemap.xml",
+  "gsc_property": "sc-domain:duoclieu.nguyenvietloc.com",
+  "gsc_site": "https://duoclieu.nguyenvietloc.com/",
+  "created": "2026-11-29",
+  "brand_regex": "Thư Viện Dược Liệu|Nguyễn Viết Lộc",
+  "visibility": "personal",
+  "site": {
+    "repo": "~/Documents/thu-mua-duoc-lieu",
+    "adapter": "json-content",
+    "collections": {
+      "wiki": "content/wiki",
+      "wiki-hub": "content/wiki-hub"
+    },
+    "validate": "npm run validate:content",
+    "readonly": [
+      "content/cay",
+      "content/vung",
+      "content/site.json",
+      "content/partners.json",
+      "content/_drafts/wiki-yte"
+    ],
+    "sitemap_files": [
+      "dist/sitemap-wiki.xml"
+    ]
+  },
+  "frontmatter_aliases": {
+    "Title": [
+      "seoTitle",
+      "title"
+    ],
+    "Meta_Description": [
+      "excerpt"
+    ],
+    "Author": [
+      "author"
+    ]
+  },
+  "lint": {
+    "link_style": "relative",
+    "h1_from": "title",
+    "require_cta": false,
+    "max_sentence_words": 25
+  },
+  "output": {"format": "markdown", "publish": "json-content", "language": "vi", "market": "VN", "rules": {}}
+}
