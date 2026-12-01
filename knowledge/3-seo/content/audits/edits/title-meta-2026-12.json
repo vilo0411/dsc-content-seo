@@ -1,0 +1,35 @@
+{
+ "group": "rate",
+ "priority": "P0",
+ "issue": "Title-Meta tháng 12/2026. Title bị sửa ngoài quy trình (LPBank 10/11 → 'mới nhất', VietinBank 26/11 → '2026'), mất mốc tháng; weekly 2026-11-30 việc #2. Meta không ghi số lãi suất vì biểu trong bài vẫn là tháng 10.",
+ "edits": [
+  {
+   "slug": "lai-suat-gui-tiet-kiem-ngan-hang-vietinbank",
+   "field": "title",
+   "find": "Lãi suất gửi tiết kiệm ngân hàng VietinBank 2026",
+   "replace": "Lãi suất gửi tiết kiệm ngân hàng VietinBank tháng 12/2026",
+   "sources": [],
+   "note": "H1 cũng đổi theo (crawler 26/11 thấy H1 = Title)."
+  },
+  {
+   "slug": "lai-suat-gui-tiet-kiem-ngan-hang-vietinbank",
+   "field": "meta",
+   "find": "",
+   "replace": "Lãi suất gửi tiết kiệm ngân hàng VietinBank tháng 12/2026: bảng lãi tại quầy và online theo kỳ hạn, cách tính tiền lãi, lưu ý khi rút trước hạn. Xem bảng ngay."
+  },
+  {
+   "slug": "lai-suat-gui-tiet-kiem-ngan-hang-lpbank",
+   "field": "title",
+   "find": "Lãi suất gửi tiết kiệm ngân hàng LPBank mới nhất",
+   "replace": "Lãi suất ngân hàng LPBank (Lộc Phát) hôm nay tháng 12/2026",
+   "sources": [],
+   "note": "Khung giống bài Vikki (Đông Á) đã duyệt. Query top: 'lãi suất ngân hàng lpbank', '... hôm nay', '... lộc phát'."
+  },
+  {
+   "slug": "lai-suat-gui-tiet-kiem-ngan-hang-lpbank",
+   "field": "meta",
+   "find": "",
+   "replace": "Lãi suất gửi tiết kiệm ngân hàng LPBank (Lộc Phát, tên cũ LienVietPostBank) tháng 12/2026: bảng lãi tại quầy, online theo kỳ hạn, cách tính tiền lãi. Xem ngay."
+  }
+ ]
+}

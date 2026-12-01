@@ -577,3 +577,15 @@ File này ghi lại các chỉnh sửa thực tế mà người dùng thực hi�
 - **Pattern:** img googleusercontent
 - **Rule học được:** Ảnh sơ đồ chữ nhỏ/mờ/có logo đối thủ: vẽ lại theo image-design-system, không giữ ảnh Google Docs
 - **Scope:** image
+
+### [2026-11-30] - co-nen-dau-tu-chung-chi-quy
+- **Lỗi đã sửa:** Bài Final chưa có ảnh; user yêu cầu QA lại + bổ sung ảnh trước khi dán CMS
+- **Pattern:** Bài chỉ có bảng, không ảnh
+- **Rule học được:** Bài Final phải có ảnh bìa + ảnh trong bài vẽ bằng design system trước khi đưa sang 4-cms (I045)
+- **Scope:** article
+
+### [2026-11-30] - co-nen-dau-tu-chung-chi-quy
+- **Lỗi đã sửa:** Ảnh featured: mockup điện thoại màu tối trùng nền Gunmetal, nhìn chìm và xấu
+- **Pattern:** Phone screen navy_800 trên nền navy
+- **Rule học được:** Ảnh bìa nền tối: mockup điện thoại dùng màn hình sáng (mint/white) để tách khỏi nền
+- **Scope:** image

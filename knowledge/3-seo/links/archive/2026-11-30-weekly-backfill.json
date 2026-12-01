@@ -1,0 +1,95 @@
+{
+ "title": "Weekly backfill 30/11/2026 — có nên đầu tư chứng chỉ quỹ, dòng tiền tự do",
+ "edits": [
+  {
+   "src": "lai-suat-chung-chi-quy",
+   "op": "wrap",
+   "find": "Để quyết định có nên đầu tư chứng chỉ quỹ thay vì gửi tiết kiệm",
+   "anchor": "có nên đầu tư chứng chỉ quỹ",
+   "to": "co-nen-dau-tu-chung-chi-quy",
+   "group": "backfill",
+   "pri": "P1",
+   "why": "Câu dẫn mục so sánh CCQ vs gửi tiết kiệm chứa đúng keyword chính của bài đích"
+  },
+  {
+   "src": "co-20-trieu-nen-dau-tu-gi",
+   "op": "wrap",
+   "find": "Chứng chỉ quỹ nổi lên như một lựa chọn hấp dẫn",
+   "anchor": "Chứng chỉ quỹ nổi lên như một lựa chọn hấp dẫn",
+   "to": "co-nen-dau-tu-chung-chi-quy",
+   "group": "backfill",
+   "pri": "P2",
+   "why": "Mục Đầu tư chứng chỉ quỹ, câu đánh giá CCQ có hợp người mới — bài đích trả lời ai hợp, ai không"
+  },
+  {
+   "src": "co-400-trieu-nen-dau-tu-gi",
+   "op": "wrap",
+   "find": "Chứng chỉ quỹ (CCQ) là một lựa chọn đáng cân nhắc",
+   "anchor": "Chứng chỉ quỹ (CCQ) là một lựa chọn đáng cân nhắc",
+   "to": "co-nen-dau-tu-chung-chi-quy",
+   "group": "backfill",
+   "pri": "P2",
+   "why": "H2 Chứng chỉ quỹ, câu mở đầu đánh giá có nên chọn CCQ"
+  },
+  {
+   "src": "chung-chi-quy-la-gi",
+   "op": "wrap",
+   "find": "Chứng chỉ quỹ phù hợp nhất với chiến lược đầu tư dài hạn",
+   "anchor": "Chứng chỉ quỹ phù hợp nhất với chiến lược đầu tư dài hạn",
+   "to": "co-nen-dau-tu-chung-chi-quy",
+   "group": "backfill",
+   "pri": "P2",
+   "why": "Bài gốc cụm CCQ link xuống: FAQ dài hạn hay ngắn hạn nói về CCQ hợp với ai"
+  },
+  {
+   "src": "dcf-la-gi",
+   "op": "wrap",
+   "find": "bạn cần dùng dòng tiền tự do FCFF hoặc FCFE",
+   "anchor": "dòng tiền tự do",
+   "to": "dong-tien-tu-do-la-gi",
+   "group": "backfill",
+   "pri": "P1",
+   "why": "Biến CF trong công thức DCF = FCFF/FCFE — người đọc cần biết cách tính FCF"
+  },
+  {
+   "src": "gia-tri-noi-tai-cua-co-phieu-la-gi-cach-tinh-gia-tri-noi-tai-cua-co-phieu",
+   "op": "wrap",
+   "find": "Dự phóng dòng tiền tự do của doanh nghiệp (FCFF)",
+   "anchor": "dòng tiền tự do của doanh nghiệp (FCFF)",
+   "to": "dong-tien-tu-do-la-gi",
+   "group": "backfill",
+   "pri": "P1",
+   "why": "Bước 1 định giá DCF là dự phóng FCFF — đúng chỗ cần công thức FCF"
+  },
+  {
+   "src": "chi-phi-von-capex-la-gi-y-nghia-va-cach-tinh-chi-phi-von",
+   "op": "wrap",
+   "find": "Dòng tiền tự do (Free Cash Flow)",
+   "anchor": "Dòng tiền tự do (Free Cash Flow)",
+   "to": "dong-tien-tu-do-la-gi",
+   "group": "backfill",
+   "pri": "P1",
+   "why": "CapEx cao gây áp lực lên FCF (FCF = OCF − CapEx)"
+  },
+  {
+   "src": "phan-tich-bao-cao-tai-chinh-hoa-phat",
+   "op": "wrap",
+   "find": "Free Cash Flow (FCF = LCTT HĐKD − Capex) sẽ tăng mạnh",
+   "anchor": "Free Cash Flow",
+   "to": "dong-tien-tu-do-la-gi",
+   "group": "backfill",
+   "pri": "P2",
+   "why": "Phân tích FCF HPG 2025 — bài đích có ví dụ FCF HPG từ BCTC 2025"
+  },
+  {
+   "src": "dau-tu-gia-tri-hay-dau-tu-tang-truong-chien-luoc-nao-phu-hop-voi-ban",
+   "op": "wrap",
+   "find": "Triết lý này ưu tiên doanh nghiệp có dòng tiền tự do dồi dào",
+   "anchor": "dòng tiền tự do dồi dào",
+   "to": "dong-tien-tu-do-la-gi",
+   "group": "backfill",
+   "pri": "P2",
+   "why": "Tiêu chí đầu tư giá trị: FCF dồi dào"
+  }
+ ]
+}

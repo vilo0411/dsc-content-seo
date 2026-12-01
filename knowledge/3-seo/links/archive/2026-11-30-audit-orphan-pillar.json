@@ -1,0 +1,155 @@
+{
+ "title": "Audit 30/11/2026 — bài traffic cao chưa có inlink ngữ cảnh + link lên pillar/hub",
+ "edits": [
+  {
+   "src": "1-trieu-co-choi-duoc-chung-khoan-khong",
+   "op": "wrap",
+   "find": "dùng thử tài khoản ảo để tập luyện mua bán",
+   "anchor": "tài khoản ảo",
+   "to": "top-5-san-dau-tu-chung-khoan-ao-uy-tin-tai-viet-nam-luyen-choi-chung-khoan-hieu-qua",
+   "group": "backfill",
+   "pri": "P1",
+   "why": "Bài đích 65 clicks, 0 inlink ngữ cảnh; câu khuyên người vốn nhỏ tập trên tài khoản ảo"
+  },
+  {
+   "src": "co-3-trieu-nen-dau-tu-gi",
+   "op": "wrap",
+   "find": "cung cấp các tài khoản demo để bạn thực hành",
+   "anchor": "tài khoản demo",
+   "to": "top-5-san-dau-tu-chung-khoan-ao-uy-tin-tai-viet-nam-luyen-choi-chung-khoan-hieu-qua",
+   "group": "backfill",
+   "pri": "P2",
+   "why": "Câu gợi ý thực hành bằng tài khoản demo trước khi bỏ tiền thật"
+  },
+  {
+   "src": "cac-chi-so-phan-tich-bao-cao-tai-chinh",
+   "op": "wrap",
+   "find": "Thế Giới Di Động (MWG) có vòng quay tồn kho rất cao",
+   "anchor": "Thế Giới Di Động (MWG)",
+   "to": "phan-tich-bao-cao-tai-chinh-mwg",
+   "group": "backfill",
+   "pri": "P1",
+   "why": "Ví dụ vòng quay tồn kho của MWG → bài phân tích BCTC MWG (32 clicks, 0 inlink ngữ cảnh)"
+  },
+  {
+   "src": "cac-chi-so-phan-tich-bao-cao-tai-chinh",
+   "op": "wrap",
+   "find": "Vinamilk (VNM) duy trì biên gộp trên 40%",
+   "anchor": "Vinamilk (VNM)",
+   "to": "phan-tich-bao-cao-tai-chinh-vinamilk",
+   "group": "backfill",
+   "pri": "P1",
+   "why": "Ví dụ biên gộp của Vinamilk → bài phân tích BCTC Vinamilk (44 clicks, 0 inlink ngữ cảnh); đoạn khác với mục MWG"
+  },
+  {
+   "src": "chi-so-roe-la-gi-cach-tinh-y-nghia-va-tam-quan-trong-doi-voi-nha-dau-tu",
+   "op": "wrap",
+   "find": "ROE của Vinamilk (VNM) ở mức khoảng 32%",
+   "anchor": "ROE của Vinamilk (VNM)",
+   "to": "phan-tich-bao-cao-tai-chinh-vinamilk",
+   "group": "backfill",
+   "pri": "P2",
+   "why": "Ví dụ ROE Vinamilk → bài phân tích BCTC Vinamilk"
+  },
+  {
+   "src": "bien-loi-nhuan-rong-net-profit-margin-la-gi-giai-dap-chi-tiet-va-y-nghia-quan-trong",
+   "op": "wrap",
+   "find": "so sánh biên lợi nhuận 2,1% của MWG",
+   "anchor": "biên lợi nhuận 2,1% của MWG",
+   "to": "phan-tich-bao-cao-tai-chinh-mwg",
+   "group": "backfill",
+   "pri": "P2",
+   "why": "Ví dụ biên lãi ròng MWG → bài phân tích BCTC MWG"
+  },
+  {
+   "src": "cach-mua-co-phieu-tpb",
+   "op": "wrap",
+   "find": "VIB cũng là cổ phiếu thường được nhà đầu tư so sánh trực tiếp với TPB",
+   "anchor": "VIB",
+   "to": "co-nen-mua-co-phieu-vib-hay-khong-1",
+   "group": "backfill",
+   "pri": "P2",
+   "why": "Câu so sánh TPB với VIB → bài có nên mua VIB (28 clicks, 0 inlink ngữ cảnh)"
+  },
+  {
+   "src": "chuoi-gia-tri-nganh-phan-bon",
+   "op": "wrap",
+   "find": "cung cấp cho các đơn vị như LAS, DGC hay DDV",
+   "anchor": "LAS",
+   "to": "co-nen-mua-co-phieu-las",
+   "group": "backfill",
+   "pri": "P2",
+   "why": "Chuỗi giá trị phân lân nêu LAS → bài có nên mua LAS (28 clicks, 0 inlink)"
+  },
+  {
+   "src": "can-can-thuong-mai-la-gi-vai-tro-va-tac-dong-den-nen-kinh-te",
+   "op": "wrap",
+   "find": "Cán cân thương mại là cấu phần lớn nhất của cán cân vãng lai",
+   "anchor": "cán cân vãng lai",
+   "to": "can-can-vang-lai-la-gi",
+   "group": "backfill",
+   "pri": "P1",
+   "why": "Câu định nghĩa: cán cân thương mại là cấu phần của cán cân vãng lai (hiện chỉ link qua list)"
+  },
+  {
+   "src": "can-can-thanh-toan-bop-la-gi",
+   "op": "wrap",
+   "find": "thâm hụt tài khoản vãng lai nhưng lại thặng dư lớn tài khoản tài chính",
+   "anchor": "tài khoản vãng lai",
+   "to": "can-can-vang-lai-la-gi",
+   "group": "backfill",
+   "pri": "P2",
+   "why": "FAQ thâm hụt cán cân thanh toán nhắc tài khoản vãng lai"
+  },
+  {
+   "src": "chi-so-rs-la-gi",
+   "op": "wrap",
+   "find": "giá nằm trên các đường trung bình động xu hướng như MA50 hoặc MA200",
+   "anchor": "các đường trung bình động xu hướng như MA50 hoặc MA200",
+   "to": "cach-su-dung-4-duong-ma-pho-bien-trong-phan-tich-ky-thuat",
+   "group": "backfill",
+   "pri": "P2",
+   "why": "Điểm mua RS dùng MA50/MA200 làm lọc xu hướng → bài cách dùng 4 đường MA (28 clicks, 0 inlink)"
+  },
+  {
+   "src": "co-phieu-nganh-y-te",
+   "op": "wrap",
+   "find": "Đâu là những mã cổ phiếu tiềm năng nhất?",
+   "anchor": "cổ phiếu tiềm năng",
+   "to": "top-5-co-phieu-dang-dau-tu",
+   "group": "cluster",
+   "pri": "P1",
+   "why": "Bài ngành (91 clicks) thiếu link lên pillar C5; 'cổ phiếu tiềm năng' là pillar_anchor"
+  },
+  {
+   "src": "lai-suat-gui-tiet-kiem-ngan-hang-sacombank",
+   "op": "wrap",
+   "find": "để tối ưu hóa khoản tiền nhàn rỗi?",
+   "anchor": "khoản tiền nhàn rỗi",
+   "to": "co-tien-nen-dau-tu-gi-luc-nay",
+   "group": "cluster",
+   "pri": "P2",
+   "why": "Bài lãi suất (37 clicks) thiếu link lên pillar C10 'có tiền nên đầu tư gì'"
+  },
+  {
+   "src": "co-phieu-vci-tong-quan-danh-gia-va-ket-qua-kinh-doanh-moi-nhat",
+   "op": "wrap",
+   "find": "VCI đã khẳng định vị thế là một trong những công ty chứng khoán hàng đầu",
+   "anchor": "công ty chứng khoán hàng đầu",
+   "to": "top-5-co-phieu-nganh-chung-khoan-dang-dau-tu-nhat",
+   "group": "cluster",
+   "pri": "P2",
+   "why": "Bài mã VCI thiếu link ngữ cảnh lên hub cổ phiếu ngành chứng khoán (hiện chỉ có Xem thêm)"
+  },
+  {
+   "src": "duong-ma-la-gi",
+   "op": "wrap",
+   "find": "Công cụ này giúp làm mượt biến động giá và xác nhận xu hướng thị trường",
+   "anchor": "xác nhận xu hướng thị trường",
+   "to": "cac-chi-bao-xac-dinh-xu-huong-dang-tin-cay-trong-phan-tich-ky-thuat",
+   "group": "cluster",
+   "pri": "P2",
+   "why": "Đường MA (33 clicks) thiếu link ngữ cảnh lên hub chỉ báo xác định xu hướng"
+  }
+ ]
+}

@@ -27,9 +27,39 @@ class SnapshotTest(unittest.TestCase):
         for d in ("1-outlines", "2-drafts", "3-finalized"):
             (snap.CONTENT / d).mkdir(parents=True)
 
+        self._orig_merged = snap._MERGED
+        snap._MERGED = {}   # tests never read the real registry
+
     def tearDown(self):
         snap.ROOT, snap.CONTENT, snap.ARCHIVE, snap.LEDGER, snap.SOURCES = self._orig
+        snap._MERGED = self._orig_merged
         self.tmp.cleanup()
+
+    def test_merged_slug_final_is_optimize_round_of_target(self):
+        # rewrite drafted as `new`, published on the old URL `old` (registry: new Merged → old)
+        snap._MERGED = {"new": "old"}
+        snap.write_ledger({"old": {c: "" for c in snap.LEDGER_COLS} | {"slug": "old", "final": "2026-01-01",
+                                                                        "first_live": "seed"}})
+        (snap.CONTENT / "1-outlines/new.md").write_text("# Outline", encoding="utf-8")
+        (snap.CONTENT / "2-drafts/Draft-new.md").write_text("Bài.", encoding="utf-8")
+        (snap.CONTENT / "3-finalized/Final-new.md").write_text("Bài.", encoding="utf-8")
+        for stage in ("outline", "gate2", "final"):
+            self.assertEqual(self._quiet(snap.snapshot, "new", stage)[0], 0)
+        snap.stamp("new", "optimize_live", "2026-02-01")                   # weekly_review --done live new
+
+        rows = snap.read_ledger()
+        self.assertNotIn("new", rows)                                       # no fake "new article" row
+        self.assertEqual(rows["old"]["final"], "2026-01-01")                # first final kept
+        self.assertEqual(rows["old"]["optimize_count"], "1")
+        self.assertEqual(rows["old"]["optimize_live"], "2026-02-01")
+        self.assertEqual(rows["old"]["outline"], "")                        # intermediate stages not stamped
+        self.assertTrue((snap.ARCHIVE / "new/final.md").exists())           # snapshots stay under the file slug
+
+    def test_ledger_slug_follows_chain_and_stops_on_cycle(self):
+        snap._MERGED = {"a": "b", "b": "c", "x": "y", "y": "x"}
+        self.assertEqual(snap.ledger_slug("a"), "c")
+        self.assertIn(snap.ledger_slug("x"), ("x", "y"))
+        self.assertEqual(snap.ledger_slug("z"), "z")
 
     def _quiet(self, fn, *a):
         buf = io.StringIO()

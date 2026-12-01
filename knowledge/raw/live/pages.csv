@@ -1,6 +1,6 @@
 ﻿slug,title,words,out_kt,out_kt_unique,out_contextual,out_xem_them,out_cta,out_external,in_kt,in_contextual,sha,last_changed
 1-hop-dong-phai-sinh-bao-nhieu-tien,1 hợp đồng phái sinh bao nhiêu tiền? Cách tính chi tiết,2826,5,5,5,0,3,0,1,1,bc8f575a4ba2,2026-11-10
-1-trieu-co-choi-duoc-chung-khoan-khong,1 triệu có chơi được chứng khoán không? Hướng dẫn chi tiết,1610,9,9,7,2,1,1,3,0,3aa0eb0d08f5,2026-11-03
+1-trieu-co-choi-duoc-chung-khoan-khong,1 triệu có chơi được chứng khoán không? Hướng dẫn chi tiết,1610,10,10,8,2,1,1,3,0,38b28b905335,2026-11-30
 100-trieu-gui-ngan-hang-lai-bao-nhieu-1-thang,100 triệu gửi ngân hàng lãi bao nhiêu 1 tháng?,2300,5,5,5,0,2,0,0,0,f1bd35b9bd82,2026-11-13
 20-nguyen-tac-giao-dich-cua-richard-donchian,20 Nguyên tắc giao dịch “đánh đâu thắng đó” của Richard Donchian,2067,4,4,4,0,0,0,1,0,caab3d853d95,2026-11-23
 3-cach-chon-co-phieu-tot-va-co-tiem-nang-tang-gia-de-dau-tu,Cách chọn cổ phiếu tốt: bộ lọc 3 bước chuẩn cho nhà đầu tư,1655,5,5,2,3,1,0,15,13,ea9d0dbe26d3,2026-11-11
@@ -11,7 +11,7 @@ amibroker-la-gi,Amibroker là gì? Hướng dẫn dùng và backtest thực chi�
 app-chuyen-theo-doi-thi-truong-chung-khoan-nen-dung-app-nao,"Top 6 app theo dõi chứng khoán phổ biến, tốt nhất 2026",2817,4,4,4,0,2,2,3,1,83528fbc4a2b,2026-11-10
 app-dau-tu-chung-khoan,Top 10 app đầu tư chứng khoán uy tín tại Việt Nam 2026,2694,4,4,3,1,1,0,6,4,d1feb186e468,2026-11-03
 app-dau-tu-vang,"Top 5 app đầu tư vàng uy tín, an toàn cho người mới",2000,3,3,3,0,1,0,3,2,64af0044615f,2026-11-13
-app-mua-chung-chi-quy,"Top 7 app mua chứng chỉ quỹ uy tín, được cấp phép 2026",2839,11,11,11,0,4,0,0,0,f7e57744df09,2026-11-11
+app-mua-chung-chi-quy,"Top 7 app mua chứng chỉ quỹ uy tín, được cấp phép 2026",2839,11,11,11,0,4,0,1,1,f7e57744df09,2026-11-11
 backtest-la-gi,Backtest là gì? 5 bước kiểm thử chiến lược thực chiến,2284,6,6,6,0,1,0,4,4,b8d62b71f8b2,2026-11-13
 bang-can-doi-ke-toan-va-cach-ap-dung-vao-dau-tu-chung-khoan,Bảng cân đối kế toán là gì? Cách áp dụng đầu tư chứng khoán,1228,9,7,8,1,1,0,5,5,7883f716fc7f,2026-11-13
 bao-cao-lai-lo-la-gi,Báo cáo lãi lỗ là gì? Cấu trúc và cách phân tích cho F0,2162,9,9,9,0,1,0,2,2,da997b6a7a11,2026-11-13
@@ -22,8 +22,8 @@ bear-trap-la-gi-cach-xac-dinh-va-phong-tranh-trong-phan-tich-ky-thuat,Bear Trap 
 bien-do-giao-dich-san-chung-khoan-hose-hnx-upcom,"Biên độ giao dịch chứng khoán trên 3 sàn HoSE, HNX, UPCoM",1188,4,4,3,1,0,0,3,2,53d810ecc628,2026-11-03
 bien-do-giao-dong-gia-co-phieu-la-gi,Biên độ giao động giá cổ phiếu là gì? Quy định trên các sàn giao dịch,1220,5,5,5,0,1,0,7,7,d54dcc55ae94,2026-11-03
 bien-loi-nhuan-gop-la-gi-y-nghia-cua-bien-loi-nhuan-gop-khi-lua-chon-co-phieu,Biên lợi nhuận gộp là gì? Cách tính và ý nghĩa Gross Profit Margin,1891,2,2,2,0,0,0,3,2,7bfc7cdbd1bb,2026-11-13
-bien-loi-nhuan-rong-net-profit-margin-la-gi-giai-dap-chi-tiet-va-y-nghia-quan-trong,"Biên lợi nhuận ròng là gì? Cách tính, ứng dụng trong đầu tư",2248,6,6,5,1,1,0,8,6,1dd184096d81,2026-11-13
-bieu-do-chung-khoan-la-gi-cach-xem-bieu-do-chung-khoan,Biểu đồ chứng khoán là gì? Cách xem biểu đồ chứng khoán,815,4,4,2,2,1,1,7,6,195b96ddb0c5,2026-11-10
+bien-loi-nhuan-rong-net-profit-margin-la-gi-giai-dap-chi-tiet-va-y-nghia-quan-trong,"Biên lợi nhuận ròng là gì? Cách tính, ứng dụng trong đầu tư",2248,7,7,6,1,1,0,8,6,aa088d8b360e,2026-11-30
+bieu-do-chung-khoan-la-gi-cach-xem-bieu-do-chung-khoan,Biểu đồ chứng khoán là gì? Cách xem biểu đồ chứng khoán,815,4,4,2,2,1,1,7,6,9bd41ff30007,2026-11-30
 bollinger-bands-la-gi-cach-su-dung-trong-giao-dich-chung-khoan,Bollinger Bands là gì? 4 chiến lược giao dịch hiệu quả,1986,5,5,5,0,1,1,17,17,2c0440341857,2026-11-23
 bom-tien-ra-nen-kinh-te-la-gi-tac-dong-cua-bom-tien-den-ttck,Bơm tiền ra nền kinh tế là gì? Tác động của bơm tiền đến TTCK,560,5,5,4,1,0,0,2,1,fc1e66131c9e,2026-11-13
 bond-yield-la-gi-tim-hieu-chi-tiet-ve-loi-suat-trai-phieu,Bond yield là gì? Tìm hiểu chi tiết về lợi suất trái phiếu,628,4,3,2,2,0,0,2,2,3821637b93e1,2026-11-10
@@ -32,10 +32,10 @@ break-out-trong-phan-tich-ky-thuat-co-phieu-la-gi-cach-giao-dich-va-cac-mau-hinh
 bull-trap-la-gi,Bull Trap - Bẫy tăng giá là gì? Cách phát hiện để ra quyết định chính xác,729,4,4,3,1,0,0,11,10,e77ab2d5d075,2026-11-05
 bullish-la-gi-xu-huong-tang-gia-trong-thi-truong-chung-khoan,Bullish là gì? Chiến lược đầu tư trong thị trường Bullish,467,2,2,1,1,1,0,1,0,e64b78a61c62,2026-11-13
 buy-the-dips-la-gi-cach-ap-dung-chien-luoc-buy-the-dips,Buy the dips là gì? Cách áp dụng chiến lược buy the dips,675,2,2,1,1,0,0,1,0,440e992b8651,2026-11-13
-cac-chi-bao-xac-dinh-xu-huong-dang-tin-cay-trong-phan-tich-ky-thuat,Các chỉ báo xác định xu hướng đáng tin cậy trong phân tích kỹ thuật,1358,10,10,9,1,1,0,32,30,3fdd2b27deaf,2026-11-03
+cac-chi-bao-xac-dinh-xu-huong-dang-tin-cay-trong-phan-tich-ky-thuat,Các chỉ báo xác định xu hướng đáng tin cậy trong phân tích kỹ thuật,1358,10,10,9,1,1,0,32,31,3fdd2b27deaf,2026-11-03
 cac-chi-so-chung-khoan-chau-a-noi-bat,Top 5 chỉ số chứng khoán Châu Á nổi bật cập nhật 2026,773,7,7,6,1,1,0,13,8,2fb83bd7dfe0,2026-11-23
 cac-chi-so-chung-khoan-viet-nam-hieu-ro-ve-vn-index-vn-30-hnx-index-va-nhieu-chi-so-khac,Các chỉ số chứng khoán Việt Nam nhà đầu tư cần biết,781,5,5,4,1,1,0,13,9,74c657f785b5,2026-11-13
-cac-chi-so-phan-tich-bao-cao-tai-chinh,Nhóm các chỉ số phân tích báo cáo tài chính quan trọng nhất,3114,16,15,16,0,1,0,59,58,a0ed4413f2fc,2026-11-13
+cac-chi-so-phan-tich-bao-cao-tai-chinh,Nhóm các chỉ số phân tích báo cáo tài chính quan trọng nhất,3114,18,17,18,0,1,0,59,58,04f4a6503b49,2026-11-30
 cac-chien-luoc-dau-tu-chung-khoan-pho-bien-tren-thi-truong,Các chiến lược đầu tư chứng khoán phổ biến và hiệu quả,1364,10,10,9,1,1,0,43,37,c62ccada065b,2026-11-03
 cac-co-phieu-niem-yet-thuoc-tap-doan-vingroup-danh-sach-day-du-va-cap-nhat-nam-2024,Danh sách các cổ phiếu niêm yết thuộc tập đoàn Vingroup,1075,5,5,5,0,2,0,1,1,98ca84891732,2026-11-11
 cac-cong-cu-tai-chinh-pho-bien-tai-viet-nam,Công cụ tài chính là gì? Các công cụ tài chính Việt Nam,736,7,7,6,1,0,0,1,1,9cc6ee84bf82,2026-11-13
@@ -45,7 +45,7 @@ cac-mau-trong-chung-khoan-y-nghia-va-tac-dong-den-nha-dau-tu,Ý nghĩa các màu
 cac-mo-hinh-gia-trong-chung-khoan,Các mô hình giá trong chứng khoán: Hướng dẫn thực chiến cho F0,1931,10,10,9,1,1,2,17,15,951c06a04837,2026-11-10
 cac-quy-dinh-giao-dich-chung-khoan-quan-trong-ma-nguoi-moi-can-biet,Các quy định giao dịch chứng khoán quan trọng cần biết,1020,10,10,10,0,1,0,20,18,42e9d9c638a5,2026-11-03
 cac-thuat-ngu-trong-chung-khoan,Các thuật ngữ trong chứng khoán: cẩm nang A-Z cho F0,2160,13,13,13,0,1,0,4,4,d0b32e563ca2,2026-11-05
-cach-ban-co-phieu-cho-nguoi-moi,Hướng dẫn cách bán cổ phiếu cho người mới từ A–Z,1468,5,5,4,1,2,0,3,1,2adb25212e23,2026-11-03
+cach-ban-co-phieu-cho-nguoi-moi,Hướng dẫn cách bán cổ phiếu cho người mới từ A–Z,1468,6,6,5,1,2,0,3,1,f90e7c6cef26,2026-11-30
 cach-chon-co-phieu-de-dau-tu-dai-han-tai-viet-nam,Đầu tư chứng khoán dài hạn: Cách chọn và Top 10 mã tiềm năng,1951,2,2,2,0,1,0,9,5,14ae1c47f09b,2026-11-11
 cach-dau-tu-chung-khoan-cho-nguoi-moi-bat-dau,Cách chơi chứng khoán cho người mới bắt đầu [2026],3441,8,8,8,0,3,0,88,86,b6ee97e2cea0,2026-11-27
 cach-dau-tu-chung-khoan-phai-sinh-tai-viet-nam,Cách đầu tư chứng khoán phái sinh cho người mới,1789,7,6,6,1,1,0,1,0,455de1fbdba0,2026-11-03
@@ -76,7 +76,7 @@ cach-mua-co-phieu-pvd,Hướng dẫn cách mua cổ phiếu PVD cho người m�
 cach-mua-co-phieu-sab,Cách mua cổ phiếu SAB cho người mới bắt đầu,1144,3,3,1,2,2,0,0,0,7896d984cc39,2026-11-03
 cach-mua-co-phieu-shb,Cách mua cổ phiếu SHB cho người mới bắt đầu,971,5,5,3,2,2,0,1,0,904b9e686266,2026-11-11
 cach-mua-co-phieu-stb,Cách mua cổ phiếu STB cho người mới bắt đầu,1054,5,5,3,2,2,0,1,0,fef714a71dc1,2026-11-11
-cach-mua-co-phieu-tpb,Cách mua cổ phiếu TPB cho người mới bắt đầu,1001,3,3,2,1,2,0,1,0,9015652af293,2026-11-11
+cach-mua-co-phieu-tpb,Cách mua cổ phiếu TPB cho người mới bắt đầu,1001,4,4,3,1,2,0,1,0,351134db21ed,2026-11-30
 cach-mua-co-phieu-tren-san-hnx,Hướng dẫn cách mua cổ phiếu trên sàn HNX cho người mới,2070,8,7,5,3,0,0,3,1,d9dbda6a244f,2026-11-03
 cach-mua-co-phieu-tren-san-hose,Cách mua cổ phiếu trên sàn HOSE đơn giản cho người mới,2537,11,11,9,2,2,0,3,1,8ef77633ee44,2026-11-03
 cach-mua-co-phieu-tren-san-upcom,Cách mua cổ phiếu trên sàn Upcom cho người mới,2144,6,6,3,3,1,0,4,2,6cb4b93d4f75,2026-11-04
@@ -86,13 +86,13 @@ cach-mua-co-phieu-vinamilk-vnm-cho-nguoi-moi-bat-dau,Cách mua cổ phiếu Vina
 cach-mua-co-phieu-vingroup-vic-huong-dan-moi-nhat-2024,Cách mua cổ phiếu Vingroup (VIC) cho người mới 2026,1264,8,8,5,3,3,0,5,1,23670d70eeed,2026-11-11
 cach-mua-co-phieu-vjc,Cách mua cổ phiếu VJC cho người mới bắt đầu,1131,4,4,2,2,2,0,0,0,f78883750ea9,2026-11-23
 cach-phan-tich-bao-cao-tai-chinh,Cách phân tích báo cáo tài chính doanh nghiệp đơn giản,2398,7,7,4,3,1,0,33,30,faacfdd4ddd7,2026-11-13
-cach-su-dung-4-duong-ma-pho-bien-trong-phan-tich-ky-thuat,Cách sử dụng 4 đường MA phổ biến trong phân tích kỹ thuật,1141,6,5,5,1,0,0,1,0,e5d884754b35,2026-11-23
+cach-su-dung-4-duong-ma-pho-bien-trong-phan-tich-ky-thuat,Cách sử dụng 4 đường MA phổ biến trong phân tích kỹ thuật,1141,6,5,5,1,0,0,2,1,e5d884754b35,2026-11-23
 cagr-la-gi,CAGR là gì? Ứng dụng CAGR trong đầu tư chứng khoán,1893,6,6,6,0,1,0,1,0,93d91b26d1af,2026-11-13
 call-force-sell-ban-giai-chap-trong-dau-tu-chung-khoan-la-gi,"Force Sell là gì? Phân biệt Force Sell, Call Margin và cách phòng tránh",1631,5,5,4,1,1,0,5,5,f171baecbc2e,2026-11-10
 call-margin-la-gi-lam-gi-khi-bi-call-margin,Call Margin là gì? Khi nào nhà đầu tư bị Margin Call?,1446,2,2,2,0,1,0,8,6,b368757650fe,2026-11-03
-can-can-thanh-toan-bop-la-gi,Cán cân thanh toán (BOP) là gì? Ý nghĩa và ứng dụng đầu tư,1151,1,1,1,0,1,0,9,9,628158a61535,2026-11-10
-can-can-thuong-mai-la-gi-vai-tro-va-tac-dong-den-nen-kinh-te,Cán cân thương mại là gì? Vai trò và tác động đến nền kinh tế,1873,5,5,3,2,1,0,3,0,0ca54a198775,2026-11-13
-can-can-vang-lai-la-gi,Cán cân vãng lai là gì? các yếu tố ảnh hưởng đến cán cân vãng lai,1759,5,4,3,2,0,0,1,0,6477cb74a0ab,2026-11-23
+can-can-thanh-toan-bop-la-gi,Cán cân thanh toán (BOP) là gì? Ý nghĩa và ứng dụng đầu tư,1151,2,2,2,0,1,0,9,9,992e4b2652ab,2026-11-30
+can-can-thuong-mai-la-gi-vai-tro-va-tac-dong-den-nen-kinh-te,Cán cân thương mại là gì? Vai trò và tác động đến nền kinh tế,1874,6,5,4,2,1,0,3,0,0a0e3c3ec3a6,2026-11-30
+can-can-vang-lai-la-gi,Cán cân vãng lai là gì? các yếu tố ảnh hưởng đến cán cân vãng lai,1759,5,4,3,2,0,0,2,2,6477cb74a0ab,2026-11-23
 canh-tranh-doc-quyen-la-gi,Cạnh tranh độc quyền là gì? Đặc điểm và ví dụ chi tiết,1815,4,4,4,0,1,0,4,3,2c9934a118f5,2026-11-13
 canh-tranh-hoan-hao-la-gi,Cạnh tranh hoàn hảo là gì? Ví dụ về thị trường cạnh tranh hoàn hảo,2130,7,6,7,0,2,1,5,3,debae7fe7c5e,2026-11-23
 canh-tranh-khong-hoan-hao-phan-tich-chi-tiet-cac-mo-hinh,Cạnh tranh không hoàn hảo là gì? Các loại Cạnh tranh không hoàn hảo,807,3,3,2,1,0,0,2,2,2eebc77de46d,2026-11-13
@@ -104,7 +104,7 @@ ce-trong-chung-khoan-la-gi,CE trong chứng khoán là gì? Cách tính và ý n
 chay-tai-khoan-chung-khoan-la-gi,Cháy tài khoản chứng khoán là gì? Lời khuyên cho nhà đầu tư,768,4,4,3,1,0,0,2,1,2262d719b538,2026-11-03
 chi-bao-adx-la-gi,ADX là gì? Cách sử dụng chỉ báo ADX trong giao dịch,1047,2,2,1,1,1,0,7,6,32bb42e1e03b,2026-11-13
 chi-bao-aroon-la-gi,Chỉ báo Aroon là gì? Công thức và ứng dụng trong giao dịch,1537,6,6,6,0,1,0,2,1,312c77691647,2026-11-13
-chi-bao-atr-la-gi,Chỉ báo ATR là gì? Cách dùng chỉ báo ATR trong PTKT,768,3,3,3,0,0,0,2,2,90cef870138d,2026-11-13
+chi-bao-atr-la-gi,Chỉ báo ATR là gì? Cách dùng chỉ báo ATR trong PTKT,768,3,3,3,0,0,0,2,2,cd86978ecc31,2026-11-30
 chi-bao-bollinger-band-b-la-gi,Chỉ báo Bollinger Band %B là gì? Cách sử dụng trong PTKT,1110,2,2,2,0,0,0,1,0,26af3d55ab03,2026-11-03
 chi-bao-cci-la-gi,Chỉ báo CCI là gì? Ứng dụng CCI trong phân tích kỹ thuật,555,2,2,2,0,0,0,3,2,d69ef9b41d60,2026-11-03
 chi-bao-chaikin-oscillator-la-gi,Chỉ báo Chaikin Oscillator là gì? Ứng dụng trong giao dịch,1473,3,3,1,2,1,1,4,1,ce3bede7646b,2026-11-13
@@ -136,7 +136,7 @@ chi-bao-williams-r-la-gi,Chỉ báo William %R là gì? Ứng dụng William %R 
 chi-phi-bien-la-gi,Chi phí biên là gì? Cách tính và ứng dụng đầu tư chứng khoán,1292,3,3,3,0,1,0,1,0,93a87852c1a8,2026-11-13
 chi-phi-co-dinh-la-gi-tim-hieu-chi-tiet-ve-chi-phi-co-dinh-trong-kinh-doanh,Chi phí cố định là gì? Cách tính và ứng dụng trong đầu tư,1885,4,4,3,1,1,0,1,0,0a2791acf169,2026-11-13
 chi-phi-co-hoi-la-gi,Chi phí cơ hội là gì? Ý nghĩa chi phí cơ hội trong đầu tư,1518,1,1,1,0,0,0,0,0,7995c0b97c33,2026-11-13
-chi-phi-von-capex-la-gi-y-nghia-va-cach-tinh-chi-phi-von,CAPEX là gì? Ý nghĩa và cách tính chi phí vốn,1456,6,6,5,1,1,1,2,2,25828f10625d,2026-11-13
+chi-phi-von-capex-la-gi-y-nghia-va-cach-tinh-chi-phi-von,CAPEX là gì? Ý nghĩa và cách tính chi phí vốn,1456,7,7,6,1,1,1,2,2,ad495545ca34,2026-11-30
 chi-so-bien-dong-vix-la-gi,Chỉ báo biến động VIX là gì? Chiến Lược CVR3 trong đầu tư,1545,4,4,3,1,1,0,3,1,63347f3cd5bc,2026-11-23
 chi-so-chung-khoan-la-gi,Chỉ số chứng khoán là gì? Các chỉ số chứng khoán cần biết,1885,8,8,6,2,1,0,23,23,c9c9674f0d6e,2026-11-03
 chi-so-dar-la-gi,Chỉ số DAR là gì? Cách phân tích tỷ số nợ trên tổng tài sản,2014,6,6,6,0,0,0,1,1,f3b8b41a5470,2026-11-10
@@ -157,17 +157,17 @@ chi-so-nasdaq-chi-so-chung-khoan-cong-nghe-hang-dau-the-gioi,"Chỉ số Nasdaq 
 chi-so-nikkei-la-gi,Chỉ số Nikkei là gì? Ứng dụng Nikkei trong đầu tư chứng khoán,1779,10,10,8,2,0,1,3,2,61d027fab405,2026-11-10
 chi-so-npv-la-gi,"Chỉ số NPV là gì? Cách tính, ý nghĩa và ứng dụng đầu tư",1819,5,5,5,0,1,0,1,0,8899b9f51240,2026-11-13
 chi-so-p-b-la-gi-cach-ap-dung-de-tim-doanh-nghiep-dang-bi-dinh-gia-thap,Chỉ số P/B là gì? P/B bao nhiêu là tốt khi đầu tư?,1351,5,5,5,0,0,0,8,8,69fd93d02ff5,2026-11-13
-chi-so-p-e-la-gi-cach-ap-dung-de-tim-co-phieu-tot,Chỉ số P/E là gì? Công thức và ứng dụng đầu tư chứng khoán,2123,9,9,7,2,1,0,19,17,b569c49fa41f,2026-11-13
-chi-so-p-s-la-gi,"Chỉ số P/S là gì? Công thức, ý nghĩa và cách ứng dụng 2026",1801,7,7,7,0,1,0,2,2,e366ca62ccea,2026-11-13
+chi-so-p-e-la-gi-cach-ap-dung-de-tim-co-phieu-tot,Chỉ số P/E là gì? Công thức và ứng dụng đầu tư chứng khoán,2123,10,10,8,2,1,0,19,17,178fc281572a,2026-11-30
+chi-so-p-s-la-gi,"Chỉ số P/S là gì? Công thức, ý nghĩa và cách ứng dụng 2026",1801,7,7,7,0,1,0,5,5,e366ca62ccea,2026-11-13
 chi-so-pce-la-gi-giai-thich-chi-tiet-cho-nha-dau-tu,Chỉ số PCE là gì? Giải thích chi tiết cho nhà đầu tư,997,5,5,3,2,0,0,1,0,0410be12acbd,2026-11-10
 chi-so-pmi-la-gi,Chỉ số PMI là gì? Ý nghĩa của chỉ số PMI,1180,5,5,2,3,0,0,1,0,a30bddd6565a,2026-11-23
 chi-so-ppi-la-gi,"Chỉ số PPI là gì? Vai trò, ý nghĩa và tác động PPI đến nền kinh tế",2451,5,4,4,1,0,0,2,2,72665fdf40ae,2026-11-10
 chi-so-q-o-q-la-gi,Chỉ số QoQ là gì? Ý nghĩa và cách ứng dụng trong đọc báo cáo tài chính,1725,7,7,7,0,1,0,1,1,638e52494949,2026-11-13
 chi-so-roa-la-gi-y-nghia-va-cach-su-dung,"Chỉ số ROA là gì? Cách tính, ý nghĩa và ứng dụng ROA",1325,7,7,6,1,1,0,10,10,e3d53f04c2a8,2026-11-13
-chi-so-roe-la-gi-cach-tinh-y-nghia-va-tam-quan-trong-doi-voi-nha-dau-tu,"Chỉ số ROE là gì? Cách tính, ý nghĩa và ứng dụng đầu tư",2664,7,7,7,0,0,0,11,11,dc60295d8432,2026-11-13
+chi-so-roe-la-gi-cach-tinh-y-nghia-va-tam-quan-trong-doi-voi-nha-dau-tu,"Chỉ số ROE là gì? Cách tính, ý nghĩa và ứng dụng đầu tư",2664,8,8,8,0,0,0,11,11,54ba5a5f9ee2,2026-11-30
 chi-so-roic-la-gi,Chỉ số ROIC là gì? Công thức và ý nghĩa chỉ số ROIC,1184,4,4,4,0,0,0,3,3,782372cb2156,2026-11-13
 chi-so-ros-la-gi,Chỉ số ROS là gì? Công thức tính & Cách ứng dụng,1825,4,4,4,0,2,0,2,2,5368a501e067,2026-11-13
-chi-so-rs-la-gi,Chỉ số RS là gì? Phân biệt RS với RSI & ứng dụng đầu tư,1936,2,2,2,0,0,0,1,0,9fd94e741319,2026-11-03
+chi-so-rs-la-gi,Chỉ số RS là gì? Phân biệt RS với RSI & ứng dụng đầu tư,1937,3,3,3,0,0,0,1,0,9ccdb2976d37,2026-11-30
 chi-so-rsi-la-gi,Chỉ số RSI là gì? Cách tính và ý nghĩa trong đầu tư,1904,6,5,3,3,1,0,36,36,b1746aecd916,2026-11-03
 chi-so-s-p-500-la-gi,Chỉ Số S&P 500 là gì? Ứng dụng đầu tư chứng khoán Việt Nam,1658,4,4,4,0,1,0,2,2,522e17167d46,2026-11-13
 chi-so-san-xuat-cong-nghiep-iip-la-gi,Chỉ số sản xuất công nghiệp (IIP) là gì? Ứng dụng đầu tư,1282,5,5,5,0,1,3,1,0,b3b7b963cb82,2026-11-03
@@ -191,7 +191,7 @@ chu-ky-la-gi,Chu kỳ là gì? Đặc điểm và các chu kỳ trong đầu tư
 chung-chi-cfa-la-gi,Chứng chỉ CFA là gì? Thông tin chi tiết từ A - Z,2422,5,5,1,4,0,0,7,7,e71999d59fbc,2026-11-03
 chung-chi-cmt-la-gi,Chứng chỉ CMT là gì? Thông tin chi tiết về chứng chỉ CMT,2666,5,5,4,1,0,0,3,2,0dfe7d031a71,2026-11-13
 chung-chi-hanh-nghe-chung-khoan-la-gi,Chứng chỉ hành nghề chứng khoán là gì? Thông tin chi tiết,1833,5,5,5,0,0,0,4,1,1a99090a606c,2026-11-13
-chung-chi-quy-la-gi,Chứng chỉ quỹ là gì? Thông tin chi tiết về chứng chỉ quỹ,2110,14,14,13,1,0,0,30,30,016af18700fd,2026-11-03
+chung-chi-quy-la-gi,Chứng chỉ quỹ là gì? Thông tin chi tiết về chứng chỉ quỹ,2110,15,15,14,1,0,0,30,30,1e7432aefa31,2026-11-30
 chung-chi-tai-chinh,Top 10 chứng chỉ tài chính uy tín hàng đầu hiện nay,2987,4,4,2,2,0,0,4,4,94cfd77411e8,2026-11-03
 chung-khoan-la-gi-nhung-dieu-can-biet-truoc-khi-tham-gia-thi-truong-chung-khoan,Chứng khoán là gì? Thông tin chi tiết cho nhà đầu tư mới,3030,8,8,8,0,1,1,13,11,f585f95832fd,2026-11-03
 chung-khoan-phai-sinh-la-gi-huong-dan-dau-tu-cho-nguoi-moi-bat-dau,"Chứng khoán phái sinh là gì? Cơ chế, Rủi ro và lưu ý cho F0",2129,6,6,6,0,1,0,14,13,8ce4138ae103,2026-11-03
@@ -203,7 +203,7 @@ chuoi-gia-tri-nganh-det-may,Phân tích chuỗi giá trị ngành Dệt May Vi�
 chuoi-gia-tri-nganh-dien,Phân tích chuỗi giá trị ngành Điện Việt Nam,1277,5,5,3,2,0,0,3,1,d4d7d92e79ab,2026-11-11
 chuoi-gia-tri-nganh-ngan-hang,Phân tích chuỗi Giá trị ngành Ngân Hàng Việt Nam,1159,3,3,1,2,0,0,2,0,9870036f903c,2026-11-11
 chuoi-gia-tri-nganh-nhua,Phân tích chuỗi giá trị ngành Nhựa Việt Nam,1132,4,4,2,2,0,0,2,0,7c8fa223be46,2026-11-11
-chuoi-gia-tri-nganh-phan-bon,Phân tích chuỗi giá trị ngành Phân Bón Việt Nam,1265,4,4,1,3,0,0,3,0,261c0798b428,2026-11-11
+chuoi-gia-tri-nganh-phan-bon,Phân tích chuỗi giá trị ngành Phân Bón Việt Nam,1266,5,5,2,3,0,0,3,0,dfda6719f1bd,2026-11-30
 chuoi-gia-tri-nganh-thep,Phân tích chuỗi giá trị ngành thép Việt Nam,1062,3,3,1,2,1,0,2,2,cefa6d991dce,2026-11-11
 chuoi-gia-tri-nganh-xay-dung,Phân tích chuỗi giá trị ngành Xây Dựng Việt Nam,1113,7,7,5,2,0,0,4,0,ee2a62e2d421,2026-11-11
 chuyen-vien-tai-chinh-la-gi,Chuyên viên tài chính là gì? Công việc và các kỹ năng cần có,2966,8,8,7,1,1,0,1,0,7d2457e910c4,2026-11-03
@@ -215,13 +215,13 @@ co-100-trieu-nen-mua-vang-hay-gui-tiet-kiem,Có 100 triệu nên mua vàng hay g
 co-15-trieu-nen-dau-tu-gi,Có 15 Triệu nên đầu tư gì? 5 kênh hiệu quả năm 2026,2074,6,6,4,2,2,0,2,0,6678e0b770c6,2026-11-26
 co-150-trieu-nen-dau-tu-gi,Có 150 triệu nên đầu tư gì? 6 kênh đầu tư hiệu quả,1861,4,4,2,2,1,0,2,0,bd8dbf3f7ecb,2026-11-03
 co-2-trieu-nen-dau-tu-gi,Có 2 triệu nên đầu tư gì? 4 ý tưởng đầu tư phù hợp,1851,3,3,1,2,1,0,2,0,080c6f32824c,2026-11-03
-co-20-trieu-nen-dau-tu-gi,Có 20 triệu nên đầu tư gì? 7 cách sinh lời hiệu quả,2305,7,7,5,2,1,0,2,0,9e04d663244b,2026-11-26
+co-20-trieu-nen-dau-tu-gi,Có 20 triệu nên đầu tư gì? 7 cách sinh lời hiệu quả,2306,8,8,6,2,1,0,2,0,3e328e0add45,2026-11-30
 co-200-trieu-nen-dau-tu-gi,Có 200 triệu nên đầu tư gì? 5 lựa chọn hàng đầu sinh lời,1872,6,6,4,2,1,0,2,0,66a3f26d436f,2026-11-03
-co-3-trieu-nen-dau-tu-gi,Có 3 triệu nên đầu tư gì? 6 phương pháp hiệu quả,2375,6,6,4,2,1,0,2,0,7b07b0b35765,2026-11-05
+co-3-trieu-nen-dau-tu-gi,Có 3 triệu nên đầu tư gì? 6 phương pháp hiệu quả,2375,7,7,5,2,1,0,2,0,3963d5469774,2026-11-30
 co-30-trieu-nen-dau-tu-gi,Có 30 triệu nên đầu tư gì? 9 ý tưởng sinh lời hiệu quả,2198,3,3,1,2,1,0,2,0,3be7493372bd,2026-11-03
-co-300-trieu-nen-dau-tu-gi,Có 300 triệu nên đầu tư gì? Top 5 kênh sinh lời hiệu quả,1561,4,4,2,2,1,0,3,1,dbd31dceb2df,2026-11-03
+co-300-trieu-nen-dau-tu-gi,Có 300 triệu nên đầu tư gì? Top 5 kênh sinh lời hiệu quả,1561,4,4,2,2,1,0,3,1,ec8f4e5927ab,2026-11-30
 co-40-trieu-nen-dau-tu-gi,Có 40 triệu nên đầu tư gì? 4 kênh sinh lời hiệu quả,1679,6,6,4,2,1,0,2,0,952245e223d6,2026-11-03
-co-400-trieu-nen-dau-tu-gi,Có 400 triệu nên đầu tư gì? 5 kênh đầu tư hiệu quả,1505,3,3,1,2,1,0,2,0,a96ab2a43c33,2026-11-03
+co-400-trieu-nen-dau-tu-gi,Có 400 triệu nên đầu tư gì? 5 kênh đầu tư hiệu quả,1505,4,4,2,2,1,0,2,0,67cd614834bd,2026-11-30
 co-5-trieu-nen-dau-tu-gi,Có 5 triệu nên đầu tư gì? 5 loại hình đầu tư tốt nhất 2026,1323,7,7,5,2,2,0,2,0,f572a732d0aa,2026-11-26
 co-50-trieu-nen-dau-tu-gi,Có 50 triệu nên đầu tư gì 2026? 6 kênh sinh lời hiệu quả,1998,6,6,4,2,1,0,3,1,acffb0f77d73,2026-11-05
 co-600-trieu-nen-dau-tu-gi,"Có 600 triệu nên đầu tư gì? 3 kênh đầu tư phổ biến, hiệu quả",1586,4,4,2,2,0,0,2,0,4b008daabe67,2026-11-03
@@ -241,7 +241,7 @@ co-nen-mua-co-phieu-gas-hay-khong,Có nên mua cổ phiếu GAS hay không?,1560
 co-nen-mua-co-phieu-hag-hay-khong,Có nên mua cổ phiếu HAG hay không?,1479,3,3,1,2,1,1,3,1,271b865d8a55,2026-11-23
 co-nen-mua-co-phieu-hpg-hay-khong,Có nên mua cổ phiếu HPG hay không? Cập nhật T10/2026,1972,6,6,4,2,1,0,5,2,f6cb643da33c,2026-11-23
 co-nen-mua-co-phieu-idj-hay-khong,Có nên mua cổ phiếu IDJ hay không?,1220,2,2,1,1,1,1,2,0,cbecf6d9ea9c,2026-11-23
-co-nen-mua-co-phieu-las,Có nên mua cổ phiếu LAS năm 2026? Cập nhật T10/2026,1504,5,5,4,1,1,0,1,0,cf770cdc60b8,2026-11-11
+co-nen-mua-co-phieu-las,Có nên mua cổ phiếu LAS năm 2026? Cập nhật T10/2026,1504,5,5,4,1,1,0,2,1,cf770cdc60b8,2026-11-11
 co-nen-mua-co-phieu-novaland,Có nên mua cổ phiếu Novaland (NVL) năm 2026? Cập nhật chi tiết,1464,5,5,3,2,0,0,2,1,2ee8ae63ad6e,2026-11-11
 co-nen-mua-co-phieu-oil,Có nên mua cổ phiếu OIL năm 2026 không? Thông tin chi tiết,1036,1,1,1,0,1,0,2,1,db36494fff47,2026-11-10
 co-nen-mua-co-phieu-pet-hay-khong,Có nên mua cổ phiếu PET hay không?,1441,3,3,1,2,1,1,0,0,0314088b811a,2026-11-26
@@ -255,7 +255,7 @@ co-nen-mua-co-phieu-tar-hay-khong,Có nên mua cổ phiếu TAR hay không?,1582
 co-nen-mua-co-phieu-tcb-techcombank-hay-khong,Có nên mua cổ phiếu TCB (Techcombank) hay không?,1156,4,4,2,2,1,0,1,0,ae64cfa3b83a,2026-11-23
 co-nen-mua-co-phieu-ttf-hay-khong,Có nên mua cổ phiếu TTF hay không?,1219,3,3,1,2,1,2,2,0,1566c6d53430,2026-11-23
 co-nen-mua-co-phieu-vcb-vietcombank-hay-khong,Có nên mua cổ phiếu VCB (Vietcombank) hay không?,1846,6,6,3,3,1,0,2,0,48d9bb4d2313,2026-11-23
-co-nen-mua-co-phieu-vib-hay-khong-1,Có nên mua cổ phiếu VIB hay không?,1614,4,4,2,2,1,2,4,0,fb55bba8a104,2026-11-23
+co-nen-mua-co-phieu-vib-hay-khong-1,Có nên mua cổ phiếu VIB hay không?,1614,4,4,2,2,1,2,5,1,fb55bba8a104,2026-11-23
 co-nen-mua-co-phieu-vietnam-airlines-hvn-hay-khong,Có nên mua cổ phiếu Vietnam Airlines (HVN) hay không?,1659,5,5,3,2,1,1,2,0,67b2e2c9f325,2026-11-23
 co-nen-mua-co-phieu-vjc-hay-khong,Có nên mua cổ phiếu VJC hay không?,1542,3,3,1,2,1,1,7,3,fbe490ed44ae,2026-11-23
 co-nen-mua-co-phieu-vpb-hay-khong,Có nên mua cổ phiếu VPB hay không?,1573,5,5,3,2,1,1,5,1,1814e92f981a,2026-11-23
@@ -281,7 +281,7 @@ co-phieu-dgc-tong-quan-danh-gia-va-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu DGC
 co-phieu-dgw-tong-quan-dinh-gia-phan-tich-ky-thuat-va-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu DGW: Tổng quan, định giá, phân tích kỹ thuật và kết quả kinh doanh mới nhất",873,4,4,2,2,0,0,1,1,7a60236bec4f,2026-11-11
 co-phieu-dig-tong-quan-danh-gia-va-cap-nhat-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu DIG: Tổng quan, nhận định và cập nhật kết quả kinh doanh mới nhất",1144,5,3,2,3,0,0,5,2,fb8930c4f2f7,2026-11-23
 co-phieu-dpm-tong-quan-danh-gia-va-cap-nhat-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu DPM: Tổng quan, đánh giá và cập nhật kết quả kinh doanh mới nhất",762,3,3,1,2,0,0,4,1,1043f5d19210,2026-11-11
-co-phieu-dxg-tong-quan-danh-gia-va-cap-nhat-ket-qua-kinh-doanh-moi-nhat,Cổ phiếu DXG: Triển vọng và kết quả kinh doanh quý 3/2026,1356,3,3,1,2,1,0,3,1,3f3f58f696b8,2026-11-26
+co-phieu-dxg-tong-quan-danh-gia-va-cap-nhat-ket-qua-kinh-doanh-moi-nhat,Cổ phiếu DXG: Triển vọng và kết quả kinh doanh quý 3/2026,1356,3,3,1,2,1,0,3,1,76c3af4587ac,2026-11-30
 co-phieu-esop-la-gi,Cổ phiếu ESOP là gì? Thông tin ESOP chi tiết từ A - Z,2001,4,4,3,1,1,0,4,3,d6a11071462c,2026-11-13
 co-phieu-fcn-tong-quanh-danh-gia-va-cap-nhat-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu FCN: Tổng quanh, nhận định và cập nhật kết quả kinh doanh mới nhất",749,5,5,2,3,0,0,2,2,6ca616d7829f,2026-11-26
 co-phieu-fpt,"Cổ phiếu FPT: Tổng quan, đánh giá và cập nhật kết quả kinh doanh mới nhất",810,2,2,2,0,0,0,3,2,39602463b7f9,2026-11-11
@@ -332,7 +332,7 @@ co-phieu-nganh-thuc-pham,TOP 5 mã cổ phiếu ngành thực phẩm và đồ u
 co-phieu-nganh-thuy-san,Top 4 cổ phiếu ngành thủy sản tiềm năng năm 2026,1035,4,4,3,1,0,0,2,0,d656957a6958,2026-11-03
 co-phieu-nganh-truyen-thong,Top 6 cổ phiếu ngành Truyền Thông tiềm năng cập nhật 2026,1858,4,4,2,2,1,0,4,1,99eb04aaba20,2026-11-11
 co-phieu-nganh-xay-dung,Top 4 cổ phiếu ngành xây dựng tiềm năng năm 2026,1129,4,4,3,1,0,1,4,3,1aba21e92d60,2026-11-11
-co-phieu-nganh-y-te,Top mã cổ phiếu ngành y tế tiềm năng cập nhật 2026,1042,4,4,1,3,1,0,2,1,c670010a167c,2026-11-04
+co-phieu-nganh-y-te,Top mã cổ phiếu ngành y tế tiềm năng cập nhật 2026,1042,5,5,2,3,1,0,2,1,32f51f1f0725,2026-11-30
 co-phieu-nkg-tong-quan-danh-gia-va-cap-nhat-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu NKG: Tổng quan, đánh giá và cập nhật kết quả kinh doanh mới nhất",872,4,4,1,3,0,0,3,1,40a1faf3ec8d,2026-11-11
 co-phieu-nlg-tong-quan-nhan-dinh-va-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu NLG: Tổng quan, nhận định và kết quả kinh doanh mới nhất",939,3,3,0,3,0,0,5,1,e27b871912a0,2026-11-03
 co-phieu-npt-tong-quan-danh-gia-va-cap-nhat-ket-qua-kinh-doanh-moi-nhat-2025,"Cổ phiếu NTP: Tổng quan, đánh giá và cập nhật kết quả kinh doanh mới nhất",631,2,2,0,2,0,0,2,1,c107b9ea11aa,2026-11-03
@@ -372,20 +372,20 @@ co-phieu-tru-la-gi,Cổ phiếu trụ là gì? Vai trò nhóm cổ phiếu trụ
 co-phieu-uu-dai-la-gi,"Cổ phiếu ưu đãi là gì? Phân loại, quyền lợi và rủi ro F0",1918,5,5,5,0,1,0,2,2,c43e5eaf63fc,2026-11-13
 co-phieu-vcb-tong-quan-danh-gia-va-cap-nhat-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu VCB: Tổng quan, đánh giá và cập nhật kết quả kinh doanh mới nhất",709,4,4,1,3,0,0,6,3,483f14f97dbe,2026-11-26
 co-phieu-vcg-tong-quanh-danh-gia-va-cap-nhat-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu VCG: Tổng quan, định giá và kết quả kinh doanh",1034,4,4,2,2,1,0,6,4,8b1ccd36cfc4,2026-11-26
-co-phieu-vci-tong-quan-danh-gia-va-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu VCI: Tổng quan, đánh giá và kết quả kinh doanh mới nhất",665,3,3,0,3,0,0,5,1,c549fed55a91,2026-11-23
+co-phieu-vci-tong-quan-danh-gia-va-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu VCI: Tổng quan, đánh giá và kết quả kinh doanh mới nhất",665,4,3,1,3,0,0,5,1,3fd5c0f5647f,2026-11-30
 co-phieu-vcs-tong-quan-danh-gia-va-cap-nhat-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu VCS: Tổng quan, đánh giá và cập nhật kết quả kinh doanh mới nhất",707,2,2,0,2,0,0,1,1,551dfa978ba4,2026-11-23
 co-phieu-vds-tong-quan-danh-gia-va-cap-nhat-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu VDS: Tổng quan, đánh giá và cập nhật kết quả kinh doanh mới nhất",718,3,3,0,3,0,0,3,0,fa21854abf8e,2026-11-23
 co-phieu-vhc-tong-quan-danh-gia-va-cap-nhat-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu VHC: Tổng quan, đánh giá và cập nhật kết quả kinh doanh mới nhất",796,4,4,2,2,0,0,4,2,70be411da9a7,2026-11-11
-co-phieu-vhm-tong-quan-danh-gia-va-cap-nhan-ket-qua-kinh-doanh-moi-nhat,Cổ phiếu VHM: Tiềm năng tăng trưởng và định giá năm 2026,1589,5,5,1,4,1,0,7,5,09c50699eca9,2026-11-10
+co-phieu-vhm-tong-quan-danh-gia-va-cap-nhan-ket-qua-kinh-doanh-moi-nhat,Cổ phiếu VHM: Tiềm năng tăng trưởng và định giá năm 2026,1589,5,5,1,4,1,0,7,5,f9d5bb9edc18,2026-11-30
 co-phieu-vic,"Cổ phiếu VIC: Tổng quan, đánh giá và cập nhật kết quả kinh doanh mới nhất",851,4,3,1,3,0,0,4,4,35eb42c7051a,2026-11-17
 co-phieu-vinfast-mua-o-dau,Cổ phiếu Vinfast mua ở đâu? Cách mua cổ phiếu VFS,1997,5,4,3,2,1,0,2,2,238c9f851191,2026-11-05
 co-phieu-vnd-tong-quan-danh-gia-va-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu VND: Tổng quan, đánh giá và kết quả kinh doanh 2026",687,3,3,0,3,0,0,2,1,beea2ad321cd,2026-11-03
 co-phieu-vnm-tong-quan-danh-gia-va-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu VNM: Tổng quan, nhận định và kết quả kinh doanh mới nhất",835,4,4,2,2,0,0,6,2,0aca9a32c82b,2026-11-03
 co-phieu-vos-tong-quan-danh-gia-va-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu VOS: Tổng quan, đánh giá và kết quả kinh doanh mới nhất",728,3,3,1,2,0,0,2,2,5a45aa6f3e7d,2026-11-23
 co-phieu-vre-tong-quan-danh-gia-va-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu VRE: Tổng quan, định giá và phân tích [T10/2026]",758,6,5,1,5,0,0,5,2,92b6c99cc5d1,2026-11-23
-co-phieu-vsc-tong-quan-danh-gia-va-ket-qua-kinh-doanh-moi-nhat,Cổ phiếu VSC: Tiềm năng chu kỳ cảng biển và định giá 2026,1978,6,5,5,1,1,0,2,2,3c071bb69b90,2026-11-03
+co-phieu-vsc-tong-quan-danh-gia-va-ket-qua-kinh-doanh-moi-nhat,Cổ phiếu VSC: Tiềm năng chu kỳ cảng biển và định giá 2026,1978,6,5,5,1,1,0,2,2,7cf1217b1d9e,2026-11-30
 co-phieu-vsh-tong-quan-danh-gia-va-cap-nhat-ket-qua-kinh-doanh-moi-nhat,"Cổ phiếu VSH: Đánh giá, cập nhật kết quả kinh doanh",820,3,3,1,2,0,0,1,1,7702ab0014d6,2026-11-11
-co-tien-nen-dau-tu-gi-luc-nay,Có tiền nên đầu tư gì lúc này? 5 lựa chọn được chuyên gia gợi ý,2543,6,6,2,4,2,0,36,34,b881be5b3e4a,2026-11-03
+co-tien-nen-dau-tu-gi-luc-nay,Có tiền nên đầu tư gì lúc này? 5 lựa chọn được chuyên gia gợi ý,2543,6,6,2,4,2,0,37,35,b881be5b3e4a,2026-11-03
 co-tuc-la-gi,Cổ tức là gì? Phân loại và cách tính cổ tức chi tiết,1995,2,2,2,0,0,0,8,8,c6b95400c6f5,2026-11-13
 con-hao-kinh-te-la-gi-cach-tao-ra-va-tam-quan-trong-cua-con-hao-kinh-te,Con hào kinh tế là gì? 5 lợi thế chọn cổ phiếu chuẩn,2432,7,7,7,0,0,0,4,3,388418e9758d,2026-11-13
 cong-thuc-tinh-lam-phat,Công thức tính lạm phát chuẩn xác và cách bảo vệ tài sản,2986,8,8,8,0,1,0,1,0,6e41a011ba90,2026-11-13
@@ -396,7 +396,7 @@ dac-diem-cua-co-phieu-sap-but-pha-va-vi-du-minh-hoa,Đặc điểm của cổ ph
 dai-trung-binh-dong-moving-average-ribbon-la-gi,Dải trung bình động (Moving Average Ribbon) là gì?,912,6,6,6,0,1,0,2,0,4a465f3aabdf,2026-11-13
 danh-gia-chi-tieu-doanh-thu-cua-doanh-nghiep,Hướng dẫn cách đánh giá chỉ tiêu doanh thu của doanh nghiệp,1302,4,4,3,1,0,0,0,0,4e4e15955798,2026-11-13
 danh-muc-dau-tu-hieu-qua-la-gi,Danh mục đầu tư hiệu quả là gì? Tối ưu danh mục Markowitz,908,5,5,4,1,1,0,8,7,5158878a4c1d,2026-11-13
-danh-sach-cac-dien-dan-chung-khoan-uy-tin-tai-viet-nam,Top 5 diễn đàn chứng khoán uy tín tại Việt Nam,613,2,2,1,1,0,0,2,1,56be060dd18a,2026-11-13
+danh-sach-cac-dien-dan-chung-khoan-uy-tin-tai-viet-nam,Top 5 diễn đàn chứng khoán uy tín tại Việt Nam,613,2,2,1,1,0,0,2,1,0c93eb6b8cdb,2026-11-30
 dao-chieu-xu-huong-la-gi,Đảo chiều xu hướng là gì? Công cụ phân tích kỹ thuật phát hiện sớm đảo chiều xu hướng,864,7,7,7,0,1,0,1,1,9c051eb87afb,2026-11-13
 dao-han-phai-sinh-la-gi,Ngày đáo hạn phái sinh là gì? Lịch đáo hạn 2026 chi tiết,1535,5,5,5,0,2,1,6,5,235fe65dda49,2026-11-03
 dau-co-chung-khoan-la-gi-rui-ro-va-loi-ich,Đầu cơ chứng khoán là gì? Phân biệt đầu cơ và đầu tư,1136,5,5,3,2,1,0,1,0,dd72027a385c,2026-11-13
@@ -406,20 +406,20 @@ dau-tu-chung-khoan-can-bao-nhieu-tien,[2026] Đầu tư chứng khoán cần bao
 dau-tu-chung-khoan-tren-dien-thoai-huong-dan-chi-tiet,Cách chơi chứng khoán trên điện thoại cho người mới,2050,7,7,5,2,1,0,1,1,86b190d608fd,2026-11-05
 dau-tu-cong-la-gi-vai-tro-va-giai-phap-nang-cao-hieu-qua,Đầu tư công là gì? Vai trò của đầu tư công trong nền kinh tế,1483,5,5,3,2,1,1,2,0,5b8d02367799,2026-11-13
 dau-tu-gi-voi-100-trieu-5-goi-y-dau-tu-sinh-loi-cao-an-toan,Có 100 triệu nên đầu tư gì? 5 gợi ý đầu tư sinh lời cao,1143,4,4,1,3,1,0,4,1,79265b54047c,2026-11-03
-dau-tu-gia-tri-hay-dau-tu-tang-truong-chien-luoc-nao-phu-hop-voi-ban,Đầu tư giá trị hay đầu tư tăng trưởng: Chọn chiến lược nào?,1898,6,6,6,0,1,0,2,2,068537bbf3cf,2026-11-13
+dau-tu-gia-tri-hay-dau-tu-tang-truong-chien-luoc-nao-phu-hop-voi-ban,Đầu tư giá trị hay đầu tư tăng trưởng: Chọn chiến lược nào?,1899,7,7,7,0,1,0,2,2,0f69903bd843,2026-11-30
 dau-tu-gia-tri-la-gi,Đầu tư giá trị là gì? Các mô hình định giá đầu tư giá trị,811,3,3,1,2,0,0,6,5,0adcec5c2d76,2026-11-10
 dau-tu-tang-truong-la-gi,Đầu tư tăng trưởng là gì? Cách chọn cổ phiếu tăng trưởng,1680,6,6,5,1,1,0,2,2,35afef4f3a21,2026-11-13
 dau-tu-thu-dong-la-gi-uu-nhuoc-diem-va-cach-dau-tu-hieu-qua,Đầu tư thụ động là gì? Các kênh đầu tư thụ động,959,3,3,2,1,0,0,2,1,68d2a5da5af7,2026-11-23
 dau-tu-tich-san-co-phieu-la-gi-huong-dan-chi-tiet-cho-nguoi-moi-bat-dau,Đầu tư tích sản cổ phiếu là gì? Hướng dẫn chi tiết cho người mới bắt đầu,825,3,3,1,2,0,0,2,1,91395f37de31,2026-11-03
 dau-tu-vang-nen-mua-loai-nao,Đầu tư vàng nên mua loại nào để tích trữ sinh lời hiệu quả,1410,4,3,3,1,0,0,6,5,ef258fb8fc00,2026-11-23
-day-la-5-co-phieu-tich-san-cuc-tot-se-khien-ban-kiem-duoc-bon-tien,"Top 5 cổ phiếu tích sản cực tốt, kiếm được bộn tiền",1485,3,3,2,1,1,0,3,2,96249152ac2d,2026-11-11
+day-la-5-co-phieu-tich-san-cuc-tot-se-khien-ban-kiem-duoc-bon-tien,"Top 5 cổ phiếu tích sản cực tốt, kiếm được bộn tiền",1485,3,3,2,1,1,0,3,2,9a2f4ceaaff9,2026-11-30
 daytrading-la-gi,Day trading là gì? Cách áp dụng hiệu quả tại Việt Nam,2298,6,6,6,0,0,0,7,6,267f94f2ab92,2026-11-13
 dca-trong-dau-tu-chung-khoan-la-gi,DCA là gì? Ưu và nhược điểm DCA trong chứng khoán,528,3,3,2,1,0,0,2,1,5c54d895f646,2026-11-10
-dcf-la-gi,DCF là gì? Cách định giá cổ phiếu bằng phương pháp DCF,2140,4,4,4,0,1,0,11,11,b10228c84663,2026-11-13
+dcf-la-gi,DCF là gì? Cách định giá cổ phiếu bằng phương pháp DCF,2140,5,5,5,0,1,0,11,11,8ddd1c142cb5,2026-11-30
 diem-hoa-von-la-gi,Điểm hòa vốn là gì? Cách tính và ứng dụng trong đầu tư,992,5,5,4,1,1,0,0,0,1279d1d3f3b0,2026-11-13
 diem-trong-chung-khoan-la-gi-cach-tinh-va-y-nghia,Điểm trong chứng khoán là gì? Cách tính và ý nghĩa,609,6,6,5,1,0,0,1,0,670a0689d2da,2026-11-13
-do-co-gian-cua-cau-theo-gia-la-gi,Độ co giãn của cầu theo giá là gì? Ví dụ chi tiết cho sinh viên,1811,3,3,3,0,1,0,1,1,ad6b7391f2fa,2026-11-13
-do-lech-chuan-la-gi,Độ lệch chuẩn là gì? Ý nghĩa và cách tính độ lệch chuẩn,1704,2,2,2,0,0,0,6,5,261c447c6599,2026-11-10
+do-co-gian-cua-cau-theo-gia-la-gi,Độ co giãn của cầu theo giá là gì? Ví dụ chi tiết cho sinh viên,1811,3,3,3,0,1,0,1,1,1e3461649302,2026-11-30
+do-lech-chuan-la-gi,Độ lệch chuẩn là gì? Ý nghĩa và cách tính độ lệch chuẩn,1698,2,2,2,0,0,0,6,5,1a6d26a4f87b,2026-11-30
 do-thi-ky-thuat-la-gi,Đồ thị kỹ thuật là gì? Hướng dẫn cách đọc biểu đồ nến chứng khoán,591,4,4,4,0,0,0,0,0,61c812c97deb,2026-11-13
 doanh-nghiep-mua-lai-co-phieu-de-lam-gi,Doanh nghiệp mua lại cổ phiếu để làm gì?,861,5,5,4,1,0,0,1,0,f33497e361f1,2026-11-13
 doi-lai-chung-khoan-la-gi-cach-nhan-biet-va-tranh-bi-lua-dao,Đội lái chứng khoán là gì? Cách nhận biết và tránh bị lừa đảo,709,2,2,1,1,0,0,0,0,56143b7fbf05,2026-11-13
@@ -436,8 +436,8 @@ due-diligence-la-gi,Due Diligence là gì? 9 loại thẩm định giảm rủi 
 duong-cong-loi-suat-dao-nguoc-la-gi-giai-thich-chi-tiet-va-anh-huong,Đường cong lợi suất đảo ngược là gì? Tác động và Ứng dụng,1728,4,4,4,0,1,0,1,0,24acb7f9f6c8,2026-11-10
 duong-ema-la-gi,Đường EMA là gì? Cách sử dụng EMA giao dịch chứng khoán,983,5,5,4,1,1,0,11,11,ba54f9a0c9ce,2026-11-10
 duong-ho-tro-va-khang-cu-la-gi,Hỗ trợ và kháng cự là gì? Cách xác định vùng kháng cự hỗ trợ,1316,3,3,3,0,1,0,21,19,117d299b4035,2026-11-03
-duong-ma-la-gi,Đường MA là gì? Cách dùng đường MA hiệu quả trong giao dịch,1625,8,7,6,2,2,0,26,26,90bceda4b99c,2026-11-13
-duong-ma200-la-gi,Đường MA200 là gì? Cách xem đường MA200 và ứng dụng khi giao dịch chứng khoán,569,6,6,4,2,1,0,2,2,9ae9541b65ab,2026-11-03
+duong-ma-la-gi,Đường MA là gì? Cách dùng đường MA hiệu quả trong giao dịch,1625,9,7,7,2,2,0,26,26,364bc1f02e6b,2026-11-30
+duong-ma200-la-gi,Đường MA200 là gì? Cách xem đường MA200 và ứng dụng khi giao dịch chứng khoán,569,6,6,4,2,1,0,2,2,37570e9caa5d,2026-11-30
 duong-phan-phoi-tich-luy-a-d-la-gi,Đường phân phối tích lũy (A/D) là gì? Ứng dụng đầu tư,1112,4,4,3,1,1,0,1,0,6d54590d2bd5,2026-11-13
 duong-phan-tu-quadrant-line-la-gi,Đường phần tư (Quadrant Line) là gì? Ứng dụng trong phân tích kỹ thuật,574,3,3,1,2,0,0,1,0,27da72d1049c,2026-11-03
 duong-trendline-la-gi-cach-su-dung-hieu-qua-trong-phan-tich-ky-thuat,Đường Trendline là gì? Cách vẽ và giao dịch thực chiến chuẩn xác,1406,5,5,5,0,1,0,12,10,fd63ab18ce93,2026-11-13
@@ -448,9 +448,9 @@ duong-zigzag-la-gi,Đường ZigZag là gì? Ứng dụng đường ZigZag trong
 ebitda-la-gi-giai-ma-chi-tiet-ve-chi-so-tai-chinh-quan-trong-nay,EBITDA là gì? Công thức và vai trò EBITDA trong kinh doanh,1797,4,4,3,1,0,0,2,1,0aa6d8750135,2026-11-13
 ecb-la-gi-vai-tro-va-chuc-nang-cua-ngan-hang-trung-uong-chau-au,ECB là gì? Vai trò và chức năng của Ngân hàng Trung ương châu Âu,548,3,3,2,1,0,0,3,2,41647ba7f0af,2026-11-13
 etf-la-gi,"ETF là gì? Cách thức hoạt động và ưu, nhược điểm quỹ ETF",1821,4,4,4,0,1,0,13,13,5be792fca11c,2026-11-13
-fed-la-gi-vai-tro-va-tac-dong-cua-fed-den-kinh-te-the-gioi,FED là gì? Vai trò và tác động của FED đến kinh tế thế giới,1184,6,6,5,1,0,0,7,6,b2184847c28d,2026-11-13
+fed-la-gi-vai-tro-va-tac-dong-cua-fed-den-kinh-te-the-gioi,FED là gì? Vai trò và tác động của FED đến kinh tế thế giới,1184,6,6,5,1,0,0,7,6,35c3270ef97a,2026-11-30
 fibonacci-la-gi,Fibonacci là gì? Cách sử chỉ báo Fibonacci trong giao dịch,781,6,6,4,2,0,0,5,5,109bf70f07e0,2026-11-03
-fibonacci-thoai-lui-cach-su-dung-trong-phan-tich-ky-thuat,Fibonacci thoái lui là gì? Cách sử dụng trong phân tích kỹ thuật,429,6,6,5,1,1,0,4,4,fa9ff052256f,2026-11-03
+fibonacci-thoai-lui-cach-su-dung-trong-phan-tich-ky-thuat,Fibonacci thoái lui là gì? Cách sử dụng trong phân tích kỹ thuật,429,6,6,5,1,1,0,4,4,6c6933a068f5,2026-11-30
 fomo-trong-dau-tu-chung-khoan-la-gi,FOMO là gì? Cách vượt qua FOMO trong đầu tư chứng khoán,1308,7,6,5,2,1,0,5,4,03720c76a856,2026-11-23
 free-float-la-gi,Free float là gì? Ý nghĩa và vai trò của Free float,1897,5,5,5,0,1,0,2,2,e24a0ece39ce,2026-11-13
 full-margin-la-gi-loi-khuyen-cho-nha-dau-tu-moi,Full Margin là gì? 5 lưu ý quản trị rủi ro đòn bẩy,1599,5,5,5,0,1,0,4,2,98280601082f,2026-11-10
@@ -460,7 +460,7 @@ gia-co-phieu-tang-nhung-khoi-luong-giam-he-lo-dieu-gi-cho-nha-dau-tu,Giá tăng 
 gia-tham-chieu-la-gi,"Giá tham chiếu là gì? Cách tích giá tham chiếu sàn HoSE, HNX, UPCoM",1134,4,4,4,0,0,0,5,5,0a89aaa7d33a,2026-11-03
 gia-tran-gia-san-la-gi,"Giá trần, Giá sàn là gì? Công thức tính chi tiết cho người mới",1359,3,3,3,0,1,1,3,3,b614fa12f513,2026-11-03
 gia-tri-doanh-nghiep-la-gi,Giá trị doanh nghiệp là gì? 5 cách định giá doanh nghiệp,2133,9,9,9,0,1,0,3,2,b07aafcface3,2026-11-13
-gia-tri-noi-tai-cua-co-phieu-la-gi-cach-tinh-gia-tri-noi-tai-cua-co-phieu,Giá trị nội tại của cổ phiếu là gì? 4 cách định giá chuẩn 2026,2614,8,8,8,0,1,0,6,6,d84c9d12373e,2026-11-13
+gia-tri-noi-tai-cua-co-phieu-la-gi-cach-tinh-gia-tri-noi-tai-cua-co-phieu,Giá trị nội tại của cổ phiếu là gì? 4 cách định giá chuẩn 2026,2614,9,9,9,0,1,0,6,6,4160ec210857,2026-11-30
 gia-tri-so-sach-la-gi-cach-tinh-gia-tri-so-sach-cua-co-phieu,Giá trị sổ sách là gì? Cách tính giá trị sổ sách của cổ phiếu,724,3,3,2,1,0,0,2,1,6f49d2cc25ef,2026-11-13
 giam-phat-la-gi-nguyen-nhan-hau-qua-va-cach-khac-phuc,Giảm phát là gì? Phân biệt giảm phát và lạm phát,1455,4,4,3,1,1,1,2,0,803db45427bd,2026-11-13
 giao-dich-noi-gian-tren-thi-truong-chung-khoan-la-gi,Giao dịch nội gián là gì trên thị trường chứng khoán?,973,2,2,1,1,1,0,1,0,b50396c9e38f,2026-11-03
@@ -518,14 +518,14 @@ khoa-hoc-phan-tich-ky-thuat-chung-khoan,Khóa học phân tích kỹ thuật ch�
 khoang-trong-gia-gap-la-gi,Khoảng trống giá (Gap) là gì? 4 mô hình và cách giao dịch,2364,7,7,7,0,1,0,4,3,49bae2fa473d,2026-11-03
 khoi-luong-giao-dich-la-gi,Khối lượng giao dịch là gì? 4 cách đọc xu hướng chuẩn,2455,11,11,11,0,1,0,21,15,b622d593fa8a,2026-11-13
 khoi-ngoai-la-gi-va-anh-huong-den-thi-truong-chung-khoan-nhu-the-nao,Khối ngoại là gì? Ảnh hưởng đến thị trường chứng khoán như thế nào?,508,3,3,2,1,0,0,1,0,e219849ed35f,2026-11-13
-khop-lenh-dinh-ky-va-khop-lenh-lien-tuc,Khớp lệnh là gì? Tìm hiểu về Khớp lệnh định kỳ và khớp lệnh liên tục,1154,4,4,3,1,1,0,12,11,18d8b8011f8c,2026-11-03
+khop-lenh-dinh-ky-va-khop-lenh-lien-tuc,Khớp lệnh là gì? Tìm hiểu về Khớp lệnh định kỳ và khớp lệnh liên tục,1154,4,4,3,1,1,0,12,11,7905ee1e22e3,2026-11-30
 khung-hoang-kinh-te-la-gi-co-nen-dau-tu-trong-giai-doan-khung-hoang,Khủng hoảng kinh tế là gì? Có nên đầu tư khi khủng hoảng?,2363,8,8,5,3,1,0,2,1,576f51506f0d,2026-11-10
 khung-hoang-tai-chinh-la-gi-cac-giai-doan-cua-khung-hoang-tai-chinh,Khủng hoảng tài chính là gì? Nguyên nhân và hậu quả,1430,6,6,4,2,0,0,5,5,1e48aca54079,2026-11-13
 kinh-te-hoc-vi-mo-la-gi-y-nghia-trong-dau-tu-chung-khoan,Kinh tế học vi mô là gì? Ý nghĩa trong đầu tư chứng khoán,1111,4,4,3,1,0,0,18,15,bbd839a54208,2026-11-23
 krx-la-gi,Hệ thống KRX là gì? Toàn bộ thay đổi nhà đầu tư cần biết,2815,6,6,6,0,3,0,0,0,32441a318057,2026-11-13
 lac-quan-teu-la-gi,Lạc quan tếu là gì? Bẫy tâm lý trong đầu tư chứng khoán,1760,6,6,5,1,1,1,1,0,1bff07c5f6db,2026-11-10
 lai-kep-trong-dau-tu-chung-khoan-la-gi-cach-tan-dung-lai-kep-de-dau-tu-sinh-loi,Lãi kép là gì? Cách tính và ứng dụng lãi kép trong đầu tư,1690,3,3,1,2,1,0,4,3,2ada7ee8252e,2026-11-03
-lai-suat-chung-chi-quy,Lãi suất chứng chỉ quỹ 2026: 3 bước tối ưu lãi kép cho người mới,1873,4,4,4,0,2,0,1,1,0ceae1e0b591,2026-11-03
+lai-suat-chung-chi-quy,Lãi suất chứng chỉ quỹ 2026: 3 bước tối ưu lãi kép cho người mới,1873,5,5,5,0,2,0,1,1,b4da17dfb6a3,2026-11-30
 lai-suat-co-so-la-gi-tac-dong-cua-lai-suat-co-so-den-nen-kinh-te,"Lãi suất cơ sở là gì? Vai trò, cách tính và tác động",1265,6,6,3,3,1,0,7,7,d5999a2a1f88,2026-11-13
 lai-suat-dieu-hanh-la-gi,Lãi suất điều hành là gì? Bản chất và tác động chứng khoán,2349,7,7,7,0,1,0,8,7,60f81de7fbc1,2026-11-13
 lai-suat-gui-tiet-kiem-ngan-hang-acb,Lãi suất gửi tiết kiệm ngân hàng ACB mới nhất tháng 10/2026,1336,4,3,1,3,1,1,7,6,e0525f984aae,2026-11-23
@@ -533,20 +533,20 @@ lai-suat-gui-tiet-kiem-ngan-hang-agribank,Lãi suất gửi tiết kiệm ngân 
 lai-suat-gui-tiet-kiem-ngan-hang-bac-a-bank,Lãi suất gửi tiết kiệm ngân hàng Bắc Á cập nhật tháng 10/2026,1027,1,1,1,0,1,0,3,1,5642d6115c2c,2026-11-13
 lai-suat-gui-tiet-kiem-ngan-hang-bidv,Lãi suất gửi tiết kiệm ngân hàng BIDV tháng 10/2026,1632,5,5,2,3,1,1,5,4,e70cf25f6881,2026-11-13
 lai-suat-gui-tiet-kiem-ngan-hang-hd-bank,Lãi suất gửi tiết kiệm ngân hàng HDBank tháng 10/2026,1027,7,7,5,2,1,0,4,1,58fc51ee8429,2026-11-13
-lai-suat-gui-tiet-kiem-ngan-hang-lpbank,Lãi suất gửi tiết kiệm ngân hàng LPBank tháng 10/2026,1119,6,6,4,2,1,0,4,1,49ada509acb5,2026-11-13
+lai-suat-gui-tiet-kiem-ngan-hang-lpbank,Lãi suất ngân hàng LPBank (Lộc Phát) hôm nay tháng 12/2026,1119,6,6,4,2,1,0,4,1,78e37c2ccd73,2026-11-30
 lai-suat-gui-tiet-kiem-ngan-hang-mb-bank,Lãi suất gửi tiết kiệm ngân hàng MBBank tháng 10/2026,1024,5,5,3,2,1,0,5,2,7f8cdb1f6001,2026-11-13
 lai-suat-gui-tiet-kiem-ngan-hang-nao-cao-nhat,Lãi suất gửi tiết kiệm ngân hàng nào cao nhất 2026?,1707,17,17,17,0,2,1,28,25,44428b212279,2026-11-26
-lai-suat-gui-tiet-kiem-ngan-hang-sacombank,Lãi suất gửi tiết kiệm ngân hàng Sacombank tháng 10/2026,1230,4,3,1,3,1,0,4,2,2d0759e1207d,2026-11-23
+lai-suat-gui-tiet-kiem-ngan-hang-sacombank,Lãi suất gửi tiết kiệm ngân hàng Sacombank tháng 10/2026,1231,5,4,2,3,1,0,4,2,641ba9d3c1ef,2026-11-30
 lai-suat-gui-tiet-kiem-ngan-hang-shb,Lãi suất gửi tiết kiệm ngân hàng SHB tháng 10/2026,1472,6,5,3,3,1,0,3,0,247d54754e10,2026-11-23
 lai-suat-gui-tiet-kiem-ngan-hang-vib,Lãi suất gửi tiết kiệm ngân hàng VIB mới nhất tháng 10/2026,1564,4,4,2,2,1,0,3,2,b7e1d962a758,2026-11-26
 lai-suat-gui-tiet-kiem-ngan-hang-vietcombank,Lãi suất gửi tiết kiệm ngân hàng Vietcombank [10/2026],1047,6,5,3,3,1,0,5,1,8ac235b65801,2026-11-23
-lai-suat-gui-tiet-kiem-ngan-hang-vietinbank,Lãi suất gửi tiết kiệm ngân hàng VietinBank 2026,1135,7,7,4,3,1,0,5,1,cc3dd64dc257,2026-11-26
+lai-suat-gui-tiet-kiem-ngan-hang-vietinbank,Lãi suất gửi tiết kiệm ngân hàng VietinBank tháng 12/2026,1135,7,7,4,3,1,0,5,1,cc3dd64dc257,2026-11-26
 lai-suat-gui-tiet-kiem-ngan-hang-vpbank,Lãi suất gửi tiết kiệm ngân hàng VPBank tháng 10/2026,1328,6,5,3,3,1,1,3,1,8da2803721fd,2026-11-23
-lai-suat-huy-dong-la-gi,Lãi suất huy động là gì? 4 yếu tố và cách tính lãi mới nhất,2209,6,6,6,0,1,0,0,0,7cb49fa63ea1,2026-11-13
+lai-suat-huy-dong-la-gi,Lãi suất huy động là gì? 4 yếu tố và cách tính lãi mới nhất,2210,7,7,7,0,1,0,0,0,2134f0dd9355,2026-11-30
 lai-suat-la-gi,"Lãi suất là gì? Phân loại, vai trò và ứng dụng trong đầu tư",1532,4,4,4,0,1,1,7,7,bdfdcdcd14a6,2026-11-05
 lai-suat-lien-ngan-hang-la-gi-cach-tinh-tac-dong-va-cach-tra-cuu,"Lãi suất liên ngân hàng là gì? Cách tính, tác động và cách tra cứu",1413,5,5,4,1,0,0,4,1,0e8bdb7e0ca5,2026-11-13
 lai-suat-ngan-hang-dong-a,Lãi suất ngân hàng Vikki (Đông Á) hôm nay tháng 11/2026,1438,4,4,4,0,2,1,5,2,7ac813b8b773,2026-11-26
-lai-suat-omo-la-gi-giai-ma-cong-cu-dieu-tiet-thi-truong-tien-te-hieu-qua,Lãi suất OMO là gì? Giải mã công cụ điều tiết thị trường tiền tệ,755,7,6,5,2,0,0,2,0,da95cdbcfa22,2026-11-13
+lai-suat-omo-la-gi-giai-ma-cong-cu-dieu-tiet-thi-truong-tien-te-hieu-qua,Lãi suất OMO là gì? Giải mã công cụ điều tiết thị trường tiền tệ,756,8,7,6,2,0,0,2,0,996a2ce53d17,2026-11-30
 lai-suat-thuc-la-gi,Lãi suất thực là gì? Phân biệt với lãi suất danh nghĩa,1796,7,7,6,1,0,0,4,4,0d3ceba15362,2026-11-10
 lam-phat-la-gi,Lạm phát là gì? Nguyên nhân và ảnh hưởng đến chứng khoán,2167,8,8,5,3,1,1,32,29,3c882bc978e0,2026-11-13
 lam-phat-nen-dau-tu-gi-cac-kenh-dau-tu-phu-hop,Lạm phát nên đầu tư gì? 5 kênh đầu tư phù hợp,1220,7,7,5,2,1,0,9,0,1bd5e491a798,2026-11-03
@@ -569,7 +569,7 @@ m-a-la-gi,M&A là gì? Vai trò và cách định giá cổ phiếu M&A,1547,4,4
 macd-la-gi,MACD là gì? Ứng dụng MACD trong giao dịch chứng khoán,1487,5,4,5,0,1,0,14,13,0cf63fa44679,2026-11-10
 margin-la-gi,Margin là gì? Cách sử dụng margin trong chứng khoán,2129,7,7,6,1,0,0,11,11,7dfa3d615443,2026-11-03
 market-timing-trong-dau-tu-chung-khoan-hieu-ro-ban-chat-loi-ich-va-rui-ro,Market Timing là gì? Công cụ chỉ báo xác định Market Timing,739,7,7,6,1,1,0,2,1,9bca9ae2a870,2026-11-03
-mau-hinh-nen-bao-trum-la-gi,Mẫu hình nến bao trùm là gì? Ứng dụng giao dịch chứng khoán,695,3,3,2,1,0,0,1,1,2ef32b36cbc0,2026-11-10
+mau-hinh-nen-bao-trum-la-gi,Mẫu hình nến bao trùm là gì? Ứng dụng giao dịch chứng khoán,695,3,3,2,1,0,0,1,1,c6c3fae98d98,2026-11-30
 mo-hinh-2-day-la-gi,Mô hình 2 đáy là gì? Cách giao dịch với mô hình 2 đáy,701,3,3,2,1,1,0,7,5,585c29b29aa7,2026-11-10
 mo-hinh-2-dinh-la-gi,Mô hình 2 đỉnh là gì? Đặc điểm và Chiến lược giao dịch,1016,8,7,7,1,0,0,1,1,1c8e54d67265,2026-11-23
 mo-hinh-3-day-la-gi,Mô hình 3 đáy là gì? Cách giao dịch với mô hình 3 đáy,630,5,5,4,1,1,0,2,0,0a675f04cb05,2026-11-03
@@ -583,10 +583,10 @@ mo-hinh-coc-tay-cam-la-gi,Mô hình cốc tay cầm là gì? Cách ứng dụng 
 mo-hinh-kinh-doanh-la-gi,Mô hình kinh doanh là gì? Các loại mô hình kinh doanh phổ biến,2312,5,5,4,1,0,0,1,0,a9bd2efeb13f,2026-11-13
 mo-hinh-la-co-la-gi,Mô hình lá cờ là gì? Đặc điểm và chiến lược giao dịch,1151,4,4,4,0,1,0,3,2,1de2c0bd042e,2026-11-10
 mo-hinh-markowitz-la-gi,Mô hình Markowitz là gì? Ứng dụng Markowitz trong đầu tư,1644,4,4,4,0,0,0,1,1,0f3affc129d9,2026-11-13
-mo-hinh-nen-bua-nguoc-inverted-hammer-la-gi,Nến búa ngược (Inverted Hammer) là gì? Ý nghĩa và ứng dụng,2077,9,9,9,0,2,0,3,2,bd39709e1810,2026-11-23
+mo-hinh-nen-bua-nguoc-inverted-hammer-la-gi,Nến búa ngược (Inverted Hammer) là gì? Ý nghĩa và ứng dụng,2077,9,9,9,0,2,0,3,2,120fd46e9cf1,2026-11-30
 mo-hinh-nen-dao-chieu,12+ mô hình nến đảo chiều trong phân tích kỹ thuật,2487,5,5,5,0,1,0,8,8,586b72ee2dc5,2026-11-17
 mo-hinh-nen-dark-cloud-cover-la-gi,Mô hình nến Dark Cloud Cover là gì? Ứng dụng đầu tư,979,5,5,3,2,1,0,1,0,d8282747a8f8,2026-11-03
-mo-hinh-nen-hammer-la-gi,Mô hình nến Hammer là gì? Cách giao dịch nến búa thực chiến,1746,6,6,6,0,1,0,6,4,44393eb17a6b,2026-11-13
+mo-hinh-nen-hammer-la-gi,Mô hình nến Hammer là gì? Cách giao dịch nến búa thực chiến,1746,6,6,6,0,1,0,6,4,9f645eebd1ad,2026-11-30
 mo-hinh-tam-giac-la-gi,Mô hình tam giác là gì? Cách giao dịch với mô hình tam giác,1155,5,5,3,2,1,0,3,3,74b465639b8c,2026-11-10
 mo-hinh-tam-giac-mo-rong-la-gi,Mô hình tam giác mở rộng là gì? Ứng dụng đầu tư,1273,7,7,6,1,1,0,3,0,94d82a1dbbb5,2026-11-10
 mo-hinh-vai-dau-vai-la-gi,Mô hình vai đầu vai là gì? Cách ứng dụng trong giao dịch,1223,5,5,4,1,1,0,2,1,aff3b99bc3db,2026-11-10
@@ -601,7 +601,7 @@ nav-la-gi-trong-dau-tu-chung-khoan,"NAV là gì? Ý nghĩa, cách tính NAV chí
 nen-dau-tu-quy-etf-nao,"Nên đầu tư quỹ ETF nào an toàn, sinh lời tốt năm 2026?",1649,5,5,5,0,2,0,3,2,236d9e162dd2,2026-11-10
 nen-dau-tu-quy-mo-hay-quy-etf,Nên đầu tư quỹ mở hay quỹ ETF trong năm 2026?,838,5,5,3,2,0,0,6,5,13215ccb9834,2026-11-10
 nen-dau-tu-vang-hay-bac,Nên đầu tư vàng hay bạc hiệu quả năm 2026?,1721,7,7,4,3,0,0,3,1,b833567cbad4,2026-11-10
-nen-doji-la-gi,Nến Doji là gì? Ứng dụng giao dịch chứng khoán,1866,3,3,2,1,0,0,4,4,fd3597feb0d0,2026-11-10
+nen-doji-la-gi,Nến Doji là gì? Ứng dụng giao dịch chứng khoán,1866,3,3,2,1,0,0,4,4,29b88fcbb4ae,2026-11-30
 nen-evening-star-la-gi,Nến Evening Star là gì? Đặc điểm và Chiến lược giao dịch,1198,6,6,4,2,1,0,1,1,763a204ced12,2026-11-10
 nen-gui-tiet-kiem-hay-dau-tu-chung-khoan,Nên gửi tiết kiệm hay đầu tư chứng khoán? Thông tin chi tiết,1159,4,4,2,2,1,0,7,7,27eaa04cb55b,2026-11-03
 nen-hanging-man-la-gi,"Nến Hanging Man là gì? Đặc điểm, ý nghĩa và cách giao dịch",2039,5,5,4,1,1,0,4,2,657d08c87be0,2026-11-10
@@ -631,14 +631,14 @@ nim-trong-linh-vuc-ngan-hang-la-gi-nim-nhu-the-nao-la-tot,NIM trong ngành ngân
 no-chinh-phu-la-gi,Nợ chính phủ là gì? Tác động đến kinh tế và thị trường chứng khoán,1873,8,8,8,0,1,0,3,2,213fd6d00811,2026-11-13
 no-phai-tra-la-gi,"Nợ phải trả là gì? Phân loại, cách tính và ý nghĩa trong đầu tư",1606,8,8,6,2,0,0,5,4,13401aba5ed2,2026-11-13
 no-xau-trong-cac-co-phieu-ngan-hang-la-gi,Nợ xấu cổ phiếu ngân hàng là gì? 5 nhóm nợ và cách phân tích,1923,7,6,3,4,1,0,6,4,d64ea76a3601,2026-11-03
-npv-va-irr-la-gi,NPV và IRR là gì? Mối quan hệ giữa NPV và IRR trong dự án là gì?,1535,5,5,3,2,1,0,1,1,ae4ccc6a2d5c,2026-11-13
-peg-la-gi,PEG là gì? Cách tính và ứng dụng chỉ số PEG đầu tư hiệu quả,2641,2,2,2,0,1,0,1,1,1b0fb8ecbfa7,2026-11-13
+npv-va-irr-la-gi,NPV và IRR là gì? Mối quan hệ giữa NPV và IRR trong dự án là gì?,1535,5,5,3,2,1,0,1,1,8b3c94624fc2,2026-11-30
+peg-la-gi,PEG là gì? Cách tính và ứng dụng chỉ số PEG đầu tư hiệu quả,2641,3,3,3,0,1,0,1,1,06de5d9e6801,2026-11-30
 pha-loang-co-phieu-la-gi-anh-huong-va-cach-tinh-toan,Pha loãng cổ phiếu là gì? Ảnh hưởng và cách tính toán,483,4,4,3,1,0,0,3,2,30575752940a,2026-11-13
 phan-biet-co-phieu-va-trai-phieu,Phân biệt cổ phiếu và trái phiếu: nên đầu tư tài sản nào?,1367,3,3,3,0,1,0,1,1,65f044ee4039,2026-11-03
 phan-biet-phan-tich-co-ban-va-phan-tich-ky-thuat,Phân biệt phân tích cơ bản và phân tích kỹ thuật trong chứng khoán,1368,3,3,2,1,1,0,2,1,e12867d153a3,2026-11-03
 phan-biet-quy-etf-va-quy-tuong-ho,Phân biệt quỹ ETF và quỹ tương hỗ: Có gì khác nhau?,759,5,5,3,2,0,0,1,1,a3a60e13c78b,2026-11-13
 phan-biet-thi-truong-chung-khoan-co-so-va-phai-sinh,Phân biệt chứng khoán cơ sở và phái sinh chi tiết,798,2,2,2,0,0,0,3,2,f6d2489e2d6b,2026-11-03
-phan-biet-thi-truong-tien-te-va-thi-truong-von-huong-dan-chi-tiet-cho-nha-dau-tu,Phân biệt thị trường tiền tệ và thị trường vốn chi tiết nhất,667,5,5,4,1,0,0,5,2,913a22d7fda0,2026-11-13
+phan-biet-thi-truong-tien-te-va-thi-truong-von-huong-dan-chi-tiet-cho-nha-dau-tu,Phân biệt thị trường tiền tệ và thị trường vốn chi tiết nhất,667,5,5,4,1,0,0,7,4,4134e7466502,2026-11-30
 phan-ky-an-rsi-la-gi,Phân kỳ ẩn RSI là gì? Phân biệt và quy trình giao dịch,935,4,4,2,2,2,0,2,1,50a0c4fbcdfa,2026-11-04
 phan-ky-la-gi,Phân kỳ là gì? Phân loại và các chỉ báo nhận diện phân kỳ,1955,6,6,5,1,0,0,3,2,e36e66afdc98,2026-11-03
 phan-ky-rsi-la-gi,Phân kỳ RSI là gì? Hướng dẫn giao dịch chuyên sâu với RSI phân kỳ,997,4,4,3,1,1,0,2,2,52a7e49cfdbc,2026-11-03
@@ -646,14 +646,14 @@ phan-phoi-dinh-la-gi,Phân phối đỉnh là gì? Cách nhận biết phân ph�
 phan-tich-bao-cao-tai-chinh-cong-ty-bibica,Phân tích báo cáo tài chính Công ty Cổ phần Bibica,1303,3,3,1,2,0,0,1,0,069dbbcafe72,2026-11-13
 phan-tich-bao-cao-tai-chinh-cong-ty-kinh-do,Phân tích báo cáo tài chính Công ty Kinh Đô (Kido),1532,3,3,2,1,0,0,1,0,cd9f9585cb4e,2026-11-13
 phan-tich-bao-cao-tai-chinh-fpt,Phân tích báo cáo tài chính FPT Corporation chi tiết,1201,5,5,3,2,0,0,2,0,588028888fc1,2026-11-13
-phan-tich-bao-cao-tai-chinh-hoa-phat,Phân tích báo cáo tài chính Hòa Phát (HPG),2470,5,4,3,2,1,0,2,1,1cc3164643f2,2026-11-23
-phan-tich-bao-cao-tai-chinh-mwg,Phân tích báo cáo tài chính MWG (Thế Giới Di Động),1854,5,5,4,1,0,0,2,0,4f8cf7599064,2026-11-13
+phan-tich-bao-cao-tai-chinh-hoa-phat,Phân tích báo cáo tài chính Hòa Phát (HPG),2470,6,5,4,2,1,0,2,1,be3870432b61,2026-11-30
+phan-tich-bao-cao-tai-chinh-mwg,Phân tích báo cáo tài chính MWG (Thế Giới Di Động),1854,5,5,4,1,0,0,4,2,4f8cf7599064,2026-11-13
 phan-tich-bao-cao-tai-chinh-pnj,Phân tích báo cáo tài chính PNJ chi tiết,1092,4,4,3,1,0,0,1,0,30d967d363ce,2026-11-13
 phan-tich-bao-cao-tai-chinh-vietcombank-vcb,Phân tích báo cáo tài chính Vietcombank (VCB),780,2,2,1,1,0,0,4,3,d1c3a6f466f7,2026-11-03
-phan-tich-bao-cao-tai-chinh-vinamilk,Phân tích báo cáo tài chính Vinamilk (VNM),1146,6,5,4,2,1,0,3,0,584d52b6b575,2026-11-23
+phan-tich-bao-cao-tai-chinh-vinamilk,Phân tích báo cáo tài chính Vinamilk (VNM),1146,6,5,4,2,1,0,5,2,584d52b6b575,2026-11-23
 phan-tich-bao-cao-tai-chinh-vingroup,Phân tích báo cáo tài chính Vingroup (VIC),1420,6,6,4,2,0,0,1,0,319c6c2e52d1,2026-11-13
 phan-tich-chung-khoan-la-gi,Phân tích chứng khoán là gì? Tại sao phải phân tích chứng khoán khi đầu tư?,1458,5,5,4,1,0,0,2,1,5f9fcbd05568,2026-11-13
-phan-tich-co-ban-la-gi,Phân tích cơ bản là gì? Thông tin chi tiết cho người mới,2256,13,13,11,2,0,0,123,122,2268b9095d58,2026-11-03
+phan-tich-co-ban-la-gi,Phân tích cơ bản là gì? Thông tin chi tiết cho người mới,2257,14,14,12,2,0,0,123,122,492cf69cfcee,2026-11-30
 phan-tich-doanh-nghiep-trong-dau-tu-chung-khoan-la-gi,Phân tích doanh nghiệp là gì trong đầu tư chứng khoán?,1151,6,6,3,3,1,0,17,15,88d4234c4a3e,2026-11-03
 phan-tich-dupont-la-gi,Phân tích Dupont là gì? Ưu nhược điểm và ý nghĩa Dupont,2228,8,8,7,1,0,1,3,2,5da97e86feb1,2026-11-13
 phan-tich-ky-thuat-la-gi,Phân tích kỹ thuật là gì? Ưu điểm và hạn chế khi sử dụng PTKT,1987,10,9,10,0,1,0,128,128,5600767642f6,2026-11-03
@@ -679,8 +679,8 @@ quantitative-trading-la-gi,Quantitative Trading là gì? Thông tin chi tiết c
 quy-dau-tu-mao-hiem-la-gi,Quỹ đầu tư mạo hiểm là gì? Top 7 quỹ đầu tư mạo hiểm tại VN,1114,5,5,5,0,1,1,1,1,2e535aceaa2a,2026-11-13
 quy-dong-la-gi,Quỹ đóng là gì? Phân biệt quỹ mở và quỹ đóng chi tiết nhất,1946,4,4,4,0,1,0,4,4,32290b345ef3,2026-11-03
 quy-dragon-capital-la-gi,Quỹ Dragon Capital là gì? Thông tin chi tiết từ A - Z,487,4,4,3,1,0,0,1,1,f3cf63766945,2026-11-10
-quy-luat-gia-tri-la-gi-giai-thich-chi-tiet-va-day-du,"Quy luật giá trị là gì? Nội dung, tác động và ứng dụng",1882,6,6,6,0,1,0,1,0,b048dc53ba80,2026-11-13
-quy-mo-la-gi-tong-quan-ve-quy-mo-tren-thi-truong-chung-khoan-viet-nam,Quỹ mở là gì? Ưu nhược điểm và cách đầu tư hiệu quả,2317,6,6,5,1,0,1,17,15,bfb8c114db60,2026-11-03
+quy-luat-gia-tri-la-gi-giai-thich-chi-tiet-va-day-du,"Quy luật giá trị là gì? Nội dung, tác động và ứng dụng",1882,6,6,6,0,1,0,1,0,4d79d64d3e42,2026-11-30
+quy-mo-la-gi-tong-quan-ve-quy-mo-tren-thi-truong-chung-khoan-viet-nam,Quỹ mở là gì? Ưu nhược điểm và cách đầu tư hiệu quả,2317,7,7,6,1,0,1,17,15,85862ac8e476,2026-11-30
 quy-tac-72-la-gi,Quy tắc 72 là gì? Công thức tính và ứng dụng trong đầu tư,1443,5,5,5,0,1,0,1,1,772fe771c55a,2026-11-13
 quy-trai-phieu-la-gi,Quỹ trái phiếu là gì? Giải pháp đầu tư thay thế tiết kiệm,1683,4,4,4,0,1,0,4,4,db6505e77bfd,2026-11-05
 quy-tuong-ho-la-gi,Quỹ tương hỗ là gì? Phân biệt quỹ tương hỗ và ETF,1716,5,5,5,0,1,0,1,1,6cf6443826c7,2026-11-10
@@ -692,12 +692,12 @@ rua-tien-la-gi-hau-qua-va-cach-phong-chong,Rửa tiền là gì? Hậu quả và
 rui-ro-la-gi,Rủi ro là gì? Phân loại và cách phòng tránh rủi ro đầu tư,1416,4,4,4,0,1,0,6,6,1fbb7fe579d4,2026-11-13
 rui-ro-thanh-khoan-la-gi,Rủi ro thanh khoản là gì? Biện pháp hạn chế rủi ro thanh khoản,1974,3,3,2,1,0,0,3,2,ebcb69cb88d0,2026-11-13
 rui-ro-thi-truong-la-gi-cach-quan-tri-rui-ro-thi-truong-hieu-qua,Rủi ro thị trường là gì? Cách quản trị rủi ro thị trường hiệu quả,916,7,7,6,1,0,0,5,5,a72af30c8c6e,2026-11-13
-rui-ro-tin-dung-la-gi,"Rủi ro tín dụng là gì? Phân loại, nguyên nhân và biện pháp",1644,6,6,4,2,0,0,3,2,207199f0a7a8,2026-11-23
+rui-ro-tin-dung-la-gi,"Rủi ro tín dụng là gì? Phân loại, nguyên nhân và biện pháp",1624,6,6,4,2,0,0,3,2,2b470c833a1e,2026-11-30
 sach-dau-tu-vang,9 sách đầu tư vàng hiệu quả cho nhà đầu tư mới (F0),1664,2,2,1,1,1,0,1,0,9399b4418ec6,2026-11-10
 sach-phan-tich-bao-cao-tai-chinh,Top 8 cuốn sách phân tích báo cáo tài chính nên đọc năm 2026,3234,4,3,2,2,1,0,1,1,ababdb308155,2026-11-23
-san-chung-khoan-nyse-la-gi-vai-tro-va-cach-thuc-hoat-dong,Sàn chứng khoán NYSE là gì? Vai trò và cách thức hoạt động,811,9,9,8,1,1,1,4,3,24359eac9907,2026-11-13
+san-chung-khoan-nyse-la-gi-vai-tro-va-cach-thuc-hoat-dong,Sàn chứng khoán NYSE là gì? Vai trò và cách thức hoạt động,811,9,9,8,1,1,1,4,3,6d29025229dd,2026-11-30
 san-giao-dich-chung-khoan-la-gi,Sàn chứng khoán là gì? 3 sàn giao dịch uy tín tại Việt Nam,2315,6,6,5,1,1,0,5,4,c3dd5681f0af,2026-11-03
-san-giao-dich-tien-dien-tu,Top 7 sàn giao dịch tiền điện tử uy tín 2026,2268,3,3,3,0,2,0,1,0,a9388fea13c9,2026-11-05
+san-giao-dich-tien-dien-tu,Top 7 sàn giao dịch tiền điện tử uy tín 2026,2268,3,3,3,0,2,0,1,0,0eb1393fc580,2026-11-30
 san-giao-dich-vang,"Sàn giao dịch vàng: Phân loại và lựa chọn đầu tư an toàn, hiệu quả",1647,4,3,3,1,1,0,3,1,07cf419d8587,2026-11-23
 sec-la-gi-giai-thich-chi-tiet-ve-uy-ban-chung-khoan-va-hoi-doai-hoa-ky,SEC là gì? Giải thích chi tiết về Ủy ban Chứng khoán và Hối đoái Hoa Kỳ,388,2,2,1,1,0,0,2,1,43b51ff03b8e,2026-11-10
 sideway-la-gi,Sideway là gì? 4 cách nhận biết và chiến lược giao dịch,1170,8,8,7,1,1,0,4,2,7eee4f68a967,2026-11-13
@@ -707,7 +707,7 @@ so-ngay-phai-tra-chua-thanh-toan-la-gi,Số ngày phải trả chưa thanh toán
 so-nhan-tai-khoa-la-gi,Số nhân tài khóa là gì? Thông tin chi tiết số nhân tài khóa,1208,5,5,4,1,0,0,1,0,67f6f8b13049,2026-11-13
 so-sanh-chinh-sach-tai-khoa-va-chinh-sach-tien-te,So sánh chính sách tài khóa và chính sách tiền tệ,1249,5,5,4,1,0,0,23,22,e47aa4561fdd,2026-11-03
 so-sanh-co-phieu-thuong-va-co-phieu-uu-dai,So sánh cổ phiếu thường và cổ phiếu ưu đãi [Dễ hiểu],689,4,4,2,2,1,0,8,8,fd8f3b556b8e,2026-11-13
-so-sanh-dau-tu-co-phieu-va-dau-tu-chung-chi-quy,So sánh cổ phiếu và chứng chỉ quỹ: Kênh nào phù hợp 2026?,1114,6,6,6,0,1,0,5,4,8ed95f955368,2026-11-10
+so-sanh-dau-tu-co-phieu-va-dau-tu-chung-chi-quy,So sánh cổ phiếu và chứng chỉ quỹ: Kênh nào phù hợp 2026?,1114,7,7,7,0,1,0,5,4,4da6af9ad87b,2026-11-30
 so-sanh-kenh-dau-tu-vang-va-dau-tu-chung-khoan,So sánh kênh đầu tư vàng và đầu tư chứng khoán năm 2026,953,5,5,4,1,1,0,2,1,8361cbcbb5fe,2026-11-10
 so-sanh-thi-truong-chung-khoan-va-thi-truong-ngoai-hoi,So sánh chứng khoán và Forex: đầu tư kênh nào năm 2026?,2023,6,6,4,2,1,0,1,0,ca5f1c42f812,2026-11-03
 song-elliott-la-gi,Sóng Elliott là gì? Nguyên lý và cách giao dịch theo sóng Elliott,1161,5,5,4,1,1,0,3,2,236ff4953377,2026-11-03
@@ -719,10 +719,10 @@ su-kien-bong-bong-hoa-tulip-bai-hoc-kinh-nghiem-cho-cac-nha-dau-tu,Sự kiện b
 su-kien-thien-nga-den-la-gi,Sự kiện Thiên nga đen là gì? Tác động và chiến lược ứng phó,1430,4,3,2,2,0,1,1,0,432381bb0d11,2026-11-23
 suy-thoai-kinh-te-la-gi,Suy thoái kinh tế là gì? Cách phân bổ tài sản khi suy thoái kinh tế,1597,10,10,7,3,1,0,4,2,9441c3fdbe47,2026-11-10
 swing-trading-la-gi,Swing Trading là gì? Hướng dẫn giao dịch swing trading,987,6,6,5,1,1,0,5,4,5a0a174037e7,2026-11-13
-tai-sao-nen-dau-tu-trai-phieu-trai-phieu-phu-hop-voi-nha-dau-tu-nao,Tại sao nên đầu tư trái phiếu? Trái phiếu phù hợp với nhà đầu tư nào?,918,3,3,3,0,0,0,2,2,cc6890811030,2026-11-03
+tai-sao-nen-dau-tu-trai-phieu-trai-phieu-phu-hop-voi-nha-dau-tu-nao,Tại sao nên đầu tư trái phiếu? Trái phiếu phù hợp với nhà đầu tư nào?,918,3,3,3,0,0,0,2,2,392a94165345,2026-11-30
 take-profit-la-gi,Take Profit là gì? 3 Chiến lược chốt lời tối ưu cho F0,1476,4,4,4,0,1,0,3,3,8882d92c1cd0,2026-11-10
 tam-ly-dam-dong-la-gi,Tâm lý đám đông là gì? Các loại tâm lý đám đông trong đầu tư,1299,7,7,6,1,1,0,8,8,4f472601d31b,2026-11-13
-target-trong-dau-tu-chung-khoan-la-gi,Target trong chứng khoán là gì? 3 cách tính giá mục tiêu,1667,5,5,4,1,1,0,5,4,b299761695f7,2026-11-03
+target-trong-dau-tu-chung-khoan-la-gi,Target trong chứng khoán là gì? 3 cách tính giá mục tiêu,1667,5,5,4,1,1,0,6,5,b299761695f7,2026-11-03
 thang-du-von-co-phan-la-gi,Thặng dư vốn cổ phần là gì? Cách tính và quy định liên quan,1776,5,5,2,3,1,1,3,1,dfa62ff627e9,2026-11-13
 thanh-khoan-la-gi,Thanh khoản là gì? Các sản phẩm đầu tư có tính thanh khoản cao,1386,4,4,3,1,1,0,7,7,f69df5dcac75,2026-11-03
 thao-tung-thi-truong-chung-khoan-khai-niem-hinh-thuc-hau-qua-va-bien-phap-xu-ly,Thao túng thị trường chứng khoán là gì? Dấu hiệu nhận biết,1597,6,6,6,0,1,0,4,3,9eb16947866b,2026-11-13
@@ -733,11 +733,11 @@ thi-truong-so-cap-va-thu-cap-la-gi,Thị trường sơ cấp và thứ cấp: Ph
 thi-truong-tai-chinh-la-gi,"Thị trường tài chính là gì? Cấu trúc, chức năng và vai trò",2052,10,10,10,0,1,1,11,10,b3fe3c352fd7,2026-11-23
 thi-truong-tien-te-la-gi-phan-tich-vai-tro-va-cac-thanh-phan,Thị trường tiền tệ là gì? Phân tích vai trò và các thành phần,708,6,6,3,3,0,0,4,2,3dd0b3a83e82,2026-11-13
 thi-truong-von-la-gi-cach-tiep-can-cho-nha-dau-tu-ca-nhan,Thị trường vốn là gì? Cách tiếp cận cho nhà đầu tư cá nhân,752,5,5,2,3,0,0,3,2,39d1fa7f2886,2026-11-03
-thien-kien-nhan-thuc-la-gi,Thiên kiến nhận thức là gì? Phân loại và tác động đến đầu tư,1645,2,2,2,0,0,0,8,7,f7fb11082ff2,2026-11-13
+thien-kien-nhan-thuc-la-gi,Thiên kiến nhận thức là gì? Phân loại và tác động đến đầu tư,1646,3,3,3,0,0,0,8,7,ac3112730467,2026-11-30
 thoi-gian-thu-hoi-tien-hang-ton-dong-la-gi,Thời gian thu hồi tiền hàng tồn đọng là gì? Ý nghĩa và công thức tính,1627,2,2,2,0,1,0,1,0,f1c771bbfaef,2026-11-13
 thu-nhap-rong-tu-tai-san-nuoc-ngoai-nffi,Thu nhập ròng từ tài sản nước ngoài (NFFI) là gì?,1078,2,2,2,0,0,0,2,0,c6293251c56d,2026-11-10
 thue-chuyen-nhuong-chung-khoan-la-gi,Thuế chuyển nhượng chứng khoán là gì? Cách tính chính xác,1471,3,3,2,1,1,0,1,0,d29545d2e5c9,2026-11-13
-thue-khi-ban-co-phieu-la-bao-nhieu,Thuế khi bán cổ phiếu là bao nhiêu? Cách tính chuẩn xác,2367,5,5,5,0,2,0,0,0,a46b5203f50a,2026-11-13
+thue-khi-ban-co-phieu-la-bao-nhieu,Thuế khi bán cổ phiếu là bao nhiêu? Cách tính chuẩn xác,2367,5,5,5,0,2,0,2,2,a46b5203f50a,2026-11-13
 tieu-diem-thi-truong-la-gi,Tiêu điểm thị trường là gì? Vì sao nhà đầu tư cần theo dõi?,844,3,3,3,0,1,0,1,0,879d39196780,2026-11-10
 tieu-san-la-gi-phan-biet-tieu-san-va-tai-san,Tiêu sản là gì? Phân biệt tiêu sản và tài sản,610,1,1,0,1,0,0,0,0,db213ecfc66e,2026-11-03
 tim-hieu-nguon-goc-cua-giao-dich-chung-khoan,Tìm hiểu nguồn gốc của giao dịch chứng khoán,707,3,3,2,1,0,0,1,0,a68e453b3c22,2026-11-13
@@ -752,29 +752,29 @@ top-10-cuon-sach-hay-ve-dau-tu-tai-chinh-giup-ban-lam-giau,Top 10 cuốn sách �
 top-10-nguoi-giau-nhat-tren-thi-truong-chung-khoan-viet-nam-1,Top 10 người giàu nhất sàn chứng khoán Việt Nam,645,3,3,1,2,0,0,1,0,6e8ff870c3e7,2026-11-03
 top-3-co-phieu-nganh-xuat-nhap-khau-huong-loi-cuc-lon-trong-giai-doan-sap-toi,Top 3 cổ phiếu ngành xuất nhập khẩu tốt năm 2026,1573,5,5,3,2,0,0,1,0,d4ef5905beed,2026-11-11
 top-5-co-phieu-bat-dong-san-co-the-buoc-vao-song-tang-giai-doan-cuoi-nam,Top 5 cổ phiếu bất động sản đáng đầu tư năm 2026,2531,9,9,7,2,1,0,34,26,8b21924e86f5,2026-11-05
-top-5-co-phieu-dang-dau-tu,Nên đầu tư cổ phiếu nào? Top 5 cổ phiếu tiềm năng 2026,2546,9,9,6,3,3,0,31,25,ac3ff9c74751,2026-11-23
-top-5-co-phieu-dau-khi-se-huong-loi-trong-nam-2024-khi-gia-dau-tang,Top 5 cổ phiếu dầu khí tiềm năng cập nhật 2026,1527,8,8,8,0,2,0,7,3,91abfeaa7b12,2026-11-23
+top-5-co-phieu-dang-dau-tu,Nên đầu tư cổ phiếu nào? Top 5 cổ phiếu tiềm năng 2026,2546,9,9,6,3,3,0,32,26,ac3ff9c74751,2026-11-23
+top-5-co-phieu-dau-khi-se-huong-loi-trong-nam-2024-khi-gia-dau-tang,Top 5 cổ phiếu dầu khí tiềm năng cập nhật 2026,1527,8,8,8,0,2,0,7,3,19b02249dd83,2026-11-30
 top-5-co-phieu-ngan-hang-dinh-gia-hop-ly-tiem-nang-but-pha-manh,Top 5 cổ phiếu ngành ngân hàng tiềm năng năm 2026,3429,10,10,10,0,1,0,29,25,7f9cc17c24b5,2026-11-23
-top-5-co-phieu-nganh-chung-khoan-dang-dau-tu-nhat,Top 5 cổ phiếu ngành chứng khoán đáng đầu tư T11/2026,1943,8,8,6,2,3,0,10,2,2b2edf752627,2026-11-23
+top-5-co-phieu-nganh-chung-khoan-dang-dau-tu-nhat,Top 5 cổ phiếu ngành chứng khoán đáng đầu tư T11/2026,1943,8,8,6,2,3,0,10,3,573d86f192f8,2026-11-30
 top-5-co-phieu-nganh-thep-co-co-ban-tot-sap-buoc-vao-chu-ky-tang-truong-moi,Top 5 cổ phiếu ngành thép có cơ bản tốt – sắp bước vào chu kỳ tăng trưởng mới,3176,5,5,3,2,0,0,5,4,584cad7aa29f,2026-11-23
 top-5-co-phieu-sieu-dau-co-cua-tung-nhom-nganh-rui-ro-cao-loi-nhuan-cao,Top 5 cổ phiếu siêu đầu cơ của từng nhóm ngành năm 2026,907,9,9,6,3,0,0,1,0,0c0a4c857dbf,2026-11-23
-top-5-san-dau-tu-chung-khoan-ao-uy-tin-tai-viet-nam-luyen-choi-chung-khoan-hieu-qua,Top 5 sàn đầu tư chứng khoán ảo uy tín tại Việt Nam,697,4,4,2,2,2,1,1,0,18ae20cfb3db,2026-11-05
+top-5-san-dau-tu-chung-khoan-ao-uy-tin-tai-viet-nam-luyen-choi-chung-khoan-hieu-qua,Top 5 sàn đầu tư chứng khoán ảo uy tín tại Việt Nam,697,4,4,2,2,2,1,3,2,18ae20cfb3db,2026-11-05
 top-chung-chi-quy-o-viet-nam-uy-tin-hang-dau-hien-nay,Top 6 chứng chỉ quỹ ở Việt Nam uy tín hàng đầu hiện nay,1345,6,6,5,1,1,0,7,7,49f8a1e7f411,2026-11-10
 top-co-phieu-cang-bien-nen-dau-tu,Danh sách cổ phiếu ngành cảng biển nên đầu tư 2026,2364,12,11,12,0,3,2,7,5,4d9053ba9191,2026-11-23
-top-co-phieu-cao-su-nen-dau-tu,Top 4 cổ phiếu Cao su nên đầu tư năm 2026,1357,5,5,3,2,1,0,4,1,9eb3a0c92981,2026-11-11
+top-co-phieu-cao-su-nen-dau-tu,Top 4 cổ phiếu Cao su nên đầu tư năm 2026,1357,5,5,3,2,1,0,4,1,f2e017494c63,2026-11-30
 top-co-phieu-dau-tu-cong-nen-dau-tu,Top 3 cổ phiếu đầu tư công nên đầu tư T10/2026,1192,7,7,3,4,0,0,5,1,92406e4daa7b,2026-11-11
-top-co-phieu-dien-luc-nganh-dien,Top 4 mã cổ phiếu Điện lực (ngành điện) nên đầu tư 2026,1831,4,4,3,1,3,0,4,2,3e1b732afaa0,2026-11-11
+top-co-phieu-dien-luc-nganh-dien,Top 4 mã cổ phiếu Điện lực (ngành điện) nên đầu tư 2026,1831,4,4,3,1,3,0,4,2,b7919d1aacae,2026-11-30
 top-co-phieu-hang-khong-nen-dau-tu,Top 3 mã cổ phiếu hàng không nên đầu tư,1060,6,5,3,3,0,0,8,5,53c4ee5593b1,2026-11-23
 top-co-phieu-nganh-duoc-nen-dau-tu,Top cổ phiếu ngành Dược nên đầu tư hiện nay [Cập nhật 2026],1572,4,4,2,2,0,1,5,3,9f22de7997a6,2026-11-11
 tra-co-tuc-bang-co-phieu-la-gi-loi-ich-va-han-che,Trả cổ tức bằng cổ phiếu là gì? Lợi ích và hạn chế,833,4,4,4,0,0,0,5,4,93c1c672c59f,2026-11-13
-trading-trong-chung-khoan-la-gi,Trading là gì trong đầu tư chứng khoán? Lời khuyên cho trader,957,9,9,7,2,0,0,5,4,e0d0ff4a8748,2026-11-13
+trading-trong-chung-khoan-la-gi,Trading là gì trong đầu tư chứng khoán? Lời khuyên cho trader,957,9,9,7,2,0,0,5,4,93dafdbf0826,2026-11-30
 trai-phieu-chinh-phu-la-gi,"Trái phiếu chính phủ là gì? Phân biệt và ưu, nhược điểm",1804,5,4,2,3,0,1,7,6,500069e70ce5,2026-11-10
 trai-phieu-chuyen-doi-la-gi-so-sanh-trai-phieu-thuong-va-trai-phieu-chuyen-doi,Trái phiếu chuyển đổi là gì? So sánh với trái phiếu thường,1058,4,4,3,1,1,0,2,1,9a3461ee12c4,2026-11-10
 trai-phieu-doanh-nghiep-la-gi,Trái phiếu doanh nghiệp là gì? Phân loại và rủi ro cần biết,1988,5,5,5,0,1,0,7,5,38fcf0fca839,2026-11-05
 trai-phieu-la-gi,"Trái phiếu là gì? Ưu, nhược điểm và cách đầu tư trái phiếu",2236,9,8,7,2,1,0,17,16,b10885611a38,2026-11-11
 trai-phieu-ngan-hang-la-gi,Trái phiếu ngân hàng là gì? Cách mua trái phiếu ngân hàng,1441,3,3,2,1,1,0,1,0,333c5906272d,2026-11-03
 trien-vong-trien-khai-quy-etf-vang-tai-viet-nam,Triển Vọng Triển Khai Quỹ ETF Vàng tại Việt Nam,708,0,0,0,0,0,1,1,0,8e3793a4ed75,2026-11-03
-tu-dien-30-mo-hinh-nen-pho-bien-tren-thi-truong-chung-khoan,30+ mô hình nến phổ biến trên thị trường chứng khoán,2064,13,13,12,1,0,0,25,23,aea6dec675b8,2026-11-05
+tu-dien-30-mo-hinh-nen-pho-bien-tren-thi-truong-chung-khoan,30+ mô hình nến phổ biến trên thị trường chứng khoán,2064,13,13,12,1,0,0,25,23,44427155fa7a,2026-11-30
 tu-van-chung-khoan-la-gi,Tư vấn chứng khoán là gì? Thông tin chi tiết từ A - Z,2110,4,4,2,2,0,1,6,4,81376e19f2c5,2026-11-23
 tu-van-dau-tu-la-gi,"Tư vấn đầu tư là gì? Ưu điểm, phân loại và tiêu chí lựa chọn",1657,3,3,2,1,0,0,2,0,22bdc7223699,2026-11-03
 tu-van-tai-chinh-la-gi,Tư vấn tài chính là gì? Công việc chuyên viên tư vấn tài chính,1250,3,3,1,2,1,0,7,6,9346bf74826c,2026-11-03

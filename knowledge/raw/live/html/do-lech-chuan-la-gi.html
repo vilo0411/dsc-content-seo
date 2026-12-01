@@ -5,105 +5,32 @@
 <p>Độ lệch chuẩn của mẫu: ký hiệu là s</p>
 <p>Đơn vị của độ lệch chuẩn giống với đơn vị của dữ liệu gốc (nếu có), giúp việc so sánh và phân tích trở nên</p>
 <h2><strong>Cách tính độ lệch chuẩn</strong></h2>
-<p>Để tính độ lệch chuẩn của một mẫu, trước hết để tính độ lệch chuẩn ta có công thức tính phương sai (giá trị đo lường độ phân tán của một mẫu gồm n quan sát trong một tổng thể)</p>
-<p>&nbsp;
-<img src="https://lh4.googleusercontent.com/Kx5BnHu1Y_wOfXDXbYSKhNEmQd_cSB78HIURdj9-m580R3YWnazqZseBwplW35O2yAbsa0U3irq6Fw-oDsWhYMWKSwPZ1EMC09-0vT4RouWBjHf8fQYQdm0Tdf4BJ6sa6zRc_Flngk8aUkb8Z2yptB8"></p>
-<p>Trong đó X ngang là trung bình của mẫu, Xi là thành phần thứ i của mẫu</p>
-<p>Độ lệch chuẩn được tính bởi căn bậc hai của phương sai</p>
-<p>
-<img src="https://lh5.googleusercontent.com/6k81ZqF_qpiqL3VTDfcbKtsMU6p0n5sXRKHwBqg5UPmCKljMKUjn13q_oDMxbSOfdH4XJHjM0nUne4BEd4e0hA0MHM1lbLvAwxEzZkUTkdNsf4CEufCo39BDD8dvTnRr2yWxLMSn_oF0TnVx7Zyps7w"></p>
-<p>Với một tổng thể công thức cũng hoàn toàn tương tự</p>
+<p>Để tính độ lệch chuẩn, trước hết cần tính phương sai: lấy tổng bình phương khoảng cách giữa từng giá trị và giá trị trung bình, rồi chia cho n − 1 (với mẫu) hoặc N (với tổng thể). Độ lệch chuẩn là căn bậc hai của phương sai.</p>
+<figure class="image">
+<img style="aspect-ratio:800/500;" alt="Công thức tính phương sai và độ lệch chuẩn của mẫu và tổng thể" src="https://extgw.dsc.com.vn/eback/uploads/do_lech_chuan_la_gi_cong_thuc_1564d93778.jpg" width="800" height="500"></figure>
+<p>Trong đó x̄ là trung bình của mẫu, x<sub>i</sub> là giá trị thứ i của mẫu, n là số quan sát. Với tổng thể, công thức tương tự: thay x̄ bằng trung bình tổng thể μ và chia cho N.</p>
 <p>Công thức là thế nhưng có thể thấy nếu ta dùng công thức để tính “chay” thì khá mất thời gian, sau đây sẽ là một số cách tính độ lệch chuẩn sử dụng các công cụ nhanh nhất từ một bộ dữ liệu cho sẵn</p>
 <h3><strong>Cách tính độ lệch chuẩn trong excel</strong></h3>
 <p>Tính độ lệch chuẩn trong Excel, bạn sử dụng hàm STDEV với cú pháp:</p>
 <p>STDEV(Giá trị 1,Giá trị 2,…)</p>
-<p>
-<img src="https://lh4.googleusercontent.com/77mMbiiwcmyAzI3IDnaedPjyduhC5ILLomgwl8pSBcg5ZzBPc_he6zPafEYBEwtSepVgrRWNMWQYW8TVke_GEAxYxCs5gsYhed7E0_xKQ8e6g4phoXnpHxnJltnTHecskG_C13V5lCJmOnVT9f7sKG4"></p>
+<figure class="image">
+<img style="aspect-ratio:800/500;" alt="Tính độ lệch chuẩn trong Excel bằng hàm STDEV" src="https://extgw.dsc.com.vn/eback/uploads/do_lech_chuan_la_gi_ham_stdev_excel_fb7384aec1.jpg" width="800" height="500"></figure>
 <h3><strong>Cách tính độ lệch chuẩn bằng fx 570es</strong></h3>
-<p>Để đưa dữ liệu vào biến đơn x={1,2,2,3,3,3,4,4,5}, dùng trong cột FRQ để xát định số lặp cho từng khoản mục (xn; freqn) = (1; 1, 2; 2, 3; 3, 4; 2, 5; 1). Và tính giá trị trung bình và độ lệch chuẩn không gian mẫu.</p>
-<p>Hướng dẫn tính giá trị trung bình trong thống kê bằng máy tính Casio fx 570ES PLUS</p>
-<p>Gọi chương trình thống kê :
-<img src="https://lh5.googleusercontent.com/rtXC0jVzwpVpDzf2KPAmtZEzzCqmo7NUJ6QXNjXHB616HdxRL7pYb9iMBv3Ib6fYTdK_7Jw5PHG5S3YetgFxf1iUl9UKtNTEK5ogI7JFOQ3rL54hpPo9yr_ScZwxS_Xoy0vyVlYTQjG6zldEZzr8ABE">
-<img src="https://lh4.googleusercontent.com/DoR75iqwh1zuGRCy1P-GYI1XDXqBfd6XD-OV8yER3ZTIHOP5BVTFYxi0c3EUhmfreFoySHUAExDim5QCmTGi2oy1DtI1iziaGAUBAw2SSb79f025PKksWSSkkmm9G2V2rxJCIAX9SAwi4ylbJwO6mGU">(STAT)</p>
-<p>&nbsp;&nbsp;&nbsp;Các kiểu tính thống kê</p>
-<div>
-<figure>
-<figure class="table">
-<table class="ck-table-resized"><colgroup><col style="width:33.33%;"><col style="width:33.33%;"><col style="width:33.34%;"></colgroup>
-<tbody>
-<tr><td>Phím</td><td>Mục menu</td><td>Tính thống kê</td></tr>
-<tr><td>1</td><td>
-<img src="https://lh3.googleusercontent.com/qGZZHS1b4gypfBtrQLCWwYXpgX0WoFgqnIGQuyLrHfnE5GWvLF3Ke5pXi4vspJC2_EX3KHmWwOFzVQDYxBEsoCVa2pgRhALmMYZMQUpD0E09uiejpBNXRqNS_pMlhzYAmbyxeG86X6r9jCC_bxopjOU"></td><td>Biến đơn</td></tr>
-<tr><td>2</td><td>
-<img src="https://lh6.googleusercontent.com/Pxc8Zkyq1om6IaSudKZMp--ry99ffMnG-gU3M98n1ch9DPVUQdM9lGw4OcwaMC4IY_1nlAvrTLgY89mIy-RKzgD5RHLDVxc9lMB4Fp7s7kKNE3SUrw7LWI042l8ZR8Zg7dpz7Nlk4VzG4VCc-d6A7zE"></td><td>Hồi quy tuyến tính</td></tr>
-<tr><td>3</td><td>
-<img src="https://lh4.googleusercontent.com/RZkBY-OSM-Yd-rGb-Z4NFT3IAQGaH-i41sTv_DSwVtPc-gQBD0X7-9wqszXIT7Bi_f2mFElOKu1OhEqZb2_FeV5yi4ozhYjxM2wj7u4wfMLaQpg1-vBNe-SU7a0kyCgC_YwtUNcOFLB0atfQqAhcZ6s"></td><td>Hồi quy bậc hai</td></tr>
-<tr><td>4</td><td>
-<img src="https://lh6.googleusercontent.com/7Sw7qBoLxF0hh-HXRUz_0KAoRXpeKcD98XtRwD-eYPMx0V6MIH55Sc3267LKLDydcInadjzQHKWENR7tV9zjELlVrEB7Kr331p2kNo6dC4EN9di8nx7gk0btsxwTfjTdME2cCYhl2rzqAUMiGop_0Jk"></td><td>Hồi quy logarit</td></tr>
-<tr><td>5</td><td>
-<img src="https://lh4.googleusercontent.com/gshCYIASCrXQRAQnXwv1zKW57xpr-mmhYVQhZippdEP-89sxBx27Rddx0cF_CvOrjxlZvfvCXh7-1OBQYr8qdcsdAOePqY8KmAsviiB_1gktEYfe3fnEnRL1J0jfN6m1cm_2cEH7FaceYnmYbWL1Q8E"></td><td>Hồi quy số mũ cơ số e</td></tr>
-<tr><td>6</td><td>
-<img src="https://lh5.googleusercontent.com/ZixeZdegiGXkGr-OrEzuQHowRGChW3UEa4eLVRx4M3vbii8rqOY_S-iKtAb_WlvUu65uQR7J8j4WKVORcK1H34zW28RevRq-YR4B-BhhhINLgLtYztIUzeRl-xBJL8As12q94AdhQch8UEk6xz-YYb8"></td><td>Hồi quy cơ số mũ cơ số B</td></tr>
-<tr><td>7</td><td>
-<img src="https://lh6.googleusercontent.com/aDKUaar_-hpodoHv9aOY9ohIqDU7sq831nhHcXg4HbXTvvDuzT4MJgmr5Kq648ru152J6FqF3eXdAilNog9K2BzWVn15cdtKN3V9b4RyG4IkZ-2trTJPe5dHlVM8EXlPHyEVnyRKa80VOk9GqkLm2q4"></td><td>Hồi quy lũy thừa</td></tr>
-<tr><td>8</td><td>
-<img src="https://lh5.googleusercontent.com/nBP5BkK9hFhLqACF3uBQ06CzRl7bBMRIjfWue1PDTldAGPDzBhbx7nUgioG2ncZJwnUyKEnzb_d4E38qopUj_xuUFibPOjIpa6Ml1HE3giTv1Vtx7B57Z5Z4I2kHp_QDQFaRDOFbJLpSGdjX8Luq0Mk"></td><td>Hồi quy nghịch đảo</td></tr></tbody></table></figure></figure></div>
-<p>
-<img src="https://lh6.googleusercontent.com/XYCbiYJFtz9XvvC3eeM1imTrB94eD3eomxtlghXHGyKdnTIwaPeXRgRcd-Nygf8bb5dFhOG1OWWlNIWuGE2hF1JxcIPw0uKBMUjKWDOfHFmWQe53mglMsI2rGX0vaG9XPtstWiBDBMvIUB1rgcqd55s">
-<img src="https://lh3.googleusercontent.com/6yy7G8RGdjtPuIgm0nK9jRVuXHIp3Kav3jARzVKX7irXGykbbLW1oultjAF_BcUkPGolqI1asLEHb2sa-6lOz308okVPudZFZhunaen3R62fPMsAy4VKhtdNypFFVTdKKT46DhF4uFwn1nYb4LuAlcw">
-<img src="https://lh6.googleusercontent.com/-RwnUbkH7oID6xquch0RCoHcREQF1eiSCdiLrjuCVovXshAUuAbJ0_I0jyocLn9tE1hVNVfTM5pWn0XQHN7Gc3xVoVtoPDvpXVb5MKZy1MszeNSYaxV6hWdJVhbJe0JlgujBRG_RHIs-tb9taFBv-Pk">
-<img src="https://lh6.googleusercontent.com/JERddgqUCDuAQ-ynx97DkKeYqvE2vA40GXCLfqjdTcwFrvDwuBICDuEEmkiT761dP1VQ6KncxhonCA2ikAb9zCoh7StXTaNUrINVWAKV2iCLqB7vqrSaOPFlxF3tGkfOXeSeUfrOYPhsPnicm1Pp0gk">(STAT)
-<img src="https://lh3.googleusercontent.com/R9VG5aQJoCbTOGPUD15EAMABoh1RlqHk0YnFVYB7EOQlxe7-qQa3LCB8h8V1xX_BwyRVGA8qNJATnlnQvaNhbepdgTneSzU4eVcLmg2sZfRuhHNiJBh0kGovA9dwA9kLvzByhGwLthr_yHBuoSJuMp4">(ON)</p>
-<p>
-<img src="https://lh5.googleusercontent.com/B54hZBswDuGuw4XuOLfoVCiF3O08ds9sYKNwMNkP4Tqr6YE8jESWocid1rFJrTFNYU_1W2DC7Jke7k5S8-jscBpYX7FOP7zIxPUAxwZKvHGalp6R1_m5VUCy9kO9LCdgQdcorqAMX1DjYOBAgEHHf0M">
-<img src="https://lh4.googleusercontent.com/EpJunoNYhGHJAg094MLgap8LrUsw7bMKC9AWrw7EX3laA9nAcZRVcsLGv_Us8Bcbk3HWMMWjqvXRHPQ_JTKxvRotMneZsZR9J0t4jBAggmtBUNtIh2X9TFkd3jqnf1irPaxlXdeOW44e3t46WEvDC2E">(STAT)
-<img src="https://lh4.googleusercontent.com/5yVNHMk9roWyffVUD4v6KnZQDlUe7pEpgg1O27SFTnd0-TrtIxAa7kGF18enTU3YMsBZnOqMS-00UZyHr8MUYNJ5wYCkwkS19VQGN79ewRKLvcrby-tNBKsbZjUoFs7fTu2JujcixrsQIp3r_OqRAj8">(1-VAR)</p>
-<p>Nhập các giá trị</p>
-<p>
-<img src="https://lh6.googleusercontent.com/8kstkvfzBFTAUNK2P_2DDGo3CplN_My52lOFxvLokyXDPhUJ6mYvKMHL9rBYucSxSFuWqDJHfmbd51ZoGwQoZk6IQSO2CPOwlb792UVbrOfpV-ZYXsIhid_a1HlkZV6hR68VuQkLCgXxnP2JPmZw03E">
-<img src="https://lh5.googleusercontent.com/J95-d8FtmupsJAJBzm4Etq_aZkSgPhI7Tk_ihkhj1i3BxMUdnUP5QklJa87sOizRj1gNa6hlZM6EHKZ2lBv_JyeNOxVpFik1HmOdyiHeSJYReFI8coB3rcml003lQqUbgTLy-doSMV07VZJV5YxjtJ0">
-<img src="https://lh3.googleusercontent.com/ql4OgvX35iyN-jG_40KC66GoCCEH77XpbP08ggTJ8seBUZGxApiMmqkDXFX7PuegOTBQ7EKzKx0oBDTiycThioWxCWflCzvry6KrIDPtZBQ3hziN6GRR4bxwPaTmwULRtjjbAl9z-3U5x6_1SLKuovc">
-<img src="https://lh3.googleusercontent.com/tVXy_ertg9WnmyTNlQUgxYchQwU_GyDqILPvOPYWcspAGc6Ttow3tr3ZWb6LdUpVWbDjLYnQXWzama4LDeMRWbssLu7atp2C_IoMnUC6yykR5zloJ4hABNzLI9VBlYqxeiABS3Tbv-Wu8g-RMYJiED0">
-<img src="https://lh6.googleusercontent.com/3febhOmnrh8gN4goT9Txg41Ygz8CL5BIFm37u6OjFf6rXFqLz_7G45CObtSXdfesZk3hNPmG0kuBSW9clmgTHqePNlg7KwW7A863r9_-IJiXCc1SGfw-VuspZQe9i_iosfi9Xr7YWCwbfvUba4KXxWY">
-<img src="https://lh3.googleusercontent.com/LkDm_OMcxkzVAJr2QMnCTk7tP6CzHfIImEZcBAMuElQvfB6GBm49Bkkz7QbRIvSAWcd87cImlk_JbRQWBgS0M_cQRID1yyZIwuq-eedL9Cd1JRT9_qF9JviT8tJtrdC4fv04QMIOqoz79vrszHMY17Q">
-<img src="https://lh5.googleusercontent.com/MR-DpOvW_kQ6DDfg2rBmwQd0n6uxu-slVYLa_CyBpljOgKNtGrsTY6ELWYOW8-SZRkrKjXHemR-mC33RD5SI_AoiGNf4xwhoOpEQEDC_mhrgbX4Tyo9pkyamJyUxgX7SdDAAOS5YJlmTMdoZWrdTeik">
-<img src="https://lh3.googleusercontent.com/v9iDmX7c1-TgC1LoqTu4WdpQmadSwzKR1JtF1_XNBY8ULjFYqmn9NJiRYSiIoO3eRQS7aanvtKtAbIGVg3vivQCZAjeo89XH7XKf432yYq8MTLnUiMv1KPVWm9FVvcM72On61iszQOzx32SCH18_jVA">
-<img src="https://lh3.googleusercontent.com/m_7iEM6QzooznUFNvFGKir3koM9EtgFRTFtfgX7CRStqEbrPQXEZdUtexRo00elLErfUzB1UUt8IKatYdoI7f-X6cjmxMa8kMRUV6INR806rGtw-xVbSWa4q12d-sdzYM8f2Nd4-sJ5vrErt36LXqSw">
-<img src="https://lh3.googleusercontent.com/VWGoMpbTV6eV3V8gj4OuVjXD7YK-BfUJnuhsz7FxdJBitOqeSBY0KqyK5uPK-iXn7RP3wdVM0wG5L663lb8EuWcvE4obaJxNMFvCj7xAzf3DQfdrbNx9JWkN1xJwssHCkVcZADd5PbQiLxnW-GuqPg0">
-<img src="https://lh3.googleusercontent.com/kp8-Qn-9o6lu7mD9kY6dyAqFzium6m2txClbXJx9_NUdPLng0bz_ZMSWKZ0GyA6n1W0Kagy-OqwnUGaNaJwCgK4bO3uGpiIoSGUuWR9R02X8QqGT_XAMasSBBETeJgPULxVTGuhuElgmpsAHmHw91xM"></p>
-<p>
-<img src="https://lh3.googleusercontent.com/bXRGlDJKx5mJMZmNph4A7Aekol40uziN1PXhAJBuWjhT6zKsin5X6EdBfFH7U0zrK3mKOjCfS8N3pZaBzf3Ql3HrhuLNvIioC00a8kyLDtV-dlwXXo5X2axjw-tLNOKzjn7Z_nU9hsmdcgwmurdpLvA">
-<img src="https://lh4.googleusercontent.com/MbdTNFimzqwcfVNfiX21Y63Ly6IIJJrPyate94AM5JPqUTwnAb3I0iaIhiS6-pdPRgtXCcXRxNimBE_yxKTGoAB3Yvi21ESl6dgnkr435W_4GO7wmHXYGwbJXzSYil51BRRgEzmClEJvct5R4_R36G4">
-<img src="https://lh6.googleusercontent.com/roXqrsemVucmyjKgm8iqxxZ2Sfe3Ub7ta0E2cLIMmiwVQ-RnAkS8FFQ1eVgsX6fHckTL0pTySBsvdn2tm8sXEBhbVSqEV7zNWNtCZSJxKxifrfy-5x4RhQ1qbXZfA80VVJv7l3BbqH3fgPZyGXbUtYM">
-<img src="https://lh4.googleusercontent.com/KOYSZIjhKvsIqmGQHBOC2MkUeL87QQYYTLpXV-GQPrFi1jXJ-eTl4TuyGXDSwKp4aojJ5-jpjM1CnBxnJ9uzFad7vEyXkLARtmMApxKaZ41AV7twievlpCx_5TSAZ2KxBZ2Z1bBUNCB1kQmcAJfD770">
-<img src="https://lh3.googleusercontent.com/E_ZLoflxBlQaBx9h_AuvgAkpQH5cz_IzjjBXYPrxgOdsmr0IUkpizu7WmqehDsLpkrQvgnWxSg_puq90EyS3DeUZ-oJdai46a9KYU64RxmgnkP1SGDnnrUL2-AsEigWSH2012-CmBukoDCb3Kem_vGk">
-<img src="https://lh5.googleusercontent.com/XwVvK9JjhRkQSN582qcZXrkPCx3inUAVMjfx2uo7uxkgWHV5PJK5d4oxXTqMtApwm7OY8Z205_wXab7ysGDNpAZ4h6tXCfxbdkowV5bnCEOcHPwiikv-XD_X0Rntjn-lhEWTdTGSOSfrDyV1OEJXXjc">
-<img src="https://lh6.googleusercontent.com/AO0zNrHyo0GTmg1hZ0Lob-CnrycZtQYOginuusdje9vVzU2ClgwvglY6PIdqO1UJNiuWI27D-N-ByhNX0HniHq7pXJUlgs8TaxkaX-gK5ScoGgFfHYflQ7GNqXXiGCQacfJOH95DTiR4Oz2JIthOQyc">
-<img src="https://lh6.googleusercontent.com/hokna7R7ab5Mnn9xzAALtFzuqOn3BCGd3oNUWYYcOkaeBV312dwWll-tZAkin6kktMZOLW0Lb9gqYKnoWtLdp1xXWq4k6TTuttJqbv_FDOF6remlSuqx_ML10ai7G6XQt2ZHXCzQo2LS2ZlbX15wjGw"></p>
-<p>Nhập xong ta ấn
-<img src="https://lh4.googleusercontent.com/sm8_07FImG-MvSSGSqeIwBKPyQgjpMsbGVg0Tr3Nf8zu3Cz4rJVOlHY6IwfYf7m4_X1iVNQkMV3EwSxzuWK87WIFtiOpG7Exy99pEMRLDAL1sT3VuXWzzOy9o3Q5y50NaGY4uIvWSjDwMNZyButN1Jg">
-<img src="https://lh6.googleusercontent.com/4S7ImbQsa9Kr8E53DI7E0GemjIZ1YC3KOAy4NMKPe4agyF3Tijd3xWnCbfGr7d7SDTfYzes-oJw3rfnDBdXxn-rqOXTjf9d9guGe1M1fX_Pt9ItzSNs52KIazoJmVyqZ5qQBOcTMHzABKf6chrFjX7M">
-<img src="https://lh3.googleusercontent.com/Hl7T6BcAcuAAYnJogeFEHEjGXbT9xCCrCM3AbAwXl2oITSe8gXWFptR0DAO8r1iS0FXXK2UDzJZNqmX4u5rplhBl_2X2oZIe4L0_B3eFRelACfSPv_KsLzzqE7ICV2EZtSY14FzvcmRXDJBKcTldF7k">(STAT)
-<img src="https://lh6.googleusercontent.com/ta0apDj5KyQy0ICfmlgN2OO4NGwPccEx0-jt4Hv52E3l32Kop1DxRQ1NDsr_gv0S11rpiusyhl0DZvIAXaUJ29gTSpifD8B6GT4Y0Jgq141lpZ6HtVKxHPEgfG2kztfb47kjkegfU2N0BtkwUe6BYh8">(Var)
-<img src="https://lh6.googleusercontent.com/gq2cSYetQJ8uuPf-j2U5sdZt0Yda1Lqev2cCuqhtJMFT5zqnk4onQMfMZ53boTQYYFCRs_GBPqEh-gs8nnFOm75zX6rIR-Cc_cK81zKdVwK2KnTFbJ0yF1wDb0lIOD8gh_OiBERl75ENe-nUMn4Vo-w">(x ngang)
-<img src="https://lh4.googleusercontent.com/Jm0aV6OY1IcBIYLYhrASg6CyO4-5s23fbRaSfxit2KZ9vpmuH7zuKIfSp0coRGhBVAgHZ5bOvM7lybBsqZyqzUPZhrTOU_ozqae2VcS6bpS_pg398R8fQgb9Hn5dyyTRk6eJW2rZgQS8SUr_SAZ5Ak8"></p>
-<p>Ta có kết quả giá trị trung bình 3</p>
-<p>Ta tính độ lệch chuẩn không gian mẫu</p>
-<p>Ấn
-<img src="https://lh5.googleusercontent.com/hUQO2vwfTX--uozVXyamEAQD78Alze8oXUn4sIsQ8IDCeu-rlH7QBRAuLcVeFM56PTxiKvxdhYgCnDjcQai7qj4JC8q2taz6kG-U44_XRINgO9F5FF2Zx4BulEqnpvgqeWAVsdEgk7YJGqaPe6C7vG4">
-<img src="https://lh3.googleusercontent.com/IfOJavuLTLhOboqfP3qf7U9G_hd7GWdr5GB-gFhKSjgF3OZZfcE12Fb-7vzFTznNgF2_KuQHF5DTJmP0LNJjCSJBuSw5RgaQGEC4_ajzUyQD2tYAmY3mV_MTXpoE2SyrFeSlIXAOYi2qKGPDV1ntNg8">
-<img src="https://lh4.googleusercontent.com/qeL5CgOJPyflVwpl6uAKqn5-vBHEKC8gG-ZBFGmeiL_6h7TKulbMuEAPXDAs3BR8GZirt9BjKkf6PIuo6WY4B_caUA2A9YbuO10HY4KLrrO1J443WigZuA5LCsvbmjLAPm1ca79KJ2Hdxocki_KqGsM">(STAT)
-<img src="https://lh4.googleusercontent.com/Je0cwuaW6j1jvmt0ATDPZrtICiZFKBwwqxW1XKqTC7arwsRaD_JdkDx06SSK04p_Mnax6GaofLdXHSL3Zt62SGtevrhc3RA45lozW6pANMphyYNvqTUwP9-rDtsW_uhuysgSIO69Jo3IYXxPg47SObA">(Var)
-<img src="https://lh5.googleusercontent.com/-GXRKYOIR5egEONGOfp9Cl31n9hBhFODQwueEoIFl9radB6PtjAzN9BGn1CNaexcU_jvHKAVGpgcrZxwztckN4gFTGvSeFkU0W0tqT_EC10iIhN6dyUXzGyQzng80dKZ7LCsGnYoN61R69ddNWSpcSY">(σx)
-<img src="https://lh6.googleusercontent.com/1-4OO_Q2dT946Y8Du9Ey4Nc0cSEZ8YTH7ERfXC4ClgLWQLScrerPLPPrQkDeNIYG_znbq2a048ALNliFogskUdK6GAp6OKZB33G8hp4Dk6nmAAM3ns1XukBXYFOSLYBIRm4s0yzw0V9pxtr22aBVObo"></p>
-<p>Ta có kết quả độ lệch chuẩn không gian mẫu 1,154700538</p>
-<p>Ta có phương sai là bình phương độ lệch tiêu chuẩn&nbsp;(σx)2.</p>
+<p>Ví dụ: tính giá trị trung bình và độ lệch chuẩn của dữ liệu x = {1, 2, 2, 3, 3, 3, 4, 4, 5}. Thay vì nhập 9 số, dùng cột FREQ để khai báo số lần lặp của từng giá trị: (1; 1), (2; 2), (3; 3), (4; 2), (5; 1).</p>
+<p>Các bước trên máy Casio fx-570ES PLUS:</p>
+<ol>
+<li><strong>Bật cột tần số</strong>: nhấn SHIFT → MODE → ▼ → 4 (STAT) → 1 (ON).</li>
+<li><strong>Chọn thống kê 1 biến</strong>: nhấn MODE → 3 (STAT) → 1 (1-VAR).</li>
+<li><strong>Nhập dữ liệu</strong>: ở cột X nhập 1, 2, 3, 4, 5; sang cột FREQ nhập 1, 2, 3, 2, 1. Mỗi số nhấn = một lần.</li>
+<li><strong>Tính giá trị trung bình</strong>: nhấn AC → SHIFT → 1 (STAT) → 4 (Var) → 2 (x̄) → =. Kết quả: 3.</li>
+<li><strong>Tính độ lệch chuẩn</strong>: nhấn AC → SHIFT → 1 (STAT) → 4 (Var) → 3 (σx) → =. Kết quả: 1,154700538.</li></ol>
+<figure class="image">
+<img style="aspect-ratio:800/500;" alt="Các bước tính độ lệch chuẩn bằng máy tính Casio fx-570ES PLUS" src="https://extgw.dsc.com.vn/eback/uploads/do_lech_chuan_la_gi_fx_570es_73fd58bc5b.jpg" width="800" height="500"></figure>
+<p>σx là độ lệch chuẩn tổng thể. Nếu dữ liệu là mẫu, chọn 4 (sx) ở bước cuối thay cho 3 (σx). Phương sai bằng bình phương độ lệch chuẩn (σx)<sup>2</sup>.</p>
 <h3><strong>Cách tính độ lệch chuẩn bằng casio 580</strong></h3>
 <p>Cho bảng phân bố tần số sau. Tìm trung bình cộng, phương sai và độ lệch chuẩn</p>
-<div>
-<figure>
 <figure class="table">
-<table class="ck-table-resized"><colgroup><col style="width:50%;"><col style="width:50%;"></colgroup>
+<table>
 <tbody>
 <tr><td>Năng suất lúa</td><td>Tần số</td></tr>
 <tr><td>25</td><td>1</td></tr>
@@ -111,42 +38,17 @@
 <tr><td>35</td><td>9</td></tr>
 <tr><td>40</td><td>5</td></tr>
 <tr><td>45</td><td>8</td></tr>
-<tr><td>Cộng</td><td>24</td></tr></tbody></table></figure></figure></div>
-<p>Bước 1: Nhấn phím MENU</p>
-<h2>
-<img src="https://lh5.googleusercontent.com/xEP4816jmp2SPEiKqdbbT7yu3gSxyZS9JGCt8Kz_nACx3XWgWZ218jo0eRWlw6MrdvvNjkebBJN1pb5pX4Al_aLzwfiTIS0Sdw-xykQwlVT6lMUL-cWAhqe-SCua_UvpeG26iO88z6CeFcTbwMlsqGg"></h2>
-<p>Bước 2: Nhấn phím 6 để chọn phương thức Statistics</p>
-<h2>
-<img src="https://lh6.googleusercontent.com/UDUNIZPdaAfHQya-hYbgvgeAoqxReRdjRNRqZzAOJZ9TQsgHY8K2S7fNfZArQSvmaM1HRENBtW6tysaHnqLGTBpRFQi3O8afndW_QJAxGO8nVw7hYDc4jY2tWLEeSIsPSFb-ma4ODlpBJk3-ok3pLNc"></h2>
-<p>Bước 3: Chọn 1-Variable</p>
-<h2>
-<img src="https://lh3.googleusercontent.com/db4N9skhENymjIVCfC3dq1vUBM896BmSvtjpOv5DwyA72Yz-5M9cBfOCl1TfOoIQqEnSmi4y_Y8EFISRAbFgVUcYfapjujdIb4qpJwZdKESjZMppFmajFz6yAo5WAx02F8NJSTGaAD0etDfbuCsYbdg"></h2>
-<p>Bước 4: Nhập các số liệu của cột Năng suất lúa</p>
-<p>Nhập số liệu thứ nhất =&gt; nhấn phím = =&gt; … =&gt; nhập số liệu cuối cùng =&gt; nhấn phím =</p>
-<h2>
-<img src="https://lh3.googleusercontent.com/84d-ZIBaVBO_bKrQ8aybzk2X8kC4ob3apD0Qwu1prPdY7XM2voBvFtec2sKgnZwgNBHvrp5wNbl46Sg29z09zeOjrMgwGwOKuL_axJj4itTcXzBcyyfy4ozCJLfFTlgqbtAszRHUy5L6IBwQVRghAC0"></h2>
-<p>Bước 5: Nhập giá trị của cột Tần số</p>
-<p>Bước 5.1: Sử dụng các phím
-<img src="https://lh3.googleusercontent.com/yC9rLEgo_HRLhDdx9geiEUCfOExjZ3-Qq3aPcjejlaxI9EhB3eOJhpa1ZCNl9g1jghMIC_AcJCIAL8loz8ja4V2kJfTOpkvWJIW1yILYHJOAQoKOFcqsINJx6XAOvXevbbQPDj1ojPrq2XAhAeaucko"> ,
-<img src="https://lh5.googleusercontent.com/4K3xT8qgz1bSHqFbAPiXai2HXmoUDRdQBUVN8mI86MzqbY_28qL1YVEKbo_YZyYDvS7PwF5HkhwZ_SvfYBvgafi7rstNDscbV35zQB9GjTTwxCCaWO_89WXvtI3Lerju19SEcKG55OpYAqd8DGeYUlk"> ,
-<img src="https://lh6.googleusercontent.com/j5MHT2Ck96BK2yQUDJO0WWkDcIHCzZHp6rBPCWB6eUadfIL3OEezliUS9mLzc-byGNPhim0UNJUwtgd2bgio_gLZwcOPgOCAtxcVaVkvZDJsoqKPkgs2dWjPtgXiByZut_u5ALyYiRD-3_AA14Nwy8Q"> ,
-<img src="https://lh6.googleusercontent.com/AzU8qtNzEh1FiJYUflseNONgRH6u6sdGUMrZCC5KBVVUEU4uV9NBwaAW6YcUb1XKOZFuDEqqRBzSTNFFZFRVm1XK8Gxf9Qmq7OuMkl8mqH2sDXPpB6sXl7PAb_HK-Z8Sj9LHjhpl_zjYLhwJ1O6ZSQw"> di chuyển con trỏ soạn thảo đến ô đầu tiên của cột Freq</p>
-<h2>
-<img src="https://lh5.googleusercontent.com/cgEWFuLQSIk5kHhV51qk2J9yxEDfEBcDzIos7WhxBRp6dJPyIgsmTEXK5W5exgMSP_4K7vg7Mpn3ZxbdL0mvFkhiVknS7FzAkJ1xG6qSaVszEO4_MS5eGAK-bfTgVO_74g91Y8cpYgLsm2rWFTBwrgs"></h2>
-<p>Bước 5.2: Nhập giá trị thứ nhất =&gt; nhấn phím = =&gt; … =&gt; nhập giá trị cuối cùng =&gt; nhấn phím =</p>
-<h2>
-<img src="https://lh6.googleusercontent.com/i7a_JdfA64YVddT8UodO8Yms1_dJ1brXG9F4JmM0_Moyf9_ti-YFx7MQdBtZEyk4BqXqUs_25s8O8cNueD6OVNTccGyzqjtNJ9IH6seGzYvlO4m5u4oK7uFMZNPfVbVUSxblgXfhRuGJW80v4zv1OcY"></h2>
-<p>Bước 6: Nhấn phím OPTN</p>
-<h2>
-<img src="https://lh4.googleusercontent.com/-uY9I4es8WjXdGUNQVBjM18fgDQMsbkppoSHUrBbogSWpebRZys4sGSJV4HxPGh39kNJx5h6gourjkcyS-SJv9uk68DfbEmuDeRDuVG1eP2KIhdQ6082_IsSvbh_wGQzDMyx02grSq2tuI1Z_13H2a4"></h2>
-<p>Bước 7: Chọn 1-Variable Calc</p>
-<h2>
-<img src="https://lh6.googleusercontent.com/WbRa0ly1KSRS5vCuZTs_5fcGBKYyYjgXBc8abTFdpFE6-H7FeQOpkRdmtRW9jJWMhaQLipQHYcVqqVFLFG7uteoPiCpyzI7kR73Mu58qY8ytCz8QtQnyT75rYqcsxjndIbc8lV_X2CmU0EcpEPXOY3I"></h2>
-<h2>
-<img src="https://lh6.googleusercontent.com/ZWN5IifVNP0508Lp8PzunegyNEipspL6viB73xlU3MTCsxKkgkTrHR6_wQa9eo375TXfQOwnBCrGkr66zELJ6nNZ7x4WCoBmSk3h9gultz594dCJ5jSKehghIfio6-HDpCZ0kX0DypTM5gIpgpeWGmo"></h2>
-<h2>
-<img src="https://lh5.googleusercontent.com/qmZGJXpQj077GTXa336O1qQlPRvj47TPdm1F6fojrIf9TprizaX2eHYPOZ-lN_czAj8H2mEXK7fyb8LI25_3wORQZLrO9ISr1bSgfmo4_RDjkBGLUYveyVckmeQ0X9cwu9TqW0vWoc7pLGVvWVDtABw"></h2>
-<p>Vậy trung bình cộng 38.75, phương sai 29.6875 và độ lệch chuẩn 5,448623679</p>
+<tr><td>Cộng</td><td>24</td></tr></tbody></table></figure>
+<p>Các bước trên máy Casio fx-580VN X:</p>
+<ol>
+<li><strong>Vào chế độ thống kê</strong>: nhấn MENU → 6 (Statistics).</li>
+<li><strong>Chọn thống kê 1 biến</strong>: nhấn 1 (1-Variable).</li>
+<li><strong>Nhập cột Năng suất lúa</strong>: nhập 25, 30, 35, 40, 45, mỗi số nhấn = một lần.</li>
+<li><strong>Nhập cột Tần số</strong>: dùng phím mũi tên đưa con trỏ lên ô đầu tiên của cột Freq, nhập 1, 1, 9, 5, 8, mỗi số nhấn = một lần.</li>
+<li><strong>Xem kết quả</strong>: nhấn OPTN → 3 (1-Variable Calc).</li></ol>
+<figure class="image">
+<img style="aspect-ratio:800/500;" alt="Các bước tính độ lệch chuẩn bằng máy tính Casio fx-580VN X" src="https://extgw.dsc.com.vn/eback/uploads/do_lech_chuan_la_gi_fx_580vn_x_3208bb682d.jpg" width="800" height="500"></figure>
+<p>Vậy trung bình cộng 38,75, phương sai 29,6875 và độ lệch chuẩn 5,448623679.</p>
 <h2><strong>Ý nghĩa của độ lệch chuẩn</strong></h2>
 <p>Độ lệch chuẩn dùng để đo mức độ phân tán của các giá trị trong một tập dữ liệu so với giá trị trung bình. Ý nghĩa chính của độ lệch chuẩn bao gồm:</p>
 <ul>

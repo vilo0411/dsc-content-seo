@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-27T11:15:19+07:00",
-  "snapshot": "2026-11-27T11:11:36",
+  "generated_at": "2026-11-30T16:27:14+07:00",
+  "snapshot": "2026-11-30T16:26:51",
   "snapshot_mode": "partial",
   "tasks": [
     {
@@ -24,9 +24,9 @@
     {
       "name": "Theo dõi đối thủ",
       "group": "Đối thủ",
-      "source": "knowledge/2-market/competitors/watch/2026-W48.md",
+      "source": "knowledge/2-market/competitors/watch/2026-W49.md",
       "state": "Đạt trong snapshot",
-      "evidence": "Báo cáo gần nhất: 2026-W48 · 0 bài mới của đối thủ tuần 2026-W48.",
+      "evidence": "Báo cáo gần nhất: 2026-W49 · 0 bài mới của đối thủ tuần 2026-W49.",
       "next_step": "/competitor-watch (competitor_watch.py run → report), rồi đưa chủ đề \"DSC chưa có\" vào /keyword-plan."
     },
     {
@@ -47,55 +47,31 @@
       "details": ""
     },
     {
-      "name": "2026-11-26-backfill-lai-suat",
-      "group": "Internal link",
-      "source": "knowledge/3-seo/links/plans/2026-11-26-backfill-lai-suat.html",
-      "state": "Đạt trong snapshot",
-      "evidence": "13/13 thay đổi đạt kiểm tra; không cộng các đợt vì có thể trùng nhau.",
-      "next_step": "Xem mục chưa đạt; đối chiếu CMS rồi sync và kiểm tra lại.",
-      "done": 13,
-      "total": 13,
-      "details": "Đã lên live: 13/13\n",
-      "spec": "knowledge/3-seo/links/plans/2026-11-26-backfill-lai-suat.json"
-    },
-    {
-      "name": "2026-11-27-weekly-backfill",
-      "group": "Internal link",
-      "source": "knowledge/3-seo/links/plans/2026-11-27-weekly-backfill.html",
-      "state": "Còn mục chưa xác nhận",
-      "evidence": "0/9 thay đổi đạt kiểm tra; không cộng các đợt vì có thể trùng nhau.",
-      "next_step": "Xem mục chưa đạt; đối chiếu CMS rồi sync và kiểm tra lại.",
-      "done": 0,
-      "total": 9,
-      "details": "Đã lên live: 0/9\n- cach-ban-co-phieu-cho-nguoi-moi: wrap → thue-khi-ban-co-phieu-la-bao-nhieu\n- chi-so-p-e-la-gi-cach-ap-dung-de-tim-co-phieu-tot: wrap → chi-so-p-s-la-gi\n- lai-suat-huy-dong-la-gi: wrap → phan-biet-thi-truong-tien-te-va-thi-truong-von-huong-dan-chi-tiet-cho-nha-dau-tu\n- lai-suat-omo-la-gi-giai-ma-cong-cu-dieu-tiet-thi-truong-tien-te-hieu-qua: wrap → phan-biet-thi-truong-tien-te-va-thi-truong-von-huong-dan-chi-tiet-cho-nha-dau-tu\n- peg-la-gi: wrap → chi-so-p-s-la-gi\n- phan-tich-co-ban-la-gi: wrap → chi-so-p-s-la-gi\n- quy-mo-la-gi-tong-quan-ve-quy-mo-tren-thi-truong-chung-khoan-viet-nam: wrap → app-mua-chung-chi-quy\n- so-sanh-dau-tu-co-phieu-va-dau-tu-chung-chi-quy: wrap → thue-khi-ban-co-phieu-la-bao-nhieu\n- thien-kien-nhan-thuc-la-gi: wrap → target-trong-dau-tu-chung-khoan-la-gi\n",
-      "spec": "knowledge/3-seo/links/plans/2026-11-27-weekly-backfill.json"
-    },
-    {
       "name": "Bản Final chưa ghi nhận live",
       "group": "Sau publish",
       "source": "knowledge/3-seo/logs/publish-ledger.csv",
       "state": "Có việc cần đối chiếu",
-      "evidence": "6 bài thiếu mốc first_live trong ledger; seed là mốc nhập lịch sử.",
+      "evidence": "2 bài thiếu mốc first_live trong ledger; seed là mốc nhập lịch sử.",
       "next_step": "Đối chiếu CMS, publish rồi sync; Finalized chưa có nghĩa là đã lên web.",
-      "details": "chi-bao-stochastic-la-gi\nco-nen-dau-tu-chung-chi-quy\ndong-tien-tu-do-la-gi\nrui-ro-chung-chi-quy\nthi-truong-so-cap-va-thu-cap-la-gi\nty-le-ky-quy"
+      "details": "rui-ro-chung-chi-quy\nty-le-ky-quy"
     },
     {
       "name": "Bài live chưa ghi nhận backfill",
       "group": "Sau publish",
       "source": "knowledge/3-seo/logs/publish-ledger.csv",
-      "state": "Có việc cần đối chiếu",
-      "evidence": "6 bài thiếu mốc backfill_done trong ledger; seed là mốc nhập lịch sử.",
+      "state": "Không có mục thiếu mốc",
+      "evidence": "0 bài thiếu mốc backfill_done trong ledger; seed là mốc nhập lịch sử.",
       "next_step": "Gom backfill bằng /weekly, xác minh rồi ghi nhận vào ledger.",
-      "details": "app-mua-chung-chi-quy\ncach-choi-chung-khoan\nchi-so-ps\nphan-biet-thi-truong-tien-te-va-thi-truong-von-huong-dan-chi-tiet-cho-nha-dau-tu\ntarget-trong-chung-khoan-la-gi\nthue-khi-ban-co-phieu"
+      "details": ""
     },
     {
       "name": "Bài live chưa ghi nhận kiểm tra GSC",
       "group": "Sau publish",
       "source": "knowledge/3-seo/logs/publish-ledger.csv",
       "state": "Có việc cần đối chiếu",
-      "evidence": "3 bài thiếu mốc gsc_checked trong ledger; seed là mốc nhập lịch sử.",
+      "evidence": "4 bài thiếu mốc gsc_checked trong ledger; seed là mốc nhập lịch sử.",
       "next_step": "Chạy /weekly để lọc bài đến hạn 28–56 ngày; danh sách này gồm cả bài chưa đến hạn.",
-      "details": "app-mua-chung-chi-quy\ncach-choi-chung-khoan\nphan-biet-thi-truong-tien-te-va-thi-truong-von-huong-dan-chi-tiet-cho-nha-dau-tu"
+      "details": "app-mua-chung-chi-quy\nco-nen-dau-tu-chung-chi-quy\ndong-tien-tu-do-la-gi\nphan-biet-thi-truong-tien-te-va-thi-truong-von-huong-dan-chi-tiet-cho-nha-dau-tu"
     },
     {
       "name": "rates-c",
@@ -134,6 +110,18 @@
       "spec": "knowledge/3-seo/content/audits/edits/t2-settlement.json"
     },
     {
+      "name": "title-meta-2026-12",
+      "group": "Stale",
+      "source": "knowledge/3-seo/content/audits/stale-content-refresh-2026-11-04.html",
+      "state": "Còn mục chưa xác nhận",
+      "evidence": "0/4 đạt; 0 còn đoạn cũ; 4 cần xác minh riêng.",
+      "next_step": "Mở bộ sửa stale; kiểm tra từng mục, title/meta cần đối chiếu CMS.",
+      "done": 0,
+      "total": 4,
+      "details": "lai-suat-gui-tiet-kiem-ngan-hang-vietinbank: Cần xác minh riêng (field/thiếu snapshot)\nlai-suat-gui-tiet-kiem-ngan-hang-vietinbank: Cần xác minh riêng (field/thiếu snapshot)\nlai-suat-gui-tiet-kiem-ngan-hang-lpbank: Cần xác minh riêng (field/thiếu snapshot)\nlai-suat-gui-tiet-kiem-ngan-hang-lpbank: Cần xác minh riêng (field/thiếu snapshot)",
+      "spec": "knowledge/3-seo/content/audits/edits/title-meta-2026-12.json"
+    },
+    {
       "name": "Content audit: xóa / sửa / gộp",
       "group": "Content audit",
       "source": "knowledge/3-seo/content/audits/content-audit-2026-11-05/tracker.html",
@@ -170,9 +158,9 @@
       "group": "Dữ liệu",
       "source": "knowledge/3-seo/strategy/pages.csv",
       "state": "Cần đối chiếu",
-      "evidence": "865 URL · 846 live · 6 bài Final chờ đăng · 0 Finalized không có file Final · 0 key chính trùng · 1 chưa có cluster.",
+      "evidence": "865 URL · 846 live · 5 bài Final chờ đăng · 0 Finalized không có file Final · 0 key chính trùng · 1 chưa có cluster.",
       "next_step": "Chờ đăng: xem mục \"Chờ publish\" của weekly_review.py. Lỗi dữ liệu: python scripts/registry.py check → sửa slug / status / cluster; trùng key → cân nhắc gộp (301).",
-      "details": "chưa cluster: gia-cao-su\nchờ đăng: ty-le-ky-quy\nchờ đăng: chi-bao-stochastic-la-gi\nchờ đăng: dong-tien-tu-do-la-gi\nchờ đăng: cach-dau-tu-chung-chi-quy\nchờ đăng: co-nen-dau-tu-chung-chi-quy\nchờ đăng: rui-ro-chung-chi-quy"
+      "details": "chưa cluster: gia-cao-su\nchờ đăng: ty-le-ky-quy\nchờ đăng: dong-tien-tu-do-la-gi\nchờ đăng: cach-dau-tu-chung-chi-quy\nchờ đăng: co-nen-dau-tu-chung-chi-quy\nchờ đăng: rui-ro-chung-chi-quy"
     },
     {
       "name": "Backlog có trạng thái lệch nguồn chính",
@@ -864,6 +852,54 @@
       "archived": true
     },
     {
+      "path": "knowledge/3-seo/links/archive/2026-11-26-backfill-lai-suat.html",
+      "name": "2026-11-26-backfill-lai-suat.html",
+      "group": "Internal link",
+      "archived": true
+    },
+    {
+      "path": "knowledge/3-seo/links/archive/2026-11-26-backfill-lai-suat.json",
+      "name": "2026-11-26-backfill-lai-suat.json",
+      "group": "Internal link",
+      "archived": true
+    },
+    {
+      "path": "knowledge/3-seo/links/archive/2026-11-27-weekly-backfill.html",
+      "name": "2026-11-27-weekly-backfill.html",
+      "group": "Internal link",
+      "archived": true
+    },
+    {
+      "path": "knowledge/3-seo/links/archive/2026-11-27-weekly-backfill.json",
+      "name": "2026-11-27-weekly-backfill.json",
+      "group": "Internal link",
+      "archived": true
+    },
+    {
+      "path": "knowledge/3-seo/links/archive/2026-11-30-audit-orphan-pillar.html",
+      "name": "2026-11-30-audit-orphan-pillar.html",
+      "group": "Internal link",
+      "archived": true
+    },
+    {
+      "path": "knowledge/3-seo/links/archive/2026-11-30-audit-orphan-pillar.json",
+      "name": "2026-11-30-audit-orphan-pillar.json",
+      "group": "Internal link",
+      "archived": true
+    },
+    {
+      "path": "knowledge/3-seo/links/archive/2026-11-30-weekly-backfill.html",
+      "name": "2026-11-30-weekly-backfill.html",
+      "group": "Internal link",
+      "archived": true
+    },
+    {
+      "path": "knowledge/3-seo/links/archive/2026-11-30-weekly-backfill.json",
+      "name": "2026-11-30-weekly-backfill.json",
+      "group": "Internal link",
+      "archived": true
+    },
+    {
       "path": "knowledge/3-seo/links/archive/concept/internal_link_structure.html",
       "name": "internal_link_structure.html",
       "group": "Internal link",
@@ -914,30 +950,6 @@
     {
       "path": "knowledge/3-seo/links/plans/2026-11-17-lo-trinh.md",
       "name": "2026-11-17-lo-trinh.md",
-      "group": "Internal link",
-      "archived": false
-    },
-    {
-      "path": "knowledge/3-seo/links/plans/2026-11-26-backfill-lai-suat.html",
-      "name": "2026-11-26-backfill-lai-suat.html",
-      "group": "Internal link",
-      "archived": false
-    },
-    {
-      "path": "knowledge/3-seo/links/plans/2026-11-26-backfill-lai-suat.json",
-      "name": "2026-11-26-backfill-lai-suat.json",
-      "group": "Internal link",
-      "archived": false
-    },
-    {
-      "path": "knowledge/3-seo/links/plans/2026-11-27-weekly-backfill.html",
-      "name": "2026-11-27-weekly-backfill.html",
-      "group": "Internal link",
-      "archived": false
-    },
-    {
-      "path": "knowledge/3-seo/links/plans/2026-11-27-weekly-backfill.json",
-      "name": "2026-11-27-weekly-backfill.json",
       "group": "Internal link",
       "archived": false
     },
@@ -1218,6 +1230,12 @@
       "archived": false
     },
     {
+      "path": "knowledge/3-seo/content/audits/edits/title-meta-2026-12.json",
+      "name": "title-meta-2026-12.json",
+      "group": "Audit",
+      "archived": false
+    },
+    {
       "path": "knowledge/3-seo/content/audits/image-alt-2026-11/alt-plan.csv",
       "name": "alt-plan.csv",
       "group": "Audit",
@@ -1226,6 +1244,12 @@
     {
       "path": "knowledge/3-seo/content/audits/image-alt-2026-11/alt-plan.html",
       "name": "alt-plan.html",
+      "group": "Audit",
+      "archived": false
+    },
+    {
+      "path": "knowledge/3-seo/content/audits/image-alt-2026-11/dan-cms.html",
+      "name": "dan-cms.html",
       "group": "Audit",
       "archived": false
     },
@@ -1664,6 +1688,12 @@
     {
       "path": "knowledge/2-market/competitors/watch/2026-W48.md",
       "name": "2026-W48.md",
+      "group": "Thị trường & đối thủ",
+      "archived": false
+    },
+    {
+      "path": "knowledge/2-market/competitors/watch/2026-W49.md",
+      "name": "2026-W49.md",
       "group": "Thị trường & đối thủ",
       "archived": false
     },
@@ -2148,6 +2178,12 @@
       "archived": false
     },
     {
+      "path": "knowledge/5-analytics/weekly/2026-11-30.md",
+      "name": "2026-11-30.md",
+      "group": "Đo lường",
+      "archived": false
+    },
+    {
       "path": "knowledge/6-campaigns/CMP-261124-mo-tai-khoan-tet-2027/ads/copy-v1.md",
       "name": "copy-v1.md",
       "group": "Chiến dịch",
@@ -2283,6 +2319,450 @@
   },
   "activity_recent": [
     {
+      "ts": "2026-11-30T16:26:51",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "sync_live",
+      "action": "sync",
+      "target": "live-site",
+      "result": "14 trang · partial"
+    },
+    {
+      "ts": "2026-11-30T15:43:06",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "link",
+      "action": "link",
+      "target": "audit-orphan-pillar-2026-11-30",
+      "path": "knowledge/3-seo/links/plans/2026-11-30-audit-orphan-pillar.html"
+    },
+    {
+      "ts": "2026-11-30T15:41:06",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "image",
+      "action": "create",
+      "target": "image-alt-2026-11",
+      "path": "knowledge/3-seo/content/audits/image-alt-2026-11/dan-cms.html",
+      "note": "File thực hiện: 34 bài dán HTML (101 ảnh up), 20 bài sửa 83 alt; chốt 11 ảnh cân nhắc"
+    },
+    {
+      "ts": "2026-11-30T15:36:09",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "image",
+      "action": "sync",
+      "target": "image-alt-2026-11",
+      "path": "knowledge/3-seo/content/audits/image-alt-2026-11",
+      "note": "Sync live 79 trang; alt 115/204 xong (27/50 bài), gdocs 1/35 bài"
+    },
+    {
+      "ts": "2026-11-30T15:35:29",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "link",
+      "action": "report",
+      "target": "link-audit-2026-11-30",
+      "path": "knowledge/3-seo/links/dashboard.md"
+    },
+    {
+      "ts": "2026-11-30T15:35:19",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "sync_live",
+      "action": "sync",
+      "target": "live-site",
+      "result": "79 trang · partial"
+    },
+    {
+      "ts": "2026-11-30T15:34:29",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "sync_live",
+      "action": "sync",
+      "target": "live-site",
+      "result": "847 trang · full"
+    },
+    {
+      "ts": "2026-11-30T15:32:41",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "sync_live",
+      "action": "sync",
+      "target": "live-site",
+      "result": "847 trang · full"
+    },
+    {
+      "ts": "2026-11-30T15:29:15",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "weekly_review",
+      "action": "run",
+      "target": "weekly"
+    },
+    {
+      "ts": "2026-11-30T15:29:05",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "article_snapshot",
+      "action": "link",
+      "target": "dong-tien-tu-do-la-gi",
+      "path": "knowledge/3-seo/logs/publish-ledger.csv",
+      "note": "ledger:backfill_done"
+    },
+    {
+      "ts": "2026-11-30T15:29:05",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "article_snapshot",
+      "action": "link",
+      "target": "co-nen-dau-tu-chung-chi-quy",
+      "path": "knowledge/3-seo/logs/publish-ledger.csv",
+      "note": "ledger:backfill_done"
+    },
+    {
+      "ts": "2026-11-30T15:28:58",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "sync_live",
+      "action": "sync",
+      "target": "live-site",
+      "result": "9 trang · partial"
+    },
+    {
+      "ts": "2026-11-30T15:20:53",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "link",
+      "action": "link",
+      "target": "weekly-backfill-2026-11-30",
+      "path": "knowledge/3-seo/links/plans/2026-11-30-weekly-backfill.html"
+    },
+    {
+      "ts": "2026-11-30T15:20:46",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "sync_live",
+      "action": "sync",
+      "target": "live-site",
+      "result": "9 trang · partial"
+    },
+    {
+      "ts": "2026-11-30T15:18:31",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "weekly_review",
+      "action": "run",
+      "target": "weekly"
+    },
+    {
+      "ts": "2026-11-30T15:18:27",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "article_snapshot",
+      "action": "link",
+      "target": "thue-khi-ban-co-phieu",
+      "path": "knowledge/3-seo/logs/publish-ledger.csv",
+      "note": "ledger:backfill_done"
+    },
+    {
+      "ts": "2026-11-30T15:18:27",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "article_snapshot",
+      "action": "link",
+      "target": "target-trong-chung-khoan-la-gi",
+      "path": "knowledge/3-seo/logs/publish-ledger.csv",
+      "note": "ledger:backfill_done"
+    },
+    {
+      "ts": "2026-11-30T15:18:27",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "article_snapshot",
+      "action": "link",
+      "target": "phan-biet-thi-truong-tien-te-va-thi-truong-von-huong-dan-chi-tiet-cho-nha-dau-tu",
+      "path": "knowledge/3-seo/logs/publish-ledger.csv",
+      "note": "ledger:backfill_done"
+    },
+    {
+      "ts": "2026-11-30T15:18:27",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "article_snapshot",
+      "action": "link",
+      "target": "chi-so-ps",
+      "path": "knowledge/3-seo/logs/publish-ledger.csv",
+      "note": "ledger:backfill_done"
+    },
+    {
+      "ts": "2026-11-30T15:18:27",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "article_snapshot",
+      "action": "link",
+      "target": "app-mua-chung-chi-quy",
+      "path": "knowledge/3-seo/logs/publish-ledger.csv",
+      "note": "ledger:backfill_done"
+    },
+    {
+      "ts": "2026-11-30T15:18:18",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "sync_live",
+      "action": "sync",
+      "target": "live-site",
+      "result": "9 trang · partial"
+    },
+    {
+      "ts": "2026-11-30T15:11:52",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "sync_live",
+      "action": "sync",
+      "target": "live-site",
+      "result": "9 trang · partial"
+    },
+    {
+      "ts": "2026-11-30T15:11:36",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "weekly_review",
+      "action": "run",
+      "target": "weekly"
+    },
+    {
+      "ts": "2026-11-30T15:11:31",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "weekly_review",
+      "action": "run",
+      "target": "weekly"
+    },
+    {
+      "ts": "2026-11-30T15:11:26",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "sync_live",
+      "action": "sync",
+      "target": "live-site",
+      "result": "1 trang · partial"
+    },
+    {
+      "ts": "2026-11-30T15:09:15",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "image",
+      "action": "revise",
+      "target": "co-nen-dau-tu-chung-chi-quy",
+      "path": "knowledge/3-seo/content/images/co-nen-dau-tu-chung-chi-quy-featured.jpg",
+      "note": "Featured: phone màn hình sáng, tách khỏi nền tối"
+    },
+    {
+      "ts": "2026-11-30T15:08:49",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "revision_log",
+      "action": "revise",
+      "target": "co-nen-dau-tu-chung-chi-quy",
+      "path": "knowledge/3-seo/logs/revision-log.md",
+      "note": "Phone screen navy_800 trên nền navy"
+    },
+    {
+      "ts": "2026-11-30T15:03:34",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "revise",
+      "action": "revise",
+      "target": "co-nen-dau-tu-chung-chi-quy",
+      "path": "knowledge/3-seo/content/3-finalized/Final-co-nen-dau-tu-chung-chi-quy.md",
+      "note": "QA lại: sửa 6 MAJOR, chèn 3 ảnh, xuất lại 4-cms"
+    },
+    {
+      "ts": "2026-11-30T15:03:33",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "image",
+      "action": "create",
+      "target": "co-nen-dau-tu-chung-chi-quy",
+      "path": "knowledge/3-seo/content/images",
+      "note": "4 ảnh: featured, phan-bo-500-trieu, quy-va-vn-index, mua-dinh-ky"
+    },
+    {
+      "ts": "2026-11-30T15:03:24",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "qa_gate",
+      "action": "qa",
+      "target": "co-nen-dau-tu-chung-chi-quy",
+      "path": "knowledge/3-seo/content/3-finalized/Final-co-nen-dau-tu-chung-chi-quy.md",
+      "result": "PASS"
+    },
+    {
+      "ts": "2026-11-30T15:02:45",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "md_to_cms_html",
+      "action": "export",
+      "target": "co-nen-dau-tu-chung-chi-quy",
+      "path": "knowledge/3-seo/content/4-cms/co-nen-dau-tu-chung-chi-quy.html",
+      "note": "CMS HTML"
+    },
+    {
+      "ts": "2026-11-30T15:01:06",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "qa_gate",
+      "action": "qa",
+      "target": "co-nen-dau-tu-chung-chi-quy",
+      "path": "knowledge/3-seo/content/3-finalized/Final-co-nen-dau-tu-chung-chi-quy.md",
+      "result": "PASS"
+    },
+    {
+      "ts": "2026-11-30T14:58:02",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "revision_log",
+      "action": "revise",
+      "target": "co-nen-dau-tu-chung-chi-quy",
+      "path": "knowledge/3-seo/logs/revision-log.md",
+      "note": "Bài chỉ có bảng, không ảnh"
+    },
+    {
+      "ts": "2026-11-30T14:54:52",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "qa_gate",
+      "action": "qa",
+      "target": "co-nen-dau-tu-chung-chi-quy",
+      "path": "knowledge/3-seo/content/3-finalized/Final-co-nen-dau-tu-chung-chi-quy.md",
+      "result": "FAIL"
+    },
+    {
+      "ts": "2026-11-30T14:43:40",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "weekly",
+      "action": "status",
+      "target": "chi-bao-stochastic-la-gi,thi-truong-so-cap-va-thu-cap-la-gi",
+      "path": "knowledge/3-seo/logs/publish-ledger.csv",
+      "note": "Bỏ khỏi hàng chờ publish theo yêu cầu user: stochastic → Merged (301), sơ cấp/thứ cấp → giữ bản live"
+    },
+    {
+      "ts": "2026-11-30T14:43:30",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "weekly_review",
+      "action": "run",
+      "target": "weekly"
+    },
+    {
+      "ts": "2026-11-30T14:42:44",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "weekly_review",
+      "action": "run",
+      "target": "weekly"
+    },
+    {
+      "ts": "2026-11-30T14:42:09",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "sync_live",
+      "action": "sync",
+      "target": "live-site",
+      "result": "8 trang · partial"
+    },
+    {
+      "ts": "2026-11-30T14:36:38",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "weekly_review",
+      "action": "run",
+      "target": "weekly"
+    },
+    {
+      "ts": "2026-11-30T14:35:46",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "manual",
+      "action": "revise",
+      "target": "lai-suat-gui-tiet-kiem-ngan-hang-lpbank",
+      "note": "User cap nhat title + meta tren CMS 2026-11-30 (thang 12/2026)"
+    },
+    {
+      "ts": "2026-11-30T14:35:45",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "manual",
+      "action": "revise",
+      "target": "lai-suat-gui-tiet-kiem-ngan-hang-vietinbank",
+      "note": "User cap nhat title + meta tren CMS 2026-11-30 (thang 12/2026)"
+    },
+    {
+      "ts": "2026-11-30T14:35:20",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "sync_live",
+      "action": "sync",
+      "target": "live-site",
+      "result": "1 trang · partial"
+    },
+    {
+      "ts": "2026-11-30T14:35:19",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "sync_live",
+      "action": "sync",
+      "target": "live-site",
+      "result": "1 trang · partial"
+    },
+    {
+      "ts": "2026-11-30T13:26:23",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "optimize",
+      "action": "create",
+      "target": "lai-suat-gui-tiet-kiem-ngan-hang-vietinbank,lai-suat-gui-tiet-kiem-ngan-hang-lpbank",
+      "path": "knowledge/3-seo/content/audits/edits/title-meta-2026-12.json",
+      "note": "Title-Meta tháng 12/2026"
+    },
+    {
+      "ts": "2026-11-30T13:08:17",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "weekly_review",
+      "action": "run",
+      "target": "weekly"
+    },
+    {
+      "ts": "2026-11-30T08:41:26",
+      "actor": "Lộc Nguyễn",
+      "domain": "market",
+      "skill": "competitor-watch",
+      "action": "report",
+      "target": "2026-W49",
+      "path": "knowledge/2-market/competitors/watch/2026-W49.md",
+      "result": "0 bài mới đối thủ · 0 chủ đề DSC chưa có"
+    },
+    {
+      "ts": "2026-11-30T08:37:07",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "weekly_review",
+      "action": "run",
+      "target": "weekly"
+    },
+    {
+      "ts": "2026-11-30T08:36:03",
+      "actor": "Lộc Nguyễn",
+      "domain": "seo",
+      "skill": "sync_live",
+      "action": "sync",
+      "target": "live-site",
+      "result": "847 trang · full"
+    },
+    {
       "ts": "2026-11-27T11:15:18",
       "actor": "Lộc Nguyễn",
       "domain": "seo",
@@ -2301,491 +2781,18 @@
       "target": "tai-sao-nen-dau-tu-trai-phieu-trai-phieu-phu-hop-voi-nha-dau-tu-nao",
       "path": "knowledge/3-seo/logs/revision-log.md",
       "note": "img googleusercontent"
-    },
-    {
-      "ts": "2026-11-27T11:15:18",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "revision_log",
-      "action": "revise",
-      "target": "npv-va-irr-la-gi",
-      "path": "knowledge/3-seo/logs/revision-log.md",
-      "note": "img googleusercontent"
-    },
-    {
-      "ts": "2026-11-27T11:15:18",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "revision_log",
-      "action": "revise",
-      "target": "nen-doji-la-gi",
-      "path": "knowledge/3-seo/logs/revision-log.md",
-      "note": "img googleusercontent"
-    },
-    {
-      "ts": "2026-11-27T11:15:17",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "revision_log",
-      "action": "revise",
-      "target": "mau-hinh-nen-bao-trum-la-gi",
-      "path": "knowledge/3-seo/logs/revision-log.md",
-      "note": "img googleusercontent"
-    },
-    {
-      "ts": "2026-11-27T11:15:17",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "revision_log",
-      "action": "revise",
-      "target": "mo-hinh-nen-hammer-la-gi",
-      "path": "knowledge/3-seo/logs/revision-log.md",
-      "note": "img googleusercontent"
-    },
-    {
-      "ts": "2026-11-27T11:15:17",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "revision_log",
-      "action": "revise",
-      "target": "chi-bao-atr-la-gi",
-      "path": "knowledge/3-seo/logs/revision-log.md",
-      "note": "img googleusercontent"
-    },
-    {
-      "ts": "2026-11-27T11:15:16",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "revision_log",
-      "action": "revise",
-      "target": "rui-ro-tin-dung-la-gi",
-      "path": "knowledge/3-seo/logs/revision-log.md",
-      "note": "img googleusercontent"
-    },
-    {
-      "ts": "2026-11-27T11:11:36",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "sync_live",
-      "action": "sync",
-      "target": "live-site",
-      "result": "35 trang · partial"
-    },
-    {
-      "ts": "2026-11-27T11:09:11",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "image",
-      "action": "create",
-      "target": "gdocs-images",
-      "path": "knowledge/3-seo/content/audits/image-alt-2026-11/gdocs-images.csv",
-      "note": "Rà 112 ảnh Google Docs/35 bài; 7 ảnh vẽ thay ảnh mờ"
-    },
-    {
-      "ts": "2026-11-27T11:00:03",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "revision_log",
-      "action": "revise",
-      "target": "do-lech-chuan-la-gi",
-      "path": "knowledge/3-seo/logs/revision-log.md",
-      "note": "ảnh phím bấm cắt từ Google Docs, <h2><img></h2>"
-    },
-    {
-      "ts": "2026-11-27T10:59:06",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "sync_live",
-      "action": "sync",
-      "target": "live-site",
-      "result": "1 trang · partial"
-    },
-    {
-      "ts": "2026-11-27T10:57:42",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "link",
-      "action": "link",
-      "target": "weekly-backfill-2026-11-27",
-      "path": "knowledge/3-seo/links/plans/2026-11-27-weekly-backfill.html"
-    },
-    {
-      "ts": "2026-11-27T10:55:59",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "image",
-      "action": "create",
-      "target": "do-lech-chuan-la-gi",
-      "path": "knowledge/3-seo/content/images/do-lech-chuan-la-gi-cong-thuc.jpg",
-      "note": "3 ảnh thay 65 ảnh Google Docs (công thức, fx-570ES, fx-580VN X)"
-    },
-    {
-      "ts": "2026-11-27T10:55:46",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "sync_live",
-      "action": "sync",
-      "target": "live-site",
-      "result": "847 trang · full"
-    },
-    {
-      "ts": "2026-11-27T10:48:25",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "qa_gate",
-      "action": "qa",
-      "target": "dong-tien-tu-do-la-gi",
-      "path": "knowledge/3-seo/content/3-finalized/Final-dong-tien-tu-do-la-gi.md",
-      "result": "FAIL"
-    },
-    {
-      "ts": "2026-11-27T10:48:20",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "qa_gate",
-      "action": "qa",
-      "target": "dong-tien-tu-do-la-gi",
-      "path": "knowledge/3-seo/content/3-finalized/Final-dong-tien-tu-do-la-gi.md",
-      "result": "FAIL"
-    },
-    {
-      "ts": "2026-11-27T10:47:58",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "md_to_cms_html",
-      "action": "export",
-      "target": "dong-tien-tu-do-la-gi",
-      "path": "knowledge/3-seo/content/4-cms/dong-tien-tu-do-la-gi.html",
-      "note": "CMS HTML"
-    },
-    {
-      "ts": "2026-11-27T10:47:50",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "hook",
-      "action": "revise",
-      "target": "dong-tien-tu-do-la-gi",
-      "path": "knowledge/3-seo/content/3-finalized/Final-dong-tien-tu-do-la-gi.md",
-      "src": "hook"
-    },
-    {
-      "ts": "2026-11-27T10:47:33",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "revision_log",
-      "action": "revise",
-      "target": "dong-tien-tu-do-la-gi",
-      "path": "knowledge/3-seo/logs/revision-log.md",
-      "note": "Bảng số liệu nhiều cột số dài (≥6 cột kiểu 17.365,86) làm vỡ layout mobile của dsc.com.vn: cột bài không co (thiếu min-w"
-    },
-    {
-      "ts": "2026-11-27T10:40:57",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "md_to_cms_html",
-      "action": "export",
-      "target": "dong-tien-tu-do-la-gi",
-      "path": "knowledge/3-seo/content/4-cms/dong-tien-tu-do-la-gi.html",
-      "note": "CMS HTML"
-    },
-    {
-      "ts": "2026-11-27T10:36:19",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "md_to_cms_html",
-      "action": "export",
-      "target": "dong-tien-tu-do-la-gi",
-      "path": "knowledge/3-seo/content/4-cms/dong-tien-tu-do-la-gi.html",
-      "note": "CMS HTML"
-    },
-    {
-      "ts": "2026-11-27T10:30:07",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "md_to_cms_html",
-      "action": "export",
-      "target": "dong-tien-tu-do-la-gi",
-      "path": "knowledge/3-seo/content/4-cms/dong-tien-tu-do-la-gi.html",
-      "note": "CMS HTML"
-    },
-    {
-      "ts": "2026-11-27T10:29:38",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "md_to_cms_html",
-      "action": "export",
-      "target": "dong-tien-tu-do-la-gi",
-      "path": "knowledge/3-seo/content/4-cms/dong-tien-tu-do-la-gi.html",
-      "note": "CMS HTML"
-    },
-    {
-      "ts": "2026-11-27T10:29:24",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "md_to_cms_html",
-      "action": "export",
-      "target": "dong-tien-tu-do-la-gi",
-      "path": "knowledge/3-seo/content/4-cms/dong-tien-tu-do-la-gi.html",
-      "note": "CMS HTML"
-    },
-    {
-      "ts": "2026-11-27T10:26:42",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "sync_live",
-      "action": "sync",
-      "target": "live-site",
-      "result": "1 trang · partial"
-    },
-    {
-      "ts": "2026-11-27T10:17:26",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "md_to_cms_html",
-      "action": "export",
-      "target": "dong-tien-tu-do-la-gi",
-      "path": "knowledge/3-seo/content/4-cms/dong-tien-tu-do-la-gi.html",
-      "note": "CMS HTML"
-    },
-    {
-      "ts": "2026-11-27T10:17:25",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "topic_status",
-      "action": "status",
-      "target": "dong-tien-tu-do-la-gi",
-      "status_from": "Draft-Pending",
-      "status_to": "Finalized"
-    },
-    {
-      "ts": "2026-11-27T10:17:25",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "article_snapshot",
-      "action": "approve",
-      "target": "dong-tien-tu-do-la-gi",
-      "status_to": "Finalized",
-      "path": "knowledge/3-seo/logs/publish-ledger.csv",
-      "note": "ledger:final"
-    },
-    {
-      "ts": "2026-11-27T10:17:25",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "article_snapshot",
-      "action": "approve",
-      "target": "dong-tien-tu-do-la-gi",
-      "status_to": "Outline-Approved",
-      "path": "knowledge/3-seo/logs/publish-ledger.csv",
-      "note": "ledger:outline"
-    },
-    {
-      "ts": "2026-11-27T10:16:19",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "article_snapshot",
-      "action": "report",
-      "target": "thue-khi-ban-co-phieu",
-      "path": "knowledge/3-seo/logs/publish-ledger.csv",
-      "note": "ledger:gsc_checked"
-    },
-    {
-      "ts": "2026-11-27T10:16:19",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "article_snapshot",
-      "action": "report",
-      "target": "chi-so-ps",
-      "path": "knowledge/3-seo/logs/publish-ledger.csv",
-      "note": "ledger:gsc_checked"
-    },
-    {
-      "ts": "2026-11-27T10:16:19",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "article_snapshot",
-      "action": "report",
-      "target": "target-trong-chung-khoan-la-gi",
-      "path": "knowledge/3-seo/logs/publish-ledger.csv",
-      "note": "ledger:gsc_checked"
-    },
-    {
-      "ts": "2026-11-27T10:16:19",
-      "actor": "Lộc Nguyễn",
-      "domain": "analytics",
-      "skill": "dashboard_cache",
-      "action": "sync",
-      "target": "page-queries thue-khi-ban-co-phieu",
-      "path": "knowledge/raw/gsc/dashboard/page-queries-thue-khi-ban-co-phieu.json",
-      "result": "2 rows"
-    },
-    {
-      "ts": "2026-11-27T10:16:19",
-      "actor": "Lộc Nguyễn",
-      "domain": "analytics",
-      "skill": "dashboard_cache",
-      "action": "sync",
-      "target": "page-queries chi-so-ps",
-      "path": "knowledge/raw/gsc/dashboard/page-queries-chi-so-ps.json",
-      "result": "3 rows"
-    },
-    {
-      "ts": "2026-11-27T10:16:18",
-      "actor": "Lộc Nguyễn",
-      "domain": "analytics",
-      "skill": "dashboard_cache",
-      "action": "sync",
-      "target": "page-queries target-trong-chung-khoan-la-gi",
-      "path": "knowledge/raw/gsc/dashboard/page-queries-target-trong-chung-khoan-la-gi.json",
-      "result": "10 rows"
-    },
-    {
-      "ts": "2026-11-27T10:15:58",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "qa_gate",
-      "action": "qa",
-      "target": "dong-tien-tu-do-la-gi",
-      "path": "knowledge/3-seo/content/2-drafts/Draft-dong-tien-tu-do-la-gi.md",
-      "result": "PASS"
-    },
-    {
-      "ts": "2026-11-27T10:12:45",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "weekly_review",
-      "action": "run",
-      "target": "weekly"
-    },
-    {
-      "ts": "2026-11-26T13:28:25",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "sync_live",
-      "action": "sync",
-      "target": "live-site",
-      "result": "7 trang · partial"
-    },
-    {
-      "ts": "2026-11-26T13:28:19",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "article_snapshot",
-      "action": "approve",
-      "target": "dong-tien-tu-do-la-gi",
-      "status_to": "Draft-Approved",
-      "path": "knowledge/3-seo/logs/publish-ledger.csv",
-      "note": "ledger:gate2"
-    },
-    {
-      "ts": "2026-11-26T13:28:17",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "qa_gate",
-      "action": "qa",
-      "target": "dong-tien-tu-do-la-gi",
-      "path": "knowledge/3-seo/content/2-drafts/Draft-dong-tien-tu-do-la-gi.md",
-      "result": "PASS"
-    },
-    {
-      "ts": "2026-11-26T13:08:49",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "revision_log",
-      "action": "revise",
-      "target": "dong-tien-tu-do-la-gi",
-      "path": "knowledge/3-seo/logs/revision-log.md",
-      "note": "Sapo-outline-order"
-    },
-    {
-      "ts": "2026-11-26T11:21:48",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "article_snapshot",
-      "action": "approve",
-      "target": "dong-tien-tu-do-la-gi",
-      "status_to": "Draft-Approved",
-      "path": "knowledge/3-seo/logs/publish-ledger.csv",
-      "note": "ledger:gate2"
-    },
-    {
-      "ts": "2026-11-26T00:00:00",
-      "actor": "Lộc Nguyễn",
-      "domain": "market",
-      "action": "report",
-      "target": "2026-W48",
-      "path": "knowledge/2-market/competitors/watch/2026-W48.md",
-      "src": "backfill"
-    },
-    {
-      "ts": "2026-11-26T00:00:00",
-      "actor": "Lộc Nguyễn",
-      "domain": "market",
-      "action": "create",
-      "target": "voc-objections",
-      "path": "knowledge/2-market/research/voc-objections.md",
-      "src": "backfill"
-    },
-    {
-      "ts": "2026-11-26T00:00:00",
-      "actor": "Lộc Nguyễn",
-      "domain": "market",
-      "action": "create",
-      "target": "market-landscape",
-      "path": "knowledge/2-market/market-landscape.md",
-      "src": "backfill"
-    },
-    {
-      "ts": "2026-11-26T00:00:00",
-      "actor": "Lộc Nguyễn",
-      "domain": "market",
-      "action": "create",
-      "target": "account-opening-comparison",
-      "path": "knowledge/2-market/account-opening-comparison.md",
-      "src": "backfill"
-    },
-    {
-      "ts": "2026-11-26T00:00:00",
-      "actor": "Lộc Nguyễn",
-      "domain": "analytics",
-      "action": "report",
-      "target": "2026-10",
-      "path": "knowledge/5-analytics/reports/2026-10.md",
-      "src": "backfill"
-    },
-    {
-      "ts": "2026-11-26T00:00:00",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "qa_lint",
-      "action": "qa",
-      "target": "lai-suat-gui-tiet-kiem-ngan-hang-nao-cao-nhat",
-      "path": "knowledge/3-seo/logs/qa-score-log.csv",
-      "result": "score 96",
-      "src": "backfill"
-    },
-    {
-      "ts": "2026-11-26T00:00:00",
-      "actor": "Lộc Nguyễn",
-      "domain": "seo",
-      "skill": "qa_lint",
-      "action": "qa",
-      "target": "lai-suat-ngan-hang-dong-a",
-      "path": "knowledge/3-seo/logs/qa-score-log.csv",
-      "result": "score 98",
-      "src": "backfill"
     }
   ],
   "activity_counts": {
     "seo": {
-      "d7": 88,
-      "d30": 151,
-      "last": "2026-11-27T11:15:18"
+      "d7": 135,
+      "d30": 198,
+      "last": "2026-11-30T16:26:51"
     },
     "market": {
-      "d7": 4,
-      "d30": 6,
-      "last": "2026-11-26T00:00:00"
+      "d7": 5,
+      "d30": 7,
+      "last": "2026-11-30T08:41:26"
     },
     "analytics": {
       "d7": 7,
@@ -2840,9 +2847,9 @@
           846
         ]
       ],
-      "d7": 88,
-      "d30": 151,
-      "last": "2026-11-27 11:15"
+      "d7": 135,
+      "d30": 198,
+      "last": "2026-11-30 16:26"
     },
     {
       "domain": "campaign",
@@ -2985,7 +2992,7 @@
         ],
         [
           "Weekly mới nhất",
-          "2026-11-23"
+          "2026-11-30"
         ]
       ],
       "d7": 7,
@@ -2998,7 +3005,7 @@
       "metrics": [
         [
           "Watch mới nhất",
-          "2026-W48"
+          "2026-W49"
         ],
         [
           "Profile",
@@ -3009,9 +3016,9 @@
           2
         ]
       ],
-      "d7": 4,
-      "d30": 6,
-      "last": "2026-11-26 00:00"
+      "d7": 5,
+      "d30": 7,
+      "last": "2026-11-30 08:41"
     }
   ],
   "channel_pending": [

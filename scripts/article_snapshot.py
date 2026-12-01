@@ -97,7 +97,38 @@ LEDGER_EVENT = {"outline": ("approve", "Outline-Approved"), "gate2": ("approve",
                 "gsc_checked": ("report", ""), "optimize_live": ("publish", "Live"), "optimize_gsc_checked": ("report", "")}
 
 
+_MERGED: dict[str, str] | None = None   # file/live slug → slug it was merged into (registry status Merged)
+
+
+def _merged_map() -> dict[str, str]:
+    global _MERGED
+    if _MERGED is None:
+        _MERGED = {}
+        try:
+            import registry
+            for r in registry.load():
+                if r.get("status") == "Merged" and r.get("merged_into"):
+                    target = r["merged_into"].strip().rstrip("/").rsplit("/", 1)[-1]
+                    for s in (r.get("slug"), r.get("file_slug")):
+                        if s and s != target:
+                            _MERGED[s] = target
+        except (Exception, SystemExit):   # no registry: ledger keeps the given slug
+            pass
+    return _MERGED
+
+
+def ledger_slug(slug: str) -> str:
+    """Ledger row for an article. A slug merged into another article (rewrite drafted under a new slug, then
+    published on the old URL) belongs to the target's row: its Final is an optimize round of that article."""
+    seen = {slug}
+    while slug in _merged_map() and _merged_map()[slug] not in seen:   # follow A → B → C, stop on cycles
+        slug = _merged_map()[slug]
+        seen.add(slug)
+    return slug
+
+
 def stamp(slug: str, col: str, value: str | None = None) -> None:
+    slug = ledger_slug(slug)
     rows = read_ledger()
     row = rows.setdefault(slug, {c: "" for c in LEDGER_COLS} | {"slug": slug})
     row[col] = value or date.today().isoformat()
@@ -120,6 +151,7 @@ def fold_round(row: dict) -> None:
 
 def set_baseline(slug: str, text: str) -> None:
     """/optimize step 1.1: GSC before the rewrite. Starts a new round, so the previous one goes to history first."""
+    slug = ledger_slug(slug)
     rows = read_ledger()
     row = rows.setdefault(slug, {c: "" for c in LEDGER_COLS} | {"slug": slug})
     fold_round(row)
@@ -129,6 +161,7 @@ def set_baseline(slug: str, text: str) -> None:
 
 def record_optimize(slug: str) -> None:
     """Finalize an optimize round: keep the first `final` date, count the round, reset its live/GSC follow-up."""
+    slug = ledger_slug(slug)
     rows = read_ledger()
     row = rows.setdefault(slug, {c: "" for c in LEDGER_COLS} | {"slug": slug})
     today = date.today().isoformat()
@@ -157,9 +190,15 @@ def snapshot(slug: str, stage: str) -> int:
     dest_dir = ARCHIVE / slug
     dest_dir.mkdir(parents=True, exist_ok=True)
     dest = dest_dir / f"{stage}.md"
-    row = read_ledger().get(slug, {})
-    # re-finalizing something already published = optimize round (ledger row may not exist for pre-ledger articles)
-    is_optimize = stage == "final" and bool(row.get("first_live") or dest.exists() or already_live(slug))
+    target = ledger_slug(slug)
+    merged = target != slug
+    if merged:
+        print(f"ledger: `{slug}` đã merge vào `{target}` → ghi vào dòng của `{target}`"
+              + (" (lần optimize)" if stage == "final" else " (bước trung gian, không ghi sổ)"))
+    row = read_ledger().get(target, {})
+    # re-finalizing something already published = optimize round (ledger row may not exist for pre-ledger articles);
+    # a merged slug's Final always is: it ships on the target's existing URL
+    is_optimize = stage == "final" and (merged or bool(row.get("first_live") or dest.exists() or already_live(slug)))
     if stage == "gate2" and dest.exists():
         shutil.copy2(dest, dest_dir / "gate2.prev.md")
     if is_optimize and dest.exists():
@@ -176,11 +215,11 @@ def snapshot(slug: str, stage: str) -> int:
             shutil.copy2(outline, target)
             outline.unlink()
             print(f"outline: {outline.relative_to(ROOT)} → {target.relative_to(ROOT)} (đã chuyển khỏi 1-outlines/)")
-            if not read_ledger().get(slug, {}).get("outline"):
+            if not merged and not read_ledger().get(slug, {}).get("outline"):
                 stamp(slug, "outline")  # approved without `--stage outline`: still record that one exists
     if is_optimize:
         record_optimize(slug)
-    else:
+    elif not merged:   # outline/gate2 of a merged rewrite: the target's dates are its own, leave them
         stamp(slug, stage)
     if stage in ("gate2", "final") and not (dest_dir / "outline.md").exists() and not find_source(slug, "outline"):
         # The outline is the only record of Thesis / Information_Gain / PAA plan. Without it qa_lint cannot
