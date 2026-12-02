@@ -1,0 +1,7 @@
+{"code": "G1 / A06", "title": "Bớt mò mẫm khi mới bắt đầu", "hook": "Mới vào chứng khoán, cái gì cũng phải tự mò?",
+ "foot": "Style brand v1.0 tối, cùng hệ với ảnh đã duyệt DSC_DEMO_G1_A06_IMG_V05. Icon 3D kính xanh do Codex tạo (thư viện brand mo-ic3d-*). Ảnh người: Unsplash (Alex Suprun). Chưa gắn link Forum/Zalo hay mã QR.",
+ "panels": [
+  {"t": "0–3s", "v": "Headline có ngay ở frame đầu. Ảnh người thật đang ôm đầu suy nghĩ; ba câu hỏi lần lượt nổi lên.", "x": "Mới vào chứng khoán, cái gì cũng phải tự mò?"},
+  {"t": "3–11s", "v": "Ảnh tối dần. Thẻ kính Học (khóa tân thủ) rồi thẻ Tập (tiền mô phỏng) lần lượt trượt lên, mỗi thẻ có icon 3D.", "x": "Học kiến thức nền tảng. Tập bằng tiền mô phỏng."},
+  {"t": "11–20s", "v": "Thẻ DSC Forum + Zalo hiện ra, sau đó cả ba thẻ xếp thành hàng như ảnh tĩnh, dấu check lần lượt bật lên.", "x": "Có nơi học. Có chỗ tập. Có kênh trao đổi."},
+  {"t": "20–24s", "v": "Giữ ba thẻ trong khung, nút CTA gradient nảy lên, câu điều kiện ngay dưới nút.", "x": "Mở tài khoản chứng khoán DSC"}]}

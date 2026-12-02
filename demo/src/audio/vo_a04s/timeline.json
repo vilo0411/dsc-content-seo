@@ -1,0 +1,56 @@
+{
+ "voice": "vi-VN-Chirp3-HD-Callirrhoe",
+ "rate": 1.15,
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.15,
+   "dur": 3.102,
+   "text": "Sợ mất tiền? Sợ không biết gì? Sợ thủ tục rườm rà?",
+   "file": "audio\\vo_a04s\\l1.wav"
+  },
+  {
+   "id": "l2",
+   "start": 3.502,
+   "dur": 1.394,
+   "text": "DSC gỡ cả ba!",
+   "file": "audio\\vo_a04s\\l2.wav"
+  },
+  {
+   "id": "l3",
+   "start": 5.345,
+   "dur": 3.529,
+   "text": "Không biết gì? Có đào tạo miễn phí, học từ con số không.",
+   "file": "audio\\vo_a04s\\l3.wav"
+  },
+  {
+   "id": "l4",
+   "start": 9.324,
+   "dur": 4.078,
+   "text": "Sợ mất tiền? Tập trước trên tài khoản đầu tư mô phỏng, sai không mất đồng nào.",
+   "file": "audio\\vo_a04s\\l4.wav"
+  },
+  {
+   "id": "l5",
+   "start": 13.852,
+   "dur": 3.773,
+   "text": "Sợ thủ tục? Đăng ký online ngay trên điện thoại, miễn phí mở tài khoản.",
+   "file": "audio\\vo_a04s\\l5.wav"
+  },
+  {
+   "id": "l6",
+   "start": 18.024,
+   "dur": 2.187,
+   "text": "Sẵn sàng thì giao dịch trên app DSC One.",
+   "file": "audio\\vo_a04s\\l6.wav"
+  },
+  {
+   "id": "l7",
+   "start": 20.561,
+   "dur": 1.638,
+   "text": "Mở tài khoản chứng khoán DSC ngay!",
+   "file": "audio\\vo_a04s\\l7.wav"
+  }
+ ],
+ "end": 23.799
+}

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="dsc-dark.css"><script src="lib.js"></script><script src="dsc-dark.js"></script><script>window.CAP = location.search.includes("cap=1");</script><script src="audio/vo_a06/timeline.js"></script>
+<style>
+  /* G1/A06 video — 24s, 1080x1920, brand v1.0 dark. Safe zone ≈ 268–1536px. */
+  .page { width: 1080px; height: 1920px; }
+  .el { position: absolute; left: 0; top: 0; will-change: transform, opacity; }
+  #ph { width: 860px; height: 900px;
+        -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 34%), linear-gradient(180deg, transparent 0%, #000 18%, #000 66%, transparent 100%);
+        -webkit-mask-composite: source-in; mask-composite: intersect; }
+  .hlv { width: 960px; font-size: 80px; }
+  .qp { font-size: 38px; padding: 16px 28px 16px 16px; }
+  .qp i { width: 48px; height: 48px; font-size: 26px; }
+  /* big benefit card */
+  .big { width: 820px; height: 470px; padding: 200px 48px 40px; }
+  .big .ic { position: absolute; left: 34px; top: -120px; width: 300px; filter: drop-shadow(0 24px 30px rgba(0,0,0,.5)); }
+  .big .k { font-size: 22px; font-weight: 700; letter-spacing: .18em; color: var(--mint); }
+  .big .t { font-size: 66px; font-weight: 800; line-height: 1.1; margin-top: 10px; }
+  .big .d { font-size: 32px; font-weight: 500; line-height: 1.4; color: var(--sub); margin-top: 12px; }
+  /* small row card (same as approved still) */
+  .bc { width: 308px; height: 330px; padding: 128px 22px 22px; }
+  .bc .ic { position: absolute; left: 14px; top: -70px; width: 180px; filter: drop-shadow(0 18px 24px rgba(0,0,0,.45)); }
+  .bc .k { font-size: 16px; font-weight: 700; letter-spacing: .16em; color: var(--mint); }
+  .bc .t { font-size: 31px; font-weight: 800; line-height: 1.15; margin-top: 8px; }
+  .bc .d { font-size: 19px; font-weight: 500; line-height: 1.4; color: var(--sub); margin-top: 8px; }
+  .done { position: absolute; right: 22px; top: 22px; width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(90deg,#61CC6C,#14A46E); display: grid; place-items: center; }
+</style></head>
+<body><div class="page" id="root"></div>
+<script>
+const AS = '../assets/', IC = AS + 'icons3d-dsc/';
+const CARDS = [
+  { id: 'learn', k: 'HỌC', t: 'Khóa tân thủ', d: 'Livestream kiến thức nền tảng, miễn phí' },
+  { id: 'practice', k: 'TẬP', t: 'Tiền mô phỏng', d: 'Thực hành đặt lệnh, không rủi ro vốn' },
+  { id: 'talk', k: 'TRAO ĐỔI', t: 'DSC Forum + Zalo', d: 'Kênh trao đổi nhận định về thị trường' },
+];
+const icStyle = (id, big) => id === 'practice' ? (big ? 'width:150px;left:60px;top:-150px' : 'width:88px;left:34px;top:-66px') : '';
+$('root').innerHTML = `
+  <div class="ph el" id="ph"><img src="${AS}people/a06_person.jpg" style="object-position:42% 40%"></div>
+  <div class="el" id="dim" style="width:1080px;height:1920px;background:rgba(39,45,43,.72)"></div>
+  <div style="position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(180deg,rgba(39,45,43,0),rgba(39,45,43,.92) 50%)"></div>
+  <img class="logo" src="${AS}real/logo-dsc-white.svg" style="left:60px;top:160px">
+  <div class="tag" style="right:60px;top:160px">DEMO Ý TƯỞNG · CHƯA DUYỆT CHẠY</div>
+
+  <div class="hl hlv el" id="h1">Mới vào chứng khoán,<br>cái gì cũng phải <span class="ac">tự mò?</span></div>
+  <div class="hl hlv el" id="h2"><span id="h2a">Học kiến thức nền tảng.</span><br><span id="h2b" class="ac">Tập bằng tiền mô phỏng.</span></div>
+  <div class="hl hlv el" id="h3" style="font-size:74px">Có kênh <span class="ac">trao đổi nhận định.</span></div>
+  <div class="hl hlv el" id="h4">Có nơi học. Có chỗ tập.<br><span class="ac">Có kênh trao đổi.</span></div>
+
+  <div class="qpill qp el" id="q1"><i>?</i>Học ở đâu?</div>
+  <div class="qpill qp el" id="q2"><i>?</i>Tập thế nào?</div>
+  <div class="qpill qp el" id="q3"><i>?</i>Trao đổi với ai?</div>
+
+  ${CARDS.map(c => `<div class="glass big el" id="B-${c.id}"><img class="ic" src="${IC}mo-ic3d-${c.id}.png" style="${icStyle(c.id, 1)}">
+     <div class="k">${c.k}</div><div class="t">${c.t}</div><div class="d">${c.d}</div></div>`).join('')}
+  ${CARDS.map(c => `<div class="glass bc el" id="S-${c.id}"><img class="ic" src="${IC}mo-ic3d-${c.id}.png" style="${icStyle(c.id, 0)}">
+     <div class="done" id="D-${c.id}">${LI.check}</div>
+     <div class="k">${c.k}</div><div class="t">${c.t}</div><div class="d">${c.d}</div></div>`).join('')}
+
+  <div class="cta el" id="cta" style="width:900px;height:116px;font-size:42px"><span>Mở tài khoản chứng khoán DSC</span><span class="ar" style="width:54px;height:54px">${LI.arrow()}</span></div>
+  <div class="note el" id="note" style="width:960px;font-size:22px;text-align:center">Đăng ký trực tuyến. Giao dịch thật sau khi hoàn tất xác thực theo quy định.</div>
+`;
+
+const HY = 300;
+const head = (id, tin, tout) => place(id, kf(window.__t, [[tin - .01, { x: 60, y: HY + 40, o: tin <= 0 ? 1 : 0 }], [tin + .35, { x: 60, y: HY, o: 1 }],
+  [tout, { x: 60, y: HY, o: 1 }], [tout + .3, { x: 60, y: HY - 40, o: 0 }]]));
+window.renderAt = function (t) {
+  window.__t = t;
+  // headlines — h1 fully visible on frame 0
+  place('h1', kf(t, [[0, { x: 60, y: HY, o: 1 }], [2.8, { x: 60, y: HY, o: 1 }], [3.1, { x: 60, y: HY - 40, o: 0 }]]));
+  head('h2', 3.1, 10.7); S('h2b', { o: P(t, 7.0, 7.4) });
+  head('h3', 11.0, 14.8);
+  head('h4', 15.1, 99);
+
+  // photo: full at hook, dims behind cards, slow push-in
+  const pz = L(1, 1.06, P(t, 0, 24, 'lin'));
+  place('ph', { x: 220, y: 520, s: pz, o: 1 - .25 * P(t, 15, 16) });
+  S('dim', { o: P(t, 3.0, 3.6) * (1 - .55 * P(t, 15, 16)) });
+
+  // question pills crowd in (q1 already visible on frame 0), then leave
+  [['q1', -1, 860], ['q2', .35, 960], ['q3', .7, 1060]].forEach(([id, tin, y], i) => {
+    const a = pop(t, tin, .45, 2.8 + i * .06, .3);
+    place(id, { x: 60, y: y + Math.sin(t * 2.6 + i) * 4, s: a.s, o: a.o });
+  });
+
+  // big cards one by one (enter from below, exit up-left)
+  [['learn', 3.15, 6.75], ['practice', 7.0, 10.65], ['talk', 11.0, 14.75]].forEach(([id, tin, tout]) => {
+    place('B-' + id, kf(t, [[tin, { x: 130, y: 980, o: 0, s: .94 }], [tin + .5, { x: 130, y: 880, o: 1, s: 1, _e: 'out' }],
+      [tout, { x: 130, y: 860, o: 1, s: 1 }], [tout + .35, { x: 130, y: 780, o: 0, s: .96 }]]));
+  });
+
+  // final row = approved still layout; checks tick in sequence
+  CARDS.forEach((c, i) => {
+    const tin = 15.2 + i * .25;
+    const ry = CAP ? 1000 : 1060; place('S-' + c.id, kf(t, [[tin, { x: 60 + i * 326, y: ry + 60, o: 0 }], [tin + .45, { x: 60 + i * 326, y: ry, o: 1 }]]));
+    S('D-' + c.id, { o: P(t, 16.4 + i * .45, 16.7 + i * .45), s: L(.4, 1, P(t, 16.4 + i * .45, 16.8 + i * .45, 'back')) });
+  });
+
+  // CTA
+  const c = pop(t, 20.2, .5);
+  place('cta', { x: 90, y: CAP ? 1290 : 1420, s: c.s * (1 + .015 * Math.sin(Math.max(0, t - 21) * 3)), o: c.o });
+  place('note', { x: 60, y: CAP ? 1584 : 1560, o: P(t, 20.6, 21) });
+  if (CAP) captionsAt(t);
+};
+if (CAP) captionsInit();
+renderAt(0);
+</script></body></html>

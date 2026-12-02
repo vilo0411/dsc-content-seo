@@ -1,0 +1,48 @@
+{
+ "voice": "vi-VN-Chirp3-HD-Leda",
+ "rate": 1.08,
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.15,
+   "dur": 2.786,
+   "text": "Muốn bắt đầu. Ngại nhất là không biết bắt đầu.",
+   "file": "audio\\vo_a04\\l1.wav"
+  },
+  {
+   "id": "l2",
+   "start": 3.3,
+   "dur": 3.241,
+   "text": "Đừng để mai nữa. Bắt đầu từ bước đầu tiên.",
+   "file": "audio\\vo_a04\\l2.wav"
+  },
+  {
+   "id": "l3",
+   "start": 6.65,
+   "dur": 3.111,
+   "text": "Đăng ký online ngay trên điện thoại, miễn phí mở tài khoản.",
+   "file": "audio\\vo_a04\\l3.wav"
+  },
+  {
+   "id": "l4",
+   "start": 11.3,
+   "dur": 2.851,
+   "text": "Đăng ký xong, bạn xác thực theo điều kiện.",
+   "file": "audio\\vo_a04\\l4.wav"
+  },
+  {
+   "id": "l5",
+   "start": 15.6,
+   "dur": 3.501,
+   "text": "Rồi làm quen từng bước: học, tập, và trao đổi.",
+   "file": "audio\\vo_a04\\l5.wav"
+  },
+  {
+   "id": "l6",
+   "start": 20.35,
+   "dur": 2.201,
+   "text": "Mở tài khoản chứng khoán DSC để bắt đầu.",
+   "file": "audio\\vo_a04\\l6.wav"
+  }
+ ]
+}

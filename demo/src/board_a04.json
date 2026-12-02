@@ -1,0 +1,7 @@
+{"code": "G2 / A04", "title": "Gỡ ngại tài khoản đầu tiên", "hook": "Muốn bắt đầu. Ngại nhất là không biết bắt đầu.",
+ "foot": "Style brand v1.0 tối, cùng hệ với ảnh đã duyệt DSC_DEMO_G2_A04_IMG_V07. Form trong điện thoại là ảnh chụp thật từ dsc.com.vn/mo-tai-khoan. Badge “Miễn phí mở tài khoản” và “An toàn, nhanh chóng” cần pháp chế xác nhận (brief v1.2 cấm hứa tốc độ).",
+ "panels": [
+  {"t": "0–3s", "v": "Gõ câu hỏi rồi xóa; “Để mai tìm hiểu…” lặp ba lần, dừng ở dòng cuối. Tay cầm điện thoại có form thật nằm ở nửa dưới khung.", "x": "Muốn bắt đầu. Ngại nhất là không biết bắt đầu."},
+  {"t": "3–11s", "v": "Gạch dòng cuối bằng vạch Lime, hiện lời giải; ba badge lần lượt nổi lên trên vùng điện thoại.", "x": "Bắt đầu từ bước đầu tiên."},
+  {"t": "11–20s", "v": "Lộ trình 3 bước: Đăng ký online → Xác thực (theo điều kiện) → Làm quen Học · Tập · Trao đổi.", "x": "Tài khoản đầu tiên, làm quen từng bước với DSC."},
+  {"t": "20–24s", "v": "Giữ lộ trình trong khung, nút CTA nảy lên; không hứa tốc độ mở tài khoản.", "x": "Mở tài khoản chứng khoán DSC"}]}

@@ -1,0 +1,52 @@
+/* DSC brand v1.0 — dark premium (DESIGN.md §2–§6): Gunmetal base, green glass, Lime/Mint accents, thin lines, no hard shadows */
+@font-face { font-family: PJS; src: url(fonts/PlusJakartaSans-Regular.ttf); font-weight: 400; }
+@font-face { font-family: PJS; src: url(fonts/PlusJakartaSans-Medium.ttf); font-weight: 500; }
+@font-face { font-family: PJS; src: url(fonts/PlusJakartaSans-SemiBold.ttf); font-weight: 600; }
+@font-face { font-family: PJS; src: url(fonts/PlusJakartaSans-Bold.ttf); font-weight: 700; }
+@font-face { font-family: PJS; src: url(fonts/PlusJakartaSans-ExtraBold.ttf); font-weight: 800; }
+:root { --gun:#272D2B; --pine:#1D4130; --lime:#2AD03D; --emerald:#1BBE72; --mint:#8CFFCC; --sub:#C8D3CE; --note:#A3B0AA; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: PJS, sans-serif; color: #fff; background: var(--gun); -webkit-font-smoothing: antialiased; }
+.page { position: relative; overflow: hidden; background: var(--gun) url(../assets/bg-dk-ribbon-edge.png) center 72% / cover no-repeat; }
+.page::before { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 72px 72px; }
+.abs { position: absolute; }
+.logo { position: absolute; height: 40px; }
+.tag { position: absolute; font-size: 15px; font-weight: 700; letter-spacing: .1em; color: var(--mint); border: 1px solid rgba(140,255,204,.45); border-radius: 999px; padding: 7px 14px; }
+.eyebrow { position: absolute; font-size: 20px; font-weight: 700; letter-spacing: .14em; color: var(--mint); text-transform: uppercase; }
+.hl { position: absolute; font-weight: 800; line-height: 1.12; letter-spacing: -.015em; color: #fff; }
+.hl .ac { background: linear-gradient(90deg, #8CFFCC, #2AD03D); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.sub { position: absolute; font-weight: 600; line-height: 1.35; color: var(--sub); }
+.note { position: absolute; font-weight: 500; font-size: 16px; line-height: 1.4; color: var(--note); }
+/* photo melting into background (scrim, no box) */
+.ph { position: absolute; overflow: hidden; }
+.ph img { width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(.82) brightness(.88) contrast(1.04); }
+/* glass */
+.glass { position: absolute; background: rgba(255,255,255,.06); border: 1px solid rgba(140,255,204,.22); border-radius: 24px;
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: 0 24px 48px rgba(0,0,0,.35); }
+.qpill { position: absolute; display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 27px; color: #fff; padding: 12px 22px 12px 12px;
+  background: rgba(39,45,43,.55); border: 1px solid rgba(140,255,204,.3); border-radius: 999px; backdrop-filter: blur(12px); white-space: nowrap; }
+.qpill i { width: 36px; height: 36px; border-radius: 50%; background: rgba(42,208,61,.18); border: 1px solid rgba(140,255,204,.5); color: var(--mint);
+  font-style: normal; font-weight: 800; font-size: 20px; display: grid; place-items: center; }
+.card { padding: 14px; }
+.card .th { height: 128px; border-radius: 14px; overflow: hidden; position: relative; border: 1px solid rgba(255,255,255,.12); }
+.card .th img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.card .k { display: flex; align-items: center; gap: 10px; margin-top: 14px; font-size: 14px; font-weight: 700; letter-spacing: .14em; color: var(--mint); }
+.card .t { font-weight: 700; font-size: 25px; line-height: 1.2; margin-top: 6px; }
+.card .d { font-weight: 500; font-size: 17px; line-height: 1.4; color: var(--sub); margin-top: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: 13px; letter-spacing: .06em; color: var(--gun); background: var(--mint); border-radius: 999px; padding: 4px 10px; }
+.cta { position: absolute; display: flex; align-items: center; justify-content: center; gap: 14px; font-weight: 800; color: var(--gun);
+  background: linear-gradient(90deg, #61CC6C, #14A46E); border-radius: 999px; box-shadow: 0 14px 36px rgba(42,208,61,.35); }
+.cta .ar { width: 40px; height: 40px; border-radius: 50%; background: var(--gun); display: grid; place-items: center; }
+.note2 { position: absolute; font-size: 15px; font-weight: 600; color: var(--note); }
+.sticky { position: absolute; display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 24px; color: var(--sub); padding: 12px 20px;
+  background: rgba(39,45,43,.62); border: 1px solid rgba(255,255,255,.16); border-radius: 14px; backdrop-filter: blur(10px); white-space: nowrap; }
+.sticky .x { position: absolute; left: 16px; right: 16px; top: 50%; height: 3px; background: var(--mint); border-radius: 2px; }
+.sticky.new { color: var(--gun); background: linear-gradient(90deg, #61CC6C, #14A46E); border: 0; font-weight: 800; }
+.steps { display: flex; gap: 12px; align-items: stretch; }
+.step { flex: 1; border-radius: 18px; padding: 16px 18px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.12); }
+.step.on { background: rgba(42,208,61,.14); border-color: rgba(42,208,61,.7); }
+.step .sn { font-size: 13px; font-weight: 700; letter-spacing: .14em; color: var(--mint); }
+.step .st { font-size: 25px; font-weight: 700; margin-top: 6px; }
+.step .sd { font-size: 16px; font-weight: 500; line-height: 1.35; color: var(--sub); margin-top: 6px; }

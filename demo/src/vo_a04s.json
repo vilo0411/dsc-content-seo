@@ -1,0 +1,8 @@
+{"voice": "vi-VN-Chirp3-HD-Callirrhoe", "rate": 1.15, "gap": 0.4, "lines": [
+ {"id": "l1", "text": "Sợ mất tiền? Sợ không biết gì? Sợ thủ tục rườm rà?", "gap": 0.25},
+ {"id": "l2", "text": "DSC gỡ cả ba!", "gap": 0.45},
+ {"id": "l3", "text": "Không biết gì? Có đào tạo miễn phí, học từ con số không.", "gap": 0.45},
+ {"id": "l4", "text": "Sợ mất tiền? Tập trước trên tài khoản đầu tư mô phỏng, sai không mất đồng nào.", "gap": 0.45},
+ {"id": "l5", "text": "Sợ thủ tục? Đăng ký online ngay trên điện thoại, miễn phí mở tài khoản.", "gap": 0.4},
+ {"id": "l6", "text": "Sẵn sàng thì giao dịch trên app DSC One.", "gap": 0.35},
+ {"id": "l7", "text": "Mở tài khoản chứng khoán DSC ngay!", "gap": 1.6}]}

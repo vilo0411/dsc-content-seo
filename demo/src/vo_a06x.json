@@ -1,0 +1,48 @@
+{
+ "voice": "vi-VN-Chirp3-HD-Leda",
+ "rate": 1.05,
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.2,
+   "max": 3.6,
+   "text": "Mới vào chứng khoán, cái gì cũng phải tự mò?"
+  },
+  {
+   "id": "l2",
+   "start": 3.4,
+   "max": 4.0,
+   "text": "Học ở đâu? Tập thế nào? Và hỏi ai khi chưa chắc?"
+  },
+  {
+   "id": "l3",
+   "start": 8.4,
+   "max": 5.6,
+   "text": "Khóa tân thủ của DSC là các buổi livestream kiến thức nền tảng, miễn phí."
+  },
+  {
+   "id": "l4",
+   "start": 13.4,
+   "max": 5.8,
+   "text": "Bạn tập đặt lệnh bằng tiền mô phỏng, quen thao tác mà không rủi ro vốn."
+  },
+  {
+   "id": "l5",
+   "start": 18.0,
+   "max": 6.4,
+   "text": "Có điều chưa rõ, hãy trao đổi nhận định thị trường trên DSC Forum và nhóm Zalo."
+  },
+  {
+   "id": "l6",
+   "start": 23.6,
+   "max": 4.6,
+   "text": "Có nơi học. Có chỗ tập. Có kênh trao đổi."
+  },
+  {
+   "id": "l7",
+   "start": 29.6,
+   "max": 4.6,
+   "text": "Mở tài khoản chứng khoán DSC, và bắt đầu đúng cách."
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "thuc-tap-so": {
+  "url": "https://taichinhso.dsc.com.vn/thuc-tap-so",
+  "title": "Thực tập số - DSC Tài Chính Số",
+  "icons": [
+   "https://taichinhso.dsc.com.vn/favicon.ico"
+  ],
+  "og": "https://extgw.dsc.com.vn/eback/uploads/logo_taichinhso_hvs_ed5f1b92ee.jpg",
+  "imgs": [
+   [
+    "https://taichinhso.dsc.com.vn/_next/image?url=https%3A%2F%2Fs3.dsc.com.vn%2FMC6ZlDjzdixtPnq40NhVWw%3A2%2F1796207182%2Fhvs-prod%2Fdsc-images%2Fimage_a4b48754-e4e7-42cb-817b-ef9ddc80a9ea.jpg&w=750&q=100",
+    375,
+    198,
+    "NHÀ PHÂN TÍCH"
+   ],
+   [
+    "https://taichinhso.dsc.com.vn/_next/image?url=https%3A%2F%2Fs3.dsc.com.vn%2F-FD8adeIdB3XOsmSLVQN7g%3A2%2F1796207182%2Fhvs-prod%2Fdsc-all%2F49f96b76-38f0-4cbe-8038-2277139edd65-1764938545323.jpg&w=750&q=100",
+    375,
+    198,
+    "NHÀ TƯ VẤN"
+   ],
+   [
+    "https://taichinhso.dsc.com.vn/_next/image?url=https%3A%2F%2Fs3.dsc.com.vn%2F-FD8adeIdB3XOsmSLVQN7g%3A2%2F1796207182%2Fhvs-prod%2Fdsc-all%2F3d97654b-dcd7-467d-9992-5e4d6b590e13-1784016272746.jpg&w=750&q=100",
+    375,
+    198,
+    "EXCEL ỨNG DỤNG CHO NHÂN SỰ"
+   ]
+  ]
+ },
+ "demo": {
+  "url": "chrome-error://chromewebdata/",
+  "title": "demo.hvsvn.com",
+  "icons": [],
+  "og": null,
+  "imgs": []
+ },
+ "forum": {
+  "url": "https://forum.dsc.com.vn/",
+  "title": "Mạng xã hội tài chính chứng khoán - Diễn đàn chứng khoán uy tín DSC Forum",
+  "icons": [
+   "https://forum.dsc.com.vn/favicon.ico"
+  ],
+  "og": "https://extgw.dsc.com.vn/eback/uploads/Component_1_1b6fd271fd.png",
+  "imgs": []
+ },
+ "khoa-tan-thu": {
+  "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu",
+  "title": "Khóa học tân thủ chứng khoán miễn phí",
+  "icons": [
+   "https://www.dsc.com.vn/favicon_dsc.png",
+   "https://www.dsc.com.vn/favicon_dsc.png"
+  ],
+  "og": "https://extgw.dsc.com.vn/eback/uploads/THUMB_WEB_TTCK_fdeda21a22.jpg",
+  "imgs": [
+   [
+    "https://www.dsc.com.vn/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fbreadcumpnews.27428079.png&w=3840&q=75",
+    960,
+    78,
+    ""
+   ],
+   [
+    "https://www.dsc.com.vn/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fbreadcumpnews.27428079.png&w=3840&q=75",
+    960,
+    78,
+    ""
+   ],
+   [
+    "https://extgw.dsc.com.vn/eback/uploads/THUMB_WEB_800x500_TTCK_20e157acbb.jpg",
+    800,
+    500,
+    "THUMB WEB 800x500 - TTCK.jpg"
+   ]
+  ]
+ },
+ "dsc-one": {
+  "url": "https://one.dsc.com.vn/en/board?sub-board=VN30",
+  "title": "DSC ONE",
+  "icons": [
+   "https://one.dsc.com.vn/favicon.ico",
+   "https://one.dsc.com.vn/icon-192.png",
+   "https://one.dsc.com.vn/icon-512.png",
+   "https://one.dsc.com.vn/apple-touch-icon.png"
+  ],
+  "og": null,
+  "imgs": []
+ }
+}

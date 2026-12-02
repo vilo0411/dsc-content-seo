@@ -1,0 +1,8 @@
+{"voice": "vi-VN-Chirp3-HD-Callirrhoe", "rate": 1.15, "gap": 0.35, "lines": [
+ {"id": "l1", "text": "Mới vào chứng khoán? Đừng tự mò!", "gap": 0.25},
+ {"id": "l2", "text": "Bắt đầu cùng DSC, có đủ ba thứ này.", "gap": 0.45},
+ {"id": "l3", "text": "Một: đào tạo miễn phí. Học từ đọc một cổ phiếu đến tự lên kế hoạch giao dịch đầu tiên.", "gap": 0.45},
+ {"id": "l4", "text": "Hai: tài khoản đầu tư mô phỏng. Đặt lệnh như thật, sai cũng không mất đồng nào.", "gap": 0.45},
+ {"id": "l5", "text": "Ba: phân vân mã nào, cứ hỏi cộng đồng DSC Forum và nhóm Zalo.", "gap": 0.4},
+ {"id": "l6", "text": "Học, tập, hỏi: đủ cả!", "gap": 0.35},
+ {"id": "l7", "text": "Mở tài khoản chứng khoán DSC ngay!", "gap": 1.6}]}

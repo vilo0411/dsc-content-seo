@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="dsc-dark.css">
+<style>
+  /* storyboard sheet — brand v1.0 dark */
+  body { width: 1800px; background: #272D2B; }
+  .wrap { padding: 52px 60px 56px; }
+  .hd { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid rgba(140,255,204,.3); padding-bottom: 24px; }
+  .code { font-weight: 700; font-size: 20px; letter-spacing: .16em; color: #8CFFCC; }
+  .ttl { font-weight: 800; font-size: 46px; margin-top: 8px; }
+  .hook { font-weight: 500; font-size: 24px; color: #C8D3CE; margin-top: 8px; }
+  .meta { text-align: right; font-weight: 600; font-size: 18px; color: #A3B0AA; line-height: 1.7; }
+  .cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: 32px; }
+  .col img { width: 100%; border-radius: 18px; border: 1px solid rgba(255,255,255,.14); display: block; }
+  .t { display: inline-block; margin: 18px 0 6px; background: linear-gradient(90deg,#61CC6C,#14A46E); color: #272D2B; font-weight: 800; font-size: 20px; padding: 6px 16px; border-radius: 999px; }
+  .lb { font-weight: 700; font-size: 14px; letter-spacing: .14em; color: #8CFFCC; margin-top: 12px; }
+  .vi { font-weight: 500; font-size: 19px; line-height: 1.45; color: #C8D3CE; margin-top: 4px; }
+  .tx { font-weight: 700; font-size: 21px; line-height: 1.35; color: #fff; margin-top: 4px; }
+  .ft { margin-top: 32px; font-weight: 500; font-size: 17px; color: #A3B0AA; border-top: 1px solid rgba(255,255,255,.12); padding-top: 16px; }
+</style></head><body><div class="wrap" id="w"></div>
+<script>
+window.build = function (m) {
+  document.getElementById('w').innerHTML = `
+    <div class="hd"><div><div class="code">${m.code} · STORYBOARD 4 KHUNG · 9:16</div><div class="ttl">${m.title}</div><div class="hook">Hook chính: “${m.hook}”</div></div>
+      <div class="meta">DEMO Ý TƯỞNG · CHƯA DUYỆT CHẠY<br>24s · 1080×1920 · không cần bật tiếng<br>Khung cắt từ video demo</div></div>
+    <div class="cols">${m.panels.map((p, i) => `<div class="col"><img src="${m.frames[i]}"><span class="t">${p.t}</span>
+      <div class="lb">HÌNH ẢNH / NHỊP DỰNG</div><div class="vi">${p.v}</div><div class="lb">CHỮ CHÍNH</div><div class="tx">${p.x}</div></div>`).join('')}</div>
+    <div class="ft">${m.foot || ''}</div>`;
+};
+</script></body></html>

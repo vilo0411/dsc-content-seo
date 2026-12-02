@@ -1,0 +1,42 @@
+{
+ "voice": "vi-VN-Chirp3-HD-Leda",
+ "rate": 1.08,
+ "lines": [
+  {
+   "id": "l1",
+   "start": 0.15,
+   "max": 2.9,
+   "text": "Muốn bắt đầu. Ngại nhất là không biết bắt đầu."
+  },
+  {
+   "id": "l2",
+   "start": 3.3,
+   "max": 2.6,
+   "text": "Đừng để mai nữa. Bắt đầu từ bước đầu tiên."
+  },
+  {
+   "id": "l3",
+   "start": 6.65,
+   "max": 4.0,
+   "text": "Đăng ký online ngay trên điện thoại, miễn phí mở tài khoản."
+  },
+  {
+   "id": "l4",
+   "start": 11.3,
+   "max": 4.2,
+   "text": "Đăng ký xong, bạn xác thực theo điều kiện."
+  },
+  {
+   "id": "l5",
+   "start": 15.6,
+   "max": 4.3,
+   "text": "Rồi làm quen từng bước: học, tập, và trao đổi."
+  },
+  {
+   "id": "l6",
+   "start": 20.35,
+   "max": 3.4,
+   "text": "Mở tài khoản chứng khoán DSC để bắt đầu."
+  }
+ ]
+}

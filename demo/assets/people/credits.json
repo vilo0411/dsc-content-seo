@@ -1,0 +1,34 @@
+[
+ {
+  "file": "a06_person.jpg",
+  "unsplash_id": "y-UGCj-iQGY",
+  "author": "Alex Suprun",
+  "author_url": "https://unsplash.com/@sooprun",
+  "page": "https://unsplash.com/photos/man-in-black-crew-neck-t-shirt-wearing-black-framed-eyeglasses-y-UGCj-iQGY",
+  "license": "Unsplash License"
+ },
+ {
+  "file": "a04_person.jpg",
+  "unsplash_id": "EcWOVYEe87s",
+  "author": "Chris Yang",
+  "author_url": "https://unsplash.com/@chrisyangchrisfilm",
+  "page": "https://unsplash.com/photos/woman-leaning-back-on-white-wall-and-using-smartphone-EcWOVYEe87s",
+  "license": "Unsplash License"
+ },
+ {
+  "file": "alt_man_phone.jpg",
+  "unsplash_id": "kCnoql-9DTY",
+  "author": "Bùi Hoàng Long",
+  "author_url": "https://unsplash.com/@dxaxoxfz",
+  "page": "https://unsplash.com/photos/a-man-sitting-on-a-bench-looking-at-a-cell-phone-kCnoql-9DTY",
+  "license": "Unsplash License"
+ },
+ {
+  "file": "alt_woman_phone.jpg",
+  "unsplash_id": "ALcrPWjLHDY",
+  "author": "Vitaly Gariev",
+  "author_url": "https://unsplash.com/@silverkblack",
+  "page": "https://unsplash.com/photos/woman-looking-at-smartphone-in-office-ALcrPWjLHDY",
+  "license": "Unsplash License"
+ }
+]

@@ -1,0 +1,8 @@
+{"fps": 30, "segments": [
+ {"file": "hook_confused.mp4", "in": 0.8, "dur": 2.34, "cx": 0.55},
+ {"file": "thinking_wall.mp4", "in": 3.0, "dur": 2.88, "cx": 0.42},
+ {"file": "learn_laptop.mp4", "in": 0.4, "dur": 5.02, "cx": 0.3},
+ {"file": "phone_hands.mp4", "in": 0.5, "dur": 5.5, "cx": 0.7, "blur": 22},
+ {"file": "group_talk.mp4", "in": 0.3, "dur": 4.79, "cx": 0.5},
+ {"file": "phone_hands.mp4", "in": 7.0, "dur": 2.28, "cx": 0.7, "blur": 22},
+ {"file": "phone_coffee.mp4", "in": 2.0, "dur": 3.73, "cx": 0.64}]}

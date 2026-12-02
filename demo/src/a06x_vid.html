@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="dsc-dark.css">
+<script src="lib.js"></script><script src="dsc-dark.js"></script><script src="audio/vo_a06x/timeline.js"></script>
+<style>
+  /* G1/A06 extended — voice-over + B-roll overlay layer (transparent), 35s, 1080x1920 */
+  html, body { background: transparent !important; }
+  .page { width: 1080px; height: 1920px; background: transparent !important; }
+  .page::before { display: none; }
+  .el { position: absolute; left: 0; top: 0; will-change: transform, opacity; }
+  .hlv { width: 960px; font-size: 76px; text-shadow: 0 4px 24px rgba(0,0,0,.35); }
+  .qp { font-size: 40px; padding: 16px 30px 16px 16px; background: rgba(39,45,43,.7); }
+  .qp i { width: 52px; height: 52px; font-size: 28px; }
+  .bc2 { width: 960px; height: 250px; padding: 40px 44px 30px 300px; background: rgba(39,45,43,.62); }
+  .bc2 .ic { position: absolute; left: 30px; top: -60px; width: 250px; filter: drop-shadow(0 20px 26px rgba(0,0,0,.5)); }
+  .bc2 .k { font-size: 20px; font-weight: 700; letter-spacing: .18em; color: var(--mint); }
+  .bc2 .t { font-size: 52px; font-weight: 800; line-height: 1.1; margin-top: 8px; }
+  .bc2 .d { font-size: 28px; font-weight: 500; color: var(--sub); margin-top: 10px; }
+  .bc { width: 308px; height: 330px; padding: 128px 22px 22px; }
+  .bc .ic { position: absolute; left: 14px; top: -70px; width: 180px; filter: drop-shadow(0 18px 24px rgba(0,0,0,.45)); }
+  .bc .k { font-size: 16px; font-weight: 700; letter-spacing: .16em; color: var(--mint); }
+  .bc .t { font-size: 31px; font-weight: 800; line-height: 1.15; margin-top: 8px; }
+  .bc .d { font-size: 19px; font-weight: 500; line-height: 1.4; color: var(--sub); margin-top: 8px; }
+  .done { position: absolute; right: 22px; top: 22px; width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(90deg,#61CC6C,#14A46E); display: grid; place-items: center; }
+</style></head>
+<body><div class="page" id="root"></div>
+<script>
+const AS = '../assets/', IC = AS + 'icons3d-dsc/';
+const CARDS = [
+  { id: 'learn', k: 'HỌC', t: 'Khóa tân thủ', d: 'Livestream 4 buổi, 20h–21h, miễn phí' },
+  { id: 'practice', k: 'TẬP', t: 'Tiền mô phỏng', d: 'Thực hành đặt lệnh, không rủi ro vốn' },
+  { id: 'talk', k: 'TRAO ĐỔI', t: 'DSC Forum + Zalo', d: 'Kênh trao đổi nhận định về thị trường' },
+];
+const icS = (id, big) => id === 'practice' ? (big ? 'width:140px;left:80px;top:-80px' : 'width:88px;left:34px;top:-66px') : '';
+$('root').innerHTML = `
+  <div class="el" id="topScrim" style="width:1080px;height:820px;background:linear-gradient(180deg,rgba(39,45,43,.92) 0%,rgba(39,45,43,.6) 55%,rgba(39,45,43,0))"></div>
+  <div class="el" id="botScrim" style="width:1080px;height:900px;background:linear-gradient(0deg,rgba(39,45,43,.95) 0%,rgba(39,45,43,.65) 55%,rgba(39,45,43,0))"></div>
+  <div class="el" id="full" style="width:1080px;height:1920px;background:var(--gun) url(../assets/bg-dk-ribbon-edge.png) center/cover"></div>
+  <img class="logo" src="${AS}real/logo-dsc-white.svg" style="left:60px;top:160px">
+  <div class="tag" style="right:60px;top:160px">DEMO Ý TƯỞNG · CHƯA DUYỆT CHẠY</div>
+
+  <div class="hl hlv el" id="h1">Mới vào chứng khoán,<br>cái gì cũng phải <span class="ac">tự mò?</span></div>
+  <div class="qpill qp el" id="q1"><i>?</i>Học ở đâu?</div>
+  <div class="qpill qp el" id="q2"><i>?</i>Tập thế nào?</div>
+  <div class="qpill qp el" id="q3"><i>?</i>Hỏi ai khi chưa chắc?</div>
+
+  ${CARDS.map(c => `<div class="glass bc2 el" id="B-${c.id}"><img class="ic" src="${IC}mo-ic3d-${c.id}.png" style="${icS(c.id, 1)}">
+     <div class="k">${c.k}</div><div class="t">${c.t}</div><div class="d">${c.d}</div></div>`).join('')}
+
+  <div class="hl hlv el" id="h4">Có nơi học. Có chỗ tập.<br><span class="ac">Có kênh trao đổi.</span></div>
+  ${CARDS.map(c => `<div class="glass bc el" id="S-${c.id}"><img class="ic" src="${IC}mo-ic3d-${c.id}.png" style="${icS(c.id, 0)}">
+     <div class="done" id="D-${c.id}">${LI.check}</div>
+     <div class="k">${c.k}</div><div class="t">${c.t}</div><div class="d">${c.d}</div></div>`).join('')}
+
+  <div class="hl hlv el" id="h5">Bắt đầu <span class="ac">đúng cách.</span></div>
+  <div class="cta el" id="cta" style="width:900px;height:116px;font-size:42px"><span>Mở tài khoản chứng khoán DSC</span><span class="ar" style="width:54px;height:54px">${LI.arrow()}</span></div>
+  <div class="note el" id="note" style="width:960px;font-size:20px;text-align:center">Đăng ký trực tuyến. Giao dịch thật sau khi hoàn tất xác thực theo quy định. Video minh họa.</div>
+`;
+const HY = 300;
+const seg = (t, a, b, fi = .3, fo = .3) => Math.min(P(t, a, a + fi), 1 - P(t, b - fo, b));
+window.renderAt = function (t) {
+  // scrims per scene
+  S('topScrim', { o: seg(t, -1, 3.35) + .0 });
+  S('botScrim', { y: 1020, o: Math.max(seg(t, 3.2, 23.4), seg(t, 29.1, 99)) });
+  S('topScrim', { o: Math.max(seg(t, -1, 3.35), .55 * seg(t, 3.2, 23.4), seg(t, 29.1, 99)) });
+  S('full', { o: seg(t, 23.2, 29.3, .35, .35) * .96 });
+
+  // S1 hook (headline on frame 0)
+  place('h1', kf(t, [[0, { x: 60, y: HY, o: 1 }], [3.1, { x: 60, y: HY, o: 1 }], [3.4, { x: 60, y: HY - 40, o: 0 }]]));
+  // S2 questions follow the VO
+  [['q1', 3.45, 980], ['q2', 4.9, 1100], ['q3', 6.2, 1220]].forEach(([id, tin, y], i) => {
+    const a = pop(t, tin, .45, 8.0, .3);
+    place(id, { x: 60, y: y + Math.sin(t * 2.4 + i) * 4, s: a.s, o: a.o });
+  });
+  // S3–S5 one benefit card at a time, bottom of frame above the caption band
+  [['learn', 8.35, 13.05], ['practice', 13.35, 17.65], ['talk', 17.95, 23.15]].forEach(([id, tin, tout]) => {
+    place('B-' + id, kf(t, [[tin, { x: 60, y: 1180, o: 0 }], [tin + .45, { x: 60, y: 1120, o: 1 }], [tout, { x: 60, y: 1110, o: 1 }], [tout + .3, { x: 60, y: 1080, o: 0 }]]));
+  });
+  // S6 recap on brand background
+  place('h4', kf(t, [[23.4, { x: 60, y: HY + 40, o: 0 }], [23.8, { x: 60, y: HY, o: 1 }], [29.0, { x: 60, y: HY, o: 1 }], [29.3, { x: 60, y: HY - 40, o: 0 }]]));
+  CARDS.forEach((c, i) => {
+    const tin = 23.6 + i * .3;
+    place('S-' + c.id, kf(t, [[tin, { x: 60 + i * 326, y: 900, o: 0 }], [tin + .45, { x: 60 + i * 326, y: 840, o: 1 }], [29.0, { x: 60 + i * 326, y: 840, o: 1 }], [29.3, { x: 60 + i * 326, y: 800, o: 0 }]]));
+    S('D-' + c.id, { o: P(t, 24.4 + i * 1.25, 24.7 + i * 1.25), s: L(.4, 1, P(t, 24.4 + i * 1.25, 24.8 + i * 1.25, 'back')) });
+  });
+  // S7 CTA over B-roll
+  place('h5', kf(t, [[29.4, { x: 60, y: HY + 40, o: 0 }], [29.8, { x: 60, y: HY, o: 1 }]]));
+  const c = pop(t, 29.7, .5);
+  place('cta', { x: 90, y: 1290, s: c.s * (1 + .015 * Math.sin(Math.max(0, t - 30.5) * 3)), o: c.o });
+  place('note', { x: 60, y: 1584, o: P(t, 30.2, 30.6) });
+  captionsAt(t);
+};
+captionsInit();
+renderAt(0);
+</script></body></html>
