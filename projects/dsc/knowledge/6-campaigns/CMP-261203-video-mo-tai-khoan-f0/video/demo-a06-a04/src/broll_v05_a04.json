@@ -12,7 +12,7 @@
   {
    "file": "learn_laptop.mp4",
    "in": 0.4,
-   "dur": 4.75,
+   "dur": 5.0,
    "cx": 0.3,
    "speed": 1.0,
    "hold": true
@@ -20,7 +20,7 @@
   {
    "file": "phone_hands.mp4",
    "in": 0.5,
-   "dur": 5.249,
+   "dur": 4.749,
    "cx": 0.7,
    "speed": 1.0,
    "hold": true,
@@ -29,7 +29,7 @@
   {
    "file": "phone_hands.mp4",
    "in": 6.0,
-   "dur": 4.5,
+   "dur": 4.75,
    "cx": 0.7,
    "speed": 1.0,
    "hold": true,
@@ -38,7 +38,7 @@
   {
    "file": "group_talk.mp4",
    "in": 0.3,
-   "dur": 4.25,
+   "dur": 3.25,
    "cx": 0.5,
    "speed": 1.0,
    "hold": true
@@ -46,7 +46,7 @@
   {
    "file": "phone_coffee.mp4",
    "in": 2.0,
-   "dur": 4.155,
+   "dur": 4.16,
    "cx": 0.64,
    "speed": 1.0,
    "hold": true,

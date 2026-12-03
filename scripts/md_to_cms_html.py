@@ -219,8 +219,12 @@ def relativize_uploads(body: str) -> str:
 def embed_tools(lines: list[str], slug: str) -> tuple[list[str], list[str]]:
     """Replace `<!-- TOOL: <id> … -->` with the snippet built by tool_embed.py (4-cms/tools/<slug>-<id>.html)."""
     out, missing = [], []
+    no_script = CFG.get("cms_allows_script") is False   # this CMS strips <script> tags but prints their code as text
     for line in lines:
         m = re.fullmatch(r"\s*<!--\s*TOOL:\s*([A-Za-z0-9_-]+).*-->\s*", line)
+        if m and no_script:
+            print(f"⚠️  Tool {m.group(1)}: CMS không chạy script (cms_allows_script=false), bỏ khỏi HTML CMS")
+            continue
         snip = OUT_DIR / "tools" / f"{slug}-{m.group(1)}.html" if m else None
         if snip and snip.exists():
             out += ["", line.strip(), *snip.read_text(encoding="utf-8").rstrip("\n").split("\n"), ""]

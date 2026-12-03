@@ -20,7 +20,7 @@ Khung theo `competitor-profiling` của coreyhaines31/marketingskills: tách **d
 | Hạng DSC trên các keyword đó | SEO Dashboard MCP `query_search_analytics` (`dimensions: ["query","page"]`, lọc query) |
 | Nội dung + khuôn bài + link nội bộ (site Next.js như VPBankS) | `python scripts/competitor_crawl.py` (mặc định VPBankS; site khác: `--host <domain> --prefix <hub>`) |
 | Khuôn bài 1 keyword cụ thể | `python .agents/skills/web-serp/scripts/serp_research.py "<kw>" --extract 5` (cache) |
-| Sản phẩm, phí, khuyến mãi | trang giá / sản phẩm của đối thủ (WebFetch), ghi ngày xem |
+| Sản phẩm, phí, khuyến mãi | trang giá / sản phẩm của đối thủ (WebFetch), ghi ngày xem · riêng DNSE: MCP `misc_get_cheapest_loan_package` (gói margin ưu đãi) |
 `--quick`: chỉ 2 dòng đầu + trang chủ.
 
 ## Bước 2 — Viết profile

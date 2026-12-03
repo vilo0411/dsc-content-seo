@@ -1,0 +1,7 @@
+file 'E:/project/seo-writer-agent-main/demo/_preview/_broll_tmp/seg00.mp4'
+file 'E:/project/seo-writer-agent-main/demo/_preview/_broll_tmp/seg01.mp4'
+file 'E:/project/seo-writer-agent-main/demo/_preview/_broll_tmp/seg02.mp4'
+file 'E:/project/seo-writer-agent-main/demo/_preview/_broll_tmp/seg03.mp4'
+file 'E:/project/seo-writer-agent-main/demo/_preview/_broll_tmp/seg04.mp4'
+file 'E:/project/seo-writer-agent-main/demo/_preview/_broll_tmp/seg05.mp4'
+file 'E:/project/seo-writer-agent-main/demo/_preview/_broll_tmp/seg06.mp4'

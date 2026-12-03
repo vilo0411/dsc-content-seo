@@ -11,7 +11,7 @@ model: sonnet
 
 ## Bước 1 — Nguồn
 1. Bài live gần đây và bài có traffic: `knowledge/3-seo/logs/publish-ledger.csv`; số GSC nếu có MCP SEO Dashboard (`query_search_analytics`, dimension page) — ưu tiên bài clicks cao / bài mới 2–6 tuần.
-2. Sự kiện tháng: `python scripts/news_feed.py --topic "chứng khoán" --days 30`; lịch cố định (họp FOMC, đáo hạn phái sinh, công bố BCTC quý) — ghi "cần xác minh ngày" nếu không chắc.
+2. Sự kiện tháng: `python scripts/news_feed.py --topic "chứng khoán" --days 30`; có MCP `dnse` → `market_get_overview` + `sector_get_overview` ingest/đọc (`finance-vn/README.md` §DNSE) để chọn chủ đề pillar thị trường (P/E VN-Index so trung bình 10 năm, ngành hút/rút tiền); lịch cố định (họp FOMC, đáo hạn phái sinh, công bố BCTC quý) — ghi "cần xác minh ngày" nếu không chắc.
 3. Ma trận persona: `python scripts/persona.py --matrix`.
 
 ## Bước 2 — Lịch

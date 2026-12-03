@@ -769,3 +769,81 @@ File này ghi lại các chỉnh sửa thực tế mà người dùng thực hi�
 - **Pattern:** B-roll màn xanh: khung vuông + nền mờ tạo dải tối; đóng băng quad khi bấm làm lộ xanh; footage sáng dưới card trắng thiếu tương phản
 - **Rule học được:** B-roll tay thật: crop full 9:16, không đóng băng quad lúc phone vẫn chuyển động, phủ tối đủ để chữ/card trắng đạt tương phản
 - **Scope:** video
+### [2026-12-01] - co-nen-mua-co-phieu-pnj-hay-khong
+- **Lỗi đã sửa:** Cập nhật giá PNJ theo phiên 30/11/2026 (12.350đ) và sửa mốc 10/9 thành 38.200đ
+- **Pattern:** 15.050 đồng phiên 6/11/2026; 38.500 đồng
+- **Rule học được:** Bài về 1 mã: giá trong bài phải là phiên gần nhất khi trình (market_facts --brief); số % phải khớp với 2 mốc giá
+- **Scope:** article
+### [2026-12-01] - co-nen-mua-co-phieu-pnj-hay-khong
+- **Lỗi đã sửa:** Banner giữa bài sang palette v1.0; 3 câu chỉ để trỏ link viết lại thành link trong câu lập luận
+- **Pattern:** nằm ở bài [..]; có ở bài [..]
+- **Rule học được:** LINK-pointer: anchor là một phần ý của câu, không viết câu chỉ để trỏ sang bài khác
+- **Scope:** article
+### [2026-12-01] - cach-dau-tu-chung-khoan-cho-nguoi-moi-bat-dau
+- **Lỗi đã sửa:** Proposal optimize bổ sung Visual_Plan (vẽ lại 5 ảnh theo brand v1.0) + Tool_Plan (tool chi phí, tool margin) và xuất HTML Reader để duyệt, nhận xét
+- **Pattern:** Proposal optimize chỉ có bảng ảnh markdown, không có Visual_Plan/Tool_Plan, không xuất HTML
+- **Rule học được:** Proposal /optimize cũng phải có Visual_Plan + Tool_Plan như outline và trình qua bản HTML (build_content_index --html) để user xem phác thảo ảnh, chạy thử tool, nhận xét
+- **Scope:** Global
+### [2026-12-01] - cach-dau-tu-chung-khoan-cho-nguoi-moi-bat-dau
+- **Lỗi đã sửa:** Optimize 01/12/2026 trên nội dung live: sapo theo I105, thêm cách chơi cổ phiếu (FAQ + H2 đầu), số theo giá đóng cửa 30/11 (bản cũ lấy giá giữa phiên VN-Index 1.715,65, VCB 51.500), 2 tool chi phí và margin, 5 ảnh + 2 banner brand v1.0, Bridge bảng mốc - câu hỏi - Môi giới 1:1. QG: bỏ tối đa 5 lần/giữ tiền 4 ngày, thêm cảnh báo cắt lỗ T+2/giảm sàn
+- **Pattern:** Số giá lấy giữa phiên; giả định tối đa 5 lần mua bán/tháng; cắt lỗ viết như bảo đảm; 0,3% ghi tuyệt đối khi phí là từ 0,1%
+- **Rule học được:** Giá cổ phiếu/chỉ số trong bài dùng giá đóng cửa phiên đã kết thúc (DNSE price_get_history), không lấy cache giữa phiên. Chi phí theo phí từ X% ghi điều kiện với phí X%. Ví dụ cắt lỗ luôn kèm cảnh báo T+2/giảm sàn
+- **Scope:** giao-dich-co-ban-f0
+### [2026-12-01] - cach-dau-tu-chung-khoan-cho-nguoi-moi-bat-dau
+- **Lỗi đã sửa:** User sửa văn phong bằng Gemini (bản Claude viết hơi cứng): bỏ lối 'là việc', câu cụt, lặp từ 'thường', thêm chủ ngữ bạn, câu nối mượt. Claude sửa lại chỗ Gemini làm sai: giữ cụm cách chơi cổ phiếu / phá sản vì chơi chứng khoán / chơi chứng khoán trên điện thoại ở câu đầu; margin không phóng đại cùng tỷ lệ; 18% là phí và thuế; bỏ thổi bay, về bờ, bay 43%, an toàn nhất
+- **Pattern:** Văn Claude cứng: định nghĩa dạng 'là việc', câu ngắn cụt không chủ ngữ, lặp từ trong 2-3 câu, câu dẫn khô như 'Trước bước 1, hãy kiểm tra 3 điều kiện'
+- **Rule học được:** Viết có chủ ngữ bạn và câu nối tự nhiên, tránh lặp cùng từ trong 3 câu; nhưng khi làm mượt không bỏ cụm từ khóa GSC đã chèn, không đổi nghĩa phép tính, không dùng văn nói (thổi bay, về bờ, bay vốn)
+- **Scope:** Global
+### [2026-12-01] - cach-dau-tu-chung-khoan-cho-nguoi-moi-bat-dau
+- **Lỗi đã sửa:** Dán HTML vào CMS: CMS xóa thẻ script nhưng in mã JS thành chữ ở 2 tool. Bỏ 2 tool + 2 câu dẫn khỏi bài (giữ bảng chi phí và bảng margin làm nội dung). Ảnh bìa bỏ khỏi thân bài (để ô featured), src ảnh trong bài đổi sang /uploads/
+- **Pattern:** Tool_Plan nhúng <script> vào HTML cho CMS không chạy JavaScript
+- **Rule học được:** CMS DSC không chạy script: project.json cms_allows_script=false, md_to_cms_html tự bỏ tool, không đề xuất Tool_Plan cho project này. Ảnh bìa không đặt trong thân bài CMS
+- **Scope:** Global
+### [2026-12-01] - cach-dau-tu-chung-khoan-cho-nguoi-moi-bat-dau
+- **Lỗi đã sửa:** CMS HTML dùng lại 4 ảnh đang live (/uploads/cach_choi_chung_khoan_*_<hash>.jpg) thay cho bản vẽ lại v1.0, ảnh bìa giữ nguyên trên CMS
+- **Pattern:** Đề xuất vẽ lại ảnh chỉ để đổi màu brand bắt user tải lại ảnh lên CMS
+- **Rule học được:** Bài optimize: ảnh live đúng nội dung thì giữ link /uploads/ live trong CMS HTML; chỉ vẽ lại khi số liệu hoặc nội dung ảnh đổi, hoặc user yêu cầu
+- **Scope:** Global
+### [2026-12-02] - DSC-DEMO-V03
+- **Lỗi đã sửa:** Tang bieu cam giong va nhip nhac; phan cap so 3 va Go ca 3; bo tu dem khoi chu hien thi
+- **Pattern:** Giong deu, nhac tram, so 3 chim; Mot Hai Ba tren caption
+- **Rule học được:** Nhan vat thi giac phai co tuong phan va thu bac; tu dem chi doc, khong hien thi
+### [2026-12-02] - DSC-DEMO-V03
+- **Lỗi đã sửa:** Chot giong Laomedeia va visual so 3 A06; doi cau Go ca 3 thanh Bat dau de hon cung DSC va bo mang xanh lon
+- **Pattern:** DSC go ca ba; Go ca 3
+- **Rule học được:** Khong dung go ca 3 vi goi lien tuong go no; A04 dung loi moi bat dau va phan cap chu thoang
+### [2026-12-03] - cac-co-phieu-niem-yet-thuoc-tap-doan-vingroup-danh-sach-day-du-va-cap-nhat-nam-2024
+- **Lỗi đã sửa:** Đổi kích thước ảnh bìa từ 1000x600 thành tỷ lệ 1920x1024 từ bây giờ
+- **Pattern:** cover-image-size
+- **Rule học được:** I045
+- **Scope:** project
+
+### [2026-12-03] - video-a06-sinh-vien
+- **Lỗi đã sửa:** Câu 2 nói rõ phải mở tài khoản DSC mới có Học/Tập/Trao đổi
+- **Pattern:** Bạn thiếu một chỗ để học, tập và trao đổi.
+- **Rule học được:** Video quảng cáo: trước khi liệt kê lợi ích phải nói rõ hành động để có lợi ích đó (mở tài khoản DSC)
+- **Scope:** video
+
+### [2026-12-03] - video-a06-sinh-vien
+- **Lỗi đã sửa:** Tay nhân vật doodle phải liền nét với thân, không dùng lớp tay Notionists ghép
+- **Pattern:** gesture layer Notionists (tay dài) đè lên thân
+- **Rule học được:** Nhân vật doodle: tay vẽ cùng nét/màu áo, nối từ vai; không ghép cánh tay rời
+- **Scope:** video
+
+### [2026-12-03] - video-a06-sinh-vien
+- **Lỗi đã sửa:** Bỏ phụ đề karaoke; nhạc nền nhỏ hơn; thêm SFX theo hành động
+- **Pattern:** caption karaoke + nhạc -2 dB
+- **Rule học được:** Video doodle: không karaoke, nhạc nền lùi sâu, SFX bám từng hành động trên hình
+- **Scope:** video
+
+### [2026-12-03] - video-a06-sinh-vien
+- **Lỗi đã sửa:** Nhân vật vẽ lại bằng AI theo từng tư thế (tay liền trong cùng bức), bỏ tay SVG đè
+- **Pattern:** tay SVG vẽ đè lên bust Notionists
+- **Rule học được:** Nhân vật doodle cần cử chỉ tay: sinh trọn tư thế bằng AI từ 1 ảnh chuẩn tham chiếu; không vẽ chồng bộ phận
+- **Scope:** video
+
+### [2026-12-03] - video-a06-sinh-vien
+- **Lỗi đã sửa:** Câu chốt l6 đổi sang 'Học có thầy, tập có sân, hỏi có hội!'; dời dấu ? khỏi badge Đã xem
+- **Pattern:** Hết cảnh tự mò một mình!
+- **Rule học được:** Câu chốt video sinh viên: ưu tiên câu có vần/nhịp dễ nhớ (user chọn D dù nhắc lại bộ ba)
+- **Scope:** video

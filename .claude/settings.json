@@ -51,7 +51,29 @@
       "Bash(python scripts/topic_status.py --summary)",
       "mcp__plugin_seo-dashboard_gsc-dashboard__list_properties",
       "mcp__plugin_seo-dashboard_gsc-dashboard__get_content_matrix",
-      "mcp__claude_ai_Claude_Docs__read"
+      "mcp__claude_ai_Claude_Docs__read",
+      "mcp__dnse__get_workflow_guide",
+      "mcp__dnse__financial_get_index",
+      "mcp__dnse__financial_get_business_result_catalog",
+      "mcp__dnse__financial_get_business_result",
+      "mcp__dnse__financial_get_report_catalog",
+      "mcp__dnse__financial_get_report_summary",
+      "mcp__dnse__market_get_overview",
+      "mcp__dnse__sector_get_overview",
+      "mcp__dnse__sector_list_catalog",
+      "mcp__dnse__price_get_history",
+      "mcp__dnse__company_get_profile",
+      "mcp__dnse__company_get_company_events",
+      "mcp__dnse__company_get_related_symbols",
+      "mcp__dnse__misc_get_cheapest_loan_package",
+      "Bash(python scripts/market_facts.py --ingest *)"
+    ],
+    "deny": [
+      "mcp__dnse__strategy_save",
+      "mcp__dnse__strategy_activate",
+      "mcp__dnse__strategy_deactivate",
+      "mcp__dnse__strategy_delete",
+      "mcp__dnse__strategy_rename"
     ]
   },
   "hooks": {

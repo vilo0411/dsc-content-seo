@@ -93,6 +93,7 @@ Bài gốc lệch intent/persona → ghi vào Proposal Section 0 và đề xuấ
 - Đánh giá sơ bộ theo 7 Sweeps (danh sách ở Bước 4).
 - Section 2.2: **mỗi** đối thủ đã crawl một block — không gộp. Section 2.3: trích heading/angle cụ thể của đối thủ phục vụ intent bài đang bỏ sót. Section 5: mỗi `[THÊM MỚI]` ghi học từ Competitor nào.
 - Section 7.1: kê khai **toàn bộ** ảnh gốc. Section 7.2: 1–3 vị trí ảnh mới.
+- **Ảnh & tool như outline:** điền `Visual_Plan` (mọi ảnh giữ/vẽ lại/mới, ảnh màu cũ thì vẽ lại theo brand hiện hành) và `Tool_Plan` khi người đọc cần tự tính với số của mình, trừ project có `"cms_allows_script": false` (spec + lint `VIS-*`: `outlining/references/brief-template.md`). Bản đồ H2 sau tối ưu ghi `### H2:` / `#### H3:` + `**Target:**` theo chữ trực tiếp dưới từng heading. Trình qua bản HTML (`build_content_index.py --html`) để user xem phác thảo ảnh, chạy thử tool, nhận xét.
 - Nhãn từng heading: `[GIỮ NGUYÊN]` / `[CẬP NHẬT]` / `[XÓA BỎ]` / `[THÊM MỚI]`.
 - Điền **khối máy đọc đầu file** (`Target_Keyword`, `Thesis`, `Entities`, `Information_Gain`, `Featured_Snippet`, `PAA_Questions`) — `qa_gate` ở Bước 5 đối chiếu bản Optimize với khối này.
 - **Giới hạn tái cấu trúc theo thứ hạng** (bài học rollback pillar `cach-dau-tu-chung-khoan`, 10/2026: đổi khung bài đang top 3 làm vị trí 6,4 → 11,5): GSC ở Bước 2.3 cho thấy keyword chính đang ở **vị trí trung bình ≤ 5** → Proposal chỉ được `[GIỮ NGUYÊN]` / `[CẬP NHẬT]` số liệu / `[THÊM MỚI]` mục còn thiếu; **không đổi H1, không đổi thứ tự hay gộp/xoá H2 đang có**. Muốn làm khác → ghi rõ rủi ro ở Section 0 và chờ user đồng ý.
@@ -113,7 +114,7 @@ Bài gốc lệch intent/persona → ghi vào Proposal Section 0 và đề xuấ
   1. **Clarity** — một câu một ý, bỏ thuật ngữ không cần.
   2. **Voice** — POV chuyên gia DSC, đúng persona.
   3. **So What** — tính năng → lợi ích người đọc.
-  4. **Prove It** — số liệu có nguồn + thời điểm (`market_facts.py --brief`), không tự nhớ.
+  4. **Prove It** — số liệu có nguồn + thời điểm (`market_facts.py --brief`), không tự nhớ. Bài về 1 mã + có MCP `dnse` → ingest chỉ số tài chính mới nhất trước (`finance-vn/README.md` §DNSE). Bài chỉ báo kỹ thuật → ví dụ thật từ `market_facts.py --ticker <MÃ> --rsi`.
   5. **Specificity** — thay "tốt, nhanh, rẻ" bằng số hoặc ví dụ.
   6. **Emotion** — chạm pain point / mục tiêu của persona.
   7. **Zero Risk** — trả lời lo ngại, bước tiếp theo rõ ràng.

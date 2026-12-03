@@ -1,0 +1,44 @@
+{
+  "title": "Mở tài khoản DSC 3 phút — Có Môi giới 1:1",
+  "cta_url": "https://www.dsc.com.vn/mo-tai-khoan",
+  "scenes": [
+    {
+      "duration": 4,
+      "heading": "Đầu tư không phải tự mò đường",
+      "text": "Mới tìm hiểu chứng khoán, ngại tự đọc bảng giá?",
+      "narration": "Mới tìm hiểu chứng khoán, sợ đặt nhầm lệnh?",
+      "sources": [
+        "knowledge/1-brand/profile.md"
+      ]
+    },
+    {
+      "duration": 6,
+      "heading": "Mở eKYC 3 phút • Môi giới 1:1",
+      "text": "Có chuyên gia DSC đồng hành từ lệnh đầu tiên",
+      "narration": "Mở tài khoản DSC online chỉ 3 phút. Chuyên gia Môi giới 1:1 đồng hành từ lệnh đầu tiên.",
+      "sources": [
+        "knowledge/1-brand/profile.md",
+        "knowledge/1-brand/brand-facts.json"
+      ]
+    },
+    {
+      "duration": 6,
+      "heading": "Nền tảng mới DSC One",
+      "text": "0đ duy trì • Nạp BIDV 963369 • Phí từ 0,1%",
+      "narration": "Giao dịch mượt trên DSC One, miễn phí duy trì, phí từ 0,1% theo biểu phí hiện hành.",
+      "sources": [
+        "knowledge/1-brand/brand-facts.json",
+        "knowledge/1-brand/profile.md"
+      ]
+    },
+    {
+      "duration": 4,
+      "heading": "Mở tài khoản DSC ngay",
+      "text": "Miễn phí mở & duy trì • Thành viên HOSE, HNX, VSDC",
+      "narration": "Đăng ký mở tài khoản DSC ngay hôm nay.",
+      "sources": [
+        "knowledge/1-brand/profile.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1414 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mở tài khoản chứng khoán DSC online 3 phút | Nền tảng DSC One &amp; Môi giới 1:1</title>
+  <meta name="description" content="Đầu tư chứng khoán không phải tự mò đường. Mở tài khoản DSC online 3 phút, giao dịch trên nền tảng DSC One và có chuyên gia Môi giới 1:1 đồng hành.">
+  <style>
+    @font-face {
+      font-family: 'Plus Jakarta Sans';
+      src: url('../../../1-brand/assets/fonts/PlusJakartaSans-Regular.ttf') format('truetype');
+      font-weight: 400;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Plus Jakarta Sans';
+      src: url('../../../1-brand/assets/fonts/PlusJakartaSans-SemiBold.ttf') format('truetype');
+      font-weight: 600;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Plus Jakarta Sans';
+      src: url('../../../1-brand/assets/fonts/PlusJakartaSans-Bold.ttf') format('truetype');
+      font-weight: 700;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Plus Jakarta Sans';
+      src: url('../../../1-brand/assets/fonts/PlusJakartaSans-ExtraBold.ttf') format('truetype');
+      font-weight: 800;
+      font-display: swap;
+    }
+
+    :root {
+      --gunmetal: #272D2B;
+      --pine-teal: #1D4130;
+      --lime: #2AD03D;
+      --emerald: #1BBE72;
+      --frosted-mint: #8CFFCC;
+      --white: #FFFFFF;
+      --ink-2: #4A524F;
+      --ink-3: #666F6C;
+      --line: #DCE5E0;
+      --track: #E8F0EC;
+      --mint-50: #F2FBF6;
+      --mint-100: #DDF7EA;
+      --on-dark-sub: #C8D3CE;
+      --on-dark-note: #A3B0AA;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--gunmetal);
+      background-color: var(--white);
+      line-height: 1.55;
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header — Attention Ratio 1:1 */
+    .site-header {
+      background-color: var(--gunmetal);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+
+    .brand-logo img {
+      height: 28px;
+      width: auto;
+      display: block;
+    }
+
+    .header-cta {
+      padding: 9px 18px;
+      background-color: var(--lime);
+      color: var(--gunmetal);
+      font-weight: 700;
+      font-size: 14px;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+    }
+
+    /* Section 1: Full-bleed Hero */
+    .hero {
+      position: relative;
+      background:
+        linear-gradient(90deg, rgba(39, 45, 43, 0.94) 0%, rgba(39, 45, 43, 0.84) 52%, rgba(29, 65, 48, 0.72) 100%),
+        url('assets/stock/investor-cafe.jpg') center 25% / cover no-repeat;
+      color: var(--white);
+      padding: 60px 0 76px;
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-kicker {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--frosted-mint);
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 1.12;
+      color: var(--white);
+      margin-bottom: 18px;
+      letter-spacing: -0.015em;
+      max-width: 580px;
+    }
+
+    .hero-sub {
+      font-size: 17px;
+      line-height: 1.6;
+      color: var(--on-dark-sub);
+      margin-bottom: 24px;
+      max-width: 540px;
+    }
+
+    .hero-proof-line {
+      font-size: 13px;
+      color: var(--on-dark-note);
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      padding-top: 14px;
+      max-width: 520px;
+    }
+
+    /* Form Panel */
+    .form-panel {
+      background-color: var(--white);
+      color: var(--gunmetal);
+      border-radius: var(--radius-md);
+      padding: 26px 24px;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.32);
+    }
+
+    .form-head {
+      margin-bottom: 16px;
+    }
+
+    .form-head h2 {
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 4px;
+    }
+
+    .form-head p {
+      font-size: 13px;
+      color: var(--ink-3);
+    }
+
+    .step-progress {
+      margin-bottom: 16px;
+    }
+
+    .step-progress-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--pine-teal);
+      margin-bottom: 6px;
+    }
+
+    .step-track {
+      height: 5px;
+      background-color: var(--track);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .step-fill {
+      height: 100%;
+      width: 50%;
+      background-color: var(--pine-teal);
+      transition: width 0.25s ease;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .form-group {
+      margin-bottom: 13px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gunmetal);
+      margin-bottom: 5px;
+    }
+
+    .form-group input {
+      width: 100%;
+      height: 44px;
+      padding: 10px 12px;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--gunmetal);
+      background-color: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+    }
+
+    .form-group input:focus {
+      outline: none;
+      border-color: var(--pine-teal);
+    }
+
+    .checkbox-group {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      margin: 10px 0 16px;
+      font-size: 12px;
+      color: var(--ink-2);
+      line-height: 1.45;
+    }
+
+    .checkbox-group input {
+      margin-top: 2px;
+      width: 15px;
+      height: 15px;
+      accent-color: var(--pine-teal);
+      flex-shrink: 0;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 26px;
+      background-color: var(--lime);
+      color: var(--gunmetal);
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      border: none;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      text-decoration: none;
+      transition: opacity 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+    }
+
+    .btn-inline {
+      width: auto;
+    }
+
+    .btn-back {
+      background: none;
+      border: none;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--pine-teal);
+      cursor: pointer;
+      padding: 4px 0;
+      margin-bottom: 10px;
+      display: inline-block;
+    }
+
+    .form-micro {
+      margin-top: 10px;
+      font-size: 12px;
+      color: var(--ink-3);
+      text-align: center;
+    }
+
+    .form-status {
+      margin-top: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--pine-teal);
+      display: none;
+    }
+
+    .form-step { display: none; }
+    .form-step.active { display: block; }
+
+    .demo-success { display: none; padding: 8px 0; }
+    .demo-success.active { display: block; }
+
+    .demo-success h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--pine-teal);
+      margin-bottom: 8px;
+    }
+
+    .demo-success p {
+      font-size: 14px;
+      color: var(--ink-2);
+      margin-bottom: 14px;
+    }
+
+    .demo-summary {
+      background-color: var(--mint-50);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 13px;
+      line-height: 1.65;
+      margin-bottom: 14px;
+    }
+
+    .btn-secondary {
+      padding: 10px 18px;
+      background-color: var(--pine-teal);
+      color: var(--white);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      border: none;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+    }
+
+    /* Spacious Editorial Sections */
+    .section {
+      padding: 88px 0;
+    }
+
+    .section-tint {
+      background-color: var(--mint-50);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .split-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .section-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--pine-teal);
+      margin-bottom: 10px;
+    }
+
+    h2.section-title {
+      font-size: 30px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 24px;
+      letter-spacing: -0.01em;
+    }
+
+    /* Section 2: Borderless Transparent MacBook Image */
+    .dsc-one-frameless img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .editorial-list {
+      margin-bottom: 32px;
+    }
+
+    .editorial-row {
+      padding: 18px 0;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: 40px 1fr;
+      gap: 12px;
+      align-items: baseline;
+    }
+
+    .editorial-row:last-child {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .editorial-num {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--pine-teal);
+    }
+
+    .editorial-row h3 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .editorial-row p {
+      font-size: 14px;
+      color: var(--ink-2);
+    }
+
+    /* Section 3: Dedicated DSC One Tech Showcase */
+    .dsc-one-logo {
+      height: 28px;
+      width: auto;
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .tech-lead {
+      font-size: 16px;
+      color: var(--ink-2);
+      margin-bottom: 24px;
+      max-width: 480px;
+    }
+
+    .tech-points {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .split-tech {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .split-tech {
+        grid-template-columns: 0.78fr 1.22fr;
+        gap: 48px;
+      }
+    }
+
+    .tech-points li {
+      padding: 12px 14px 14px 16px;
+      border-left: 2px solid var(--line);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      font-size: 14px;
+      color: var(--ink-2);
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .tech-points li::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 2px;
+      width: 0%;
+      background-color: var(--lime);
+    }
+
+    .tech-points li.active::after {
+      animation: techTimer 6s linear forwards;
+    }
+
+    .tech-points.paused li.active::after {
+      animation-play-state: paused;
+    }
+
+    @keyframes techTimer {
+      from { width: 0%; }
+      to { width: 100%; }
+    }
+
+    .tech-points li.active,
+    .tech-points li:hover {
+      border-left-color: var(--emerald);
+      background-color: var(--white);
+    }
+
+    .tech-points strong {
+      display: block;
+      font-size: 15px;
+      color: var(--gunmetal);
+      margin-bottom: 2px;
+    }
+
+    .media-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .media-tab-btn {
+      padding: 7px 14px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-2);
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+    }
+
+    .media-tab-btn.active {
+      background: var(--pine-teal);
+      color: var(--white);
+      border-color: var(--pine-teal);
+    }
+
+    .tech-media-stage {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: var(--gunmetal);
+      aspect-ratio: 16 / 11;
+      min-height: 400px;
+    }
+
+    .tech-media-stage img,
+    .tech-media-stage iframe {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border: 0;
+      display: block;
+    }
+
+    /* Section 4: Standalone 3-Step Onboarding (Clean & Spacious) */
+    .steps-head {
+      max-width: 620px;
+      margin-bottom: 48px;
+    }
+
+    .timeline-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      margin-bottom: 44px;
+    }
+
+    .timeline-step {
+      border-top: 2px solid var(--pine-teal);
+      padding-top: 20px;
+    }
+
+    .timeline-num {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--pine-teal);
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+
+    .timeline-step h3 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .timeline-step p {
+      font-size: 15px;
+      color: var(--ink-2);
+    }
+
+    /* Section 5: DSC Historical Milestones Timeline + Team Photos */
+    .milestones {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      margin: 36px 0 48px;
+      position: relative;
+    }
+
+    .milestone {
+      border-left: 2px solid var(--line);
+      padding: 4px 0 4px 20px;
+      position: relative;
+    }
+
+    .milestone::before {
+      content: "";
+      position: absolute;
+      left: -6px;
+      top: 10px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--lime);
+      border: 2px solid var(--pine-teal);
+    }
+
+    .milestone-year {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--pine-teal);
+      margin-bottom: 4px;
+    }
+
+    .milestone h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .milestone p {
+      font-size: 14px;
+      color: var(--ink-2);
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .team-frame {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      aspect-ratio: 16 / 10;
+    }
+
+    .team-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+    }
+
+    /* Section 6: FAQ */
+    .faq-list {
+      max-width: 820px;
+      border-top: 1px solid var(--line);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--line);
+      padding: 20px 0;
+    }
+
+    .faq-item summary {
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-plus {
+      font-size: 20px;
+      color: var(--pine-teal);
+      flex-shrink: 0;
+    }
+
+    .faq-item[open] .faq-plus {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      margin-top: 10px;
+      font-size: 14px;
+      color: var(--ink-2);
+      max-width: 720px;
+    }
+
+    /* Section 7: Closing + Form 2 */
+    .closing {
+      background-color: var(--gunmetal);
+      color: var(--white);
+      padding: 80px 0;
+    }
+
+    .closing h2 {
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .closing-points {
+      list-style: none;
+      margin-top: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 15px;
+      color: var(--on-dark-sub);
+    }
+
+    .closing-points li::before {
+      content: "✓ ";
+      color: var(--frosted-mint);
+      font-weight: 700;
+    }
+
+    .site-footer {
+      background-color: #1E2321;
+      color: var(--on-dark-note);
+      padding: 28px 0 36px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 12px;
+      line-height: 1.65;
+    }
+
+    .site-footer p + p { margin-top: 6px; }
+    .site-footer strong { color: var(--white); }
+
+    @media (min-width: 768px) {
+      .hero { padding: 72px 0 88px; }
+      .hero-grid { grid-template-columns: 1.15fr 0.85fr; gap: 52px; }
+      .hero h1 { font-size: 48px; }
+      .form-row-2 { grid-template-columns: 1fr 1fr; }
+      .split-2 { grid-template-columns: 1fr 1fr; gap: 60px; }
+      .timeline-3 { grid-template-columns: repeat(3, 1fr); gap: 36px; }
+      .milestones {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+      }
+      .milestone {
+        border-left: none;
+        border-top: 2px solid var(--line);
+        padding: 20px 0 0 0;
+      }
+      .milestone::before {
+        left: 0;
+        top: -6px;
+      }
+      .team-grid { grid-template-columns: 1fr 1fr; gap: 28px; }
+      h2.section-title { font-size: 36px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="Chứng khoán DSC">
+        <img src="../../../1-brand/assets/logos/logo-for-dark-bg.png" alt="Logo Chứng khoán DSC">
+      </a>
+      <a href="#form-cuoi" class="header-cta" data-scroll-bottom>Mở tài khoản ngay</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- SECTION 1: FULL-BLEED HERO + FORM 1 (MULTI-STEP) -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-kicker">Chứng khoán DSC • Nền tảng DSC One</div>
+          <h1>Đầu tư chứng khoán — Không phải tự mò đường.</h1>
+          <p class="hero-sub">
+            Mở tài khoản DSC online trong 3 phút. Luôn có chuyên gia Môi giới 1:1 đồng hành cùng bạn từ cách đọc bảng giá trên DSC One đến lệnh mua đầu tiên.
+          </p>
+          <div class="hero-proof-line">
+            Miễn phí mở &amp; duy trì tài khoản • Phí giao dịch từ 0,1% (theo biểu phí hiện hành) • Thành viên HOSE, HNX, VSDC
+          </div>
+        </div>
+
+        <div class="form-panel" id="form-dau">
+          <div class="form-body">
+            <div class="form-head">
+              <h2>Đăng ký mở tài khoản DSC</h2>
+              <p>Quy trình tương tự trang dsc.com.vn/mo-tai-khoan (Bản demo)</p>
+            </div>
+
+            <div class="step-progress">
+              <div class="step-progress-meta">
+                <span id="stepLabel">Bước 1/2: Thông tin liên hệ</span>
+                <span id="stepPct">50%</span>
+              </div>
+              <div class="step-track">
+                <div class="step-fill" id="stepFill"></div>
+              </div>
+            </div>
+
+            <form id="heroMultiForm" novalidate>
+              <div class="form-step active" id="heroStep1">
+                <div class="form-group">
+                  <label for="dau-name">Họ và tên</label>
+                  <input type="text" id="dau-name" name="fullName" placeholder="Nguyễn Văn A" required>
+                </div>
+                <div class="form-group">
+                  <label for="dau-phone">Số điện thoại</label>
+                  <input type="tel" id="dau-phone" name="phone" placeholder="0912345678" required>
+                </div>
+                <div class="form-group">
+                  <label for="dau-email">Email nhận thông tin tài khoản</label>
+                  <input type="email" id="dau-email" name="email" placeholder="email@domain.com" required>
+                </div>
+                <button type="button" class="btn-primary" id="heroNextBtn">Tiếp tục bước eKYC →</button>
+              </div>
+
+              <div class="form-step" id="heroStep2">
+                <button type="button" class="btn-back" id="heroBackBtn">← Quay lại bước 1</button>
+                <div class="form-group">
+                  <label for="dau-cccd">Số CCCD (12 chữ số)</label>
+                  <input type="text" id="dau-cccd" name="cccd" inputmode="numeric" maxlength="12" placeholder="00109xxxxxxx" required>
+                </div>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="dau-pass">Mật khẩu đăng nhập</label>
+                    <input type="password" id="dau-pass" name="password" placeholder="Tối thiểu 6 ký tự" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="dau-ref">Mã giới thiệu (nếu có)</label>
+                    <input type="text" id="dau-ref" name="refCode" placeholder="Không bắt buộc">
+                  </div>
+                </div>
+                <label class="checkbox-group">
+                  <input type="checkbox" id="dau-agree" name="agree" checked required>
+                  <span>Tôi đồng ý với điều khoản mở tài khoản trực tuyến và chính sách bảo mật của Chứng khoán DSC.</span>
+                </label>
+                <button type="submit" class="btn-primary">Mở tài khoản ngay</button>
+              </div>
+
+              <p class="form-status" id="heroStatus" role="status"></p>
+            </form>
+
+            <p class="form-micro">Miễn phí mở &amp; duy trì • Xác thực eKYC CCCD ở bước kế tiếp</p>
+          </div>
+
+          <div class="demo-success" id="heroSuccess">
+            <h3>Đã ghi nhận thông tin (Demo)</h3>
+            <p>Trên bản chính thức, hệ thống sẽ gửi mã OTP về SĐT và chuyển sang bước chụp CCCD gắn chip + xác thực khuôn mặt (eKYC) để cấp số tài khoản 024Cxxxxxx.</p>
+            <div class="demo-summary" id="heroSummary"></div>
+            <button type="button" class="btn-secondary" id="heroResetBtn">Thử lại form demo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: GIÁ TRỊ CỐT LÕI + ẢNH MACBOOK KHÔNG KHUNG -->
+    <section class="section">
+      <div class="container split-2">
+        <div class="dsc-one-frameless">
+          <img src="assets/official/dsc-one-macbook.png" alt="Nền tảng giao dịch chứng khoán DSC One trên máy tính">
+        </div>
+
+        <div>
+          <div class="section-kicker">Lợi thế dành cho người mới</div>
+          <h2 class="section-title">Bắt đầu nhẹ nhàng, có chuyên gia 1:1 kề bên</h2>
+
+          <div class="editorial-list">
+            <div class="editorial-row">
+              <div class="editorial-num">01</div>
+              <div>
+                <h3>Mở eKYC 3 phút, 0đ phí duy trì</h3>
+                <p>Đăng ký 100% online tại nhà, không thu phí mở hay phí giữ tài khoản.</p>
+              </div>
+            </div>
+            <div class="editorial-row">
+              <div class="editorial-num">02</div>
+              <div>
+                <h3>Chuyên gia Môi giới 1:1 đồng hành</h3>
+                <p>Hướng dẫn từng bước từ đọc bảng giá, đặt lệnh đến kiểm soát rủi ro.</p>
+              </div>
+            </div>
+            <div class="editorial-row">
+              <div class="editorial-num">03</div>
+              <div>
+                <h3>Phí giao dịch từ 0,1%, nạp tiền 24/7</h3>
+                <p>Áp dụng theo biểu phí hiện hành DSC; chuyển định danh BIDV 963369 tiền vào ngay.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#form-cuoi" class="btn-primary btn-inline" data-scroll-bottom>Mở tài khoản ngay</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SHOW CÔNG NGHỆ & APP TRADING MỚI DSC ONE -->
+    <section class="section section-tint">
+      <div class="container split-tech">
+        <div>
+          <img src="assets/official/logo-dsc-one.svg" alt="DSC One" class="dsc-one-logo">
+          <h2 class="section-title" style="margin-bottom: 14px;">Hệ thống giao dịch thế hệ mới — Đồng bộ Web &amp; Mobile App</h2>
+          <p class="tech-lead">
+            Nền tảng DSC One được thiết kế liền mạch từ máy tính đến điện thoại, giúp bạn theo dõi thị trường và quản lý danh mục dễ dàng.
+          </p>
+
+          <ul class="tech-points" id="techPointsList">
+            <li class="active" data-media-tab="web">
+              <strong>Giao dịch Web Trading DSC One</strong>
+              Bảng giá trực quan, đặt lệnh nhanh và theo dõi danh mục đồng bộ Web &amp; App.
+            </li>
+            <li data-media-tab="qr">
+              <strong>Đăng nhập &amp; Nạp tiền QR thông minh</strong>
+              Quét mã QR từ điện thoại sang bản Web; nạp rút tức thì qua QR động tích hợp sẵn tiểu khoản.
+            </li>
+            <li data-media-tab="playback">
+              <strong>Xem lại phiên giao dịch (Playback)</strong>
+              Theo dõi lại diễn biến bảng giá và khớp lệnh trong phiên để đánh giá quyết định đầu tư.
+            </li>
+            <li data-media-tab="video">
+              <strong>Video giới thiệu nền tảng DSC One</strong>
+              Xem trực tiếp video tổng quan tính năng trên hệ thống giao dịch thế hệ mới của DSC.
+            </li>
+          </ul>
+
+          <a href="#form-cuoi" class="btn-primary btn-inline" data-scroll-bottom>Trải nghiệm DSC One ngay</a>
+        </div>
+
+        <div>
+          <div class="media-tabs" role="tablist">
+            <button type="button" class="media-tab-btn active" data-media-tab="web">Web Trading</button>
+            <button type="button" class="media-tab-btn" data-media-tab="qr">QR Thông minh</button>
+            <button type="button" class="media-tab-btn" data-media-tab="playback">Playback</button>
+            <button type="button" class="media-tab-btn" data-media-tab="video">Video DSC One</button>
+          </div>
+          <div class="tech-media-stage" id="techMediaStage">
+            <img src="assets/official/dsc-one-web.gif" alt="Giao diện Web Trading DSC One chính thức">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: QUY TRÌNH 3 BƯỚC ĐỘC LẬP, THOÁNG ĐÃNG -->
+    <section class="section">
+      <div class="container">
+        <div class="steps-head">
+          <div class="section-kicker">Quy trình 3 bước</div>
+          <h2 class="section-title" style="margin-bottom: 0;">Từ lúc đăng ký đến lệnh mua đầu tiên</h2>
+        </div>
+
+        <div class="timeline-3">
+          <div class="timeline-step">
+            <div class="timeline-num">01</div>
+            <h3>Đăng ký &amp; eKYC 3 phút</h3>
+            <p>Điền thông tin và xác thực CCCD gắn chip để kích hoạt số tài khoản 024Cxxxxxx.</p>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-num">02</div>
+            <h3>Nạp vốn linh hoạt 24/7</h3>
+            <p>Quét QR động trên DSC One hoặc chuyển BIDV 963369, bắt đầu từ 2–3 triệu đồng.</p>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-num">03</div>
+            <h3>Đặt lệnh cùng Môi giới 1:1</h3>
+            <p>Mua từ 1 lô 100 cổ phiếu trên DSC One với sự hướng dẫn trực tiếp 1:1.</p>
+          </div>
+        </div>
+
+        <a href="#form-cuoi" class="btn-primary btn-inline" data-scroll-bottom>Mở tài khoản ngay</a>
+      </div>
+    </section>
+
+    <!-- SECTION 5: GIỚI THIỆU CHỨNG KHOÁN DSC THEO TIMELINE MỐC THỜI GIAN -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-kicker">Về Chứng khoán DSC</div>
+        <h2 class="section-title">Hành trình phát triển minh bạch từ 2006</h2>
+
+        <div class="milestones">
+          <div class="milestone">
+            <div class="milestone-year">2006</div>
+            <h3>Thành lập tiền thân</h3>
+            <p>Cấp phép hoạt động tháng 12/2006 (tiền thân Chứng khoán Đà Nẵng), một trong những CTCK đầu tiên tại miền Trung.</p>
+          </div>
+          <div class="milestone">
+            <div class="milestone-year">2021</div>
+            <h3>Đổi tên &amp; Tái cấu trúc</h3>
+            <p>Chính thức mang tên Công ty Cổ phần Chứng khoán DSC, nâng quy mô vốn và định hướng Ngân hàng Đầu tư số.</p>
+          </div>
+          <div class="milestone">
+            <div class="milestone-year">10/2024</div>
+            <h3>Niêm yết sàn HOSE</h3>
+            <p>Cổ phiếu DSC chính thức giao dịch trên HOSE (24/10/2024), vốn điều lệ đạt 2.048 tỷ đồng.</p>
+          </div>
+          <div class="milestone">
+            <div class="milestone-year">Hiện tại</div>
+            <h3>Ra mắt DSC One</h3>
+            <p>Vận hành nền tảng giao dịch thế hệ mới Web &amp; App, liên kết nạp rút 24/7 với 5 ngân hàng lớn.</p>
+          </div>
+        </div>
+
+        <div class="team-grid">
+          <div class="team-frame">
+            <img src="assets/dsc-advisor-1on1.jpg" alt="Chuyên gia Môi giới DSC tư vấn 1:1 cho khách hàng">
+          </div>
+          <div class="team-frame">
+            <img src="assets/dsc-team.jpg" alt="Đội ngũ chuyên viên Công ty Cổ phần Chứng khoán DSC">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-kicker">Giải đáp nhanh</div>
+        <h2 class="section-title">Câu hỏi thường gặp</h2>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>
+              <span>1. Mở tài khoản online có mất phí duy trì không?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq-answer">Hoàn toàn miễn phí. DSC không thu phí mở tài khoản và không thu phí duy trì khi bạn chưa phát sinh giao dịch.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>2. Vốn chỉ vài triệu đồng có được Môi giới 1:1 hỗ trợ không?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq-answer">Có. Bạn có thể bắt đầu từ 1 lô chẵn 100 cổ phiếu (khoảng 2–3 triệu đồng tùy mã) và vẫn được phân công chuyên gia Môi giới 1:1 hướng dẫn từ đầu.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>3. Vì sao phí giao dịch từ 0,1% thay vì miễn phí 0%?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq-answer">Mức phí từ 0,1% (áp dụng theo biểu phí hiện hành của DSC) đã bao gồm chuyên gia Môi giới 1:1 đồng hành và báo cáo phân tích chuyên sâu, giúp người mới hạn chế sai sót khi đặt lệnh.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>4. Nạp và rút tiền trên DSC One có nhanh và an toàn không?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq-answer">Nạp tiền tự động 24/7 qua mã QR động, mã định danh BIDV 963369 và các ngân hàng liên kết; tiền ghi nhận vào đúng tiểu khoản mang tên chính chủ của bạn.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: CLOSING + FORM 2 -->
+    <section class="closing" id="form-cuoi">
+      <div class="container split-2" style="align-items: start;">
+        <div>
+          <div class="hero-kicker">Bắt đầu ngay hôm nay</div>
+          <h2>Sẵn sàng mở tài khoản chứng khoán DSC trong 3 phút</h2>
+          <p class="hero-sub">Hoàn tất đăng ký ngay tại đây để kích hoạt tài khoản eKYC trên DSC One và kết nối chuyên gia Môi giới 1:1.</p>
+          <ul class="closing-points">
+            <li>Miễn phí mở &amp; duy trì tài khoản</li>
+            <li>Phí giao dịch từ 0,1% theo biểu phí hiện hành</li>
+            <li>Xác thực bảo mật bằng CCCD gắn chip</li>
+          </ul>
+        </div>
+
+        <div class="form-panel">
+          <div class="form-body" id="closingBody">
+            <div class="form-head">
+              <h2>Đăng ký mở tài khoản DSC</h2>
+              <p>Nhận số tài khoản 024Cxxxxxx sau khi xác thực eKYC (Bản demo)</p>
+            </div>
+
+            <form id="closingForm" novalidate>
+              <div class="form-group">
+                <label for="cuoi-name">Họ và tên</label>
+                <input type="text" id="cuoi-name" name="fullName" placeholder="Nguyễn Văn A" required>
+              </div>
+              <div class="form-group">
+                <label for="cuoi-cccd">Số CCCD (12 chữ số)</label>
+                <input type="text" id="cuoi-cccd" name="cccd" inputmode="numeric" maxlength="12" placeholder="00109xxxxxxx" required>
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="cuoi-phone">Số điện thoại</label>
+                  <input type="tel" id="cuoi-phone" name="phone" placeholder="0912345678" required>
+                </div>
+                <div class="form-group">
+                  <label for="cuoi-email">Email</label>
+                  <input type="email" id="cuoi-email" name="email" placeholder="email@domain.com" required>
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="cuoi-pass">Mật khẩu đăng nhập</label>
+                  <input type="password" id="cuoi-pass" name="password" placeholder="Tối thiểu 6 ký tự" required>
+                </div>
+                <div class="form-group">
+                  <label for="cuoi-ref">Mã giới thiệu (nếu có)</label>
+                  <input type="text" id="cuoi-ref" name="refCode" placeholder="Không bắt buộc">
+                </div>
+              </div>
+
+              <label class="checkbox-group">
+                <input type="checkbox" id="cuoi-agree" name="agree" checked required>
+                <span>Tôi đồng ý với điều khoản mở tài khoản trực tuyến và chính sách bảo mật của Chứng khoán DSC.</span>
+              </label>
+
+              <button type="submit" class="btn-primary">Mở tài khoản ngay</button>
+              <p class="form-status" id="closingStatus" role="status"></p>
+            </form>
+            <p class="form-micro">Miễn phí mở &amp; duy trì • Xác thực eKYC CCCD ở bước kế tiếp</p>
+          </div>
+
+          <div class="demo-success" id="closingSuccess">
+            <h3>Đã ghi nhận thông tin (Demo)</h3>
+            <p>Trên bản chính thức, hệ thống sẽ gửi mã OTP về SĐT và chuyển sang bước chụp CCCD gắn chip + xác thực khuôn mặt (eKYC) để cấp số tài khoản 024Cxxxxxx.</p>
+            <div class="demo-summary" id="closingSummary"></div>
+            <button type="button" class="btn-secondary" id="closingResetBtn">Thử lại form demo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Công ty Cổ phần Chứng khoán DSC</strong> — Tầng 2, Thành Công Tower, 80 Dịch Vọng Hậu, Cầu Giấy, Hà Nội.</p>
+      <p>Biểu phí giao dịch từ 0,1% áp dụng theo chính sách hiện hành của DSC tại từng thời điểm; chi tiết xem trên website dsc.com.vn.</p>
+      <p>Đầu tư chứng khoán tiềm ẩn rủi ro biến động thị trường. Nội dung trang chỉ mang tính giới thiệu dịch vụ, không phải khuyến nghị đầu tư.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.querySelectorAll('[data-scroll-bottom]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setTimeout(function () {
+            var input = document.getElementById('cuoi-name');
+            if (input) input.focus();
+          }, 450);
+        });
+      });
+
+      function renderSummary(container, data) {
+        container.textContent = '';
+        var rows = [
+          'Họ và tên: ' + data.fullName,
+          'Số CCCD: ' + data.cccd.slice(0, 3) + '******' + data.cccd.slice(-3),
+          'Số điện thoại: ' + data.phone,
+          'Email: ' + data.email
+        ];
+        if (data.refCode) rows.push('Mã giới thiệu: ' + data.refCode);
+        rows.forEach(function (txt) {
+          var div = document.createElement('div');
+          div.textContent = txt;
+          container.appendChild(div);
+        });
+      }
+
+      var heroForm = document.getElementById('heroMultiForm');
+      var step1 = document.getElementById('heroStep1');
+      var step2 = document.getElementById('heroStep2');
+      var stepLabel = document.getElementById('stepLabel');
+      var stepPct = document.getElementById('stepPct');
+      var stepFill = document.getElementById('stepFill');
+      var heroStatus = document.getElementById('heroStatus');
+      var heroBody = document.querySelector('#form-dau .form-body');
+      var heroSuccess = document.getElementById('heroSuccess');
+      var heroSummary = document.getElementById('heroSummary');
+
+      function setHeroStep(n) {
+        if (n === 1) {
+          step1.classList.add('active');
+          step2.classList.remove('active');
+          stepLabel.textContent = 'Bước 1/2: Thông tin liên hệ';
+          stepPct.textContent = '50%';
+          stepFill.style.width = '50%';
+        } else {
+          step1.classList.remove('active');
+          step2.classList.add('active');
+          stepLabel.textContent = 'Bước 2/2: Xác thực hồ sơ eKYC';
+          stepPct.textContent = '100%';
+          stepFill.style.width = '100%';
+        }
+        heroStatus.style.display = 'none';
+      }
+
+      document.getElementById('heroNextBtn').addEventListener('click', function () {
+        var name = heroForm.fullName.value.trim();
+        var phone = heroForm.phone.value.trim().replace(/\s+/g, '');
+        var email = heroForm.email.value.trim();
+
+        if (!name || !phone || !email) {
+          heroStatus.textContent = 'Vui lòng điền Họ tên, Số điện thoại và Email.';
+          heroStatus.style.display = 'block';
+          return;
+        }
+        if (!/^0\d{9}$/.test(phone)) {
+          heroStatus.textContent = 'Số điện thoại cần gồm 10 chữ số và bắt đầu bằng số 0.';
+          heroStatus.style.display = 'block';
+          return;
+        }
+        if (email.indexOf('@') === -1) {
+          heroStatus.textContent = 'Email chưa đúng định dạng.';
+          heroStatus.style.display = 'block';
+          return;
+        }
+        setHeroStep(2);
+        document.getElementById('dau-cccd').focus();
+      });
+
+      document.getElementById('heroBackBtn').addEventListener('click', function () {
+        setHeroStep(1);
+      });
+
+      heroForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var cccd = heroForm.cccd.value.trim();
+        var pass = heroForm.password.value;
+        var agree = heroForm.agree.checked;
+
+        if (!/^\d{12}$/.test(cccd)) {
+          heroStatus.textContent = 'Số CCCD cần gồm đúng 12 chữ số.';
+          heroStatus.style.display = 'block';
+          return;
+        }
+        if (pass.length < 6) {
+          heroStatus.textContent = 'Mật khẩu cần tối thiểu 6 ký tự.';
+          heroStatus.style.display = 'block';
+          return;
+        }
+        if (!agree) {
+          heroStatus.textContent = 'Vui lòng đồng ý điều khoản mở tài khoản DSC.';
+          heroStatus.style.display = 'block';
+          return;
+        }
+
+        heroStatus.style.display = 'none';
+        renderSummary(heroSummary, {
+          fullName: heroForm.fullName.value.trim(),
+          cccd: cccd,
+          phone: heroForm.phone.value.trim().replace(/\s+/g, ''),
+          email: heroForm.email.value.trim(),
+          refCode: heroForm.refCode.value.trim()
+        });
+        heroBody.style.display = 'none';
+        heroSuccess.classList.add('active');
+      });
+
+      document.getElementById('heroResetBtn').addEventListener('click', function () {
+        heroForm.reset();
+        setHeroStep(1);
+        heroSuccess.classList.remove('active');
+        heroBody.style.display = 'block';
+      });
+
+      var closingForm = document.getElementById('closingForm');
+      var closingStatus = document.getElementById('closingStatus');
+      var closingBody = document.getElementById('closingBody');
+      var closingSuccess = document.getElementById('closingSuccess');
+      var closingSummary = document.getElementById('closingSummary');
+
+      closingForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = closingForm.fullName.value.trim();
+        var cccd = closingForm.cccd.value.trim();
+        var phone = closingForm.phone.value.trim().replace(/\s+/g, '');
+        var email = closingForm.email.value.trim();
+        var pass = closingForm.password.value;
+        var agree = closingForm.agree.checked;
+
+        if (!name || !cccd || !phone || !email || !pass || !agree) {
+          closingStatus.textContent = 'Vui lòng điền đầy đủ thông tin bắt buộc và đồng ý điều khoản.';
+          closingStatus.style.display = 'block';
+          return;
+        }
+        if (!/^\d{12}$/.test(cccd)) {
+          closingStatus.textContent = 'Số CCCD cần gồm đúng 12 chữ số.';
+          closingStatus.style.display = 'block';
+          return;
+        }
+        if (!/^0\d{9}$/.test(phone)) {
+          closingStatus.textContent = 'Số điện thoại cần gồm 10 chữ số và bắt đầu bằng số 0.';
+          closingStatus.style.display = 'block';
+          return;
+        }
+        if (pass.length < 6) {
+          closingStatus.textContent = 'Mật khẩu cần tối thiểu 6 ký tự.';
+          closingStatus.style.display = 'block';
+          return;
+        }
+
+        closingStatus.style.display = 'none';
+        renderSummary(closingSummary, {
+          fullName: name,
+          cccd: cccd,
+          phone: phone,
+          email: email,
+          refCode: closingForm.refCode.value.trim()
+        });
+        closingBody.style.display = 'none';
+        closingSuccess.classList.add('active');
+      });
+
+      document.getElementById('closingResetBtn').addEventListener('click', function () {
+        closingForm.reset();
+        closingSuccess.classList.remove('active');
+        closingBody.style.display = 'block';
+      });
+
+      // DSC One Tech Media Switcher (Auto-rotate synced with text + GIFs + Video)
+      var mediaOrder = ['web', 'qr', 'playback'];
+      var mediaMap = {
+        web: { type: 'img', src: 'assets/official/dsc-one-web.gif', alt: 'Giao diện Web Trading DSC One chính thức' },
+        qr: { type: 'img', src: 'assets/official/dsc-one-qr.gif', alt: 'Đăng nhập và nạp tiền QR trên DSC One' },
+        playback: { type: 'img', src: 'assets/official/dsc-one-playback.gif', alt: 'Tính năng Playback xem lại phiên giao dịch trên DSC One' },
+        video: { type: 'iframe', src: 'https://www.youtube.com/embed/FVusumEnIOE?rel=0&playsinline=1', alt: 'Video giới thiệu nền tảng DSC One' }
+      };
+      var stage = document.getElementById('techMediaStage');
+      var pointsList = document.getElementById('techPointsList');
+      var currentMediaKey = 'web';
+      var autoTimer = null;
+
+      function startAutoTimer() {
+        clearTimeout(autoTimer);
+        if (currentMediaKey === 'video') {
+          if (pointsList) pointsList.classList.add('paused');
+          return;
+        }
+        if (pointsList) pointsList.classList.remove('paused');
+        autoTimer = setTimeout(function () {
+          var idx = mediaOrder.indexOf(currentMediaKey);
+          var nextKey = mediaOrder[(idx + 1) % mediaOrder.length];
+          switchTechMedia(nextKey);
+        }, 6000);
+      }
+
+      function switchTechMedia(key) {
+        var item = mediaMap[key];
+        if (!item || !stage) return;
+        currentMediaKey = key;
+        document.querySelectorAll('[data-media-tab]').forEach(function (el) {
+          el.classList.remove('active');
+          void el.offsetWidth;
+          if (el.getAttribute('data-media-tab') === key) {
+            el.classList.add('active');
+          }
+        });
+        stage.textContent = '';
+        if (item.type === 'img') {
+          var img = document.createElement('img');
+          img.src = item.src;
+          img.alt = item.alt;
+          stage.appendChild(img);
+        } else {
+          var iframe = document.createElement('iframe');
+          iframe.src = item.src;
+          iframe.title = item.alt;
+          iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+          iframe.allowFullscreen = true;
+          stage.appendChild(iframe);
+        }
+        startAutoTimer();
+      }
+
+      document.querySelectorAll('[data-media-tab]').forEach(function (el) {
+        el.addEventListener('click', function () {
+          switchTechMedia(el.getAttribute('data-media-tab'));
+        });
+      });
+
+      if (pointsList) {
+        pointsList.addEventListener('mouseenter', function () {
+          clearTimeout(autoTimer);
+          pointsList.classList.add('paused');
+        });
+        pointsList.addEventListener('mouseleave', function () {
+          startAutoTimer();
+        });
+      }
+
+      startAutoTimer();
+    })();
+  </script>
+</body>
+</html>

@@ -14,6 +14,7 @@
   "gsc_property": "sc-domain:dsc.com.vn",
   "gsc_site": "https://www.dsc.com.vn/",
   "cms_upload_regex": "https?://extgw\\.dsc\\.com\\.vn/eback/uploads/",
+  "cms_allows_script": false,
   "brand_regex": "(App\\s+)?(Chứng khoán\\s+)?DSC(\\s+(Trading|Invest|Smart\\w*))?|Môi giới 1:1",
   "brand_ops_regex": "963369|\\b024C\\d|tiểu khoản đuôi|đuôi tiểu khoản|của DSC tại BIDV",
   "fee_note": "Theo biểu phí hiện hành của Chứng khoán DSC",

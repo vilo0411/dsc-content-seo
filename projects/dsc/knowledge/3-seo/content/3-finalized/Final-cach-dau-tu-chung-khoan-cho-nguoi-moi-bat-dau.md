@@ -1,280 +1,291 @@
 ---
-Title: Cách Chơi Chứng Khoán Cho Người Mới Bắt Đầu Từ 0 [2026]
-Meta_Description: Cách chơi chứng khoán cho người mới bắt đầu: 4 bước mở tài khoản, nạp tiền, chọn cổ phiếu, đặt lệnh. Vốn bao nhiêu là đủ và 3 sai lầm F0 hay mắc.
-Target_Keyword: cách chơi chứng khoán cho người mới bắt đầu
+Title: Cách chơi chứng khoán cho người mới: 5 bước, vốn từ 2 triệu
+Meta_Description: Cách chơi chứng khoán, cổ phiếu cho người mới gồm 5 bước, vốn từ 2 triệu VNĐ cho 1 lô HPG. Xem chi phí 0,3% mỗi lần mua bán, lịch T+2 và cách mở tài khoản.
 Slug: cach-dau-tu-chung-khoan-cho-nguoi-moi-bat-dau
+Target_Keyword: cách chơi chứng khoán
+Persona: P2 (F0 - Nhà đầu tư mới)
+Author: Chứng khoán DSC
+Status: Final
+Created: 2026-11-18
+Updated: 2026-12-01
+source: https://www.dsc.com.vn/kien-thuc/cach-dau-tu-chung-khoan-cho-nguoi-moi-bat-dau
 ---
 
-# Cách Chơi Chứng Khoán Cho Người Mới Bắt Đầu: 4 Bước F0
+# Cách chơi chứng khoán cho người mới: 5 bước từ mở tài khoản đến lệnh bán đầu tiên
 
-**Cách chơi chứng khoán cho người mới bắt đầu** gồm 4 bước: mở tài khoản, nạp tiền, chọn cổ phiếu và đặt lệnh mua. Điều kiện cần là CCCD gắn chip, một chiếc điện thoại và khoản tiền nhàn rỗi bạn chấp nhận được biến động.
+**Cách chơi chứng khoán** cho người mới gồm 5 bước: mở tài khoản, nạp tiền, chọn cổ phiếu, đặt lệnh mua, theo dõi và bán theo kế hoạch. Theo giá đóng cửa ngày 30/11/2026, bạn cần khoảng 2 triệu VNĐ để mua lô 100 cổ phiếu HPG đầu tiên.
 
-Tháng 8/2026, VSDC ghi nhận hơn 13,58 triệu tài khoản của nhà đầu tư cá nhân trong nước. Trong bài này, Chứng khoán DSC hướng dẫn cách chơi chứng khoán từ A–Z, từ khâu chuẩn bị vốn đến lệnh mua đầu tiên trên App DSC Trading. Bạn sẽ hiểu đúng cách thị trường vận hành và tránh được các sai lầm phổ biến của F0.
+Trong bài viết này, Chứng khoán DSC tóm tắt những điểm chính bạn cần nắm.
 
-Tóm tắt nội dung chính bài viết:
+- **2 cách chơi**: đầu tư chủ động là tự chọn cổ phiếu riêng lẻ, còn đầu tư bị động là mua ETF mô phỏng chỉ số như VN30.
+- **5 bước**: nhanh nhất 3 ngày làm việc từ lúc mua đến lúc bán được cổ phiếu, do quy định T+2.
+- **Chi phí**: với phí 0,1% mỗi chiều, mỗi lần mua rồi bán tốn 0,3% giá trị lệnh, mua bán 5 lần mỗi tháng thành 18% vốn mỗi năm.
+- **Rủi ro lớn nhất**: vay margin 1:1 lãi 13,5%/năm, cổ phiếu giảm 20% trong 3 tháng thì nhà đầu tư mất 43% vốn.
 
-* **Lợi nhuận và rủi ro**: Lợi nhuận đến từ tăng giá cổ phiếu và cổ tức. Đi kèm là 4 rủi ro: thị trường, doanh nghiệp, thanh khoản và vay ký quỹ.
-* **Chuẩn bị trước khi giải ngân**: Giữ quỹ dự phòng 3–6 tháng chi tiêu, chỉ dùng tiền nhàn rỗi. Chọn đầu tư chủ động tự chọn mã hoặc bị động qua chứng chỉ quỹ ETF.
-* **4 bước giao dịch**: Mở tài khoản eKYC 3 phút tại DSC, nạp tiền qua mã định danh BIDV 963369, chọn cổ phiếu theo 4 tiêu chí rồi đặt lệnh.
-* **3 quy định phải nắm**: Giờ giao dịch, biên độ 3 sàn (HOSE ±7%, HNX ±10%, UPCoM ±15%) và chu kỳ thanh toán T+2.
-* **Sai lầm và nguyên tắc giữ vốn**: Tránh mua đuổi, làm theo tin mạng và vay ký quỹ sớm. Bắt đầu với 2–5 triệu VNĐ, chia 3–5 mã, cắt lỗ 7–10%.
+Nếu bạn vừa có khoản tiền nhàn rỗi đầu tiên và chưa biết bắt đầu đặt lệnh từ đâu, hãy đi lần lượt từng bước dưới đây.
 
-Chơi chứng khoán chỉ là cách gọi quen miệng. Bản chất đây là đầu tư vào doanh nghiệp thật, cần kế hoạch và kỷ luật. Đọc tiếp để đặt lệnh đầu tiên đúng cách và tránh những khoản lỗ không đáng có.
+<img style="aspect-ratio:1000/600;" src="knowledge/3-seo/content/images/cach-choi-chung-khoan-featured.jpg" alt="Cách chơi chứng khoán cho người mới" width="1000" height="600">
 
-![Cách chơi chứng khoán cho người mới bắt đầu](https://extgw.dsc.com.vn/eback/uploads/cach_choi_chung_khoan_cho_nguoi_moi_3c0cbf881c.jpg)
+## Chơi chứng khoán là gì?
 
-Cách chơi chứng khoán cho người mới bắt đầu
+Chơi chứng khoán, hay đầu tư chứng khoán, là bạn dùng tiền nhàn rỗi mua cổ phiếu, ETF, chứng chỉ quỹ hoặc trái phiếu qua một công ty chứng khoán. Lợi nhuận đến từ 2 nguồn: chênh lệch giá khi bán cao hơn giá mua, và cổ tức mà doanh nghiệp chia lại cho cổ đông.
 
-## Có nên chơi chứng khoán? Lợi ích và rủi ro cho F0
+Trong các sản phẩm trên, cổ phiếu được giao dịch nhiều nhất, nên cách chơi cổ phiếu là điểm bắt đầu của phần lớn người mới. Cổ phiếu tại Việt Nam giao dịch trên 3 sàn với biên độ mỗi phiên khác nhau: HOSE 7%, HNX 10%, UPCoM 15%. Biên độ này tính dựa trên giá tham chiếu, thường là giá đóng cửa của phiên liền trước.
 
-Chứng khoán là kênh tích lũy tài sản dài hạn, nhưng giá biến động mỗi ngày. Bạn cần biết cả hai mặt trước khi giải ngân.
+Đi kèm cơ hội sinh lời là rủi ro giảm giá: VN-Index đóng cửa ở 1.652,64 điểm ngày 30/11/2026, thấp hơn 7,4% so với mức 1.784,49 điểm cuối năm 2025.
 
-**2 nguồn lợi nhuận cốt lõi của đầu tư cổ phiếu:**
+## Có những cách chơi chứng khoán nào?
 
-* **Tăng trưởng giá cổ phiếu**: Cổ phiếu là phần sở hữu trong một doanh nghiệp thật. Khi lợi nhuận doanh nghiệp tăng qua nhiều năm, giá cổ phiếu thường phản ánh dần phần tăng trưởng đó.
-* **Cổ tức**: Doanh nghiệp có lãi chia cổ tức bằng tiền mặt hoặc cổ phiếu. Khoản này tự động về tài khoản chứng khoán của bạn.
+Có 2 cách chơi chứng khoán phổ biến là đầu tư chủ động và đầu tư bị động. Sự khác biệt nằm ở người trực tiếp chọn mã và quỹ thời gian bạn bỏ ra mỗi ngày:
 
-**3 ưu điểm khác của kênh chứng khoán:**
+| Tiêu chí | Đầu tư chủ động | Đầu tư bị động |
+|---|---|---|
+| Ai quyết định | Nhà đầu tư tự nghiên cứu, chọn mã và thời điểm mua bán | Chỉ số mà ETF mô phỏng quyết định danh mục |
+| Sản phẩm | Cổ phiếu riêng lẻ | ETF niêm yết, ví dụ ETF mô phỏng VN30 |
+| Thời gian theo dõi | Từ 30 phút đến 2–3 giờ mỗi ngày | Vài phút mỗi tháng |
+| Chi phí | Phí 0,1% mỗi lệnh và thuế 0,1% khi bán, lặp lại theo số lần mua bán | Phí 0,1% mỗi lệnh và thuế 0,1% khi bán như cổ phiếu, cộng phí quản lý quỹ trừ vào giá trị quỹ |
+| Lợi nhuận | Cao hơn hoặc thấp hơn thị trường, tùy mã đã chọn | Xấp xỉ mức tăng giảm của chỉ số |
+| Hợp với | Người có thời gian nghiên cứu doanh nghiệp | Người bận, vốn nhỏ, mới bắt đầu |
 
-* **Dễ mua bán**: Giá trị khớp lệnh bình quân trên HOSE tháng 6–7/2026 quanh 15.000 tỷ VNĐ/phiên, nên cổ phiếu lớn mua bán được ngay trong giờ giao dịch.
-* **Vốn khởi đầu nhỏ**: Một lô 100 cổ phiếu nhóm vốn hóa lớn thường chỉ cần 2–6 triệu VNĐ.
-* **Quyền cổ đông**: Bạn được biểu quyết tại Đại hội đồng cổ đông thường niên của doanh nghiệp mình nắm cổ phiếu.
+Đầu tư bị động bám sát chỉ số. VN30 đóng cửa 1.761,47 điểm ngày 30/11/2026, giảm 7,6% so với ngày 23/10/2026. ETF mô phỏng VN30 cũng giảm tương ứng trước khi trừ phí quản lý quỹ.
 
-Để hiểu rõ quy trình mua một cổ phiếu ngân hàng cụ thể, bạn có thể tham khảo bài hướng dẫn [**cách mua cổ phiếu VCB**](https://www.dsc.com.vn/kien-thuc/cach-mua-co-phieu-vcb-ngan-hang-vietcombank) của Vietcombank.
+Khi mua cổ phiếu hay ETF niêm yết, bạn đều đặt lệnh qua tài khoản chứng khoán theo 5 bước dưới đây. Riêng chứng chỉ quỹ mở và ủy thác đầu tư là hình thức gián tiếp qua công ty quản lý quỹ, không đặt lệnh trên sàn. Do người quản lý quỹ tự chọn danh mục, mức sinh lời có thể cao hơn hoặc thấp hơn chỉ số chung.
 
-**4 rủi ro F0 bắt buộc phải kiểm soát:**
+## Hướng dẫn cách chơi chứng khoán cho người mới qua 5 bước
 
-* **Rủi ro thị trường**: Năm 2026, VN-Index đi từ đáy 1.591 điểm (23/03) lên đỉnh 1.928 điểm (18/05), rồi mất mốc 1.700 điểm phiên 15/10. Người mua ở đỉnh tháng 5 đang chịu mức giảm khoảng 11,8% theo chỉ số.
-* **Rủi ro doanh nghiệp**: Lợi nhuận suy giảm kéo giá cổ phiếu đi xuống, kể cả khi thị trường chung tăng.
-* **Rủi ro thanh khoản**: Cổ phiếu vốn hóa nhỏ, khối lượng giao dịch thấp khiến bạn khó bán khi cần tiền.
-* **Rủi ro vay ký quỹ**: Vay thêm tiền mua cổ phiếu khuếch đại cả lãi lẫn lỗ, giảm sâu sẽ bị gọi bổ sung tài sản.
+Cách chơi chứng khoán cho người mới, hay chơi chứng khoán như thế nào, gồm 5 bước từ mở tài khoản đến lệnh bán. Nhanh nhất, bạn mất 3 ngày làm việc (tính cả ngày mua) mới bán được cổ phiếu vừa mua, theo quy định T+2:
 
-## Chuẩn bị gì trước khi chơi chứng khoán?
+1. Mở tài khoản giao dịch bằng eKYC.
+2. Nạp tiền vào tài khoản.
+3. Chọn cổ phiếu hoặc ETF đầu tiên.
+4. Đặt lệnh mua LO trong giờ giao dịch.
+5. Theo dõi, nắm giữ và bán theo kế hoạch.
 
-Bước 0 quan trọng hơn cả 4 bước phía sau. Phần lớn khoản lỗ của người mới đến từ việc dùng sai tiền, không phải chọn sai mã.
+<img style="aspect-ratio:800/500;" src="knowledge/3-seo/content/images/cach-choi-chung-khoan-5-buoc.jpg" alt="5 bước chơi chứng khoán cho người mới từ mở tài khoản đến bán cổ phiếu" width="800" height="500">
 
-* **Quỹ dự phòng trước**: Giữ riêng 3–6 tháng chi tiêu trong tài khoản tiết kiệm. Khoản này không bao giờ đưa vào chứng khoán.
-* **Chỉ dùng tiền nhàn rỗi**: Nếu có 10 triệu VNĐ, hãy hỏi mình có cần số tiền này trong 12 tháng tới không. Câu trả lời là có thì chưa nên giải ngân.
-* **Mục tiêu và thời gian nắm giữ**: Tích sản 3–5 năm cần cách chọn mã khác hẳn giao dịch vài tuần. Viết mục tiêu ra giấy trước khi mua mã đầu tiên.
-* **Kiến thức tối thiểu**: Biết đọc bảng giá, hiểu lô giao dịch và chu kỳ T+2 là đủ để bắt đầu.
+Trước khi bắt đầu bước 1, bạn hãy tự kiểm tra 3 điều kiện sau:
 
-Muốn tập trước mà chưa dùng tiền thật, bạn có thể thử các [**sàn chứng khoán ảo để luyện tập**](https://www.dsc.com.vn/kien-thuc/top-5-san-dau-tu-chung-khoan-ao-uy-tin-tai-viet-nam-luyen-choi-chung-khoan-hieu-qua) trong vài tuần đầu.
+- **Tiền nhàn rỗi**: khoản tiền chưa cần dùng tới trong 6–12 tháng và không phải tiền đi vay. VN-Index giảm từ 1.774,15 điểm ngày 23/10/2026 xuống 1.629,68 điểm ngày 26/11/2026, tức 8,1% trong 1 tháng, nên khoản tiền này cần chịu được biến động dài.
+- **Mức rủi ro chấp nhận**: xác định trước ngưỡng lỗ tối đa, chẳng hạn 7% khoản đầu tư, tương đương 3,5 triệu VNĐ trên 50 triệu VNĐ.
+- **Kiến thức nền**: nắm các [quy định giao dịch chứng khoán](https://www.dsc.com.vn/kien-thuc/cac-quy-dinh-giao-dich-chung-khoan-quan-trong-ma-nguoi-moi-can-biet) về giờ, lô, biên độ, T+2 và màu bảng giá (tím trần, xanh lam sàn, vàng tham chiếu). Ngoài ra, bạn nên làm quen với phân tích cơ bản để xem doanh nghiệp có lãi đều hay không, và phân tích kỹ thuật để đọc biểu đồ giá.
 
-## Lựa chọn cách chơi chứng khoán chủ động hay bị động?
+### Bước 1: Mở tài khoản giao dịch bằng eKYC
 
-Có hai trường phái đầu tư chính, khác nhau ở thời gian bạn bỏ ra và mức tự quyết.
+Muốn đầu tư chứng khoán, bạn cần [mở tài khoản tại công ty chứng khoán](https://www.dsc.com.vn/kien-thuc/cach-mo-tai-khoan-chung-khoan) uy tín, được Ủy ban Chứng khoán Nhà nước cấp phép. Khi chọn nơi mở, bạn hãy so sánh 3 yếu tố: biểu phí công bố, nền tảng giao dịch trên app/web và người hỗ trợ khi lệnh lỗi.
 
-Dưới đây là bảng đối sánh 5 tiêu chí giúp bạn chọn phương thức phù hợp:
+eKYC là định danh điện tử giúp bạn mở tài khoản ngay trên app mà không cần ra quầy. Bạn chỉ cần chuẩn bị CCCD gắn chip, số điện thoại và tài khoản ngân hàng chính chủ để làm 4 thao tác:
 
-| Tiêu chí đối chiếu | Trường phái Đầu tư Chủ động | Trường phái Đầu tư Bị động |
-| :--- | :--- | :--- |
-| **Mục tiêu lợi nhuận** | Tối ưu hóa hiệu suất, vượt chỉ số VN-Index | Bám sát hiệu suất bình quân thị trường |
-| **Thời gian theo dõi** | Cần 1–2 giờ/ngày xem bảng giá & báo cáo | Chỉ cần 1–2 giờ/tháng kiểm tra danh mục |
-| **Yêu cầu kiến thức** | Phân tích cơ bản, đọc BCTC & phân tích kỹ thuật | Kiến thức tài chính cơ bản, kiên nhẫn tích sản |
-| **Mức độ kiểm soát** | Tự chọn mã cổ phiếu, tự quyết định thời điểm mua bán | Ủy thác cho nhà quản lý quỹ mở hoặc chứng chỉ quỹ ETF |
-| **Giải pháp DSC đồng hành** | eKYC 3 phút, App DSC Trading & Môi giới 1:1 | Tư vấn chiến lược phân bổ tài sản từ chuyên gia DSC |
+1. Nhập thông tin và xác thực OTP.
+2. Chụp CCCD.
+3. Xác thực khuôn mặt.
+4. Ký hợp đồng điện tử.
 
-Nếu bạn chỉ có vài giờ mỗi tháng, đi đường bị động qua chứng chỉ quỹ ETF là lựa chọn hợp lý. Chọn chủ động khi bạn sẵn sàng dành thời gian đọc báo cáo doanh nghiệp mỗi quý. Hai cách không loại trừ nhau.
+Sau khi ký hợp đồng, tài khoản sẽ được kích hoạt ngay. Mỗi tài khoản gồm 2 tiểu khoản: tiểu khoản giao dịch thông thường và tiểu khoản ký quỹ (margin). Người mới chỉ nên dùng tiểu khoản không vay ký quỹ, vì khoản lỗ tối đa luôn gói gọn trong đúng số vốn bạn đã nạp.
 
-## Chơi chứng khoán như thế nào? 4 bước cho người mới
+### Bước 2: Nạp tiền vào tài khoản
 
-Cách chơi chứng khoán online năm 2026 gói gọn trong 4 bước dưới đây, làm hoàn toàn trên điện thoại.
+Bạn nạp tiền bằng cách chuyển khoản từ ngân hàng chính chủ theo 1 trong 2 hình thức:
 
-### Bước 1: Mở tài khoản chứng khoán eKYC trong 3 phút
+- **Chuyển tới số tài khoản định danh**: mỗi công ty chứng khoán cấp một mã định danh tại ngân hàng đối tác. Bạn ghép mã đó với số tài khoản chứng khoán của mình để chuyển, tiền thường vào trong vài phút.
+- **Chuyển tới tài khoản chung của công ty chứng khoán**: phần nội dung cần ghi đúng số tài khoản chứng khoán và họ tên. Nếu ghi sai, tiền sẽ về chậm vì bộ phận vận hành phải đối soát thủ công.
 
-Bạn cần một tài khoản chứng khoán cá nhân tại công ty chứng khoán được UBCKNN cấp phép. Chứng khoán DSC mở tài khoản trực tuyến miễn phí qua eKYC. Quá trình mất 3 phút với CCCD gắn chip, ảnh khuôn mặt và mã OTP.
+Cách ghép số tài khoản định danh luôn có sẵn trong mục hướng dẫn nạp tiền trên app. Lần đầu nạp, bạn nên chuyển thử 100.000 VNĐ trước để chắc chắn tiền vào đúng tiểu khoản rồi mới chuyển khoản lớn.
 
-![Mở tài khoản chứng khoán](https://extgw.dsc.com.vn/eback/uploads/mo_tai_khoan_chung_khoan_63665e6c9e.jfif)
+Đừng quên nạp đủ tiền mua cổ phiếu cộng thêm phí giao dịch. Chẳng hạn, mua 10 triệu VNĐ cổ phiếu với phí 0,1% thì trong tài khoản cần có ít nhất 10.010.000 VNĐ.
 
-Mở tài khoản chứng khoán
+### Bước 3: Chọn cổ phiếu hoặc ETF đầu tiên
 
-Bạn có thể xem bài hướng dẫn [**cách mở tài khoản chứng khoán**](https://www.dsc.com.vn/kien-thuc/cach-mo-tai-khoan-chung-khoan) để nắm rõ từng thao tác.
-Hoặc bạn truy cập trực tiếp trang [**mở tài khoản chứng khoán**](https://www.dsc.com.vn/mo-tai-khoan) chính thức của DSC.
+[Số vốn tối thiểu để đầu tư chứng khoán](https://www.dsc.com.vn/kien-thuc/dau-tu-chung-khoan-can-bao-nhieu-tien) phụ thuộc vào thị giá cổ phiếu bạn chọn. Theo giá đóng cửa ngày 30/11/2026, một lô chẵn HPG (100 cổ phiếu) cần 20.050 đồng × 100 = 2.005.000 VNĐ. Cùng ngày, một lô VCB cần 49.700 đồng × 100 = 4.970.000 VNĐ.
 
-### Tiêu chí chọn công ty chứng khoán cho F0
+Nếu vốn ít hơn mức đó, bạn vẫn mua được theo lô lẻ, ví dụ 20 cổ phiếu HPG với 401.000 VNĐ. Tuy vậy, lô lẻ khớp chậm hơn lô chẵn. Ít người giao dịch lô lẻ.
 
-Công ty chứng khoán chia thành nhiều nhóm: thị phần lớn, trực thuộc ngân hàng, công nghệ phí 0 đồng và ngân hàng đầu tư như DSC. Thay vì so tên, hãy kiểm từng công ty bằng 5 câu hỏi dưới đây.
+Với mã cổ phiếu đầu tiên, bạn nên lọc theo 4 tiêu chí đo được:
 
-| Tiêu chí | Câu hỏi cần kiểm tra | Câu trả lời tại DSC |
-| :--- | :--- | :--- |
-| **Pháp lý** | Công ty có giấy phép của UBCKNN không? | Công ty Cổ phần Chứng khoán DSC được UBCKNN cấp phép |
-| **Phí giao dịch** | Phí mỗi lệnh bao nhiêu %, có phí ẩn không? | Từ 0,1% giá trị lệnh |
-| **Người hỗ trợ** | Có người để hỏi trước khi đặt lệnh không? | Môi giới 1:1, mỗi khách hàng một chuyên gia |
-| **Mở tài khoản** | Có mở online được không, mất bao lâu? | eKYC 3 phút qua App DSC Trading |
-| **Nạp rút tiền** | Tiền nạp vào mất bao lâu? | Mã định danh 963369 qua BIDV, ghi nhận sau vài giây |
+- **Thuộc rổ VN30**: 30 cổ phiếu có vốn hóa và thanh khoản lớn nhất sàn HOSE.
+- **Thanh khoản cao**: khối lượng khớp bình quân trên 1 triệu cổ phiếu mỗi phiên để dễ mua bán khi cần.
+- **Lãi đều**: doanh nghiệp có lợi nhuận dương 3 năm liên tiếp.
+- **Định giá hợp lý**: chỉ số P/E (giá cổ phiếu chia lợi nhuận trên mỗi cổ phiếu) không cao bất thường so với các doanh nghiệp cùng ngành.
 
-So sánh chi tiết từng công ty nằm ở bài [**nên mở tài khoản chứng khoán ở đâu**](https://www.dsc.com.vn/kien-thuc/nen-mo-tai-khoan-chung-khoan-o-dau). Bạn cũng có thể kiểm tra [**mở tài khoản chứng khoán có mất phí không**](https://www.dsc.com.vn/kien-thuc/mo-tai-khoan-chung-khoan-co-mat-phi-khong-can-bao-nhieu-tien) và [**mở tài khoản chứng khoán online có an toàn không**](https://www.dsc.com.vn/kien-thuc/mo-tai-khoan-chung-khoan-online-co-an-toan-khong) trước khi đăng ký.
+Bạn nên tránh các mã giá vài nghìn đồng vì khó bán khi thị trường quay đầu, và cũng đừng mua theo lời hô hào trong hội nhóm. Các tiêu chí trên chỉ giúp bạn tự lọc cổ phiếu, không phải khuyến nghị mua mã cụ thể.
 
-### Bước 2: Nạp vốn đầu tư nhanh qua định danh BIDV
+Nếu vốn dưới 5 triệu VNĐ, bạn có thể mua ETF niêm yết mô phỏng VN30 thay vì chọn từng mã lẻ. Chỉ một lệnh ETF đã giúp bạn nắm giữ cả rổ 30 doanh nghiệp lớn, nhờ đó một mã giảm mạnh cũng ít làm biến động tổng tài sản.
 
-Để bắt đầu mua cổ phiếu, bạn cần nạp tiền vào tài khoản chứng khoán vừa tạo. DSC liên kết trực tiếp với BIDV để cung cấp giải pháp nạp tiền nhanh 24/7 thông qua mã định danh 963369.
+### Bước 4: Đặt lệnh mua LO trong giờ giao dịch
 
-Bạn chuyển tiền vào số tài khoản thụ hưởng: **963369** + **6 số cuối số tài khoản** + **số đuôi tiểu khoản**.
+Lệnh LO (lệnh giới hạn) cho phép bạn mua tại mức giá đã chọn hoặc mức giá tốt hơn. Đây là loại lệnh phù hợp cho lệnh đầu tiên vì bạn biết chắc số tiền tối đa phải chi cho lệnh đó.
 
-* **Tiểu khoản đuôi 1**: Giao dịch thường (không dùng đòn bẩy margin).
-* **Tiểu khoản đuôi 6**: Giao dịch ký quỹ (Margin).
+Lệnh chỉ khớp trong khung giờ giao dịch của sàn. Tại HOSE, lịch phiên chia thành 4 khung giờ:
 
-Ví dụ: Với tài khoản 024C123456, bạn chuyển vào số **9633691234561** để hệ thống tự động ghi nhận tiền sau vài giây.
+| Khung giờ | Phiên | Ý nghĩa |
+|---|---|---|
+| 9h00–9h15 | ATO (khớp lệnh định kỳ mở cửa) | Xác định giá mở cửa |
+| 9h15–11h30 | Khớp lệnh liên tục buổi sáng | Lệnh khớp ngay khi có giá phù hợp |
+| 13h00–14h30 | Khớp lệnh liên tục buổi chiều | Như buổi sáng |
+| 14h30–14h45 | ATC (khớp lệnh định kỳ đóng cửa) | Xác định giá đóng cửa |
 
-### Bước 3: Chọn cổ phiếu đầu tiên theo 4 tiêu chí
+Thao tác [mua cổ phiếu online](https://www.dsc.com.vn/kien-thuc/cach-mua-co-phieu-online-cho-nguoi-moi-bat-dau) bằng lệnh LO trên app gồm 4 bước:
 
-Đây là bước người mới mất nhiều thời gian nhất. Một bộ lọc 4 tiêu chí giúp bạn loại bớt phần lớn mã rủi ro trước khi xem kỹ.
+1. Chọn mã cổ phiếu, ví dụ HPG.
+2. Nhập mức giá, giả sử 20.900 đồng, nằm trong biên độ ±7% so với giá tham chiếu.
+3. Nhập khối lượng là bội số của 100, ví dụ 100 cổ phiếu.
+4. Xác nhận bằng OTP rồi kiểm tra trạng thái trong sổ lệnh.
 
-* **Doanh nghiệp đầu ngành**: Ưu tiên công ty dẫn đầu ngành, có lợi thế cạnh tranh lâu năm như FPT, VCB, HPG.
-* **Lợi nhuận tăng đều**: Lợi nhuận sau thuế tăng trên 15%/năm trong 3 năm liên tiếp.
-* **ROE trên 15%**: ROE là lợi nhuận doanh nghiệp tạo ra trên mỗi đồng vốn của cổ đông. Mức trên 15% ổn định nhiều năm là dấu hiệu dùng vốn hiệu quả.
-* **Thời điểm mua an toàn**: Giá đi ngang tích lũy và nằm trên đường MA20, tức đường giá trung bình của 20 phiên gần nhất.
+<img style="aspect-ratio:800/500;" src="knowledge/3-seo/content/images/cach-choi-chung-khoan-dat-lenh-lo.jpg" alt="4 thao tác đặt lệnh mua LO trên app chứng khoán" width="800" height="500">
 
-Bạn nên kết hợp với phương pháp [**phân tích kỹ thuật**](https://www.dsc.com.vn/kien-thuc/phan-tich-ky-thuat-la-gi) để xác định điểm mua tối ưu.
-Đồng thời, bạn xem thêm bài hướng dẫn [**cách mua cổ phiếu**](https://www.dsc.com.vn/kien-thuc/cach-mua-co-phieu-online-cho-nguoi-moi-bat-dau) trực tuyến cho người mới.
+Lệnh LO chưa chắc khớp ngay: nếu giá thị trường cao hơn mức bạn đặt, lệnh nằm chờ qua các phiên trong ngày. Lệnh chưa khớp tự hủy cuối ngày. Trong phiên khớp lệnh liên tục, bạn có thể sửa giá hoặc hủy lệnh trước khi khớp, còn ở phiên ATO và ATC thì không hủy được.
 
-### Bước 4: Đặt lệnh mua cổ phiếu trên App DSC Trading
+[Lệnh ATO và ATC](https://www.dsc.com.vn/kien-thuc/lenh-ato-atc-lo-mp-la-gi) chỉ dùng trong 15 phút mở cửa và đóng cửa, khớp theo mức giá chung của toàn phiên. Người mới nên tránh hai loại lệnh này vì không biết trước giá khớp cuối cùng.
 
-Sau khi nạp tiền, bạn mở App DSC Trading và chọn mã cổ phiếu cần mua. Tiếp theo, chọn loại lệnh, nhập giá cùng khối lượng rồi xác thực bằng mã OTP.
+Khi đã có tài khoản và nạp tiền vào tiểu khoản giao dịch thông thường, bạn có thể đặt lệnh LO đầu tiên ngay ở phiên kế tiếp:
 
-**Quy định lô giao dịch và 4 loại lệnh cơ bản:**
-
-* **Lô giao dịch**: HOSE và HNX áp dụng lô chẵn 100 cổ phiếu. HPG đóng cửa phiên 16/10/2026 ở 20.850 VNĐ, nên 1 lô cần khoảng 2,1 triệu VNĐ chưa tính phí.
-* **Lô lẻ**: Chưa đủ tiền mua 100 cổ phiếu, bạn đặt lô lẻ từ 1 đến 99 cổ phiếu theo [**quy định lô chẵn lô lẻ**](https://www.dsc.com.vn/kien-thuc/huong-dan-giao-dich-lo-chan-lo-le).
-* **Lệnh giới hạn (LO)**: Bạn tự đặt mức giá mua hoặc bán. Lệnh chỉ khớp khi giá thị trường chạm mức đó.
-* **Lệnh thị trường (MP)**: Lệnh khớp ngay tại mức giá tốt nhất đang có trên bảng điện.
-* **Lệnh ATO và ATC**: Lệnh mua bán tại giá khớp của phiên mở cửa (ATO) hoặc đóng cửa (ATC).
-
-Bạn có thể xem chi tiết [**cách chơi chứng khoán trên điện thoại**](https://www.dsc.com.vn/kien-thuc/dau-tu-chung-khoan-tren-dien-thoai-huong-dan-chi-tiet) để thao tác dễ dàng.
-Khi cần chốt lời, hãy làm theo bài hướng dẫn [**bán cổ phiếu**](https://www.dsc.com.vn/kien-thuc/cach-ban-co-phieu-cho-nguoi-moi) để rút tiền về ngân hàng.
-
-Không cần biết hết mới bắt đầu. Khi mở tài khoản tại DSC, bạn có chuyên gia Môi giới 1:1 để hỏi trước lệnh mua đầu tiên, còn eKYC chỉ mất 3 phút trên App DSC Trading.
-
-<div style="background: linear-gradient(135deg, #0D1B2A 0%, #0A3D2E 100%); border-radius: 12px; padding: 30px; margin: 30px 0; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 10px 30px rgba(13, 27, 42, 0.25); position: relative; overflow: hidden; color: #ffffff; gap: 20px; flex-wrap: wrap;">
-  <div aria-hidden="true" style="position: absolute; top: -50%; right: -20%; width: 300px; height: 300px; background: radial-gradient(circle, rgba(43, 232, 65, 0.18) 0%, rgba(43, 232, 65, 0) 70%); border-radius: 50%;"></div>
+<div style="background: linear-gradient(135deg, #272D2B 0%, #1D4130 100%); border-radius: 12px; padding: 30px; margin: 30px 0; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 10px 30px rgba(39, 45, 43, 0.25); position: relative; overflow: hidden; color: #ffffff; gap: 20px; flex-wrap: wrap;">
+  <div aria-hidden="true" style="position: absolute; top: -50%; right: -20%; width: 300px; height: 300px; background: radial-gradient(circle, rgba(42, 208, 61, 0.20) 0%, rgba(42, 208, 61, 0) 70%); border-radius: 50%;"></div>
   <div style="flex: 1 1 260px; position: relative; z-index: 1;">
-    <p style="font-size: 22px; line-height: 1.35; margin: 0 0 10px 0; font-weight: 700; color: #ffffff;">Mở tài khoản chứng khoán DSC chỉ với CCCD gắn chip</p>
-    <p style="font-size: 15px; line-height: 1.5; margin: 0; color: #E8F8F2;">eKYC 3 phút, 100% online • Miễn phí mở tài khoản • Phí giao dịch từ 0,1%</p>
+    <p style="font-size: 22px; line-height: 1.35; margin: 0 0 10px 0; font-weight: 700; color: #ffffff;">Mở tài khoản để đặt lệnh cổ phiếu đầu tiên</p>
+    <p style="font-size: 15px; line-height: 1.5; margin: 0; color: #8CFFCC;">eKYC 3 phút trên App DSC Trading · Phí giao dịch từ 0,1% · Nạp tiền qua mã định danh 963369</p>
   </div>
-  <a href="https://www.dsc.com.vn/mo-tai-khoan" style="background: #2BE841; color: #0D1B2A; padding: 14px 32px; border-radius: 30px; text-decoration: none; font-weight: 700; font-size: 16px; display: inline-block; position: relative; z-index: 1;">Mở tài khoản — 3 phút</a>
+  <a href="https://www.dsc.com.vn/mo-tai-khoan" style="background: #2AD03D; color: #272D2B; padding: 14px 32px; border-radius: 30px; text-decoration: none; font-weight: 700; font-size: 16px; display: inline-block; position: relative; z-index: 1;">Mở tài khoản miễn phí</a>
 </div>
 
-## Các quy định giao dịch cốt lõi F0 bắt buộc phải biết
+### Bước 5: Theo dõi, nắm giữ và bán theo kế hoạch
 
-Ba quy định dưới đây chi phối mọi lệnh bạn đặt. Nắm chắc chúng, bạn tránh được phần lớn lỗi đặt lệnh của tuần đầu.
+Cổ phiếu mua hôm nay chưa thể bán ngay trong ngày. Theo chu kỳ T+2, cổ phiếu mua thứ Hai sẽ về tài khoản lúc 13h thứ Tư. Tiền bán về sau 2 ngày làm việc:
 
-![Các kiến thức đầu tư chứng khoán quan trọng](https://extgw.dsc.com.vn/eback/uploads/cach_choi_chung_khoan_9aa6b03150.jpg)
+| Việc | Ngày đặt lệnh | Cổ phiếu hoặc tiền về |
+|---|---|---|
+| Mua 100 HPG | Thứ Hai | 13h thứ Tư, bán được từ lúc này |
+| Bán 100 HPG | Thứ Tư | Thứ Sáu, rút được về ngân hàng |
+| Mua thứ Năm | Thứ Năm | 13h thứ Hai tuần sau (bỏ qua thứ Bảy, Chủ nhật) |
 
-Các kiến thức đầu tư chứng khoán quan trọng
+Nếu cần tiền sớm hơn lịch về, bạn có thể dùng tính năng ứng trước tiền bán trên app và trả phí theo biểu phí công bố. Thị trường Việt Nam hiện chưa cho phép mua và bán cùng một mã trong ngày. Cổ phiếu mới mua phải chờ đủ 2 ngày làm việc mới bán được.
 
-### Thời gian giao dịch và biên độ dao động 3 sàn
+Trước khi bấm nút mua, bạn hãy ghi sẵn 2 mốc giá: chốt lời và cắt lỗ. Chẳng hạn, mua HPG ở giá 20.900 đồng thì đặt chốt lời 23.000 đồng (+10%) và cắt lỗ 19.400 đồng (−7%). Cuối mỗi phiên, bạn kiểm tra giá và đặt lệnh bán khi giá chạm một trong hai ngưỡng.
 
-Thị trường chứng khoán Việt Nam mở cửa từ thứ Hai đến thứ Sáu, trừ ngày nghỉ lễ Tết.
+Mức cắt lỗ chỉ là kế hoạch dự phòng, không phải cam kết chắc chắn. Giá giảm qua ngưỡng cắt lỗ trước 13h ngày T+2 thì bạn chưa bán được ngay. Khi cổ phiếu giảm sàn có thể không có người mua, khoản lỗ thực tế sẽ lớn hơn 7%.
 
-Dưới đây là bảng thông số giao dịch quy chuẩn của ba sàn:
+## Chi phí một lần mua bán cổ phiếu và mức giá hòa vốn
 
-| Sàn giao dịch | Biên độ dao động | Mở cửa (ATO) | Khớp lệnh liên tục | Đóng cửa (ATC) |
-| :--- | :--- | :--- | :--- | :--- |
-| **HOSE** | +/- 7% | 09:00 - 09:15 | 09:15 - 11:30 & 13:00 - 14:30 | 14:30 - 14:45 |
-| **HNX** | +/- 10% | Không áp dụng | 09:00 - 11:30 & 13:00 - 14:30 | 14:30 - 14:45 |
-| **UPCoM** | +/- 15% | Không áp dụng | 09:00 - 11:30 & 13:00 - 15:00 | Không áp dụng |
+Với mức phí 0,1% mỗi chiều, một lần mua rồi bán 10 triệu VNĐ cổ phiếu tốn tổng cộng 30.000 VNĐ, gồm phí hai chiều và thuế bán. Như vậy, giá cổ phiếu cần tăng tối thiểu 0,3% thì bạn mới bắt đầu hòa vốn. Khoản chi phí này chia làm 2 phần:
 
-Để chuẩn bị cho phiên giao dịch, bạn nên tra cụ thể [**giờ giao dịch chứng khoán**](https://www.dsc.com.vn/kien-thuc/gio-giao-dich-chung-khoan-viet-nam) theo quy định của các sàn.
-Ngoài ra, bạn có thể tham khảo mức [**phí giao dịch chứng khoán**](https://www.dsc.com.vn/kien-thuc/phi-giao-dich-chung-khoan) để tính chi phí vốn chính xác.
+- **Phí 2 chiều**: [phí giao dịch chứng khoán](https://www.dsc.com.vn/kien-thuc/phi-giao-dich-chung-khoan) thu ở cả chiều mua lẫn chiều bán, tại DSC hiện từ 0,1% giá trị lệnh theo biểu phí tháng 11/2026.
+- **Thuế thu nhập cá nhân**: 0,1% trên giá trị bán, chỉ thu khi bạn đặt lệnh bán khớp.
 
-### Cách đọc 3 loại giá trên bảng điện tử
+Mức thuế này được quy định tại Điều 54 [Nghị định 253/2026/NĐ-CP](https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/16/469959-1784171413_v1_1784174315_signed.pdf), có hiệu lực từ ngày 01/7/2026.
 
-Khi quan sát bảng giá, bạn cần phân biệt rõ ba mức giá cơ bản hiển thị:
-* **Giá tham chiếu (Màu vàng)**: Mức giá đóng cửa của ngày giao dịch gần nhất trước đó (đối với HOSE và HNX). Mức giá này dùng làm cơ sở tính giá trần và giá sàn.
-* **Giá trần (Màu tím)**: Mức giá cao nhất bạn có thể đặt mua hoặc bán trong ngày giao dịch.
-* **Giá sàn (Màu xanh lam)**: Mức giá thấp nhất bạn có thể đặt mua hoặc bán trong ngày giao dịch.
+Thuế tính trực tiếp trên giá trị bán từng lần, kể cả khi bạn đang bán lỗ. Công ty chứng khoán khấu trừ tự động trước khi trả tiền nên bạn không cần tự kê khai. Ví dụ, mua 10 triệu VNĐ rồi bán lỗ còn 9 triệu VNĐ, bạn vẫn nộp 9.000 VNĐ thuế.
 
-Để làm chủ các thao tác đặt lệnh phức tạp, bạn hãy tìm hiểu thêm về [**lệnh giới hạn và lệnh thị trường**](https://www.dsc.com.vn/kien-thuc/lenh-ato-atc-lo-mp-la-gi) hiển thị trên bảng điện.
+| Khoản | Cách tính | Lệnh 10 triệu VNĐ |
+|---|---|---|
+| Phí mua | 0,1% × giá trị mua | 10.000 VNĐ |
+| Phí bán | 0,1% × giá trị bán | 10.000 VNĐ |
+| Thuế bán | 0,1% × giá trị bán | 10.000 VNĐ |
+| **Tổng một lần mua và bán** | **0,3%** | **30.000 VNĐ** |
 
-### Chu kỳ thanh toán T+2: khi nào cổ phiếu và tiền về tài khoản
+<img style="aspect-ratio:800/500;" src="knowledge/3-seo/content/images/cach-choi-chung-khoan-chi-phi-hoa-von.jpg" alt="Chi phí một lần mua bán cổ phiếu 10 triệu VNĐ và mức giá hòa vốn 0,3%" width="800" height="500">
 
-Việt Nam áp dụng chu kỳ thanh toán T+2 cho cổ phiếu. Ngày T là ngày lệnh khớp, cổ phiếu về tài khoản vào trưa ngày làm việc thứ hai sau đó.
+Con số 0,3% nhìn qua rất nhỏ cho một lệnh, nhưng lại cộng dồn rất nhanh nếu bạn giao dịch liên tục. Giả sử với 10 triệu VNĐ vốn ban đầu, bạn mua bán 5 lần mỗi tháng.
 
-Ví dụ: Bạn mua HPG khớp lệnh sáng thứ Hai (ngày T). Cổ phiếu về tài khoản trước phiên chiều thứ Tư (ngày T+2), và bạn đặt lệnh bán được ngay trong phiên chiều đó.
+Năm lượt giao dịch đó tốn 150.000 VNĐ, tương đương 1,5% vốn mỗi tháng. Cả năm mất 18% vốn. Bạn trả khoản phí và thuế này trước cả khi tính lời hay lỗ.
 
-![Quy trình chu kỳ thanh toán T+2 cho nhà đầu tư mới](../images/cach-dau-tu-chung-khoan-cho-nguoi-moi-bat-dau-chu-ky-t15.jpg)
+## Chiến lược chơi chứng khoán cho người mới
 
-Chiều ngược lại cũng theo T+2. Tiền bán cổ phiếu về tài khoản sau 2 ngày làm việc, nhưng bạn có thể ứng trước tiền bán trên App DSC Trading để dùng ngay. Khoản [**phí lưu ký chứng khoán**](https://www.dsc.com.vn/kien-thuc/phi-luu-ky-chung-khoan-la-gi) được khấu trừ tự động theo tháng.
+Người mới nên ưu tiên chiến lược tích lũy định kỳ: đều đặn mỗi tháng trích một số tiền cố định để mua ETF niêm yết hoặc cổ phiếu lớn. Đây là phương pháp đầu tư phù hợp với người mới. Cách này đỡ tốn công theo dõi bảng giá và giữ chi phí thấp nhất trong 3 chiến lược phổ biến:
 
-## 3 sai lầm khiến người mới chơi chứng khoán mất tiền
+| Chiến lược | Cách làm | Thời gian nắm giữ | Phí và thuế (phí 0,1% mỗi chiều) |
+|---|---|---|---|
+| Tích lũy định kỳ (trung bình giá) | Mua thêm một số tiền cố định mỗi tháng | Nhiều năm | 0,1% mỗi lần mua, chưa bán thì chưa có thuế |
+| Nắm giữ dài hạn | Mua cổ phiếu doanh nghiệp lãi đều, giữ theo kết quả kinh doanh | Từ 1 năm | 0,3% mỗi lần mua và bán |
+| Giao dịch ngắn hạn (lướt sóng) | Mua bán theo biến động giá | Vài ngày đến vài tuần | 18% vốn mỗi năm nếu mua bán 5 lần mỗi tháng |
 
-Ba sai lầm dưới đây lặp lại ở gần như mọi chu kỳ thị trường. Tin tức tháng 10/2026 cho thấy chúng vẫn đang xảy ra.
+Ví dụ, mỗi tháng trích 2 triệu VNĐ. Sau 12 tháng, bạn đã giải ngân 24 triệu VNĐ vào 4 mã cổ phiếu hoặc một ETF. Nhờ mua rải đều cả lúc giá cao lẫn lúc giá thấp, giá vốn bình quân của bạn ít bị phụ thuộc vào một thời điểm mua đúng hay sai.
 
-* **Làm theo tin trên mạng xã hội hoặc AI**: Ngày 15/10/2026, UBCKNN xử phạt một TikToker đăng tin sai về cho vay ký quỹ. Cùng ngày, VnExpress đưa tin nhiều người thua lỗ vì đặt lệnh theo gợi ý của AI.
-* **Mua đuổi khi thị trường hưng phấn**: VN-Index chạm đỉnh 1.928 điểm ngày 18/05/2026, lúc rất nhiều người mới vào thị trường. Đến 15/10/2026, chỉ số rơi dưới 1.700 điểm, thấp hơn đỉnh khoảng 11,8%.
-* **Vay ký quỹ khi chưa có kinh nghiệm**: Vay 1 đồng trên 1 đồng vốn, cổ phiếu giảm 25% là bạn mất một nửa vốn gốc. Đọc kỹ [**call margin là gì**](https://www.dsc.com.vn/kien-thuc/call-margin-la-gi-lam-gi-khi-bi-call-margin) trước khi dùng tiểu khoản đuôi 6.
+Giao dịch ngắn hạn chỉ nên thử khi bạn đã có 6–12 tháng kinh nghiệm trên sàn. Lúc đó, bạn mới quen đọc biểu đồ giá và giữ được bình tĩnh khi cổ phiếu bất ngờ giảm sàn.
 
-Điểm chung của cả ba là quyết định không dựa trên dữ liệu của chính bạn. Bốn nguyên tắc dưới đây sinh ra để chặn đúng những tình huống đó.
+Dù chọn hướng đi nào, bạn vẫn cần chia nhỏ rủi ro: không dồn quá 30% vốn vào một mã, tức danh mục có tối thiểu 4 mã. Với vốn 10 triệu VNĐ, mỗi mã chỉ nên giữ tối đa 3 triệu VNĐ; nếu vốn ít hơn, bạn hãy gom qua ETF niêm yết.
 
-## 4 nguyên tắc giữ vốn cho người mới chơi chứng khoán
+## Vay margin và hai sai lầm khác làm người mới mất vốn
 
-Người mới không cần thắng nhiều. Cần sống sót đủ lâu để học.
+Sai lầm đắt giá nhất của người mới là dùng đòn bẩy margin khi chưa có kinh nghiệm. Vay tỷ lệ 1:1 với lãi tối đa 13,5%/năm trong 3 tháng mà cổ phiếu giảm 20%, bạn sẽ mất 43% vốn tự có, chưa kể phí và thuế.
 
-![Các kỹ năng quan trọng trong đầu tư chứng khoán](https://extgw.dsc.com.vn/eback/uploads/kiem_soat_tam_ly_khi_dau_tu_chung_khoan_0aa55d5916.jpg)
+### Vay margin khi chưa có kinh nghiệm
 
-Các kỹ năng quan trọng trong đầu tư chứng khoán
+[Margin](https://www.dsc.com.vn/kien-thuc/margin-la-gi) là khoản tiền công ty chứng khoán cho bạn vay thêm để mua cổ phiếu, lấy chính số cổ phiếu đó làm tài sản đảm bảo. Đòn bẩy này khuếch đại cả phần lãi lẫn phần lỗ.
 
-### 1. Bắt đầu trải nghiệm với số vốn nhỏ
+Chẳng hạn, bạn có 50 triệu VNĐ, vay thêm 50 triệu VNĐ với lãi suất 13,5%/năm (mức trần trong khung 10–13,5%/năm tại DSC tháng 11/2026) và giữ trong 3 tháng. Tiền lãi vay lúc này là 50 triệu × 13,5% × 3/12 ≈ 1,69 triệu VNĐ. Hai kịch bản giá dưới đây chưa tính phí và thuế:
 
-Nhiều [**nhà đầu tư F0**](https://www.dsc.com.vn/kien-thuc/nha-dau-tu-f0-la-gi) giải ngân toàn bộ tiền tiết kiệm ngay tuần đầu tiên. Đó là cách nhanh nhất để lỗ lớn khi chưa quen nhịp thị trường. Hãy bắt đầu với 2–5 triệu VNĐ, đủ mua 1 lô cổ phiếu vốn hóa lớn.
+| Kịch bản sau 3 tháng | Không vay (50 triệu) | Vay margin 1:1 (100 triệu) |
+|---|---|---|
+| Cổ phiếu tăng 20% | Còn 60 triệu, lãi 20% | Còn 68,31 triệu sau khi trả nợ, lãi 37% |
+| Cổ phiếu giảm 20% | Còn 40 triệu, lỗ 20% | Còn 28,31 triệu sau khi trả nợ, lỗ 43% |
 
-Bạn nên tham khảo bài viết về [**đầu tư chứng khoán với vốn nhỏ**](https://www.dsc.com.vn/kien-thuc/cach-dau-tu-chung-khoan-voi-so-von-nho) để tích lũy kinh nghiệm thực chiến an toàn.
+<img style="aspect-ratio:800/500;" src="knowledge/3-seo/content/images/cach-choi-chung-khoan-margin-2-chieu.jpg" alt="Vay margin 1:1 khuếch đại cả lãi và lỗ khi chơi chứng khoán" width="800" height="500">
 
-### 2. Đa dạng hóa danh mục (Không bỏ trứng vào một giỏ)
+Thực tế khi giá giảm còn khắc nghiệt hơn bảng trên. Khi giá trị tài sản đảm bảo tụt xuống dưới tỷ lệ quy định, công ty chứng khoán sẽ gọi ký quỹ bổ sung, yêu cầu bạn nộp thêm tiền. Nếu bạn không nộp kịp, cổ phiếu sẽ bị bán giải chấp ở vùng giá thấp để thu hồi nợ.
 
-Không dồn toàn bộ tiền vào một mã hay một ngành. Với 50 triệu VNĐ, bạn có thể chia cho 3–5 mã thuộc các ngành khác nhau như Ngân hàng, Thép, Công nghệ. Một mã giảm sâu khi đó chỉ ảnh hưởng một phần danh sách cổ phiếu đang nắm giữ.
+Tránh vay margin 6 tháng đầu.
 
-Bạn có thể nghiên cứu thêm [**các chiến lược đầu tư chứng khoán**](https://www.dsc.com.vn/kien-thuc/cac-chien-luoc-dau-tu-chung-khoan-pho-bien-tren-thi-truong) để biết cách phân bổ tỷ trọng vốn hợp lý nhất.
+### Giao dịch theo thông tin không chính thống
 
-### 3. Tuân thủ kỷ luật cắt lỗ từ 7% đến 10%
+Thông tin không chính thống là những lời đồn đoán trong hội nhóm, mạng xã hội mà không có văn bản từ doanh nghiệp hay sở giao dịch. Những mã được hô hào thường chỉ tăng nhờ dòng tiền đầu cơ, rồi giảm sàn liên tiếp khi dòng tiền rút đi. Trên sàn HOSE, chỉ 3 phiên giảm sàn liên tiếp đã làm mất khoảng 20% giá trị.
 
-Ai cũng có lúc đoán sai xu hướng giá. Bán cắt lỗ khi giá xuống 7–10% so với giá mua giúp bạn giữ phần lớn vốn cho lần sau. Lỗ 10% chỉ cần lãi 11% để hòa vốn, còn lỗ 50% cần lãi 100%.
+Trước khi đặt lệnh theo bất kỳ tin nào, bạn hãy đối chiếu công bố thông tin trên website doanh nghiệp hoặc trang chủ HOSE, HNX. Ngay cả khi tin tức là thật, bạn cũng không nên dồn quá 30% vốn vào một mã duy nhất.
 
-![Kỷ luật cắt lỗ 7-10% quản trị rủi ro chứng khoán](../images/cach-dau-tu-chung-khoan-cho-nguoi-moi-bat-dau-cat-lo.jpg)
+### Không cắt lỗ theo mức đã đặt
 
-Kỷ luật cắt lỗ giúp bảo vệ nguồn vốn để tận dụng [**hiệu ứng lãi kép**](https://www.dsc.com.vn/kien-thuc/lai-kep-trong-dau-tu-chung-khoan-la-gi-cach-tan-dung-lai-kep-de-dau-tu-sinh-loi) về dài hạn.
+Khi cổ phiếu chạm ngưỡng cắt lỗ −7% mà bạn chần chừ giữ lại chờ hồi, khoản lỗ rất dễ phình lên 20–30%. Lỗ 30% cần tăng lại 43%. Đó là lý do bạn cần ghi sẵn giá cắt lỗ ngay ở Bước 5 trước khi bấm nút mua.
 
-### 4. Đồng hành cùng chuyên gia Môi giới 1:1 của DSC
+## Bắt đầu chơi chứng khoán cùng DSC
 
-Câu hỏi khó nhất của người mới thường đến lúc 14h20, khi bảng điện đỏ và chưa biết nên bán hay giữ. Khi mở tài khoản tại DSC, bạn được kết nối với một chuyên gia [**môi giới chứng khoán**](https://www.dsc.com.vn/kien-thuc/moi-gioi-chung-khoan-la-gi-tim-hieu-nghe-nghiep-hap-dan-va-day-tiem-nang) riêng. Chuyên gia hỗ trợ bạn lọc mã, đọc biểu đồ giá và xây danh mục phù hợp với số vốn.
+Để mua cổ phiếu hay ETF niêm yết, bạn cần mở tài khoản tại một công ty chứng khoán. Phí DSC từ 0,1% mỗi chiều, theo biểu phí tháng 11/2026. DSC không đặt lệnh thay bạn và không cam kết lợi nhuận.
 
-Dịch vụ tư vấn đầu tư Môi giới 1:1 hoàn toàn miễn phí và có sẵn qua chat trên App DSC Trading.
+Bạn có thể bắt đầu giao dịch tại DSC qua 3 bước:
 
-## Các câu hỏi thường gặp về cách chơi chứng khoán (FAQs)
+1. Mở tài khoản eKYC trên App DSC Trading trong 3 phút, hoàn toàn miễn phí mở tài khoản.
+2. Nạp tiền qua số tài khoản định danh tại BIDV: mã 963369, nối với 6 số cuối tài khoản chứng khoán và đuôi tiểu khoản. Ví dụ tài khoản 024C123456, tiểu khoản thông thường, chuyển tới số 9633691234561.
+3. Gửi kế hoạch lệnh đầu tiên cho chuyên gia Môi giới 1:1: mã cổ phiếu, giá mua, giá chốt lời và giá cắt lỗ.
 
-### Chơi chứng khoán là gì?
+Hiệu quả đầu tư của người mới phụ thuộc nhiều vào kỷ luật bán đúng kế hoạch và tránh vay margin quá sớm. Tại những điểm dễ vướng nhất, chuyên gia Môi giới 1:1 sẽ đồng hành giải đáp trực tiếp cho bạn:
 
-Chơi chứng khoán là cách gọi quen thuộc của việc mua bán cổ phiếu, chứng chỉ quỹ qua công ty chứng khoán để hưởng chênh lệch giá và cổ tức. Đây là đầu tư có rủi ro, không phải trò may rủi.
+| Mốc | Câu hỏi người mới hay gặp | Môi giới 1:1 hỗ trợ |
+|---|---|---|
+| Chọn mã đầu tiên | Vốn 10 triệu nên chia mấy mã, mã nào đủ thanh khoản? | Tư vấn chọn mã và cách chia vốn theo mức lỗ bạn chấp nhận |
+| Đặt lệnh LO | Đặt giá bao nhiêu, mua lô chẵn hay lô lẻ? | Hướng dẫn sàn, lô và cách đặt lệnh trên App DSC Trading |
+| Bán và cân nhắc margin | Cắt lỗ ở mức nào, có nên vay margin với lãi 10–13,5%/năm? | Góp ý mức cắt lỗ và rủi ro danh mục trước khi bạn vay |
 
-### 1 triệu có chơi được chứng khoán không?
+Chuyên gia Môi giới 1:1 sẽ góp ý phương án trước khi bạn đặt lệnh, đặc biệt là khi bạn bắt đầu cân nhắc dùng margin.
 
-Có. Với 1 triệu VNĐ, bạn mua được lô lẻ dưới 100 cổ phiếu, hoặc trọn lô 100 cổ phiếu ở các mã giá dưới 10.000 VNĐ. Chi tiết cách phân bổ có trong bài [**1 triệu có chơi được chứng khoán không**](https://www.dsc.com.vn/kien-thuc/1-trieu-co-choi-duoc-chung-khoan-khong).
+## Câu hỏi thường gặp về cách chơi chứng khoán
 
-### Người mới nên mua cổ phiếu nào đầu tiên?
+### Cách chơi cổ phiếu cho người mới như thế nào?
 
-Người mới nên bắt đầu với cổ phiếu trong rổ VN30, doanh nghiệp đầu ngành và trả cổ tức đều đặn như FPT, VCB, HPG. Nhóm này dễ mua bán và có nhiều thông tin công bố để theo dõi.
+Cách chơi cổ phiếu cho người mới đi theo đúng 5 bước trong bài: mở tài khoản, nạp tiền, chọn mã, đặt lệnh LO và bán theo kế hoạch. Khác biệt nằm ở bước chọn mã: bạn mua từng cổ phiếu riêng lẻ theo lô 100 cổ phiếu, giá dao động tối đa ±7% mỗi phiên trên HOSE. Vì một mã giảm mạnh sẽ tác động thẳng vào tài khoản, bạn không nên dồn quá 30% vốn vào một mã.
 
-### Chơi chứng khoán trên điện thoại có an toàn không?
+### Chơi chứng khoán cần bao nhiêu tiền?
 
-Có, nếu bạn giao dịch qua app của công ty chứng khoán được UBCKNN cấp phép. App DSC Trading xác thực danh tính bằng eKYC và mã OTP khi đặt lệnh.
+Chơi chứng khoán cần khoảng 2 triệu VNĐ để mua 1 lô chẵn 100 cổ phiếu HPG theo giá đóng cửa ngày 30/11/2026. Lô lẻ mua được từ 1 cổ phiếu, chỉ vài chục nghìn VNĐ. Còn muốn chia danh mục 4 mã (mỗi mã tối đa 30%), bạn cần tối thiểu 10 triệu VNĐ hoặc dùng ETF nếu vốn mỏng hơn.
 
-### Bán cổ phiếu bao lâu thì rút được tiền?
+### Cách chơi chứng khoán trên điện thoại như thế nào?
 
-Tiền bán cổ phiếu về tài khoản sau 2 ngày làm việc theo chu kỳ T+2. Cần tiền sớm hơn, bạn dùng tính năng ứng trước tiền bán trên App DSC Trading rồi rút về ngân hàng liên kết.
+Chơi chứng khoán trên điện thoại gồm trọn 5 bước trong bài, thực hiện ngay trên app của công ty chứng khoán mà không cần đến máy tính. Từ mở tài khoản eKYC, nạp tiền, đặt lệnh đến theo dõi sổ lệnh đều gói gọn trên màn hình điện thoại. Khi [đầu tư chứng khoán trên điện thoại](https://www.dsc.com.vn/kien-thuc/dau-tu-chung-khoan-tren-dien-thoai-huong-dan-chi-tiet), bạn nhớ bật xác thực OTP hoặc sinh trắc học cho từng lệnh để bảo mật tài khoản.
 
-## Bắt đầu lệnh đầu tiên của bạn
+### Vì sao nhiều người phá sản vì chơi chứng khoán?
 
-Việc cần làm ngay là mở tài khoản và nạp trước 2–5 triệu VNĐ. Sau đó đặt lệnh LO cho một mã VN30, theo dõi trọn chu kỳ T+2 trước khi tăng vốn.
+Hai nguyên nhân phổ biến khi phá sản vì chơi chứng khoán là vay margin quá đà và dồn toàn bộ vốn vào một mã. Khi vay 1:1 với lãi tối đa 13,5%/năm, cổ phiếu chỉ cần giảm 20% trong 3 tháng là bạn đã mất 43% vốn. Nếu tài khoản bị bán giải chấp ngay vùng giá sàn, thiệt hại thực tế còn nặng nề hơn.
 
-Hãy truy cập trang [**mở tài khoản trực tuyến eKYC tại DSC**](https://www.dsc.com.vn/mo-tai-khoan) để kích hoạt tài khoản trong 3 phút. Chuyên gia Môi giới 1:1 sẽ liên hệ để cùng bạn chọn mã cho lệnh đầu tiên.
+## Kết luận
 
-<div style="background: linear-gradient(135deg, #0D1B2A 0%, #0A3D2E 100%); border-radius: 12px; padding: 30px; margin: 30px 0; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 10px 30px rgba(13, 27, 42, 0.25); position: relative; overflow: hidden; color: #ffffff; gap: 20px; flex-wrap: wrap;">
-  <div aria-hidden="true" style="position: absolute; top: -50%; right: -20%; width: 300px; height: 300px; background: radial-gradient(circle, rgba(43, 232, 65, 0.18) 0%, rgba(43, 232, 65, 0) 70%); border-radius: 50%;"></div>
-  <div style="flex: 1 1 260px; position: relative; z-index: 1;">
-    <p style="font-size: 22px; line-height: 1.35; margin: 0 0 10px 0; font-weight: 700; color: #ffffff;">Đặt lệnh đầu tiên với chuyên gia Môi giới 1:1 bên cạnh</p>
-    <p style="font-size: 15px; line-height: 1.5; margin: 0; color: #E8F8F2;">Tư vấn danh mục miễn phí • Nạp tiền qua Mã định danh 963369 • Giao dịch trên App DSC Trading</p>
-  </div>
-  <a href="https://www.dsc.com.vn/mo-tai-khoan" style="background: #2BE841; color: #0D1B2A; padding: 14px 32px; border-radius: 30px; text-decoration: none; font-weight: 700; font-size: 16px; display: inline-block; position: relative; z-index: 1;">Mở tài khoản — 3 phút</a>
+Bạn không thể đoán trước giá cổ phiếu ngày mai, nhưng chủ động tính trước được 3 con số. Đó là 0,3% chi phí mỗi lần mua bán, 2 ngày chờ T+2 và tỷ lệ lỗ khuếch đại khi vay margin. Nắm chắc ba con số này, bạn sẽ biết nên giữ cổ phiếu bao lâu và khi nào chưa nên vay thêm tiền.
+
+Trước khi đặt lệnh đầu tiên, bạn hãy chuẩn bị 3 việc sau:
+
+- **Học 5 quy định**: giờ giao dịch, lô, biên độ, T+2 và màu bảng giá.
+- **Tính vốn cho 1 lô**: lấy giá đóng cửa nhân 100 rồi cộng 0,1% phí.
+- **Đặt trước giá bán**: ghi sẵn giá chốt lời, giá cắt lỗ và không vay margin trong 6 tháng đầu.
+
+Khi đã sẵn sàng, bạn có thể [mở tài khoản chứng khoán DSC](https://www.dsc.com.vn/mo-tai-khoan) trong 3 phút, hoàn toàn online.
+
+<div style="background: linear-gradient(135deg, #272D2B 0%, #1D4130 100%); border-radius: 14px; padding: 34px 30px; margin: 36px 0; text-align: center; color: #ffffff;">
+  <p style="font-size: 23px; line-height: 1.35; margin: 0 0 12px 0; font-weight: 700; color: #ffffff;">Trao đổi kế hoạch lệnh đầu tiên với chuyên gia Môi giới 1:1</p>
+  <p style="font-size: 15px; line-height: 1.6; margin: 0 0 22px 0; color: #8CFFCC; max-width: 520px; margin-left: auto; margin-right: auto;">Mở tài khoản eKYC 3 phút, miễn phí mở và duy trì. Chuyên gia Môi giới 1:1 góp ý kế hoạch lệnh và mức cắt lỗ trước khi bạn đặt lệnh.</p>
+  <a href="https://www.dsc.com.vn/mo-tai-khoan" style="background: #2AD03D; color: #272D2B; padding: 15px 38px; border-radius: 30px; text-decoration: none; font-weight: 700; font-size: 16px; display: inline-block;">Mở tài khoản DSC</a>
 </div>
-
-> **Tuyên bố miễn trừ trách nhiệm:** Thông tin trong bài viết chỉ mang tính chất tham khảo và chia sẻ kiến thức. Chứng khoán DSC không chịu trách nhiệm đối với bất kỳ kết quả giao dịch nào của bạn từ việc tham khảo bài viết. Đầu tư chứng khoán luôn có rủi ro đi kèm, bạn cần tìm hiểu kỹ trước khi ra quyết định giải ngân vốn.

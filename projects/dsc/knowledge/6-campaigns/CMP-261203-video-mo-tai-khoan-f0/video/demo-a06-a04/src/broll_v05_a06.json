@@ -4,7 +4,7 @@
   {
    "file": "phone_coffee.mp4",
    "in": 2.0,
-   "dur": 3.8,
+   "dur": 3.55,
    "cx": 0.64,
    "speed": 1.0,
    "hold": true
@@ -20,7 +20,7 @@
   {
    "file": "learn_laptop.mp4",
    "in": 0.4,
-   "dur": 4.999,
+   "dur": 4.75,
    "cx": 0.3,
    "speed": 1.0,
    "hold": true
@@ -28,7 +28,7 @@
   {
    "file": "phone_hands.mp4",
    "in": 0.5,
-   "dur": 4.5,
+   "dur": 4.749,
    "cx": 0.7,
    "speed": 1.0,
    "hold": true,
@@ -53,7 +53,7 @@
   {
    "file": "phone_coffee.mp4",
    "in": 9.0,
-   "dur": 4.165,
+   "dur": 4.02,
    "cx": 0.64,
    "speed": 1.0,
    "hold": true,

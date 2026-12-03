@@ -1,0 +1,1020 @@
+{
+  "ok": true,
+  "issues": [
+    "Network ngoài scene: http://gc.kes.v2.scr.kaspersky-labs.com/7EA5E9BB-55E1-4C31-9C21-4943DDFED2E4/main.js?attr=Ypvhkct7v4JTmYqx92hK3ud_4KeAiPYmrFP7g1uUG6igRbF9comM8Xzi-1K8rtyb"
+  ],
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "20.000000"
+    }
+  },
+  "loudness": {
+    "lufs": -14.42,
+    "truePeak": -1.35,
+    "lra": 3.7
+  },
+  "samples": [
+    {
+      "time": 0.6,
+      "text": [
+        {
+          "text": "Đầu tư không phải tự mò đường",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 699.609375,
+          "bottom": 926.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Mới tìm hiểu chứng khoán, ngại tự đọc bảng giá?",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 970.390625,
+          "bottom": 1082.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Mới đầu tư chứng khoán, sợ đặt nhầm lệnh?",
+          "kind": "",
+          "caption": true,
+          "left": 80,
+          "right": 900,
+          "top": 1539.609375,
+          "bottom": 1590,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 36,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 2,
+      "text": [
+        {
+          "text": "Đầu tư không phải tự mò đường",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 699.609375,
+          "bottom": 926.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Mới tìm hiểu chứng khoán, ngại tự đọc bảng giá?",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 970.390625,
+          "bottom": 1082.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Mới đầu tư chứng khoán, sợ đặt nhầm lệnh?",
+          "kind": "",
+          "caption": true,
+          "left": 80,
+          "right": 900,
+          "top": 1539.609375,
+          "bottom": 1590,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 36,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 3.9,
+      "text": [
+        {
+          "text": "Đầu tư không phải tự mò đường",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 699.609375,
+          "bottom": 926.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Mới tìm hiểu chứng khoán, ngại tự đọc bảng giá?",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 970.390625,
+          "bottom": 1082.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 4.6,
+      "text": [
+        {
+          "text": "Mở eKYC 3 phút • Môi giới 1:1",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 699.609375,
+          "bottom": 926.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Có chuyên gia DSC đồng hành từ lệnh đầu tiên",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 970.390625,
+          "bottom": 1082.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Mở DSC online 3 phút, chuyên gia 1:1 đồng hành.",
+          "kind": "",
+          "caption": true,
+          "left": 80,
+          "right": 900,
+          "top": 1539.609375,
+          "bottom": 1590,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 36,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 7,
+      "text": [
+        {
+          "text": "Mở eKYC 3 phút • Môi giới 1:1",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 699.609375,
+          "bottom": 926.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Có chuyên gia DSC đồng hành từ lệnh đầu tiên",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 970.390625,
+          "bottom": 1082.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Mở DSC online 3 phút, chuyên gia 1:1 đồng hành.",
+          "kind": "",
+          "caption": true,
+          "left": 80,
+          "right": 900,
+          "top": 1539.609375,
+          "bottom": 1590,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 36,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 9.9,
+      "text": [
+        {
+          "text": "Mở eKYC 3 phút • Môi giới 1:1",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 699.609375,
+          "bottom": 926.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Có chuyên gia DSC đồng hành từ lệnh đầu tiên",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 970.390625,
+          "bottom": 1082.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 10.6,
+      "text": [
+        {
+          "text": "Nền tảng mới DSC One",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 699.609375,
+          "bottom": 926.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "0đ duy trì • Nạp BIDV 963369 • Phí từ 0,1% (biểu phí hiện hành)",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 970.390625,
+          "bottom": 1082.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Dùng DSC One, miễn phí duy trì, nạp tiền nhanh hai tư trên bảy.",
+          "kind": "",
+          "caption": true,
+          "left": 80,
+          "right": 900,
+          "top": 1489.21875,
+          "bottom": 1590,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 36,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 13,
+      "text": [
+        {
+          "text": "Nền tảng mới DSC One",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 699.609375,
+          "bottom": 926.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "0đ duy trì • Nạp BIDV 963369 • Phí từ 0,1% (biểu phí hiện hành)",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 970.390625,
+          "bottom": 1082.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Dùng DSC One, miễn phí duy trì, nạp tiền nhanh hai tư trên bảy.",
+          "kind": "",
+          "caption": true,
+          "left": 80,
+          "right": 900,
+          "top": 1489.21875,
+          "bottom": 1590,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 36,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 15.9,
+      "text": [
+        {
+          "text": "Nền tảng mới DSC One",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 699.609375,
+          "bottom": 926.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "0đ duy trì • Nạp BIDV 963369 • Phí từ 0,1% (biểu phí hiện hành)",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 970.390625,
+          "bottom": 1082.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 16.6,
+      "text": [
+        {
+          "text": "Mở tài khoản DSC ngay",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 653.8125,
+          "bottom": 880.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Miễn phí mở & duy trì • Thành viên HOSE, HNX, VSDC",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 924.59375,
+          "bottom": 1036.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "https://www.dsc.com.vn/mo-tai-khoan",
+          "kind": "cta",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 1080.59375,
+          "bottom": 1128.1875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(42, 208, 61)"
+        },
+        {
+          "text": "Mở tài khoản DSC ngay hôm nay.",
+          "kind": "",
+          "caption": true,
+          "left": 80,
+          "right": 900,
+          "top": 1539.609375,
+          "bottom": 1590,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 36,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 18,
+      "text": [
+        {
+          "text": "Mở tài khoản DSC ngay",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 653.8125,
+          "bottom": 880.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Miễn phí mở & duy trì • Thành viên HOSE, HNX, VSDC",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 924.59375,
+          "bottom": 1036.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "https://www.dsc.com.vn/mo-tai-khoan",
+          "kind": "cta",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 1080.59375,
+          "bottom": 1128.1875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(42, 208, 61)"
+        },
+        {
+          "text": "Mở tài khoản DSC ngay hôm nay.",
+          "kind": "",
+          "caption": true,
+          "left": 80,
+          "right": 900,
+          "top": 1539.609375,
+          "bottom": 1590,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 36,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 19.9,
+      "text": [
+        {
+          "text": "Mở tài khoản DSC ngay",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 653.8125,
+          "bottom": 880.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Miễn phí mở & duy trì • Thành viên HOSE, HNX, VSDC",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 924.59375,
+          "bottom": 1036.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "https://www.dsc.com.vn/mo-tai-khoan",
+          "kind": "cta",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 1080.59375,
+          "bottom": 1128.1875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(42, 208, 61)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 0.2,
+      "text": [
+        {
+          "text": "Đầu tư không phải tự mò đường",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 719.0538330078125,
+          "bottom": 945.8350830078125,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Mới tìm hiểu chứng khoán, ngại tự đọc bảng giá?",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 989.8350830078125,
+          "bottom": 1101.8350830078125,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Mới đầu tư chứng khoán, sợ đặt nhầm lệnh?",
+          "kind": "",
+          "caption": true,
+          "left": 80,
+          "right": 900,
+          "top": 1539.609375,
+          "bottom": 1590,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 36,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 0.7,
+      "text": [
+        {
+          "text": "Đầu tư không phải tự mò đường",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 699.609375,
+          "bottom": 926.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Mới tìm hiểu chứng khoán, ngại tự đọc bảng giá?",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 970.390625,
+          "bottom": 1082.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Mới đầu tư chứng khoán, sợ đặt nhầm lệnh?",
+          "kind": "",
+          "caption": true,
+          "left": 80,
+          "right": 900,
+          "top": 1539.609375,
+          "bottom": 1590,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 36,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 4.2,
+      "text": [
+        {
+          "text": "Mở eKYC 3 phút • Môi giới 1:1",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 719.0538330078125,
+          "bottom": 945.8350830078125,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Có chuyên gia DSC đồng hành từ lệnh đầu tiên",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 989.8350830078125,
+          "bottom": 1101.8350830078125,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Mở DSC online 3 phút, chuyên gia 1:1 đồng hành.",
+          "kind": "",
+          "caption": true,
+          "left": 80,
+          "right": 900,
+          "top": 1539.609375,
+          "bottom": 1590,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 36,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 4.7,
+      "text": [
+        {
+          "text": "Mở eKYC 3 phút • Môi giới 1:1",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 699.609375,
+          "bottom": 926.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Có chuyên gia DSC đồng hành từ lệnh đầu tiên",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 970.390625,
+          "bottom": 1082.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Mở DSC online 3 phút, chuyên gia 1:1 đồng hành.",
+          "kind": "",
+          "caption": true,
+          "left": 80,
+          "right": 900,
+          "top": 1539.609375,
+          "bottom": 1590,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 36,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 10.2,
+      "text": [
+        {
+          "text": "Nền tảng mới DSC One",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 719.0538330078125,
+          "bottom": 945.8350830078125,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "0đ duy trì • Nạp BIDV 963369 • Phí từ 0,1% (biểu phí hiện hành)",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 989.8350830078125,
+          "bottom": 1101.8350830078125,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Dùng DSC One, miễn phí duy trì, nạp tiền nhanh hai tư trên bảy.",
+          "kind": "",
+          "caption": true,
+          "left": 80,
+          "right": 900,
+          "top": 1489.21875,
+          "bottom": 1590,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 36,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 10.7,
+      "text": [
+        {
+          "text": "Nền tảng mới DSC One",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 699.609375,
+          "bottom": 926.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "0đ duy trì • Nạp BIDV 963369 • Phí từ 0,1% (biểu phí hiện hành)",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 970.390625,
+          "bottom": 1082.390625,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Dùng DSC One, miễn phí duy trì, nạp tiền nhanh hai tư trên bảy.",
+          "kind": "",
+          "caption": true,
+          "left": 80,
+          "right": 900,
+          "top": 1489.21875,
+          "bottom": 1590,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 36,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 16.2,
+      "text": [
+        {
+          "text": "Mở tài khoản DSC ngay",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 673.2569580078125,
+          "bottom": 900.0382080078125,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Miễn phí mở & duy trì • Thành viên HOSE, HNX, VSDC",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 944.0382080078125,
+          "bottom": 1056.0382080078125,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "https://www.dsc.com.vn/mo-tai-khoan",
+          "kind": "cta",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 1100.0382080078125,
+          "bottom": 1147.6319580078125,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(42, 208, 61)"
+        },
+        {
+          "text": "Mở tài khoản DSC ngay hôm nay.",
+          "kind": "",
+          "caption": true,
+          "left": 80,
+          "right": 900,
+          "top": 1539.609375,
+          "bottom": 1590,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 36,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    },
+    {
+      "time": 16.7,
+      "text": [
+        {
+          "text": "Mở tài khoản DSC ngay",
+          "kind": "heading",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 653.8125,
+          "bottom": 880.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 84,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "Miễn phí mở & duy trì • Thành viên HOSE, HNX, VSDC",
+          "kind": "body",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 924.59375,
+          "bottom": 1036.59375,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 40,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "https://www.dsc.com.vn/mo-tai-khoan",
+          "kind": "cta",
+          "caption": false,
+          "left": 80,
+          "right": 900,
+          "top": 1080.59375,
+          "bottom": 1128.1875,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 34,
+          "overflow": false,
+          "color": "rgb(42, 208, 61)"
+        },
+        {
+          "text": "Mở tài khoản DSC ngay hôm nay.",
+          "kind": "",
+          "caption": true,
+          "left": 80,
+          "right": 900,
+          "top": 1539.609375,
+          "bottom": 1590,
+          "font": "\"Plus Jakarta Sans\", sans-serif",
+          "size": 36,
+          "overflow": false,
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "logo": true,
+      "badColors": [],
+      "unmarked": []
+    }
+  ],
+  "fonts": {
+    "ok": true,
+    "issues": [],
+    "lines": [],
+    "errors": []
+  },
+  "upstreamLint": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_timeline_registered_before_async_build",
+        "severity": "error",
+        "message": "window.__timelines is assigned BEFORE the timeline is built inside document.fonts.ready or document.fonts.load(). An empty timeline registered early gets nested empty when this composition is used as a sub-composition (the readiness gate treats \"key present\" as \"ready\" and never re-nests), so the animation renders blank.",
+        "fixHint": "Move the `window.__timelines[id] = tl;` assignment to the END of the font-ready callback, after the tweens are added. Optionally call window.__hfForceTimelineRebind() right after, to re-nest the populated timeline.",
+        "file": "E:\\project\\seo-writer-agent-main\\projects\\dsc\\knowledge\\6-campaigns\\CMP-261201-fb-ads-mo-tai-khoan-f0\\video\\VID-261201-mo-tai-khoan-dsc-f0\\v2\\scene\\index.html"
+      }
+    ],
+    "filesScanned": 1,
+    "unmountedCompositions": [],
+    "_meta": {
+      "version": "0.9.102",
+      "updateAvailable": false
+    }
+  },
+  "advisories": [
+    {
+      "code": "gsap_timeline_registered_before_async_build",
+      "note": "Known false positive in pinned LumReels runtime; tween is built synchronously before registration, seek parity checked."
+    }
+  ]
+}

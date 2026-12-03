@@ -55,6 +55,14 @@ STYLE = {
                 "field, luxurious and calm"),
     "ivory": ("elegant contemporary Vietnamese silk-and-watercolor painting, warm ivory paper (#F9F4EB), jade green "
               "(#6CB298) tones, thin gold (#C9A24A) linework, airy and refined"),
+    "dark": ("abstract 3D render, glossy translucent green glass ribbons and silk-like folds twisting in layers with thin dark edges, "
+             "soft diagonal streaks of green light on a near-black gunmetal background (#272D2B), lime green (#2AD03D) and "
+             "emerald (#1BBE72) highlights, subtle frosted mint (#8CFFCC) glow, cinematic depth, minimal and premium, no gold"),
+    "icon3d": ("premium fintech app 3D icon, solid opaque frosted emerald-green glass (#1BBE72) body with glowing lime (#2AD03D) "
+               "rim light and soft frosted mint (#8CFFCC) highlights, smooth rounded geometry, soft studio lighting, "
+               "the background must not show through the object, clean and modern, no gold"),
+    "photo": ("clean realistic commercial product photography, natural soft daylight, neutral true-to-life colors, "
+              "plain modern device with simple thin black bezel and no decoration, no ornaments, minimal and modern"),
 }
 NO = ("Absolutely NO text, NO letters, NO numbers, NO logos, NO watermarks, NO brand marks, NO people or faces, "
       "NO coins, NO banknotes, NO price arrows or profit symbols.")

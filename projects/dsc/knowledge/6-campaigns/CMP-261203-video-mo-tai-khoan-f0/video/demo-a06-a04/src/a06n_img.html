@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="dsc-dark.css">
+<style>
+  /* G1/A06 student version — 4:5 still (1080x1350), colour "Notion doodle" theme of a06nv5_vid.html (approved 03/12).
+     python3 src/render.py img a06n_img -> _preview/a06n_img.png */
+  body { color: var(--gun); background: #EEFBF4; }
+  .page { width: 1080px; height: 1350px; background: #EEFBF4; }
+  .page::before { background-image: radial-gradient(rgba(39,45,43,.13) 1.6px, transparent 1.8px); background-size: 40px 40px; }
+  .a { position: absolute; }
+  .hl { color: var(--gun); }
+  .mk { background: linear-gradient(transparent 56%, rgba(42,208,61,.55) 56%, rgba(42,208,61,.55) 92%, transparent 92%); padding: 0 6px; margin: 0 -6px; }
+  .tag { color: var(--pine); border-color: rgba(29,65,48,.35); }
+  .eyeb { font-weight: 800; font-size: 34px; color: #4E5A55; }
+  .blob { position: absolute; border-radius: 50%; }
+  .fig { position: absolute; overflow: visible; }
+  .fig img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+  .fig.mai img { transform: scale(1.55); transform-origin: 50% 74%; }
+  .fig.side img { transform: scale(1.1); transform-origin: 50% 86%; -webkit-mask-image: linear-gradient(#000 78%, transparent 88%); }
+  .bub { position: absolute; padding: 16px 28px; border: 4px solid var(--gun); border-radius: 50px; background: var(--mint); font-weight: 800; font-size: 40px;
+         white-space: nowrap; box-shadow: 8px 8px 0 rgba(29,65,48,.14); display: flex; align-items: center; gap: 8px; }
+  .cta { border: 4px solid var(--gun); box-shadow: 10px 10px 0 rgba(29,65,48,.16); }
+  .note { color: #6B7772; }
+</style></head>
+<body><div class="page" id="root"></div>
+<script>
+const AS = '../assets/', P = k => `${AS}characters/ai/poses/${k}_c.png`;
+const CK = `<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#272D2B" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>`;
+const AR = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8CFFCC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>`;
+// figure boxes are 1000x1370 at scale s (same geometry as the video): Mai bottom at 1014 s, Lan/Nam at 1178 s
+const fig = (k, cls, cx, by, s) => { const w = 1000 * s, h = 1370 * s, b = cls === 'mai' ? 1014 : 1178;
+  return `<div class="fig ${cls}" style="left:${cx - w / 2}px;top:${by - b * s}px;width:${w}px;height:${h}px"><img src="${P(k)}"></div>`; };
+document.getElementById('root').innerHTML = `
+  <div class="blob" style="left:190px;top:560px;width:700px;height:700px;background:#8CFFCC;opacity:.55"></div>
+  <div class="blob" style="left:800px;top:330px;width:320px;height:320px;background:#2AD03D;opacity:.3"></div>
+  <img class="logo" src="${AS}real/logo-dsc-lime.svg" style="left:60px;top:60px;height:44px">
+  <div class="tag" style="right:60px;top:64px">DEMO Ý TƯỞNG · CHƯA DUYỆT CHẠY</div>
+  <div class="a eyeb" style="left:60px;top:150px">Lướt trăm video vẫn chưa biết bắt đầu?</div>
+  <div class="hl" style="left:60px;top:205px;width:960px;font-size:78px">Học có <span class="mk">thầy</span>, tập có <span class="mk">sân</span>,<br>hỏi có <span class="mk">hội</span>!</div>
+  ${fig('nam_cheer', 'side', 210, 1180, .42)}${fig('lan_wave', 'side', 880, 1180, .42)}${fig('mai_cheer', 'mai', 540, 1150, .56)}
+  <div class="bub" style="left:60px;top:440px;transform:rotate(-4deg)">${CK}Học</div>
+  <div class="bub" style="left:400px;top:405px;transform:rotate(3deg)">${CK}Tập</div>
+  <div class="bub" style="left:700px;top:440px;transform:rotate(-3deg)">${CK}Trao đổi</div>
+  <div class="cta" style="left:90px;top:1110px;width:900px;height:110px;font-size:40px"><span>Mở tài khoản chứng khoán DSC</span><span class="ar" style="width:54px;height:54px">${AR}</span></div>
+  <div class="note" style="left:60px;top:1250px;width:960px;font-size:22px;text-align:center">Đăng ký trực tuyến. Giao dịch thật sau khi hoàn tất xác thực theo quy định.</div>
+`;
+window.renderAt = () => {};
+</script></body></html>

@@ -19,6 +19,13 @@ NAMES = {'a06': 'DSC_DEMO_G1_A06_VID_9x16_{kind}_V05.mp4', 'a04': 'DSC_DEMO_G2_A
          'a02': 'DSC_DEMO_G3_A02_VID_9x16_{kind}_V05.mp4'}
 
 
+def ADS(c):
+    """Final MP4s go to ads/<G?_A??>/ next to the angle's image."""
+    d = OUT / 'ads' / '_'.join(NAMES[c].split('_')[2:4])
+    d.mkdir(parents=True, exist_ok=True)
+    return d
+
+
 def clean_sfx(tl):
     ids = [l['id'] for l in tl['lines']]
     L = {l['id']: l['start'] for l in tl['lines']}
@@ -37,6 +44,6 @@ if __name__ == '__main__':
     if cmd == 'preview':
         v4.mix(c, TRACK, OUT / f'_preview/{c}_v05_silent.mp4', OUT / f'_preview/{c}_v05_review.mp4')
     elif cmd == 'export':
-        v4.mix(c, TRACK, OUT / f'_preview/{c}_v05_silent.mp4', OUT / NAMES[c].format(kind='SOUND'))
-        v4.mix(c, TRACK, OUT / f'_preview/{c}_v05_nocap_silent.mp4', OUT / NAMES[c].format(kind='MUSIC'), hook='novo')
-        v4.mix(c, TRACK, OUT / f'_preview/{c}_v05_broll_silent.mp4', OUT / NAMES[c].replace('_VID_', '_VO-BROLL_').format(kind='').replace('9x16__', '9x16_'))
+        v4.mix(c, TRACK, OUT / f'_preview/{c}_v05_silent.mp4', ADS(c) / NAMES[c].format(kind='SOUND'))
+        v4.mix(c, TRACK, OUT / f'_preview/{c}_v05_nocap_silent.mp4', ADS(c) / NAMES[c].format(kind='MUSIC'), hook='novo')
+        v4.mix(c, TRACK, OUT / f'_preview/{c}_v05_broll_silent.mp4', ADS(c) / NAMES[c].replace('_VID_', '_VO-BROLL_').format(kind='').replace('9x16__', '9x16_'))

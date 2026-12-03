@@ -2,6 +2,12 @@
 
 Từ 03/12/2026 thư mục `demo/` ở gốc repo đã chuyển vào đây. Brief chiến dịch: [../../brief.md](../../brief.md). Brief creative gốc: [../DSC_Creative_Demo_Brief.md](../DSC_Creative_Demo_Brief.md). Bài học rút ra từ feedback: `.agents/domains/video/learnings.md`.
 
+## Cấu trúc (dọn 03/12/2026)
+- `ads/<G?_A??>/` — bản cuối V05 cho từng angle: ảnh 4:5 + `VID_SOUND` + `VID_MUSIC` + `VO-BROLL`. `finish_v05.py export` ghi thẳng vào đây; `review-v05.html` / `review-v05-f0.html` trỏ vào đây.
+- `src/` — pipeline V05 (cần `voice_v04.py`, `finish_v04.py`, `script_v04.json` vì V05 import). `assets/`, `src/audio/` — tài nguyên dùng lại.
+- `_old/` — bản cũ V01–V04, chỉ để tra: `review/` (board V01, trang duyệt v02–v04, step2/3, SCRIPTS_V03), `src/` (HTML/JSON/script V01–V04 — không chạy được tại chỗ vì đường dẫn tương đối), `ads_v04/` (MP4 A06 V04).
+- `_preview/` — file render trung gian, xóa thoải mái.
+
 **Mọi lệnh chạy từ thư mục này** (`cd projects/dsc/knowledge/6-campaigns/CMP-261203-video-mo-tai-khoan-f0/video/demo-a06-a04`). Script tự tìm gốc repo để đọc `.env` (`GCP_SA_KEY`).
 
 ## Dựng lại V04 (bản hiện hành: nhạc Happy Times · mk_158, giọng Leda)

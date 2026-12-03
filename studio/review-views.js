@@ -165,7 +165,9 @@ function genericSummary(doc){
 }
 
 function summary(doc,opts={}){
- try{return isOutline(doc?.path)?outlineSummary(doc,opts):genericSummary(doc||{});}
+ // /optimize proposals carry the same Visual_Plan / Tool_Plan block as outlines → same sketch + tool preview.
+ const planDoc=/\/Proposal-[^/]+\.md$/.test(doc?.path||'')&&doc?.frontmatter&&(doc.frontmatter.Visual_Plan||doc.frontmatter.Tool_Plan);
+ try{return isOutline(doc?.path)||planDoc?outlineSummary(doc,opts):genericSummary(doc||{});}
  catch(e){return '<p class="muted small">Không dựng được tóm tắt cho file này; nội dung vẫn hiển thị đầy đủ bên dưới.</p>';}
 }
 

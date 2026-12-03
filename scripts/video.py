@@ -166,7 +166,7 @@ def new_job(slug, title, source, duration=30, style="explainer", campaign=None, 
     m = dict(schema_version=1, id=job.name, project=PROJECT, title=title, campaign=campaign,
              source=str(source.relative_to(PROOT.resolve())), source_sha256=digest(source), duration=duration,
              style=style, aspect="9:16", fps=30, version=1, status="Brief", created=now(),
-             tts={"provider": tts_provider, "voice": voice or ("vi-VN-NamMinhNeural" if tts_provider == "edge" else "translate-default"), "language": "vi"},
+             tts={"provider": tts_provider, "voice": voice or ("vi-VN-NamMinhNeural" if tts_provider == "edge" else ("vi-VN-Neural2-D" if tts_provider == "gcp" else "translate-default")), "language": "vi"},
              script_approval=None, video_approval=None, qa_rounds={"script": 0, "video": 0})
     save(job, m, "create")
     (v / "brief.md").write_text(f"# {title}\n\nCreated: {now()[:10]}\nUpdated: {now()[:10]}\n\n"
@@ -507,10 +507,10 @@ def summary():
                 status = "Video đã đổi — cần duyệt lại"
             stage = "script" if status == "Chờ duyệt kịch bản" else "video" if status == "Chờ duyệt video" else ""
             rows.append(dict(id=job.name, title=m["title"], version=m["version"], status=status,
-                             stage=stage, updated=m["updated"], path=str(v.relative_to(PROOT.resolve())),
-                             review=str((v / "review.html").relative_to(PROOT.resolve()))))
+                             stage=stage, updated=m["updated"], path=v.relative_to(PROOT.resolve()).as_posix(),
+                             review=(v / "review.html").relative_to(PROOT.resolve()).as_posix()))
         except (OSError, ValueError, KeyError) as e:
-            rows.append(dict(id=job.name, status="Job lỗi: " + str(e), stage="", path=str(job.resolve().relative_to(PROOT.resolve()))))
+            rows.append(dict(id=job.name, status="Job lỗi: " + str(e), stage="", path=job.resolve().relative_to(PROOT.resolve()).as_posix()))
     return rows
 
 
@@ -554,7 +554,7 @@ def setup():
     actual = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=engine, text=True).strip()
     if actual != spec["revision"]:
         raise ValueError("Engine khác commit đã pin; không tự ghi đè checkout hiện có")
-    subprocess.run(["npm", "ci", "--no-audit", "--no-fund"], cwd=engine, check=True)
+    subprocess.run([shutil.which("npm") or "npm", "ci", "--no-audit", "--no-fund"], cwd=engine, check=True)
     patch_engine(engine)
     import venv
     tts_env = ROOT / "scratch/video-runtime/tts-venv"
@@ -614,7 +614,7 @@ def main(argv=None):
     p.add_argument("slug"); p.add_argument("--title", required=True); p.add_argument("--source", required=True)
     p.add_argument("--duration", type=int, default=30); p.add_argument("--style", choices=STYLES, default="explainer")
     p.add_argument("--campaign")
-    p.add_argument("--tts-provider", choices=("edge", "gtts"), default="edge")
+    p.add_argument("--tts-provider", choices=("edge", "gtts", "gcp"), default="edge")
     p.add_argument("--voice", help="Edge voice ID; gtts dùng giọng mặc định theo ngôn ngữ")
     for cmd in ("prepare", "preview", "render", "qa", "approve", "revise", "export"):
         p = sub.add_parser(cmd); p.add_argument("ref")

@@ -280,4 +280,4 @@ Chưa có link Zalo/screenshot/logo thật thì ghi vào handoff, dùng placehol
 4. Không bật tiếng vẫn hiểu, không nhầm tiền mô phỏng với tiền thật, biết CTA là mở tài khoản?
 5. Sáu concept khác nhau về lý do thuyết phục và đủ nhất quán để so sánh? Quyết định hiệu quả cuối cùng vẫn dựa trên test media.
 
-[Kế hoạch rút gọn](DSC_Facebook_Ads_Plan_Summary.html) · [Kế hoạch đầy đủ](DSC_Facebook_Ads_Plan.html)
+[Kế hoạch rút gọn v1.3 (đã gắn media V05)](../DSC_Facebook_Ads_Plan_Summary_v1.3.html) · [bản v1.2 cũ](../../../../../../DSC_Facebook_Ads_Plan_Summary.html) · [Kế hoạch đầy đủ](DSC_Facebook_Ads_Plan.html)

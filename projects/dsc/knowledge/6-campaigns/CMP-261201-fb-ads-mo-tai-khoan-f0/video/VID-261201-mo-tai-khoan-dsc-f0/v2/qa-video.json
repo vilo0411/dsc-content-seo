@@ -1,0 +1,10 @@
+{
+  "passed": false,
+  "errors": [
+    "Network ngoài scene: http://gc.kes.v2.scr.kaspersky-labs.com/7EA5E9BB-55E1-4C31-9C21-4943DDFED2E4/main.js?attr=Ypvhkct7v4JTmYqx92hK3ud_4KeAiPYmrFP7g1uUG6igRbF9comM8Xzi-1K8rtyb"
+  ],
+  "hash": "b6489d412f75172278a9353769b80a6e5880e94826c2fce28f66e801831a66a4",
+  "stage": "video",
+  "checked": "2026-12-01T15:29:38+07:00",
+  "limits": "Máy không xác nhận độ đúng fact, quyền asset, chất lượng thiết kế hoặc phát âm; cần xem/nghe thủ công."
+}

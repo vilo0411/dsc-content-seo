@@ -103,11 +103,11 @@ def build(proot, snapshot):
     data["html_export"] = dict(created_at=sd.now(), warnings=warnings, mode="read-only", documents=len(docs), previews=len(assets))
     bootstrap = dict(active_project=proot.name, projects=[dict(id=proot.name, name=data["project"]["name"], brand=data["project"]["brand"])], kinds=sd.KINDS, platforms=sd.PLATFORMS, capabilities={"codex":False,"video":False},mode="html",publishing="manual")
     payload = dict(bootstrap=bootstrap, snapshot=data, documents=docs, assets=assets)
-    html = (static / "index.html").read_text()
+    html = (static / "index.html").read_text(encoding="utf-8")
     html = html.replace('<link rel="icon" href="/favicon.svg" type="image/svg+xml">', '')
-    html = html.replace('<link rel="stylesheet" href="/styles.css">', '<style>'+ (static/"styles.css").read_text() +'</style>')
+    html = html.replace('<link rel="stylesheet" href="/styles.css">', '<style>'+ (static/"styles.css").read_text(encoding="utf-8") +'</style>')
     html = html.replace('<script src="/advanced.js"></script>', '').replace('<script src="/production.js"></script>', '').replace('<script src="/editor.js"></script>', '').replace('<script src="/review-views.js"></script>', '')
-    js = (static/"review-views.js").read_text() + "\n" + (static/"editor.js").read_text() + "\n" + (static/"advanced.js").read_text() + "\n" + (static/"production.js").read_text() + "\n" + (static/"app.js").read_text()
+    js = (static/"review-views.js").read_text(encoding="utf-8") + "\n" + (static/"editor.js").read_text(encoding="utf-8") + "\n" + (static/"advanced.js").read_text(encoding="utf-8") + "\n" + (static/"production.js").read_text(encoding="utf-8") + "\n" + (static/"app.js").read_text(encoding="utf-8")
     inline = '<script>window.STUDIO_HTML=' + json_script(payload) + ';</script><script type="module">' + re.sub(r'</script', r'<\\/script', js, flags=re.I) + '</script>'
     html = html.replace('<script type="module" src="/app.js"></script>', inline)
     temporary=out.with_suffix(".html.tmp");temporary.write_text(html,encoding="utf-8");temporary.replace(out)
@@ -139,7 +139,8 @@ if __name__ == "__main__":
         print(f"Lỗi: {e}", file=sys.stderr); sys.exit(1)
     worker = Path(__file__).resolve().parent / "studio_worker.py"
     r = subprocess.run([sys.executable, str(worker)], input=json.dumps({"action": "export_html", "data": {}}),
-                       capture_output=True, text=True, env=dict(os.environ, MKT_PROJECT=slug))
+                       capture_output=True, text=True, encoding="utf-8",
+                       env=dict(os.environ, MKT_PROJECT=slug, PYTHONUTF8="1", PYTHONIOENCODING="utf-8"))
     try:
         out = json.loads(r.stdout[r.stdout.index("{"):])
     except ValueError:

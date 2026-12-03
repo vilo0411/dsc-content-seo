@@ -1,0 +1,15 @@
+preview: E:\project\seo-writer-agent-main\projects\dsc\knowledge\6-campaigns\CMP-261201-fb-ads-mo-tai-khoan-f0\video\VID-261201-mo-tai-khoan-dsc-f0\v2\preview.jpg  (16 khung: 0s … 18.75s)
+  Lint: 1 error(s), 0 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+ERROR: Registry editing has been disabled by your administrator.
+render 5% compile
+render 10% extract_video
+render 20% process_audio
+render 30% capture 50/600
+render 40% capture 159/600
+render 50% capture 268/600
+render 60% capture 377/600
+render 70% capture 486/600
+render 80% capture 597/600
+render 90% encode 600/600
+out: E:\project\seo-writer-agent-main\projects\dsc\knowledge\6-campaigns\CMP-261201-fb-ads-mo-tai-khoan-f0\video\VID-261201-mo-tai-khoan-dsc-f0\v2\silent.mp4  h264 1080x1920 30/1 20.00s

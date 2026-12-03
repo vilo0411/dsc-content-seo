@@ -893,10 +893,11 @@ def codex_generate(prompt: str, raw_out: Path, timeout: int = 420, cwd: Path | N
     t0 = time.time()
     exit_code, err = None, ""
     try:
-        proc = subprocess.run(["codex", "exec", "--skip-git-repo-check", "-s", "read-only", "-"],
-                              input=CODEX_WRAP + prompt, text=True, capture_output=True, timeout=timeout,
+        # Windows: npm installs codex as codex.cmd, which subprocess cannot resolve by bare name
+        proc = subprocess.run([shutil.which("codex") or "codex", "exec", "--skip-git-repo-check", "-s", "read-only", "-"],
+                              input=CODEX_WRAP + prompt, text=True, encoding="utf-8", errors="replace", capture_output=True, timeout=timeout,
                               cwd=str(cwd or raw_out.parent))
-        exit_code, err = proc.returncode, proc.stderr[-800:]
+        exit_code, err = proc.returncode, (proc.stderr or "")[-800:]
     except subprocess.TimeoutExpired:
         exit_code, err = "timeout", f"hết {timeout}s — tìm ảnh đã tạo"
     new = sorted((p for p in CODEX_IMG_DIR.rglob("*.png") if p not in before and p.stat().st_mtime >= t0 - 5),

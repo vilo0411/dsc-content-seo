@@ -1,218 +1,238 @@
 ---
 Target_Keyword: cách mua cổ phiếu online
 Title: Cách mua cổ phiếu online: Hướng dẫn 5 bước chuẩn cho F0
-Meta_Description: Hướng dẫn cách mua cổ phiếu online chi tiết trong 5 bước: mở tài khoản eKYC 3 phút, nạp tiền nhanh, đặt lệnh chuẩn và quản lý rủi ro hiệu quả cùng DSC.
+Meta_Description: Cách mua cổ phiếu online trong 5 bước cho F0: mở tài khoản eKYC 3 phút, nạp tiền, chọn mã lô 100 cổ phiếu, đặt lệnh LO/MP và quản lý chu kỳ T+2 cùng DSC.
 Status: Finalized
 Persona: P2 — F0: Nhà Đầu Tư Mới
+Created: 2026-12-01
+Updated: 2026-12-01
 ---
 
 # Cách mua cổ phiếu online: Hướng dẫn 5 bước chuẩn cho F0
 
-Cách mua cổ phiếu online gồm 5 bước: mở tài khoản eKYC, nạp tiền, chọn mã cổ phiếu, đặt lệnh và quản lý danh mục. Để bắt đầu, bạn chỉ cần chuẩn bị căn cước công dân gắn chip cùng tài khoản ngân hàng chính chủ.
+**Cách mua cổ phiếu online** gồm 5 bước: mở tài khoản eKYC, nạp tiền, chọn mã cổ phiếu, đặt lệnh và quản lý danh mục. Với 1 lô tối thiểu 100 cổ phiếu, bạn chỉ cần khoảng 2–3 triệu VNĐ. Bạn cần chuẩn bị căn cước công dân (CCCD) gắn chip và tài khoản ngân hàng chính chủ.
 
-Năm 2026, các công ty chứng khoán đã số hóa toàn bộ quy trình giao dịch trên điện thoại thông minh. Bài viết này hướng dẫn chi tiết từng thao tác thực hành giúp nhà đầu tư mới tự tin giải ngân an toàn.
+Trong bài viết này, Chứng khoán DSC tóm tắt những điểm chính bạn cần nắm:
+
+- **Vốn khởi điểm thực tế**: Chỉ từ 1,87 triệu VNĐ cho 1 lô 100 cổ phiếu ngân hàng hoặc thép (theo giá đóng cửa ngày 01/12/2026).
+- **Chi phí trọn gói**: Tính đủ phí giao dịch (từ 0,1% tại DSC) và thuế thu nhập cá nhân (TNCN) 0,1% trên giá trị bán.
+- **Quy tắc đặt lệnh 3 sàn**: Phân biệt lệnh LO, lệnh MP và biên độ dao động HOSE ±7%, HNX ±10%, UPCoM ±15%.
+- **Chu kỳ thanh toán T+2**: Cổ phiếu về tài khoản lúc 13h00 ngày làm việc thứ hai sau ngày khớp lệnh mua.
+  
+Nếu bạn đang giữ một khoản tiền nhàn rỗi và muốn tự đặt lệnh đầu tiên, quy trình 5 bước dưới đây giúp bạn thao tác đúng ngay từ đầu.
 
 ![cách mua cổ phiếu online](https://extgw.dsc.com.vn/eback/uploads/cach_mua_co_phieu_online_252a9267f8.jpg)
 
 ## Hướng dẫn 5 bước mua cổ phiếu online chi tiết cho người mới
 
-Quy trình giao dịch trên thị trường chứng khoán Việt Nam được chuẩn hóa nhằm bảo vệ quyền lợi hợp pháp của nhà đầu tư. Bạn có thể hoàn thành toàn bộ thao tác mua cổ phiếu online theo lộ trình 5 bước sau:
+Cách mua cổ phiếu online trên thị trường chứng khoán Việt Nam được chuẩn hóa thành 5 bước trực tuyến thông qua ứng dụng của công ty chứng khoán. Toàn bộ quy trình diễn ra trên điện thoại, không cần hồ sơ giấy nếu bạn xác thực định danh điện tử (eKYC) thành công:
 
-- **Bước 1**: Mở tài khoản giao dịch chứng khoán trực tuyến qua công nghệ eKYC.
-- **Bước 2**: Nạp tiền vào tài khoản chứng khoán qua mã định danh ngân hàng.
-- **Bước 3**: Lựa chọn mã cổ phiếu tiềm năng và xác định quy mô vốn giải ngân.
-- **Bước 4**: Đặt lệnh mua cổ phiếu trên ứng dụng giao dịch theo đúng khung giờ.
-- **Bước 5**: Theo dõi trạng thái khớp lệnh và quản lý danh mục theo chu kỳ T+2.
+1. **Bước 1**: Mở tài khoản chứng khoán trực tuyến bằng CCCD gắn chip.
+2. **Bước 2**: Chuyển tiền vào tài khoản chứng khoán qua mã định danh hoặc Napas 24/7.
+3. **Bước 3**: Chọn mã cổ phiếu có thanh khoản cao và tính số vốn cho lô chẵn 100 cổ phiếu.
+4. **Bước 4**: Đặt lệnh mua (LO hoặc MP) trong khung giờ khớp lệnh chính thức.
+5. **Bước 5**: Theo dõi trạng thái khớp lệnh, nhận cổ phiếu lúc 13h00 ngày T+2 và quản trị rủi ro.
 
 ![Quy trình 5 bước cách mua cổ phiếu online cho người mới bắt đầu](../images/cach-mua-co-phieu-online-cho-nguoi-moi-bat-dau-quy-trinh-5-buoc.jpg)
 
 ### Bước 1: Mở tài khoản giao dịch chứng khoán
 
-Để sở hữu cổ phiếu niêm yết, bạn bắt buộc phải có tài khoản chứng khoán chính chủ. Tài khoản này đóng vai trò như ví lưu ký tài sản tài chính. Cơ chế lưu ký được quản lý bởi Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam (VSDC).
+Để sở hữu cổ phiếu niêm yết, bạn phải mở tài khoản tại một công ty chứng khoán được Ủy ban Chứng khoán Nhà nước (UBCKNN) cấp phép. Nhiều người mới nhầm giữa Sở giao dịch (HOSE, HNX) và công ty chứng khoán.
+
+Sở giao dịch tổ chức thị trường, còn công ty chứng khoán là nơi bạn đặt lệnh mua bán. Tài sản của bạn được lưu ký tập trung tại Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam (VSDC) theo [quy định lưu ký của VSDC](https://www.vsd.vn/).
 
 #### Chuẩn bị hồ sơ
 
-Nhà đầu tư cá nhân tại Việt Nam chỉ cần chuẩn bị hai yếu tố cơ bản trước khi đăng ký:
+Nhà đầu tư cá nhân trong nước chỉ cần chuẩn bị hai giấy tờ và tài khoản cơ bản trước khi đăng ký trực tuyến:
 
-- **Căn cước công dân (CCCD)**: Bản gốc gắn chip còn thời hạn sử dụng, rõ số và không bị mờ ảnh chân dung.
-- **Tài khoản ngân hàng cá nhân**: Đứng tên chính chủ để liên kết phục vụ việc nộp và rút tiền đầu tư.
+- **Căn cước công dân (CCCD)**: Bản gốc gắn chip còn hiệu lực, thông tin rõ nét và không bị lóa sáng khi chụp.
+- **Tài khoản ngân hàng cá nhân**: Đứng tên chính chủ để liên kết xác thực và nộp rút tiền giao dịch.
 
-Quy trình [mở tài khoản chứng khoán](https://www.dsc.com.vn/kien-thuc/cach-mo-tai-khoan-chung-khoan) diễn ra hoàn toàn trên môi trường số. Thao tác này rất nhanh. Bạn không cần chuẩn bị bản công chứng hay ký hợp đồng giấy phức tạp.
+Quy trình [mở tài khoản chứng khoán](https://www.dsc.com.vn/kien-thuc/cach-mo-tai-khoan-chung-khoan) diễn ra hoàn toàn trên điện thoại. Thời gian eKYC chỉ 3 phút. Bạn không cần công chứng giấy tờ hay gửi hợp đồng giấy qua bưu điện.
 
 #### Lựa chọn công ty chứng khoán phù hợp
 
-Người mới bắt đầu thường băn khoăn [nên mở tài khoản chứng khoán ở đâu](https://www.dsc.com.vn/kien-thuc/nen-mo-tai-khoan-chung-khoan-o-dau) giữa hàng chục định chế tài chính. Bạn nên cân nhắc ba tiêu chí cốt lõi: uy tín thương hiệu, hạ tầng công nghệ ứng dụng và chất lượng tư vấn hỗ trợ.
+Người mới thường cân nhắc [nên mở tài khoản chứng khoán ở đâu](https://www.dsc.com.vn/kien-thuc/nen-mo-tai-khoan-chung-khoan-o-dau) dựa trên ba tiêu chí: giấy phép minh bạch, app ổn định và chất lượng tư vấn. Bảng dưới đây đối chiếu ba nhóm mô hình phổ biến để F0 dễ chọn:
 
-Công ty Cổ phần Chứng khoán DSC là định chế tài chính hiện đại định vị theo mô hình Ngân hàng Đầu tư và Quản lý tài sản số. DSC cung cấp nền tảng giao dịch vượt trội cùng dịch vụ chuyên gia tư vấn đồng hành sát sao cho từng khách hàng cá nhân.
+| Nhóm công ty chứng khoán | Phí giao dịch tham khảo | Hỗ trợ tư vấn | Phù hợp với ai |
+| :--- | :---: | :--- | :--- |
+| **App miễn phí giao dịch** | 0% (chỉ trả phí sở) | Tự tìm hiểu, không có môi giới riêng | Người đã quen thao tác, tự phân tích |
+| **CTCK truyền thống** | 0,15–0,35% | Có nhân viên môi giới hỗ trợ | Nhà đầu tư vốn vừa và lớn |
+| **Mô hình cân bằng (như DSC)** | Từ 0,1% | Chuyên gia Môi giới 1:1 đồng hành | F0 cần người hướng dẫn và tối ưu phí |
 
 #### Thao tác mở tài khoản trực tuyến
 
-Hình thức mở tài khoản online qua công nghệ định danh điện tử (eKYC) giúp tiết kiệm tối đa thời gian di chuyển. Quy trình mở tài khoản gồm 4 bước đơn giản:
+Hình thức đăng ký qua công nghệ định danh điện tử (eKYC) giúp bạn hoàn tất hồ sơ ngay tại nhà theo 4 bước:
 
-1. Tải ứng dụng giao dịch chứng khoán về điện thoại di động (iOS hoặc Android).
-2. Nhập số điện thoại, địa chỉ email và xác thực mã OTP gửi về tin nhắn.
-3. Chụp ảnh hai mặt CCCD gắn chip và quét khuôn mặt theo chỉ dẫn tự động.
-4. Kiểm tra thông tin cá nhân và ký hợp đồng điện tử trực tiếp trên màn hình.
+1. Tải ứng dụng giao dịch chứng khoán chính thức trên App Store (iOS) hoặc Google Play (Android).
+2. Nhập số điện thoại, email liên hệ và xác nhận mã OTP gửi về tin nhắn.
+3. Chụp ảnh hai mặt CCCD gắn chip và quay video khuôn mặt theo hướng dẫn trên màn hình.
+4. Kiểm tra thông tin cá nhân, chọn dịch vụ đi kèm và ký hợp đồng điện tử.
 
-Hệ thống sẽ cấp mã số tài khoản giao dịch ngay sau khi dữ liệu eKYC được xác thực thành công. Bạn cũng có thể đến trực tiếp phòng giao dịch nếu muốn nhận hợp đồng bản cứng và trao đổi trực tiếp với nhân viên tư vấn.
+Hệ thống cấp số tài khoản ngay sau khi hồ sơ eKYC được duyệt. Trường hợp muốn nhận hợp đồng bản cứng, bạn vẫn có thể ghé trực tiếp phòng giao dịch để nhân viên hỗ trợ hoàn tất.
 
 ### Bước 2: Nạp tiền vào tài khoản giao dịch
 
-Sau khi tài khoản được kích hoạt, bạn cần nạp tiền vào để bắt đầu mua bán cổ phiếu. Hệ thống tài chính hiện đại cho phép dòng tiền được ghi nhận tức thì vào tài khoản chứng khoán 24/7.
+Sau khi tài khoản chứng khoán được kích hoạt, bạn cần chuyển tiền vào tài khoản để tạo sức mua trước khi đặt lệnh. Hệ thống thanh toán liên kết ngân hàng hiện hỗ trợ ghi nhận tiền vào tài khoản chứng khoán 24/7.
 
 ![Nạp tiền vào tài khoản giao dịch](https://extgw.dsc.com.vn/eback/uploads/mua_co_phieu_o_dau_6af95a19a6.jpg)
 
 #### Nạp tiền nhanh qua mã định danh tự động
 
-Phương thức tối ưu nhất hiện nay là chuyển khoản ngân hàng thông qua mã định danh tài khoản chuyên dụng. Cách thức này loại bỏ hoàn toàn rủi ro sai sót nội dung chuyển tiền hoặc treo lệnh ngoài giờ hành chính.
+Phương thức thuận tiện nhất là chuyển khoản qua tài khoản định danh liên kết với ngân hàng đối tác. Hệ thống tự động nhận diện người thụ hưởng theo số tài khoản chứng khoán của bạn.
 
-Tại Chứng khoán DSC, khách hàng nạp tiền trực tiếp qua ngân hàng đối tác BIDV bằng công thức tài khoản ảo thông minh:
-
-- **Ngân hàng thụ hưởng**: BIDV (Ngân hàng TMCP Đầu tư và Phát triển Việt Nam).
-- **Số tài khoản thụ hưởng**: Cú pháp `963369` + 6 số cuối số tài khoản chứng khoán + số tiểu khoản.
-- **Tên người thụ hưởng**: Họ và tên chính chủ tài khoản chứng khoán hiển thị tự động.
-
-Ví dụ: Tài khoản chứng khoán của bạn là `024C123456`, muốn nạp vào tiểu khoản thường (đuôi 1), số tài khoản thụ hưởng sẽ là `9633691234561`. Tiền sẽ được cộng vào sức mua của bạn chỉ sau vài giây.
+Nhờ đó, bạn tránh được rủi ro gõ sai nội dung chuyển tiền. Tiền vào sức mua sau vài giây để bạn giao dịch ngay.
 
 #### Chuyển khoản qua các ngân hàng liên kết
 
-Ngoài mã định danh, bạn có thể nạp tiền từ ứng dụng ngân hàng số của Vietcombank, Techcombank, VPBank hoặc MB Bank. Hãy chọn tính năng chuyển tiền chứng khoán hoặc chuyển khoản nhanh 24/7 Napas vào số tài khoản tổng của công ty chứng khoán theo đúng cú pháp hướng dẫn.
+Ngoài mã định danh, bạn có thể dùng chuyển khoản nhanh Napas 24/7 trên app Vietcombank, BIDV, Techcombank, VietinBank hoặc MB Bank. Hãy kiểm tra kỹ số tài khoản tổng của công ty chứng khoán và điền đúng cú pháp gồm số tài khoản chứng khoán kèm họ tên chủ tài khoản.
 
 ### Bước 3: Chọn cổ phiếu tiềm năng để mua
 
-Lựa chọn đúng doanh nghiệp quyết định trực tiếp đến sự an toàn của dòng vốn. Đây là bước then chốt. Nhà đầu tư mới không nên mua theo tin đồn trên mạng xã hội mà cần dựa trên những tiêu chí phân tích cơ bản khách quan.
+Chọn đúng doanh nghiệp có tiềm năng tăng trưởng quyết định mức độ an toàn cho khoản vốn đầu tiên. Nếu chưa vững nền tảng phân tích, bạn nên tìm hiểu qua [khóa học đầu tư chứng khoán](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan) thay vì mua theo tin đồn.
 
 #### Tiêu chí đánh giá cổ phiếu cho người mới
 
-Bạn có thể áp dụng ba bộ lọc cơ bản để tìm kiếm [cách chọn cổ phiếu tốt](https://www.dsc.com.vn/kien-thuc/3-cach-chon-co-phieu-tot-va-co-tiem-nang-tang-gia-de-dau-tu) cho danh mục khởi đầu:
+Bạn có thể áp dụng ba bộ lọc cơ bản để chọn lọc [cổ phiếu tiềm năng](https://www.dsc.com.vn/kien-thuc/top-5-co-phieu-dang-dau-tu) phù hợp cho danh mục khởi đầu:
 
-- **Sức khỏe tài chính lành mạnh**: Doanh nghiệp duy trì doanh thu và lợi nhuận sau thuế tăng trưởng đều đặn qua các năm. Tỷ lệ nợ vay ở mức an toàn và ban lãnh đạo có năng lực quản trị minh bạch.
-- **Định giá hợp lý**: Giá thị trường của cổ phiếu không vượt quá xa giá trị thực tế của công ty. Bạn nên so sánh [chỉ số P/E](https://www.dsc.com.vn/kien-thuc/chi-so-p-e-la-gi-cach-ap-dung-de-tim-co-phieu-tot) và chỉ số P/B của mã đó với mức trung bình của toàn ngành.
-- **Thanh khoản thị trường cao**: Ưu tiên cổ phiếu có khối lượng khớp lệnh hàng ngày từ vài trăm nghìn đến hàng triệu đơn vị. Yếu tố [thanh khoản thị trường](https://www.dsc.com.vn/kien-thuc/thanh-khoan-la-gi) giúp bạn dễ dàng bán ra để thu hồi tiền mặt khi cần thiết mà không bị trượt giá.
+- **Sức khỏe tài chính ổn định**: Doanh nghiệp duy trì doanh thu và lợi nhuận sau thuế tăng trưởng đều đặn. Tỷ lệ nợ vay được kiểm soát ở mức an toàn.
+- **Định giá hợp lý**: So sánh [chỉ số P/E](https://www.dsc.com.vn/kien-thuc/chi-so-p-e-la-gi-cach-ap-dung-de-tim-co-phieu-tot) và P/B của cổ phiếu với trung bình ngành để tránh mua ở vùng giá quá đắt.
+- **Thanh khoản cao**: Ưu tiên mã khớp lệnh từ vài trăm nghìn đơn vị mỗi phiên để đảm bảo [thanh khoản thị trường](https://www.dsc.com.vn/kien-thuc/thanh-khoan-la-gi) khi cần bán.
 
 #### Cần bao nhiêu tiền để mua một lô cổ phiếu?
 
-Thị trường chứng khoán Việt Nam áp dụng quy định giao dịch theo lô chẵn 100 cổ phiếu trên cả ba sàn HOSE, HNX và UPCoM. Điều này có nghĩa là số lượng đặt mua tối thiểu cho một lần đặt lệnh là 100 cổ phiếu.
+Theo quy định giao dịch trên ba sàn [HOSE](https://www.hsx.vn/), HNX và UPCoM, đơn vị giao dịch lô chẵn là 100 cổ phiếu. Bạn vẫn có thể đặt mua lô lẻ (1–99 cổ phiếu) trên bảng riêng, nhưng lô chẵn giúp lệnh dễ khớp hơn và có đủ thanh khoản.
 
-Dưới đây là bảng tính số vốn tối thiểu thực tế để sở hữu 1 lô 100 cổ phiếu của các doanh nghiệp đầu ngành:
+Dưới đây là bảng tính số vốn mua 1 lô 100 cổ phiếu theo giá đóng cửa phiên 01/12/2026 (chưa gồm phí sở giao dịch):
 
-| Mã cổ phiếu | Doanh nghiệp | Thị giá tham khảo (VNĐ/cp) | Vốn tối thiểu 1 lô (100 cp) | Phí giao dịch DSC (0,1%) |
-| :--- | :--- | :---: | :---: | :---: |
-| **MBB** | Ngân hàng Quân Đội | 24.500 | 2.450.000 VNĐ | 2.450 VNĐ |
-| **HPG** | Tập đoàn Hòa Phát | 28.000 | 2.800.000 VNĐ | 2.800 VNĐ |
-| **TCB** | Ngân hàng Techcombank | 23.500 | 2.350.000 VNĐ | 2.350 VNĐ |
-| **VNM** | Sữa Việt Nam (Vinamilk) | 65.000 | 6.500.000 VNĐ | 6.500 VNĐ |
-| **FPT** | Tập đoàn FPT | 135.000 | 13.500.000 VNĐ | 13.500 VNĐ |
+| Mã cổ phiếu | Doanh nghiệp | Giá đóng cửa 01/12/2026 (VNĐ/cp) | Vốn 1 lô (100 cp) | Phí mua tại DSC (từ 0,1%) | Thuế TNCN khi bán (0,1%) |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| **MBB** | Ngân hàng Quân Đội | 18.700 | 1.870.000 VNĐ | 1.870 VNĐ | 1.870 VNĐ |
+| **HPG** | Tập đoàn Hòa Phát | 20.200 | 2.020.000 VNĐ | 2.020 VNĐ | 2.020 VNĐ |
+| **TCB** | Ngân hàng Techcombank | 21.600 | 2.160.000 VNĐ | 2.160 VNĐ | 2.160 VNĐ |
+| **FPT** | Tập đoàn FPT | 45.600 | 4.560.000 VNĐ | 4.560 VNĐ | 4.560 VNĐ |
+| **VNM** | Sữa Việt Nam (Vinamilk) | 54.000 | 5.400.000 VNĐ | 5.400 VNĐ | 5.400 VNĐ |
 
-Nhà đầu tư mới hoàn toàn có thể bắt đầu hành trình đầu tư chứng khoán với số vốn chỉ từ 2 đến 3 triệu đồng. Việc trải nghiệm giao dịch thực tế với số vốn nhỏ giúp bạn rèn luyện tâm lý vững vàng trước khi gia tăng quy mô tài sản.
+Với vốn từ 2–3 triệu VNĐ, bạn đã mua được 1 lô 100 cổ phiếu ngân hàng hoặc thép đầu ngành. Mức thuế bán là 0,1%. Khoản thuế TNCN 0,1% này tính trên tổng giá trị bán bất kể giao dịch có lãi hay lỗ, đưa tổng chi phí hai chiều lên khoảng 0,3%.
 
 ![Minh họa số vốn tối thiểu mua 1 lô cổ phiếu online](../images/cach-mua-co-phieu-online-cho-nguoi-moi-bat-dau-bang-tinh-von.jpg)
 
 ### Bước 4: Đặt lệnh mua cổ phiếu trên ứng dụng giao dịch
 
-Sau khi lựa chọn được mã cổ phiếu mục tiêu, bạn tiến hành nhập lệnh mua trực tiếp trên nền tảng số của công ty chứng khoán. Nắm rõ cơ chế lệnh và quy tắc giao dịch giúp lệnh mua khớp thành công với mức giá tối ưu nhất.
+Khi đã có sức mua và mã cổ phiếu mục tiêu, bạn mở bảng giá trên ứng dụng để nhập lệnh mua. Nắm rõ loại lệnh và biên độ giá giúp lệnh khớp đúng mức giá bạn mong muốn.
 
 #### Phân biệt hai loại lệnh cơ bản cho F0
 
-Thị trường có nhiều công cụ giao dịch phức tạp. Tuy nhiên, nhà đầu tư mới chỉ cần nắm vững hai lệnh cơ bản trong hệ thống [các loại lệnh trong chứng khoán](https://www.dsc.com.vn/kien-thuc/lenh-ato-atc-lo-mp-la-gi):
+Thị trường có nhiều loại lệnh theo phiên, nhưng nhà đầu tư mới chỉ cần nắm vững hai lệnh chính trong nhóm [các loại lệnh trong chứng khoán](https://www.dsc.com.vn/kien-thuc/lenh-ato-atc-lo-mp-la-gi):
 
-- **Lệnh giới hạn (LO)**: Lệnh mua với mức giá cụ thể do bạn tự ấn định. Lệnh chỉ khớp khi thị trường có người bán với mức giá bằng hoặc thấp hơn giá này.
-- **Lệnh thị trường (MP)**: Lệnh mua lập tức tại mức giá bán thấp nhất hiện có trên sàn. Lệnh MP giúp khớp lệnh ngay nhưng phụ thuộc vào mức giá chào bán thực tế.
+- **Lệnh giới hạn (LO)**: Lệnh mua tại mức giá cụ thể do bạn tự nhập. Lệnh chỉ khớp khi có người bán ở mức giá bằng hoặc thấp hơn giá bạn đặt.
+- **Lệnh thị trường (MP)**: Lệnh mua ngay lập tức tại mức giá bán thấp nhất đang chờ trên sàn HOSE (trên HNX dùng MTL, MAK, MOK). Lệnh MP ưu tiên tốc độ khớp nhưng giá thực tế phụ thuộc vào lượng cung trên bảng điện.
 
-#### Siêu bảng thông số kỹ thuật và biên độ 3 sàn chứng khoán
+#### Bảng thông số kỹ thuật và biên độ 3 sàn chứng khoán
 
-Mỗi sàn giao dịch tại Việt Nam có quy định riêng biệt về biên độ giá và cơ chế khớp lệnh:
+Biên độ sàn HOSE là ±7%. Mỗi sàn giao dịch áp dụng quy định khớp lệnh riêng theo quy chế của [Sở Giao dịch Chứng khoán TP.HCM (HOSE)](https://www.hsx.vn/). Sàn Hà Nội tuân theo quy chế của [Sở Giao dịch Chứng khoán Hà Nội (HNX)](https://www.hnx.vn/):
 
 | Tiêu chí | Sàn HOSE (TP.HCM) | Sàn HNX (Hà Nội) | Sàn UPCoM |
 | :--- | :---: | :---: | :---: |
 | **Biên độ dao động ngày** | **±7%** | **±10%** | **±15%** |
 | **Đơn vị lô giao dịch chẵn** | 100 cổ phiếu | 100 cổ phiếu | 100 cổ phiếu |
 | **Lệnh phiên mở cửa (ATO)** | Có (9h00 – 9h15) | Không áp dụng | Không áp dụng |
+| **Phiên khớp lệnh liên tục** | 9h15 – 11h30 & 13h00 – 14h30 | 9h00 – 11h30 & 13h00 – 14h30 | 9h00 – 11h30 & 13h00 – 15h00 |
 | **Lệnh phiên đóng cửa (ATC)** | Có (14h30 – 14h45) | Có (14h30 – 14h45) | Không áp dụng |
 | **Lệnh thị trường** | Lệnh MP | Lệnh MAK, MOK, MTL | Không áp dụng |
 | **Giao dịch thỏa thuận** | Từ 20.000 cổ phiếu | Từ 5.000 cổ phiếu | Từ 10.000 cổ phiếu |
 
 #### Các bước thao tác đặt lệnh mua thực tế
 
-Trên ứng dụng giao dịch, bạn thực hiện đặt lệnh theo trình tự sau:
+Trên điện thoại, bạn thực hiện đặt lệnh mua theo 5 thao tác sau:
 
-1. Đăng nhập vào ứng dụng và truy cập mục Giao dịch lệnh.
-2. Nhập mã chứng khoán bạn muốn mua (ví dụ: HPG, MBB).
-3. Chọn loại lệnh phù hợp (ưu tiên lệnh LO cho người mới).
-4. Nhập khối lượng mua (bội số của 100 cổ phiếu) và mức giá kỳ vọng.
-5. Kiểm tra lại tổng giá trị giải ngân và nhấn nút Mua, sau đó xác thực bằng mã PIN hoặc Smart OTP.
+1. Đăng nhập ứng dụng chứng khoán và chọn mục Đặt lệnh.
+2. Nhập mã cổ phiếu cần mua (ví dụ MBB, HPG) và kiểm tra giá đang giao dịch.
+3. Chọn loại lệnh phù hợp (ưu tiên lệnh LO để kiểm soát giá mua tối đa).
+4. Nhập khối lượng là bội số của 100 cổ phiếu và mức giá đặt mua.
+5. Kiểm tra lại tổng giá trị lệnh, nhấn Mua và xác nhận bằng mã PIN hoặc Smart OTP.
 
-Lệnh giao dịch chỉ có hiệu lực trong [giờ giao dịch chứng khoán](https://www.dsc.com.vn/kien-thuc/gio-giao-dich-chung-khoan-viet-nam) chính thức từ 9h00 đến 11h30 và từ 13h00 đến 15h00 từ thứ Hai đến thứ Sáu. Nếu bạn đặt lệnh ngoài khung giờ này, lệnh sẽ được hệ thống lưu ở trạng thái chờ và gửi lên sàn vào phiên tiếp theo.
+Khung [giờ giao dịch chứng khoán](https://www.dsc.com.vn/kien-thuc/gio-giao-dich-chung-khoan-viet-nam) chính thức kéo dài từ 9h00 đến 11h30 và từ 13h00 đến 15h00 (thứ Hai đến thứ Sáu, trừ ngày lễ). Nếu bạn đặt lệnh ngoài khung giờ này, hệ thống giữ lệnh ở trạng thái chờ để đẩy lên sàn vào phiên kế tiếp.
 
 ![Lưu ý về thời gian giao dịch chứng khoán khi mua cổ phiếu](https://extgw.dsc.com.vn/eback/uploads/cach_mua_co_phieu_3_79bad3be16.jpg)
 
 ### Bước 5: Theo dõi và quản lý danh mục đầu tư
 
-Mua xong cổ phiếu không đồng nghĩa với việc kết thúc quá trình đầu tư. Quản trị danh mục và kiểm soát rủi ro bài bản là yếu tố giúp bảo vệ dòng vốn và tối ưu hóa lợi nhuận bền vững.
+Khớp lệnh mua mới là điểm khởi đầu của một vị thế đầu tư. Quản trị danh mục đúng quy định thanh toán giúp bạn chủ động dòng tiền và tránh bị động khi thị trường đảo chiều.
 
 #### Quy định chu kỳ thanh toán T+2
 
-Theo quy định của VSDC, thị trường chứng khoán Việt Nam vận hành theo chu kỳ thanh toán T+2. Khi bạn đặt lệnh mua khớp thành công vào ngày T (ví dụ thứ Hai), tiền sẽ được khấu trừ ngay lập tức.
+Thị trường chứng khoán Việt Nam hiện áp dụng chu kỳ thanh toán T+2 theo [quy chế của VSDC](https://www.vsd.vn/) và chưa triển khai giao dịch mua bán trong ngày (T0). Khi lệnh mua khớp vào ngày T, tiền trong sức mua bị trừ ngay.
 
-Tuy nhiên, quyền sở hữu cổ phiếu sẽ về tài khoản vào lúc 13h00 ngày làm việc thứ hai (ngày T+2). Bạn chỉ có thể thực hiện lệnh bán kể từ chiều ngày T+2 trở đi.
+Cổ phiếu về lúc 13h00 ngày T+2. Kể từ phiên chiều ngày làm việc thứ hai này, bạn mới có quyền đặt lệnh bán.
 
 #### Nguyên tắc quản trị danh mục cho nhà đầu tư F0
 
-Để danh mục đầu tư tăng trưởng an toàn, bạn nên tuân thủ các nguyên tắc kỷ luật sau:
+Để bảo vệ vốn trong những tháng đầu tham gia thị trường, bạn nên giữ kỷ luật với ba nguyên tắc sau:
 
-- **Phân bổ vốn hợp lý**: Không bao giờ dồn toàn bộ số tiền vào một mã duy nhất. Bạn nên chia nguồn vốn cho 3 đến 5 mã cổ phiếu thuộc các nhóm ngành khác nhau để phân tán rủi ro.
-- **Thiết lập mức cắt lỗ kỷ luật**: Luôn xác định ngưỡng chịu lỗ tối đa trước khi mở vị thế. Nếu giá cổ phiếu vi phạm ngưỡng giảm 7% đến 8%, bạn nên chủ động bán ra để bảo vệ vốn.
-- **Tránh tâm lý FOMO mua đuổi**: Hạn chế mua vào những cổ phiếu đã tăng trần liên tiếp nhiều phiên mà không có nền tảng cơ bản hỗ trợ.
+- **Chia vốn cho 3–5 mã**: Không dồn tiền vào một mã duy nhất. Bạn có thể tham khảo [cách mua cổ phiếu FPT](https://www.dsc.com.vn/kien-thuc/cach-mua-co-phieu-fpt-cong-ty-co-phan-tap-doan-fpt) hoặc [cách mua cổ phiếu Vingroup](https://www.dsc.com.vn/kien-thuc/cach-mua-co-phieu-vingroup-vic-huong-dan-moi-nhat-2024) để đa dạng hóa ngành.
+- **Lên kế hoạch cắt lỗ từ trước**: Xác định sẵn ngưỡng thoát vị thế nếu giá giảm 7–8%. Tuy nhiên, nếu cổ phiếu giảm sàn mất thanh khoản hoặc chưa về trước 13h00 ngày T+2, bạn có thể chưa bán được ngay.
+- **Tránh mua đuổi giá trần**: Không giải ngân theo tâm lý đám đông khi cổ phiếu đã tăng trần nhiều phiên mà thiếu nền tảng lợi nhuận hỗ trợ.
 
-Khởi đầu đầu tư có thể khiến bạn bối rối trước hàng trăm biến số thị trường và các thao tác kỹ thuật mới lạ. Sự hỗ trợ từ chuyên gia tư vấn giàu kinh nghiệm giúp người mới bắt đầu chọn đúng cổ phiếu tiềm năng và tránh các sai lầm tốn kém.
+Nếu bạn muốn bắt đầu nhanh nhưng vẫn cần người giải đáp khi đặt lệnh, hãy chọn công ty có dịch vụ hỗ trợ sát sao. Mở tài khoản tại đơn vị có Môi giới 1:1 là bước đệm an toàn nhất.
 
-<div style="background: linear-gradient(135deg, #0D1B2A 0%, #0A3D2E 100%); border-radius: 12px; padding: 30px; margin: 30px 0; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 10px 30px rgba(13, 27, 42, 0.25); position: relative; overflow: hidden; color: #ffffff; gap: 20px; flex-wrap: wrap;">
-  <div aria-hidden="true" style="position: absolute; top: -50%; right: -20%; width: 300px; height: 300px; background: radial-gradient(circle, rgba(43, 232, 65, 0.18) 0%, rgba(43, 232, 65, 0) 70%); border-radius: 50%;"></div>
+<div style="background: linear-gradient(135deg, #272D2B 0%, #1D4130 100%); border-radius: 12px; padding: 30px; margin: 30px 0; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 10px 30px rgba(39, 45, 43, 0.25); position: relative; overflow: hidden; color: #ffffff; gap: 20px; flex-wrap: wrap;">
+  <div aria-hidden="true" style="position: absolute; top: -50%; right: -20%; width: 300px; height: 300px; background: radial-gradient(circle, rgba(42, 208, 61, 0.20) 0%, rgba(42, 208, 61, 0) 70%); border-radius: 50%;"></div>
   <div style="flex: 1 1 260px; position: relative; z-index: 1;">
-    <p style="font-size: 22px; line-height: 1.35; margin: 0 0 10px 0; font-weight: 700; color: #ffffff;">Mở tài khoản chứng khoán DSC chỉ với CCCD gắn chip</p>
-    <p style="font-size: 15px; line-height: 1.5; margin: 0; color: #E8F8F2;">eKYC 3 phút • Phí giao dịch chỉ từ 0,1% • Chuyên gia Môi giới 1:1 đồng hành</p>
+    <p style="font-size: 22px; line-height: 1.35; margin: 0 0 10px 0; font-weight: 700; color: #ffffff;">Mở tài khoản chứng khoán với CCCD gắn chip</p>
+    <p style="font-size: 15px; line-height: 1.5; margin: 0; color: #8CFFCC;">eKYC 3 phút • Phí giao dịch từ 0,1% • Chuyên gia Môi giới 1:1 đồng hành</p>
   </div>
-  <a href="https://www.dsc.com.vn/mo-tai-khoan" style="background: #2BE841; color: #0D1B2A; padding: 14px 32px; border-radius: 30px; text-decoration: none; font-weight: 700; font-size: 16px; display: inline-block; position: relative; z-index: 1;">Mở tài khoản — 3 phút</a>
+  <a href="https://www.dsc.com.vn/mo-tai-khoan" style="background: #2AD03D; color: #272D2B; padding: 14px 32px; border-radius: 30px; text-decoration: none; font-weight: 700; font-size: 16px; display: inline-block; position: relative; z-index: 1;">Mở tài khoản — 3 phút</a>
 </div>
 
 ## Lợi thế khi giao dịch cổ phiếu online tại Chứng khoán DSC
 
-Chứng khoán DSC tập trung xây dựng hệ sinh thái số hiện đại nhằm tối ưu trải nghiệm cho khách hàng cá nhân. Nền tảng giao dịch App DSC Trading tích hợp tốc độ khớp lệnh hàng đầu cùng giao diện trực quan thân thiện.
+[Công ty Cổ phần Chứng khoán DSC](https://www.dsc.com.vn/) cung cấp App DSC Trading với quy trình eKYC 3 phút và dịch vụ Môi giới 1:1. Sau khi xác thực thành công, bạn nhận số tài khoản dạng `024Cxxxxxx`. Tiểu khoản đuôi `1` dùng cho giao dịch thường, còn đuôi `6` dùng cho giao dịch ký quỹ (margin).
 
-Đặc biệt, DSC giải quyết triệt để nỗi lo thiếu kinh nghiệm của nhà đầu tư mới thông qua dịch vụ Môi giới 1:1. Mỗi khách hàng được kết nối trực tiếp với một chuyên viên tư vấn riêng biệt. Chuyên viên sẽ hỗ trợ giải đáp thắc mắc, cập nhật khuyến nghị và đồng hành cùng bạn.
+Điểm khác biệt lớn cho F0 tại DSC là cân bằng giữa chi phí và hỗ trợ. Nhiều app miễn phí thường cắt giảm tư vấn, còn nơi có tư vấn lại thu phí 0,15–0,35%. Tại DSC, phí giao dịch chỉ từ 0,1%.
+
+Mức phí này áp dụng theo biểu phí hiện hành của DSC (chỉ 1.870 VNĐ cho 1 lô MBB giá 18.700 VNĐ). Bạn vẫn được gán chuyên gia Môi giới 1:1 hướng dẫn từ lệnh đầu tiên. Lưu ý rằng DSC tập trung vào chứng khoán cơ sở và ủy thác đầu tư, chưa cung cấp phái sinh cho khách hàng cá nhân.
 
 ![Cách mua cổ phiếu tại Công ty Chứng khoán DSC](https://extgw.dsc.com.vn/eback/uploads/cach_mua_co_phieu_tai_dsc_199d102fc9.jpg)
 
-Biểu phí giao dịch tại DSC cạnh tranh hàng đầu thị trường, chỉ từ 0,1% giá trị giao dịch. Hệ thống nạp rút tiền tức thì qua mã định danh ngân hàng giúp bạn chủ động giao dịch. Dòng vốn luân chuyển nhanh chóng mà không gặp bất kỳ rào cản kỹ thuật nào.
+Để nạp tiền vào tài khoản DSC 24/7, bạn chuyển khoản qua ngân hàng BIDV theo mã định danh `963369` + 6 số cuối tài khoản + số tiểu khoản. Ngoài ra, DSC còn liên kết trực tiếp với Vietcombank, Techcombank, VietinBank và VIB để hỗ trợ nộp rút nhanh.
+
+Ví dụ, nạp tiền vào tiểu khoản thường đuôi `1` của số `024C123456` sẽ nhập `9633691234561`. Hệ thống tự động hiện tên chính chủ và cộng tiền vào sức mua sau vài giây. Khi bán cổ phiếu, App DSC Trading cũng hỗ trợ ứng trước tiền bán để bạn tái đầu tư ngay.
 
 ## Câu hỏi thường gặp khi mua cổ phiếu online
 
-Dưới đây là phần giải đáp các thắc mắc phổ biến nhất của nhà đầu tư khi chuẩn bị tham gia thị trường chứng khoán:
+Phần dưới đây giải đáp ngắn gọn các thắc mắc phổ biến nhất của nhà đầu tư mới trước khi đặt lệnh mua cổ phiếu đầu tiên:
 
-### Muốn mua cổ phiếu thì mua ở đâu uy tín?
+### Muốn mua cổ phiếu thì mua ở đâu?
 
-Nhà đầu tư cá nhân mua cổ phiếu qua tài khoản tại các công ty chứng khoán được UBCKNN cấp phép, như Chứng khoán DSC. Bạn không thể mua trực tiếp tại Sở giao dịch HOSE hay HNX. Tuyệt đối không giao dịch trao tay ngoài sàn vì thiếu hành lang pháp lý bảo hộ.
+Nhà đầu tư cá nhân mở tài khoản tại các công ty chứng khoán được Ủy ban Chứng khoán Nhà nước (UBCKNN) cấp phép như Chứng khoán DSC. Bạn không thể mua trực tiếp tại Sở giao dịch HOSE hay HNX, và không nên giao dịch trao tay ngoài sàn thiếu bảo hộ pháp lý.
 
-### Cần bao nhiêu tiền để bắt đầu mua cổ phiếu online?
+### Cần bao nhiêu tiền để mua cổ phiếu?
 
-Thị trường chứng khoán Việt Nam không quy định số vốn tối thiểu. Bạn chỉ cần đủ tiền mua 1 lô chẵn tối thiểu 100 cổ phiếu theo quy định của sàn. Mức vốn này tương đương từ vài trăm nghìn đến vài triệu đồng tùy từng mã.
+Thị trường không quy định số vốn tối thiểu cố định, bạn chỉ cần đủ tiền mua 1 lô chẵn 100 cổ phiếu theo thị giá từng mã. Theo giá đóng cửa ngày 01/12/2026 trên HOSE, vốn mua 1 lô một số mã đầu ngành dao động từ khoảng 1,87 triệu đến 5,4 triệu VNĐ.
 
 ### Mua cổ phiếu online bao lâu thì được bán?
 
-Theo quy định của VSDC, cổ phiếu mua ngày T sẽ về tài khoản lúc 13h00 ngày làm việc thứ hai (T+2). Nhà đầu tư có thể đặt lệnh bán ngay trong phiên chiều hôm đó.
+Theo quy định hiện hành của VSDC, cổ phiếu khớp mua vào ngày T sẽ về tài khoản lúc 13h00 ngày làm việc thứ hai (T+2). Bạn có thể đặt lệnh bán số cổ phiếu này ngay từ phiên giao dịch buổi chiều của ngày T+2.
 
-### Người mới bắt đầu nên chọn mua cổ phiếu nào?
+### Cổ phiếu nào nên mua vào năm 2026?
 
-Nhà đầu tư mới nên ưu tiên cổ phiếu rổ VN30 có nền tảng tài chính tốt và thanh khoản dồi dào. Bạn có thể liên hệ chuyên gia Môi giới 1:1 của DSC để nhận danh mục khuyến nghị phù hợp.
+Cuối tháng 11/2026, P/E VN-Index đạt 10,53 lần (theo HOSE), thấp hơn trung bình 10 năm là 13,88 lần. Nhà đầu tư mới nên ưu tiên cổ phiếu đầu ngành trong rổ VN30 có thanh khoản cao và lợi nhuận ổn định. Bạn có thể hỏi chuyên gia Môi giới 1:1 của DSC để lọc danh mục phù hợp khẩu vị rủi ro.
 
-## Lời kết
+## Kết luận
 
-Nắm vững quy trình mua cổ phiếu online giúp bạn làm chủ kế hoạch tài chính cá nhân. Thực hiện bài bản 5 bước từ mở tài khoản eKYC đến đặt lệnh sẽ giúp bạn tự tin giao dịch.
+Nắm chắc quy trình 5 bước giúp bạn chủ động khi tự mua cổ phiếu online mà không bị rối thao tác kỹ thuật. Bạn nên xem thêm [các bước bắt đầu đầu tư chứng khoán](https://www.dsc.com.vn/kien-thuc/cach-dau-tu-chung-khoan-cho-nguoi-moi-bat-dau) để kết hợp giữa đặt lệnh và tư duy phân bổ vốn.
 
-Thành công trong đầu tư luôn bắt đầu từ những bước đi bài bản và sự đồng hành của một định chế tài chính đáng tin cậy. Hãy tải ứng dụng DSC Trading để bắt đầu đầu tư và nhận đặc quyền tư vấn từ chuyên gia hàng đầu.
+Checklist 3 việc cần làm trước lệnh mua đầu tiên:
 
-<div style="background: linear-gradient(135deg, #0D1B2A 0%, #0A3D2E 100%); border-radius: 14px; padding: 34px 30px; margin: 36px 0; text-align: center; color: #ffffff;">
-  <p style="font-size: 23px; line-height: 1.35; margin: 0 0 12px 0; font-weight: 700; color: #ffffff;">Bắt đầu giao dịch cổ phiếu online ngay hôm nay</p>
-  <p style="font-size: 15px; line-height: 1.6; margin: 0 0 22px 0; color: #E8F8F2; max-width: 520px; margin-left: auto; margin-right: auto;">Đăng ký eKYC 100% online trong 3 phút, giao dịch với chi phí tối ưu và nhận tư vấn chiến lược 1:1 từ chuyên viên DSC.</p>
-  <a href="https://www.dsc.com.vn/mo-tai-khoan" style="background: #2BE841; color: #0D1B2A; padding: 15px 38px; border-radius: 30px; text-decoration: none; font-weight: 700; font-size: 16px; display: inline-block;">Mở tài khoản — 3 phút</a>
+- **Chuẩn bị hồ sơ**: Sẵn sàng CCCD gắn chip và tài khoản ngân hàng chính chủ để hoàn tất eKYC trong 3 phút.
+- **Tính đủ chi phí**: Dự trù vốn cho 1 lô chẵn 100 cổ phiếu kèm phí giao dịch và thuế TNCN 0,1% khi bán.
+- **Giữ kỷ luật T+2**: Chỉ giải ngân bằng tiền nhàn rỗi và xác định sẵn kế hoạch cắt lỗ 7–8% trước khi nhấn nút mua.
+
+Bạn có thể [mở tài khoản chứng khoán DSC](https://www.dsc.com.vn/mo-tai-khoan) trực tuyến ngay hôm nay để trải nghiệm App DSC Trading và nhận hỗ trợ từ chuyên gia Môi giới 1:1.
+
+<div style="background: linear-gradient(135deg, #272D2B 0%, #1D4130 100%); border-radius: 14px; padding: 34px 30px; margin: 36px 0; text-align: center; color: #ffffff;">
+  <p style="font-size: 23px; line-height: 1.35; margin: 0 0 12px 0; font-weight: 700; color: #ffffff;">Bắt đầu mua cổ phiếu online đúng chuẩn ngay hôm nay</p>
+  <p style="font-size: 15px; line-height: 1.6; margin: 0 0 22px 0; color: #8CFFCC; max-width: 520px; margin-left: auto; margin-right: auto;">Mở tài khoản eKYC 3 phút • Phí giao dịch từ 0,1% • Chuyên gia Môi giới 1:1 đồng hành</p>
+  <a href="https://www.dsc.com.vn/mo-tai-khoan" style="background: #2AD03D; color: #272D2B; padding: 15px 38px; border-radius: 30px; text-decoration: none; font-weight: 700; font-size: 16px; display: inline-block;">Mở tài khoản — 3 phút</a>
 </div>

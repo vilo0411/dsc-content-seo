@@ -115,6 +115,9 @@ def md_preview(path: Path) -> str:
     import md_to_cms_html as m
     text = path.read_text(encoding='utf-8', errors='replace')
     fm, lines = m.split_frontmatter(text)
+    # Show the embedded calculators (<!-- TOOL: id --> markers) exactly as the CMS export will.
+    slug = re.sub(r'^(Proposal|Optimize|Draft|Final|Outline)-', '', path.stem)
+    lines, _ = m.embed_tools(lines, slug)
     out = []
     if fm:
         out.append('<table class="fm">' + ''.join(f'<tr><th>{html.escape(k)}</th><td>{html.escape(v)}</td></tr>'
@@ -192,7 +195,9 @@ def approval_queue() -> list[dict]:
         else:
             gate = 'Đang làm'
         final = CONTENT / '3-finalized' / f'Final-{slug}.md'
-        order = ['Proposal', 'Outline', 'Bản viết lại', 'Draft']
+        # Gate 2 reviews the rewritten article first; the plan stays available below it.
+        order = (['Bản viết lại', 'Draft', 'Proposal', 'Outline'] if gate.startswith('Gate 2')
+                 else ['Proposal', 'Outline', 'Bản viết lại', 'Draft'])
         created, updated = file_dates(list(fs.values()))
         queue.append(dict(
             slug=slug, status=status, gate=gate, wave=waves.get(slug, ''),

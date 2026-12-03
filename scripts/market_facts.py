@@ -12,11 +12,25 @@ Usage:
     python scripts/market_facts.py --index VNINDEX [--years 2022,2026]
     python scripts/market_facts.py --verify <file.md> [--json]
     python scripts/market_facts.py --refresh        # bust the 24h cache
+    python scripts/market_facts.py --ingest <file.json|-> --symbol PNJ [--code BUSINESS_RESULT]
+    python scripts/market_facts.py --ticker HPG --rsi [--days 365]   # real RSI examples
 
 Data source: dchart-api.vndirect.com.vn (unofficial public endpoint, no key).
             iboard-query.ssi.com.vn for the listed-symbol list.
 Both are best-effort: on failure the script exits 3 and callers must continue
 without market data rather than block the pipeline.
+
+DNSE MCP (agent-side only - scripts cannot call MCP): the agent calls a DNSE tool and
+pipes the JSON response into --ingest. Supported responses:
+    financial_get_index       -> fundamentals (EPS, BVPS, ROE, ROA, D/E ...) shown by --brief,
+                                 checked by --verify (FACT-fundamental, MINOR)
+    financial_get_business_result (+ --code) -> quarterly/yearly KPI series shown by --brief
+    market_get_overview (--symbol VNINDEX) -> VN-Index P/E history + 10y mean, sentiment;
+                                 --brief block, --verify checks "P/E VN-Index ... lần"
+    price_get_history         -> daily OHLCV, used before the VNDirect endpoint while fresh
+                                 and as a fallback (<= 7 days old) when that endpoint is down
+DNSE is a competing broker: its numbers are for fact-finding only. Articles cite the
+primary source (HOSE / company financial statements), never DNSE.
 
 Exit:   0 = OK / no claim errors   1 = claim mismatch found   2 = usage
         3 = data source unreachable (soft failure, do not block)
@@ -43,6 +57,9 @@ setup_utf8()
 CACHE = PROJECT_CACHE / "market-cache.json"
 CACHE_TTL = 24 * 3600
 SYMBOL_TTL = 7 * 24 * 3600
+FUND_TTL = 100 * 24 * 3600      # fundamentals move with each quarterly report
+DNSE_STALE_OK = 7 * 24 * 3600   # max age of DNSE prices used as fallback
+FUND_TOLERANCE = 0.10           # TTM ratios drift; a rounded claim within 10% is fine
 TIMEOUT = 15
 
 HEADERS = {
@@ -108,14 +125,31 @@ def history(sym: str, days: int = 60, cache: dict | None = None, refresh: bool =
     hit = cache["hist"].get(key)
     if not refresh and fresh(hit, CACHE_TTL):
         return hit["data"]
+    dn = cache.get("dnse_hist", {}).get(sym.upper())
+    if not refresh and fresh(dn, CACHE_TTL):
+        return _slice_days(dn["data"], days)
     to = int(time.time())
     frm = to - 86400 * max(days, 7)
-    raw = json.loads(_get(HIST_URL.format(sym=sym.upper(), frm=frm, to=to)))
+    try:
+        raw = json.loads(_get(HIST_URL.format(sym=sym.upper(), frm=frm, to=to)))
+    except SourceDown:
+        if fresh(dn, DNSE_STALE_OK):
+            return _slice_days(dn["data"], days)
+        raise
     if not raw.get("t"):
         raise SourceDown(f"không có dữ liệu cho {sym}")
     cache["hist"][key] = {"_at": time.time(), "data": raw}
     save_cache(cache)
     return raw
+
+
+def _slice_days(raw: dict, days: int) -> dict:
+    """Last `days` calendar days of a {t,o,h,l,c,v} series, tagged with its source."""
+    cut = time.time() - 86400 * max(days, 7)
+    idx = [i for i, ts in enumerate(raw["t"]) if ts >= cut] or list(range(len(raw["t"])))
+    out = {k: [raw[k][i] for i in idx] for k in "tohlcv" if k in raw}
+    out["_src"] = "DNSE"
+    return out
 
 
 def history_range(sym: str, y0: int, y1: int) -> dict:
@@ -177,6 +211,7 @@ def summarise(sym: str, raw: dict) -> dict:
         "low": l[lo], "low_date": d(t[lo]),
         "last_volume": v[-1],
         "avg_volume_20": sum(v[-20:]) / len(v[-20:]) if v else 0,
+        "source": raw.get("_src", "VNDirect"),
     }
 
 
@@ -184,7 +219,239 @@ def fmt_summary(s: dict) -> str:
     return (f"{s['symbol']:9} {s['sessions']:>3} phiên {s['from']}→{s['to']} · "
             f"đóng cửa {s['last_close']:,.2f} ({s['change_pct']:+.1f}%) · "
             f"cao {s['high']:,.2f} ({s['high_date']}) · thấp {s['low']:,.2f} ({s['low_date']}) · "
-            f"KLGD phiên cuối {s['last_volume']:,.0f}, bình quân 20 phiên {s['avg_volume_20']:,.0f}")
+            f"KLGD phiên cuối {s['last_volume']:,.0f}, bình quân 20 phiên {s['avg_volume_20']:,.0f}"
+            + (f" [{s['source']}]" if s.get("source", "VNDirect") != "VNDirect" else ""))
+
+
+# --------------------------- DNSE MCP ingest ---------------------------
+# (key in financial_get_index, label, kind). kind: pct = ratio x100 · pct100 = already %
+# · vnd = đồng/cổ phiếu · x = multiple · num = plain number.
+FUND_FIELDS = [
+    ("eps", "EPS (4 quý gần nhất)", "vnd"),
+    ("bookValue", "Giá trị sổ sách/cổ phiếu", "vnd"),
+    ("pe", "P/E", "x"),
+    ("pb", "P/B", "x"),
+    ("roe", "ROE", "pct"),
+    ("roa", "ROA", "pct"),
+    ("grossMargin", "Biên lợi nhuận gộp", "pct"),
+    ("debtEquityRatio", "Nợ/Vốn chủ sở hữu", "x"),
+    ("dividendYield", "Tỷ suất cổ tức", "pct"),
+    ("beta", "Beta", "num"),
+    ("foreignHoldingRatio", "Sở hữu nước ngoài", "pct100"),
+    ("nplRatio", "Tỷ lệ nợ xấu", "pct"),
+    ("netInterestMargin", "NIM", "pct"),
+    ("casaRatio", "CASA", "pct"),
+]
+
+
+def _unwrap(obj):
+    return obj["data"] if isinstance(obj, dict) and "data" in obj and "disclaimer" in obj else obj
+
+
+def ingest(text: str, sym: str, code: str | None) -> str:
+    """Store one DNSE MCP response in the market cache. Returns a one-line receipt."""
+    sym = sym.upper()
+    try:
+        data = _unwrap(json.loads(text))
+    except json.JSONDecodeError as e:
+        raise ValueError(f"không đọc được JSON: {e}") from e
+    if not isinstance(data, dict):
+        raise ValueError("JSON không phải object - dán nguyên response của tool DNSE")
+    cache = load_cache()
+    now = time.time()
+    if data.get("t") and data.get("c"):
+        cache.setdefault("dnse_hist", {})[sym] = {
+            "_at": now, "data": {k: data[k] for k in "tohlcv" if k in data}}
+        save_cache(cache)
+        return f"{sym}: {len(data['t'])} phiên giá ({d(data['t'][0])}→{d(data['t'][-1])})"
+    if isinstance(data.get("indexes"), dict):
+        vals = {}
+        for k, v in data["indexes"].items():
+            x = v.get("value") if isinstance(v, dict) else v
+            if isinstance(x, (int, float)) and not isinstance(x, bool):
+                vals[k] = x
+        if not vals:
+            raise ValueError("response financial_get_index không có giá trị số nào")
+        cache.setdefault("fund", {}).setdefault(sym, {})["index"] = {
+            "_at": now, "company_type": data.get("companyType"), "values": vals}
+        save_cache(cache)
+        return f"{sym}: {len(vals)} chỉ số tài chính ({data.get('companyType') or 'không rõ loại DN'})"
+    if isinstance(data.get("valuations"), dict) or isinstance(data.get("mentalities"), dict):
+        val, men = data.get("valuations") or {}, data.get("mentalities") or {}
+        hist = [(h["tradingDate"][:10], h["pe"]) for h in val.get("peHistory", [])
+                if isinstance(h, dict) and isinstance(h.get("pe"), (int, float))]
+        html = (data.get("assessments") or {}).get("htmlContent", "")
+        text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html)).strip()
+        cache["market"] = {"_at": now, "pe_history": hist,
+                           "pe_avg_10y": val.get("peAverage10Years"),
+                           "pe_std_10y": val.get("standardDeviation10Years"),
+                           "mentality": {k: men.get(k) for k in
+                                         ("currentSession", "previousSession",
+                                          "fiveSessionsAgo", "twentySessionsAgo")},
+                           "mentality_date": (men.get("tradingDate") or "")[:10],
+                           "assessment": text}
+        save_cache(cache)
+        return f"thị trường: P/E VN-Index {len(hist)} mốc, tâm lý {men.get('currentSession')}"
+    res = data.get("result")
+    if isinstance(res, dict) and res.get("x") and isinstance(res.get("data"), list):
+        code = (code or "BUSINESS_RESULT").upper()
+        series = {s.get("label", f"#{i}"): s.get("y", []) for i, s in enumerate(res["data"])}
+        cache.setdefault("fund", {}).setdefault(sym, {}).setdefault("results", {})[code] = {
+            "_at": now, "x": res["x"], "unit": res.get("unit", ""), "series": series}
+        save_cache(cache)
+        return f"{sym}: {code} {len(series)} chuỗi × {len(res['x'])} kỳ ({res['x'][0]}→{res['x'][-1]})"
+    raise ValueError("không nhận ra loại response - hỗ trợ financial_get_index, "
+                     "financial_get_business_result, price_get_history, market_get_overview")
+
+
+def _fmt_val(v: float, kind: str) -> str:
+    if kind == "pct":
+        return f"{v * 100:,.1f}%"
+    if kind == "pct100":
+        return f"{v:,.1f}%"
+    if kind == "vnd":
+        return f"{v:,.0f} đồng"
+    if kind == "x":
+        return f"{v:,.2f} lần"
+    return f"{v:,.2f}"
+
+
+def fmt_market(cache: dict) -> list[str]:
+    """VN-Index valuation + sentiment block from an ingested market_get_overview."""
+    m = cache.get("market")
+    if not m:
+        return ["- chưa có - gọi DNSE MCP `market_get_overview` (không tham số) rồi "
+                "`market_facts.py --ingest - --symbol VNINDEX`"]
+    tag = " [CŨ]" if time.time() - m["_at"] > 7 * 24 * 3600 else ""
+    out = [f"- lấy {datetime.fromtimestamp(m['_at']).strftime('%d/%m/%Y')}{tag}"]
+    h = m.get("pe_history") or []
+    if h:
+        last_d, last = h[-1]
+        line = f"- P/E VN-Index {last:,.2f} lần ({last_d})"
+        if len(h) > 40:
+            line += f" · 1 năm trước {h[0][1]:,.2f} ({h[0][0]})"
+        lo, hi = min(h, key=lambda x: x[1]), max(h, key=lambda x: x[1])
+        line += f" · thấp nhất {lo[1]:,.2f} ({lo[0]}) · cao nhất {hi[1]:,.2f} ({hi[0]})"
+        out.append(line)
+        if m.get("pe_avg_10y"):
+            out.append(f"- P/E trung bình 10 năm {m['pe_avg_10y']:,.2f} lần, "
+                       f"độ lệch chuẩn {m.get('pe_std_10y') or 0:,.2f}")
+    me = m.get("mentality") or {}
+    if me.get("currentSession") is not None:
+        out.append(f"- Điểm tâm lý (thang DNSE, chỉ tham khảo) {me['currentSession']} ({m.get('mentality_date')}) · "
+                   f"phiên trước {me.get('previousSession')} · 5 phiên trước {me.get('fiveSessionsAgo')} · "
+                   f"20 phiên trước {me.get('twentySessionsAgo')}")
+    if m.get("assessment"):
+        out.append(f"- Nhận định của DNSE (chỉ là bối cảnh, KHÔNG chép): {m['assessment'][:300]}")
+    return out
+
+
+def rsi_series(close: list[float], n: int = 14) -> list[float | None]:
+    """Wilder RSI. None until n+1 closes are available."""
+    out: list[float | None] = [None] * len(close)
+    if len(close) <= n:
+        return out
+    gains = [max(close[i] - close[i - 1], 0) for i in range(1, len(close))]
+    losses = [max(close[i - 1] - close[i], 0) for i in range(1, len(close))]
+    ag, al = sum(gains[:n]) / n, sum(losses[:n]) / n
+    for i in range(n, len(close)):
+        if i > n:
+            ag = (ag * (n - 1) + gains[i - 1]) / n
+            al = (al * (n - 1) + losses[i - 1]) / n
+        out[i] = 100.0 if al == 0 else 100 - 100 / (1 + ag / al)
+    return out
+
+
+def rsi_report(sym: str, days: int) -> list[str]:
+    """RSI(14) today + every entry into the oversold/overbought zone - real examples for articles."""
+    raw = history(sym, max(days, 60))
+    t, c = raw["t"], raw["c"]
+    r = rsi_series(c)
+    out = [f"{sym.upper()} RSI(14) theo giá đóng cửa ngày, {d(t[0])}→{d(t[-1])} "
+           f"[{raw.get('_src', 'VNDirect')}]"]
+    if r[-1] is None:
+        return out + ["Chưa đủ dữ liệu (cần > 14 phiên)."]
+    out.append(f"- Hiện tại {r[-1]:.1f} ({d(t[-1])}, đóng cửa {c[-1]:,.2f})")
+    events = []
+    for i in range(1, len(r)):
+        if r[i] is None or r[i - 1] is None:
+            continue
+        for zone, hit in (("quá bán <30", r[i] < 30 <= r[i - 1]), ("quá mua >70", r[i] > 70 >= r[i - 1])):
+            if hit:
+                # what happened 10 sessions later - illustration only, never a promise
+                j = i + 10
+                after = (f", 10 phiên sau {(c[j] / c[i] - 1) * 100:+.1f}%" if j < len(c)
+                         else ", chưa đủ 10 phiên")
+                events.append(f"- {d(t[i])}: vào vùng {zone} (RSI {r[i]:.1f}, giá {c[i]:,.2f}{after})")
+    out += events[-8:] or ["- Không có lần nào vào vùng quá mua/quá bán trong khoảng này."]
+    out.append("Dùng làm ví dụ minh hoạ: ghi rõ mã, ngày, nguồn giá; không ngụ ý tín hiệu lặp lại "
+               "(COMP-past-performance).")
+    return out
+
+
+def fundamentals(sym: str, cache: dict) -> dict | None:
+    """Cached DNSE ratios for a ticker, plus P/E & P/B derived from the last close."""
+    if sym.upper() == "VNINDEX":
+        h = (cache.get("market") or {}).get("pe_history") or []
+        return ({"at": cache["market"]["_at"], "company_type": "chỉ số",
+                 "values": {"pe": h[-1][1]}, "derived": {}} if h else None)
+    ent = cache.get("fund", {}).get(sym.upper(), {}).get("index")
+    if not ent:
+        return None
+    vals = dict(ent["values"])
+    derived = {}
+    eps, bv, dps = vals.get("eps"), vals.get("bookValue"), vals.get("dividendRatio")
+    if ("pe" not in vals or "pb" not in vals) and (eps or bv) or dps:
+        try:
+            s = summarise(sym, history(sym, 30, cache))
+            px = s["last_close"] * 1000  # board prices are quoted in thousand đồng
+            if "pe" not in vals and eps and eps > 0:
+                vals["pe"] = px / eps
+                derived["pe"] = s["to"]
+            if "pb" not in vals and bv and bv > 0:
+                vals["pb"] = px / bv
+                derived["pb"] = s["to"]
+            # DNSE's dividendYield uses a stale price; recompute from dividendRatio
+            # (% of the 10.000đ par value) and the latest close.
+            if dps and px:
+                vals["dividendYield"] = dps * 100 / px
+                derived["dividendYield"] = s["to"]
+        except SourceDown:
+            pass
+    return {"at": ent["_at"], "company_type": ent.get("company_type"),
+            "values": vals, "derived": derived}
+
+
+def fmt_fundamentals(sym: str, cache: dict) -> list[str]:
+    f = fundamentals(sym, cache)
+    if f is None:
+        return [f"- {sym}: chưa có - gọi DNSE MCP `financial_get_index` rồi "
+                f"`market_facts.py --ingest - --symbol {sym}`"]
+    age = time.time() - f["at"]
+    tag = " [CŨ - lấy lại sau BCTC quý mới]" if age > FUND_TTL else ""
+    out = [f"- {sym} ({f['company_type'] or 'không rõ loại DN'}) · lấy "
+           f"{datetime.fromtimestamp(f['at']).strftime('%d/%m/%Y')}{tag}"]
+    parts = []
+    for k, label, kind in FUND_FIELDS:
+        if k in f["values"]:
+            note = f" (tính từ giá đóng cửa {f['derived'][k]})" if k in f["derived"] else ""
+            parts.append(f"{label} {_fmt_val(f['values'][k], kind)}{note}")
+    out.append("  " + " · ".join(parts))
+    results = cache.get("fund", {}).get(sym.upper(), {}).get("results", {})
+    # A YoY fall beyond -100% means the quarter swung to a loss: trailing-4Q EPS still
+    # holds the old profitable quarters, so the P/E printed above flatters the stock.
+    br = results.get("BUSINESS_RESULT")
+    if br:
+        ni = next((ys for lb, ys in br["series"].items() if "LNST" in lb.upper()), [])
+        lossy = [br["x"][i] for i, y in enumerate(ni) if isinstance(y, (int, float)) and y < -100]
+        if lossy and "pe" in f["values"]:
+            out.append(f"  ⚠ LNST giảm >100% so cùng kỳ ở {', '.join(lossy)} (khả năng lỗ) — P/E theo EPS "
+                       f"4 quý không phản ánh lợi nhuận hiện tại, đừng dùng P/E này làm luận điểm.")
+    for code, r in results.items():
+        out.append(f"  {code} ({r['unit']}), kỳ {' | '.join(r['x'])}:")
+        for label, ys in r["series"].items():
+            out.append(f"    {label}: " + " | ".join("—" if y is None else f"{y:,.1f}" for y in ys))
+    return out
 
 
 # --------------------------- claim verification ---------------------------
@@ -226,6 +493,12 @@ TICKER_STOP = {"VND", "USD", "EUR", "JPY", "GBP", "CAD", "SEK", "CHF", "ECB", "B
                # products, platforms, crypto, misc acronyms used as glosses
                "CCQ", "DCA", "PIN", "OTP", "SMS", "APP", "VFM", "SIP", "PIT", "HSC", "AFL",
                "BTC", "ETH", "XRP", "NFT", "DEX", "CEX", "UPC", "CIC", "PDT", "SOP", "XYZ"}
+FUND_ALIAS = {"P/E": "pe", "P/B": "pb", "ROE": "roe", "ROA": "roa", "EPS": "eps"}
+# The number must carry the metric's own unit, so "P/B ... 7.000 tỷ đồng" is not a ratio claim.
+CLAIM_FUND = re.compile(
+    r"\b(?:(P/E|P/B)\b[^.!?\d]{0,40}?(\d[\d.,]*)\s*(?:lần|x)\b"
+    r"|(ROE|ROA)\b[^.!?\d]{0,40}?(\d[\d.,]*)\s*%"
+    r"|(EPS)\b[^.!?\d]{0,40}?(\d[\d.,]*)\s*(?:đồng|đ)\b)", re.I)
 TEMPORAL = re.compile(r"(?:tháng\s*(\d{1,2})/(20\d{2})|quý\s*([1-4])/(20\d{2}))", re.I)
 
 
@@ -298,7 +571,45 @@ def verify_file(path: Path, as_json: bool) -> int:
             findings.append({"check": "FACT-ticker", "severity": "MAJOR",
                              "message": f"Mã “{t}” không có trong danh sách niêm yết HOSE/HNX/UPCoM"})
 
-    # 3. Staleness - a dated figure older than STALE_MONTHS needs a current counterpart
+    # 3. Fundamental ratios vs the latest DNSE snapshot (only tickers already ingested).
+    #    MINOR: a historical ratio ("ROE năm 2022") legitimately differs from today's TTM,
+    #    so sentences carrying a year / quarter are skipped.
+    cache = load_cache()
+    pats = {t: rf"\b{t}\b" for t in cache.get("fund", {})}
+    if cache.get("market"):
+        pats["VNINDEX"] = r"\bVN-?Index\b"
+    funded = {t for t, p in pats.items() if re.search(p, text, re.I if t == "VNINDEX" else 0)}
+    for sent in re.split(r"(?<=[.!?])\s+|\n+", text):
+        hits = [t for t in funded if re.search(pats[t], sent, re.I if t == "VNINDEX" else 0)]
+        if len(hits) == 1:
+            sym = hits[0]
+        elif not hits and len(funded) == 1:
+            sym = next(iter(funded))
+        else:
+            continue
+        if re.search(r"(?:năm|quý)\s*\d|20[12]\d", sent, re.I):
+            continue
+        f = fundamentals(sym, cache)
+        if not f:
+            continue
+        for m in CLAIM_FUND.finditer(sent):
+            name, num = next((m.group(i), m.group(i + 1)) for i in (1, 3, 5) if m.group(i))
+            key = FUND_ALIAS[name.upper()]
+            if key not in f["values"]:
+                continue
+            try:
+                val = parse_num(num.rstrip(".,"))
+            except ValueError:
+                continue
+            kind = next(k for fk, _, k in FUND_FIELDS if fk == key)
+            real = f["values"][key] * (100 if kind == "pct" else 1)
+            if real and abs(val - real) / abs(real) > FUND_TOLERANCE:
+                findings.append({"check": "FACT-fundamental", "severity": "MINOR",
+                                 "message": (f"{sym} {name.upper()} mới nhất (DNSE) ≈ {real:,.2f}, "
+                                             f"bài nêu {val:,.2f} — ghi rõ kỳ số liệu hoặc cập nhật"),
+                                 "excerpt": sent.strip()[:110]})
+
+    # 4. Staleness - a dated figure older than STALE_MONTHS needs a current counterpart
     now = datetime.now(timezone.utc)
     newest = None
     olds = []
@@ -349,6 +660,16 @@ def brief(tickers: list[str], days: int, refresh: bool) -> int:
             down.append(f"{sym}: {e}")
     for x in down:
         print(f"- [không lấy được] {x}")
+    if "VNINDEX" in (t.upper() for t in tickers):
+        print("\n## Định giá & tâm lý thị trường (DNSE MCP - trích HOSE/nguồn gốc khi đưa vào bài)")
+        for line in fmt_market(cache):
+            print(line)
+    stocks = [t.upper() for t in tickers if t.upper() not in INDEXES]
+    if stocks:
+        print("\n## Chỉ số tài chính (DNSE MCP - chỉ để lấy/kiểm số, trong bài trích BCTC/HOSE)")
+        for sym in stocks:
+            for line in fmt_fundamentals(sym, cache):
+                print(line)
     if down and len(down) == len(tickers):
         print("\nNguồn dữ liệu không truy cập được — viết bài bằng dữ kiện cấu trúc, đừng chặn pipeline.")
         return 3
@@ -366,7 +687,23 @@ def main() -> int:
     ap.add_argument("--verify")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--refresh", action="store_true")
+    ap.add_argument("--ingest", help="file JSON response DNSE MCP, '-' = stdin")
+    ap.add_argument("--symbol", help="mã CK của response --ingest")
+    ap.add_argument("--code", help="code financial_get_business_result (mặc định BUSINESS_RESULT)")
+    ap.add_argument("--rsi", action="store_true", help="với --ticker/--index: RSI(14) + các lần vào vùng 30/70")
     a = ap.parse_args()
+
+    if a.ingest:
+        if not a.symbol:
+            print("--ingest cần --symbol", file=sys.stderr)
+            return 2
+        text = sys.stdin.read() if a.ingest == "-" else read_text(Path(a.ingest))[0]
+        try:
+            print("Đã lưu " + ingest(text, a.symbol, a.code))
+        except ValueError as e:
+            print(f"Lỗi ingest: {e}", file=sys.stderr)
+            return 2
+        return 0
 
     try:
         if a.verify:
@@ -377,6 +714,9 @@ def main() -> int:
             return verify_file(p, a.json)
         if a.ticker or a.index:
             sym = (a.ticker or a.index).upper()
+            if a.rsi:
+                print("\n".join(rsi_report(sym, a.days)))
+                return 0
             if a.years:
                 y0, y1 = (int(x) for x in a.years.split(","))
                 for y in range(y0, y1 + 1):
@@ -399,9 +739,10 @@ def main() -> int:
             print(json.dumps(s, ensure_ascii=False, indent=2) if a.json else fmt_summary(s))
             return 0
         if a.refresh and not a.brief:
-            if CACHE.exists():
-                CACHE.unlink()
-            print("Đã xóa cache market-cache.json")
+            # Keep DNSE fundamentals: they come from a manual MCP call, not a refetchable URL.
+            c = load_cache()
+            save_cache({"hist": {}, "symbols": {}, "fund": c.get("fund", {})})
+            print("Đã xóa cache giá + danh sách mã (giữ chỉ số tài chính DNSE)")
             return 0
         return brief([x.strip() for x in a.tickers.split(",") if x.strip()], a.days, a.refresh)
     except SourceDown as e:

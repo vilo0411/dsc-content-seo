@@ -72,6 +72,7 @@ function markdown(text,path){
  for(let i=start;i<lines.length;i++){const raw=lines[i];if(raw.startsWith('```')){closeList();out.push(code?'</pre>':'<pre>');code=!code;continue;}if(code){out.push(esc(raw)+'\n');continue;}
   if(raw.includes('|')&&i+1<lines.length&&/^\s*\|?\s*:?-{3,}/.test(lines[i+1])){closeList();out.push('<div class="markdown-table"><table><thead><tr>'+cells(raw).map(s=>'<th>'+inline(s)+'</th>').join('')+'</tr></thead><tbody>');i++;while(i+1<lines.length&&lines[i+1].includes('|')&&lines[i+1].trim()){i++;out.push('<tr>'+cells(lines[i]).map(s=>'<td>'+inline(s)+'</td>').join('')+'</tr>');}out.push('</tbody></table></div>');continue;}
   const item=raw.match(/^\s*(?:([-*])\s+|\d+\.\s+)(.+)$/);if(item){const tag=item[1]?'ul':'ol';if(list!==tag){closeList();list=tag;out.push('<'+tag+'>');}out.push('<li>'+inline(item[2])+'</li>');continue;}closeList();
+  const tool=raw.match(/^\s*<!--\s*TOOL:\s*([A-Za-z0-9_-]+).*-->\s*$/);if(tool){out.push('<div class="tool-marker" style="border:1px dashed #1BBE72;background:#F2FBF6;border-radius:8px;padding:10px 14px;margin:12px 0">Tool '+esc(tool[1])+' nhúng tại đây khi xuất CMS. Chạy thử: mở Proposal của bài, mục Ảnh &amp; tool.</div>');continue;}
   const heading=raw.match(/^(#{1,6})\s+(.+)$/);if(heading){const level=heading[1].length;out.push('<h'+level+'>'+inline(heading[2])+'</h'+level+'>');continue;}
   if(raw.startsWith('> '))out.push('<blockquote>'+inline(raw.slice(2))+'</blockquote>');else if(/^---+$/.test(raw.trim()))out.push('<hr>');else if(raw.trim())out.push('<p>'+inline(raw)+'</p>');
  }

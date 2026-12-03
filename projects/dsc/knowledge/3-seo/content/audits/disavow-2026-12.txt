@@ -1,0 +1,948 @@
+# Disavow candidates for dsc.com.vn — generated 2026-12-03 from DataForSEO. REVIEW before uploading to GSC.
+# Only spam/automated domains (spam_score>=60 or 'TG @SEO_LINK' anchors). Do NOT add press/news partners here.
+# spam_score=60
+domain:120pourcent.info
+# anchor TG @SEO_LINK*
+domain:3.96.32.153
+# anchor TG @SEO_LINK*
+domain:aatranslink.com
+# anchor TG @SEO_LINK*
+domain:about.plasticpoles.co.ke
+# anchor TG @SEO_LINK*
+domain:acelb.co
+# spam_score=65
+domain:activo2030rd.org
+# anchor TG @SEO_LINK*
+domain:adesignarts.com
+# anchor TG @SEO_LINK*
+domain:aga-decarlo.com
+# anchor TG @SEO_LINK*
+domain:agelessdnascan.com
+# anchor TG @SEO_LINK*
+domain:agenciawopz.com.br
+# anchor TG @SEO_LINK*
+domain:ai.omrglobal.com
+# spam_score=60
+domain:ak14.net
+# anchor TG @SEO_LINK*
+domain:alatheem.ae
+# anchor TG @SEO_LINK*
+domain:amritfood.com
+# anchor TG @SEO_LINK*
+domain:ansen.com.mx
+# spam_score=60
+domain:archive-hu.com
+# anchor TG @SEO_LINK*
+domain:arcofermetais.com.br
+# anchor TG @SEO_LINK*
+domain:arenadoseduardoehijo.com.ar
+# anchor TG @SEO_LINK*
+domain:arparquets.it
+# anchor TG @SEO_LINK*
+domain:artmeetsjewellery.com
+# anchor TG @SEO_LINK*
+domain:auntsandysskinks.com
+# spam_score=60
+domain:autowellcar.com
+# anchor TG @SEO_LINK*
+domain:ayurvedacourse.org
+# anchor TG @SEO_LINK*
+domain:azargaleb.ir
+# anchor TG @SEO_LINK*
+domain:azzurrachild.org
+# anchor TG @SEO_LINK*
+domain:bariere-automate.ro
+# anchor TG @SEO_LINK*
+domain:basecampstudio.net
+# spam_score=60
+domain:bazerdaily.com
+# spam_score=75
+domain:bestdirectorysite.com
+# spam_score=70
+domain:bestnz-poker-casinoslot.com
+# spam_score=75
+domain:bestwebs123.site
+# spam_score=60
+domain:betulcrime.com
+# spam_score=70
+domain:betwinnermirror.com
+# anchor TG @SEO_LINK*
+domain:bhs-links-apollo.online
+# anchor TG @SEO_LINK*
+domain:bhs-links-apollo.website
+# anchor TG @SEO_LINK*
+domain:bhs-links-ares.online
+# anchor TG @SEO_LINK*
+domain:bhs-links-ares.website
+# anchor TG @SEO_LINK*
+domain:bhs-links-artemis.site
+# anchor TG @SEO_LINK*
+domain:bhs-links-cronus.site
+# anchor TG @SEO_LINK*
+domain:bhs-links-demeter.space
+# anchor TG @SEO_LINK*
+domain:bhs-links-dionysus.site
+# anchor TG @SEO_LINK*
+domain:bhs-links-gaia.online
+# anchor TG @SEO_LINK*
+domain:bhs-links-gaia.site
+# anchor TG @SEO_LINK*
+domain:bhs-links-gaia.space
+# anchor TG @SEO_LINK*
+domain:bhs-links-hades.space
+# anchor TG @SEO_LINK*
+domain:bhs-links-helios.site
+# anchor TG @SEO_LINK*
+domain:bhs-links-hephaestus.online
+# anchor TG @SEO_LINK*
+domain:bhs-links-hera.space
+# anchor TG @SEO_LINK*
+domain:bhs-links-hestia.online
+# anchor TG @SEO_LINK*
+domain:bhs-links-hestia.website
+# anchor TG @SEO_LINK*
+domain:bhs-links-morpheus.space
+# anchor TG @SEO_LINK*
+domain:bhs-links-morpheus.website
+# anchor TG @SEO_LINK*
+domain:bhs-links-persephone.online
+# anchor TG @SEO_LINK*
+domain:bhs-links-persephone.website
+# anchor TG @SEO_LINK*
+domain:bhs-links-poseidon.site
+# anchor TG @SEO_LINK*
+domain:bhs-links-poseidon.website
+# spam_score=75
+domain:bhs-links-r143.xyz
+# spam_score=75
+domain:bhs-links-r144.xyz
+# spam_score=75
+domain:bhs-links-r145.xyz
+# spam_score=75
+domain:bhs-links-r146.xyz
+# spam_score=75
+domain:bhs-links-r147.xyz
+# spam_score=75
+domain:bhs-links-r148.xyz
+# spam_score=75
+domain:bhs-links-r149.xyz
+# spam_score=75
+domain:bhs-links-r150.xyz
+# spam_score=75
+domain:bhs-links-r151.xyz
+# spam_score=75
+domain:bhs-links-r152.xyz
+# spam_score=75
+domain:bhs-links-r153.xyz
+# spam_score=75
+domain:bhs-links-r155.xyz
+# spam_score=75
+domain:bhs-links-r156.xyz
+# spam_score=75
+domain:bhs-links-r157.xyz
+# spam_score=75
+domain:bhs-links-r158.xyz
+# spam_score=75
+domain:bhs-links-r159.xyz
+# spam_score=75
+domain:bhs-links-r160.xyz
+# spam_score=80
+domain:bhs-links-r161.xyz
+# spam_score=80
+domain:bhs-links-r162.xyz
+# spam_score=80
+domain:bhs-links-r176.xyz
+# anchor TG @SEO_LINK*
+domain:bhs-links-rhea.site
+# anchor TG @SEO_LINK*
+domain:bhs-links-rhea.space
+# anchor TG @SEO_LINK*
+domain:bhs-links-selene.website
+# anchor TG @SEO_LINK*
+domain:bhs-links-thanatos.site
+# anchor TG @SEO_LINK*
+domain:bhs-links-thanatos.website
+# anchor TG @SEO_LINK*
+domain:bhs-links-zeus.site
+# anchor TG @SEO_LINK*
+domain:bimocompany.com.br
+# anchor TG @SEO_LINK*
+domain:biocred.in
+# spam_score=65
+domain:biodecodificacion.net
+# anchor TG @SEO_LINK*
+domain:blog-havneliv.fotoklubbenkronborg.dk
+# anchor TG @SEO_LINK*
+domain:bluetempus.com
+# anchor TG @SEO_LINK*
+domain:bodycentric.com.br
+# spam_score=60
+domain:bomcaminho.com
+# spam_score=60
+domain:bureatag.com
+# anchor TG @SEO_LINK*
+domain:buycbdgummies.com
+# anchor TG @SEO_LINK*
+domain:canada.dailydealsfactory.com
+# spam_score=60
+domain:ceemp.com.br
+# anchor TG @SEO_LINK*
+domain:centerlighthomecarepa.com
+# anchor TG @SEO_LINK*
+domain:centredge.com
+# anchor TG @SEO_LINK*
+domain:cgl.oipd.org.uk
+# spam_score=65
+domain:clifflisting.com
+# anchor TG @SEO_LINK*
+domain:clinicaedmundoahouagi.com.br
+# spam_score=60
+domain:cmocheatsheets.com
+# spam_score=75
+domain:code011.com
+# anchor TG @SEO_LINK*
+domain:covid19.docashflow.com
+# anchor TG @SEO_LINK*
+domain:craze.cl
+# anchor TG @SEO_LINK*
+domain:cueee.jp
+# spam_score=60
+domain:cvillico.com
+# spam_score=70
+domain:dailywritemagazine.com
+# anchor TG @SEO_LINK*
+domain:danbathschools.com
+# anchor TG @SEO_LINK*
+domain:daphneaccesorios.com
+# anchor TG @SEO_LINK*
+domain:davidleyguarda.com
+# anchor TG @SEO_LINK*
+domain:davidlight.webversatility.com
+# spam_score=60
+domain:dbike-us.com
+# anchor TG @SEO_LINK*
+domain:dev.intterinc.com.br
+# spam_score=60
+domain:dewthopreferredproducts.com
+# spam_score=65
+domain:directoryoflink.com
+# anchor TG @SEO_LINK*
+domain:domgrabowa.pl
+# anchor TG @SEO_LINK*
+domain:drvieiraplastica.com.br
+# anchor TG @SEO_LINK*
+domain:ds.pisi.africa
+# spam_score=60
+domain:dupurgeniefr.com
+# anchor TG @SEO_LINK*
+domain:dynamiqs365.com
+# anchor TG @SEO_LINK*
+domain:ecataleg.vila-seca.cat
+# anchor TG @SEO_LINK*
+domain:egfreshair.com
+# anchor TG @SEO_LINK*
+domain:egloenterprise.com
+# anchor TG @SEO_LINK*
+domain:elissabaker.com
+# anchor TG @SEO_LINK*
+domain:energymgmt.us
+# anchor TG @SEO_LINK*
+domain:entranet.com.br
+# anchor TG @SEO_LINK*
+domain:entrix.in
+# anchor TG @SEO_LINK*
+domain:ethicalfundraisers.com
+# anchor TG @SEO_LINK*
+domain:etminanet.ir
+# anchor TG @SEO_LINK*
+domain:eurotrip.in
+# spam_score=70
+domain:fashionclothingnews.com
+# spam_score=60
+domain:filmizleten.com
+# anchor TG @SEO_LINK*
+domain:financiallyfitlifeacademy.com
+# spam_score=60
+domain:fittyfoody.com
+# spam_score=60
+domain:forbesstories.com
+# spam_score=60
+domain:fotoklubbenkronborg.dk
+# anchor TG @SEO_LINK*
+domain:freeketorecipes.paiaxis.com
+# anchor TG @SEO_LINK*
+domain:gbtopografia.com.br
+# anchor TG @SEO_LINK*
+domain:gemsonicexpress.org
+# spam_score=60
+domain:ggmap.us.com
+# anchor TG @SEO_LINK*
+domain:giniasbeauty.com
+# spam_score=60
+domain:globaltalkbpo.com
+# anchor TG @SEO_LINK*
+domain:goshensp.com
+# anchor TG @SEO_LINK*
+domain:greenlankagroup.com
+# spam_score=60
+domain:grupafyi.pl
+# anchor TG @SEO_LINK*
+domain:gruposuro.co.mz
+# anchor TG @SEO_LINK*
+domain:hexamod.net
+# anchor TG @SEO_LINK*
+domain:hgtactical.net
+# anchor TG @SEO_LINK*
+domain:hhgourmet.com
+# spam_score=70
+domain:high-efficacy.com
+# spam_score=60
+domain:highlandertampa.com
+# anchor TG @SEO_LINK*
+domain:hodges-data.thememountwp.com
+# anchor TG @SEO_LINK*
+domain:homedecorphysician.com
+# spam_score=70
+domain:homesforsaleoldgreenwichct.com
+# spam_score=60
+domain:horaspkr22.com
+# spam_score=60
+domain:hostprinter.com
+# anchor TG @SEO_LINK*
+domain:impobiomedical.com
+# anchor TG @SEO_LINK*
+domain:intelsafe.pro
+# anchor TG @SEO_LINK*
+domain:inthekitchenwithnora.com
+# spam_score=60
+domain:intterinc.com.br
+# spam_score=60
+domain:izilavanderias.com.br
+# anchor TG @SEO_LINK*
+domain:jakub.creso-praktyki.pl
+# spam_score=65
+domain:jenniferjoyjohnson.com
+# anchor TG @SEO_LINK*
+domain:jwsheetmetal.com
+# anchor TG @SEO_LINK*
+domain:kanchanappliances.com
+# spam_score=60
+domain:keepsakeprofessionalsnetwork.com
+# spam_score=70
+domain:kernelpanicpodcast.com
+# anchor TG @SEO_LINK*
+domain:klausbacker.com
+# anchor TG @SEO_LINK*
+domain:klobyz.com
+# anchor TG @SEO_LINK*
+domain:knb.co.id
+# spam_score=60
+domain:kosmetikazdar.cz
+# spam_score=75
+domain:ku3933net22.click
+# anchor TG @SEO_LINK*
+domain:laarborcare.com
+# anchor TG @SEO_LINK*
+domain:ladyskfashion.com
+# anchor TG @SEO_LINK*
+domain:lammark.com.pa
+# anchor TG @SEO_LINK*
+domain:laurelstreetsmiles.com
+# spam_score=60
+domain:laverie-automatique-anglet.fr
+# anchor TG @SEO_LINK*
+domain:limpiezacusco.com
+# anchor TG @SEO_LINK*
+domain:lizspire.com
+# anchor TG @SEO_LINK*
+domain:logisticspierias.com
+# anchor TG @SEO_LINK*
+domain:longdistance.a1professionals.net
+# anchor TG @SEO_LINK*
+domain:longmuirstudios.com
+# spam_score=60
+domain:lorentius.com
+# anchor TG @SEO_LINK*
+domain:loveyourjester.com
+# anchor TG @SEO_LINK*
+domain:lrfzim.com
+# anchor TG @SEO_LINK*
+domain:machadoch.com.br
+# anchor TG @SEO_LINK*
+domain:matiba.it
+# spam_score=65
+domain:maxxtaxglobal.com
+# anchor TG @SEO_LINK*
+domain:mbfwtbilisi.online
+# spam_score=60
+domain:mediaboooster.com
+# spam_score=70
+domain:merrigoldfinance.com
+# anchor TG @SEO_LINK*
+domain:migraempleo.com
+# anchor TG @SEO_LINK*
+domain:mlcomputerinstitute.in
+# anchor TG @SEO_LINK*
+domain:moodle3.ceemp.com.br
+# spam_score=60
+domain:mujernuncapermitas.com
+# anchor TG @SEO_LINK*
+domain:myitsupport.com.mx
+# spam_score=60
+domain:najwan-flowers-center.online
+# spam_score=60
+domain:nationalassetclearinghouse.com
+# spam_score=60
+domain:news50.info
+# spam_score=70
+domain:newsmarketing.cyou
+# anchor TG @SEO_LINK*
+domain:nexusseg.com
+# anchor TG @SEO_LINK*
+domain:nghienorder.vn
+# spam_score=60
+domain:nonstopairductcleaningdallas.com
+# anchor TG @SEO_LINK*
+domain:novosite.trustsystemalert.com.br
+# anchor TG @SEO_LINK*
+domain:nztech.co.nz
+# spam_score=60
+domain:o626b32etkg6.com
+# anchor TG @SEO_LINK*
+domain:omotenashird.com
+# spam_score=70
+domain:onlinecasinogamesforrealmoneyusa.online
+# spam_score=70
+domain:onlinecasinouknew.online
+# spam_score=70
+domain:onlinegamblingbonus.online
+# spam_score=70
+domain:onlyhealthydeals.com
+# spam_score=60
+domain:onvaxs.com
+# anchor TG @SEO_LINK*
+domain:osadazbojecka.pl
+# spam_score=60
+domain:paiaxis.com
+# anchor TG @SEO_LINK*
+domain:paligroup.co.za
+# anchor TG @SEO_LINK*
+domain:panamapaper.in
+# spam_score=65
+domain:papiu.top
+# anchor TG @SEO_LINK*
+domain:petikanhidup.com
+# anchor TG @SEO_LINK*
+domain:phantom-ilv.com
+# anchor TG @SEO_LINK*
+domain:pharmacohealthcare.com
+# anchor TG @SEO_LINK*
+domain:photoenmarkarte.com
+# anchor TG @SEO_LINK*
+domain:pinoydailynews.altervista.org
+# spam_score=65
+domain:plasticpoles.co.ke
+# anchor TG @SEO_LINK*
+domain:points3d.com
+# anchor TG @SEO_LINK*
+domain:poisson-cha.fr
+# anchor TG @SEO_LINK*
+domain:pokeoasismmo.com
+# anchor TG @SEO_LINK*
+domain:poslanews.com
+# spam_score=70
+domain:prepaidgiftbalance.online
+# anchor TG @SEO_LINK*
+domain:pristinecleaningsvcs.com
+# spam_score=60
+domain:quiblo.shop
+# spam_score=60
+domain:quotesblom.com
+# anchor TG @SEO_LINK*
+domain:rastomgemmological.com
+# anchor TG @SEO_LINK*
+domain:rclsistemas.com
+# spam_score=70
+domain:realwinningonlinecasino.online
+# spam_score=70
+domain:recipefoodrevolution.com
+# anchor TG @SEO_LINK*
+domain:remsgloballk.com
+# anchor TG @SEO_LINK*
+domain:repuestosavl.cl
+# anchor TG @SEO_LINK*
+domain:reuniweb-marketing.re
+# anchor TG @SEO_LINK*
+domain:richthofen.blog
+# anchor TG @SEO_LINK*
+domain:rightplacetostay.com
+# anchor TG @SEO_LINK*
+domain:roofingwelland.com
+# anchor TG @SEO_LINK*
+domain:rootwebfusion.com
+# anchor TG @SEO_LINK*
+domain:ryanboddy.tech
+# spam_score=60
+domain:sahammurah.com
+# anchor TG @SEO_LINK*
+domain:sakinatou.com
+# anchor TG @SEO_LINK*
+domain:sca-if.com
+# anchor TG @SEO_LINK*
+domain:schazoo-spl.com
+# spam_score=60
+domain:seo-anomaly-alttext.online
+# spam_score=60
+domain:seo-anomaly-alttext.site
+# spam_score=60
+domain:seo-anomaly-alttext.space
+# spam_score=60
+domain:seo-anomaly-alttext.website
+# spam_score=60
+domain:seo-anomaly-anchor.online
+# spam_score=60
+domain:seo-anomaly-anchor.site
+# spam_score=60
+domain:seo-anomaly-anchor.space
+# spam_score=60
+domain:seo-anomaly-anchor.website
+# spam_score=60
+domain:seo-anomaly-authority.online
+# spam_score=60
+domain:seo-anomaly-authority.site
+# spam_score=60
+domain:seo-anomaly-authority.space
+# spam_score=60
+domain:seo-anomaly-authority.website
+# spam_score=60
+domain:seo-anomaly-backlink.online
+# spam_score=60
+domain:seo-anomaly-backlink.site
+# spam_score=60
+domain:seo-anomaly-backlink.space
+# spam_score=60
+domain:seo-anomaly-backlink.website
+# spam_score=60
+domain:seo-anomaly-black.online
+# spam_score=60
+domain:seo-anomaly-black.site
+# spam_score=60
+domain:seo-anomaly-black.space
+# spam_score=60
+domain:seo-anomaly-black.website
+# spam_score=60
+domain:seo-anomaly-bounce.online
+# spam_score=60
+domain:seo-anomaly-bounce.site
+# spam_score=60
+domain:seo-anomaly-bounce.space
+# spam_score=60
+domain:seo-anomaly-bounce.website
+# spam_score=60
+domain:seo-anomaly-canonical.online
+# spam_score=60
+domain:seo-anomaly-canonical.site
+# spam_score=60
+domain:seo-anomaly-canonical.space
+# spam_score=60
+domain:seo-anomaly-canonical.website
+# spam_score=60
+domain:seo-anomaly-conversion.online
+# spam_score=60
+domain:seo-anomaly-conversion.site
+# spam_score=60
+domain:seo-anomaly-conversion.space
+# spam_score=60
+domain:seo-anomaly-conversion.website
+# spam_score=60
+domain:seo-anomaly-crawlbudget.online
+# spam_score=60
+domain:seo-anomaly-crawlbudget.site
+# spam_score=60
+domain:seo-anomaly-crawlbudget.space
+# spam_score=60
+domain:seo-anomaly-crawlbudget.website
+# spam_score=60
+domain:seo-anomaly-crawling.online
+# spam_score=60
+domain:seo-anomaly-crawling.site
+# spam_score=60
+domain:seo-anomaly-crawling.space
+# spam_score=60
+domain:seo-anomaly-crawling.website
+# spam_score=60
+domain:seo-anomaly-ctr.online
+# spam_score=60
+domain:seo-anomaly-ctr.site
+# spam_score=60
+domain:seo-anomaly-ctr.space
+# spam_score=60
+domain:seo-anomaly-ctr.website
+# spam_score=85
+domain:seo-anomaly-d-1.xyz
+# spam_score=100
+domain:seo-anomaly-d-10.xyz
+# spam_score=100
+domain:seo-anomaly-d-11.xyz
+# spam_score=100
+domain:seo-anomaly-d-14.xyz
+# spam_score=100
+domain:seo-anomaly-d-15.xyz
+# spam_score=100
+domain:seo-anomaly-d-17.xyz
+# spam_score=100
+domain:seo-anomaly-d-18.xyz
+# spam_score=100
+domain:seo-anomaly-d-19.xyz
+# spam_score=85
+domain:seo-anomaly-d-2.xyz
+# spam_score=100
+domain:seo-anomaly-d-20.xyz
+# spam_score=100
+domain:seo-anomaly-d-21.xyz
+# spam_score=100
+domain:seo-anomaly-d-22.xyz
+# spam_score=100
+domain:seo-anomaly-d-23.xyz
+# spam_score=100
+domain:seo-anomaly-d-24.xyz
+# spam_score=100
+domain:seo-anomaly-d-25.xyz
+# spam_score=100
+domain:seo-anomaly-d-26.xyz
+# spam_score=100
+domain:seo-anomaly-d-28.xyz
+# spam_score=100
+domain:seo-anomaly-d-29.xyz
+# spam_score=85
+domain:seo-anomaly-d-3.xyz
+# spam_score=100
+domain:seo-anomaly-d-30.xyz
+# spam_score=85
+domain:seo-anomaly-d-4.xyz
+# spam_score=87
+domain:seo-anomaly-d-5.xyz
+# spam_score=85
+domain:seo-anomaly-d-6.xyz
+# spam_score=85
+domain:seo-anomaly-d-8.xyz
+# spam_score=85
+domain:seo-anomaly-d-9.xyz
+# spam_score=60
+domain:seo-anomaly-dofollow.online
+# spam_score=60
+domain:seo-anomaly-dofollow.site
+# spam_score=60
+domain:seo-anomaly-dofollow.space
+# spam_score=60
+domain:seo-anomaly-dofollow.website
+# spam_score=60
+domain:seo-anomaly-domain.site
+# spam_score=60
+domain:seo-anomaly-domain.space
+# spam_score=60
+domain:seo-anomaly-domain.website
+# spam_score=60
+domain:seo-anomaly-engagement.online
+# spam_score=60
+domain:seo-anomaly-engagement.site
+# spam_score=60
+domain:seo-anomaly-engagement.space
+# spam_score=60
+domain:seo-anomaly-engagement.website
+# spam_score=60
+domain:seo-anomaly-hreflang.online
+# spam_score=60
+domain:seo-anomaly-hreflang.space
+# spam_score=60
+domain:seo-anomaly-hreflang.website
+# spam_score=60
+domain:seo-anomaly-index.online
+# spam_score=60
+domain:seo-anomaly-index.space
+# spam_score=60
+domain:seo-anomaly-index.website
+# spam_score=60
+domain:seo-anomaly-indexing.online
+# spam_score=60
+domain:seo-anomaly-indexing.site
+# spam_score=60
+domain:seo-anomaly-indexing.website
+# spam_score=60
+domain:seo-anomaly-keydensity.online
+# spam_score=60
+domain:seo-anomaly-keydensity.site
+# spam_score=60
+domain:seo-anomaly-keydensity.space
+# spam_score=60
+domain:seo-anomaly-keydensity.website
+# spam_score=60
+domain:seo-anomaly-linkbuilding.online
+# spam_score=60
+domain:seo-anomaly-linkbuilding.site
+# spam_score=60
+domain:seo-anomaly-linkbuilding.space
+# spam_score=60
+domain:seo-anomaly-linkbuilding.website
+# spam_score=60
+domain:seo-anomaly-master.site
+# spam_score=60
+domain:seo-anomaly-metadata.online
+# spam_score=60
+domain:seo-anomaly-metadata.site
+# spam_score=60
+domain:seo-anomaly-metadata.space
+# spam_score=60
+domain:seo-anomaly-metadata.website
+# spam_score=60
+domain:seo-anomaly-organic.online
+# spam_score=60
+domain:seo-anomaly-organic.site
+# spam_score=60
+domain:seo-anomaly-organic.space
+# spam_score=60
+domain:seo-anomaly-organic.website
+# spam_score=60
+domain:seo-anomaly-rock.site
+# spam_score=60
+domain:seo-anomaly-seoaudit.online
+# spam_score=60
+domain:seo-anomaly-seoaudit.site
+# spam_score=60
+domain:seo-anomaly-seoaudit.space
+# spam_score=60
+domain:seo-anomaly-seoaudit.website
+# spam_score=60
+domain:seo-anomaly-serp.online
+# spam_score=60
+domain:seo-anomaly-serp.space
+# spam_score=60
+domain:seo-anomaly-serp.website
+# spam_score=60
+domain:seo-anomaly-sitemap.online
+# spam_score=60
+domain:seo-anomaly-sitemap.space
+# spam_score=60
+domain:seo-anomaly-sitemap.website
+# spam_score=60
+domain:seo-anomaly-snippet.online
+# spam_score=60
+domain:seo-anomaly-snippet.site
+# spam_score=60
+domain:seo-anomaly-snippet.space
+# spam_score=60
+domain:seo-anomaly-snippet.website
+# spam_score=60
+domain:seo-anomaly-teacher.site
+# spam_score=75
+domain:seo-cartel-0-211.xyz
+# spam_score=75
+domain:seo-cartel-0-220.xyz
+# spam_score=75
+domain:seo-cartel-0-224.xyz
+# spam_score=75
+domain:seo-cartel-0-226.xyz
+# anchor TG @SEO_LINK*
+domain:seomafiya.com
+# anchor TG @SEO_LINK*
+domain:sfd-jsc.com
+# spam_score=60
+domain:shanzytechs.site
+# anchor TG @SEO_LINK*
+domain:shepherdccesd.com
+# spam_score=65
+domain:shiatsutherapy.org
+# anchor TG @SEO_LINK*
+domain:shiftezyrelocation.com
+# anchor TG @SEO_LINK*
+domain:shivaycorp.in
+# anchor TG @SEO_LINK*
+domain:shop.concept.com.mk
+# anchor TG @SEO_LINK*
+domain:signmakerssouthampton.co.uk
+# anchor TG @SEO_LINK*
+domain:silverliningsurplus.com
+# anchor TG @SEO_LINK*
+domain:site-web-restaurant.be
+# anchor TG @SEO_LINK*
+domain:smartfinco.co.za
+# anchor TG @SEO_LINK*
+domain:sonianunes.com
+# anchor TG @SEO_LINK*
+domain:staging.idlewoodsltd.com
+# spam_score=65
+domain:stanislavaarttattoo.com
+# anchor TG @SEO_LINK*
+domain:stellar-academy.net
+# spam_score=70
+domain:stromectol-europe.site
+# anchor TG @SEO_LINK*
+domain:suhanihospital.com
+# anchor TG @SEO_LINK*
+domain:sukritiedtech.com
+# anchor TG @SEO_LINK*
+domain:surequalservices.com
+# spam_score=75
+domain:ta88vn.one
+# anchor TG @SEO_LINK*
+domain:tanaplastic.vn
+# anchor TG @SEO_LINK*
+domain:tango7holidays.com
+# anchor TG @SEO_LINK*
+domain:tanhoaphupccc.vn
+# anchor TG @SEO_LINK*
+domain:tapetes.ciadotapete.com.br
+# anchor TG @SEO_LINK*
+domain:tapp.pk
+# spam_score=70
+domain:teaserspublichouse.com
+# spam_score=60
+domain:techbumppy.com
+# anchor TG @SEO_LINK*
+domain:tejfinancial.com
+# spam_score=60
+domain:thcradar.com
+# spam_score=60
+domain:thedocmag.com
+# anchor TG @SEO_LINK*
+domain:thefactorydc.com
+# spam_score=60
+domain:theforbestimes.com
+# anchor TG @SEO_LINK*
+domain:thefreshytickets.com.au
+# anchor TG @SEO_LINK*
+domain:thelandmark35.com.vn
+# spam_score=60
+domain:theminee.com
+# anchor TG @SEO_LINK*
+domain:thenorthclinic.com
+# spam_score=60
+domain:top100motos.com
+# spam_score=60
+domain:topentreno.com
+# spam_score=65
+domain:torun-stolarz.pl
+# anchor TG @SEO_LINK*
+domain:totalpecascampinas.com.br
+# anchor TG @SEO_LINK*
+domain:transmissao.ind.br
+# spam_score=65
+domain:trustsystemalert.com.br
+# spam_score=65
+domain:tvzet.xyz
+# anchor TG @SEO_LINK*
+domain:twocentscoffee.co
+# spam_score=60
+domain:ufabettererm4.com
+# spam_score=60
+domain:uncledspizza.com
+# anchor TG @SEO_LINK*
+domain:undoingido.co
+# anchor TG @SEO_LINK*
+domain:upcincorp.com
+# anchor TG @SEO_LINK*
+domain:usteamconstruction.com
+# anchor TG @SEO_LINK*
+domain:veljko.code011.com
+# anchor TG @SEO_LINK*
+domain:viettas.vn
+# anchor TG @SEO_LINK*
+domain:vitroland.com
+# spam_score=60
+domain:vivamosenfamilia.org
+# anchor TG @SEO_LINK*
+domain:vyaani.com
+# anchor TG @SEO_LINK*
+domain:watchzec.com
+# spam_score=60
+domain:websquemolan.com
+# spam_score=60
+domain:wioutlet.com
+# anchor TG @SEO_LINK*
+domain:www.arihantatf.com
+# anchor TG @SEO_LINK*
+domain:www.baliserati.com
+# anchor TG @SEO_LINK*
+domain:www.bgeek.it
+# anchor TG @SEO_LINK*
+domain:www.bluefinchmedical.com
+# anchor TG @SEO_LINK*
+domain:www.brightwell.org
+# anchor TG @SEO_LINK*
+domain:www.calligraphie-arabe.com
+# anchor TG @SEO_LINK*
+domain:www.circleacompany.com
+# anchor TG @SEO_LINK*
+domain:www.covertmission.games
+# anchor TG @SEO_LINK*
+domain:www.ekalinkcorp.com.my
+# anchor TG @SEO_LINK*
+domain:www.flakydough.com
+# anchor TG @SEO_LINK*
+domain:www.glasmac.com
+# anchor TG @SEO_LINK*
+domain:www.globaltalkbpo.com
+# anchor TG @SEO_LINK*
+domain:www.gramah.com.br
+# anchor TG @SEO_LINK*
+domain:www.gruasgissa.com
+# anchor TG @SEO_LINK*
+domain:www.grupafyi.pl
+# anchor TG @SEO_LINK*
+domain:www.highlandertampa.com
+# anchor TG @SEO_LINK*
+domain:www.jenniferjoyjohnson.com
+# anchor TG @SEO_LINK*
+domain:www.kompster.com
+# anchor TG @SEO_LINK*
+domain:www.kosmetikazdar.cz
+# anchor TG @SEO_LINK*
+domain:www.lavie-ephrat.co.il
+# anchor TG @SEO_LINK*
+domain:www.lookmylocker.es
+# anchor TG @SEO_LINK*
+domain:www.maatone.com
+# anchor TG @SEO_LINK*
+domain:www.mariebarth.com
+# anchor TG @SEO_LINK*
+domain:www.mbuzzsport.com
+# anchor TG @SEO_LINK*
+domain:www.medvidha.com
+# anchor TG @SEO_LINK*
+domain:www.megahabilidades.mx
+# anchor TG @SEO_LINK*
+domain:www.metaltekendustri.com.tr
+# anchor TG @SEO_LINK*
+domain:www.mytherapy.mu
+# anchor TG @SEO_LINK*
+domain:www.nocturnevents.fr
+# anchor TG @SEO_LINK*
+domain:www.nourishare.org
+# anchor TG @SEO_LINK*
+domain:www.nouvellecour.com
+# anchor TG @SEO_LINK*
+domain:www.platinumnursingcare.co.uk
+# anchor TG @SEO_LINK*
+domain:www.prizedpcs.com.au
+# anchor TG @SEO_LINK*
+domain:www.ranglaxmi.com
+# anchor TG @SEO_LINK*
+domain:www.ricardoart.se
+# anchor TG @SEO_LINK*
+domain:www.robertomileto.com
+# anchor TG @SEO_LINK*
+domain:www.specificcrafts.com
+# anchor TG @SEO_LINK*
+domain:www.timsmagazines.com
+# anchor TG @SEO_LINK*
+domain:www.tsmakmur.com
+# anchor TG @SEO_LINK*
+domain:www.villaawards.gr
+# anchor TG @SEO_LINK*
+domain:www.worldmovingbolivia.com
+# anchor TG @SEO_LINK*
+domain:www.xenexsoundworks.com
+# anchor TG @SEO_LINK*
+domain:xn--42c6apj0ax3gua7a8m.com
+# anchor TG @SEO_LINK*
+domain:zouzhun.com

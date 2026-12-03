@@ -10,51 +10,51 @@
       "text": "Lướt trăm video chứng khoán, vẫn chưa biết bắt đầu từ đâu?",
       "spoken": "Lướt trăm video chứng khoán, vẫn chưa biết bắt đầu từ đâu?",
       "start": 0.1,
-      "dur": 3.2,
-      "sps": 3.75,
+      "dur": 3.04,
+      "sps": 3.95,
       "file": "audio/vo_a06_v05/l1.wav"
     },
     {
       "id": "l2",
       "text": "Bạn thiếu một chỗ để học, tập và trao đổi.",
       "spoken": "Bạn thiếu một chỗ để học, tập và trao đổi.",
-      "start": 3.75,
-      "dur": 2.53,
-      "sps": 3.95,
+      "start": 3.59,
+      "dur": 2.535,
+      "sps": 3.94,
       "file": "audio/vo_a06_v05/l2.wav"
     },
     {
       "id": "l3",
       "text": "Học đầu tư chứng khoán miễn phí với khóa tân thủ, từ đọc cổ phiếu đến lập kế hoạch.",
       "spoken": "Học đầu tư chứng khoán miễn phí với khóa tân thủ, từ đọc cổ phiếu đến lập kế hoạch.",
-      "start": 6.73,
-      "dur": 4.355,
-      "sps": 4.36,
+      "start": 6.575,
+      "dur": 4.285,
+      "sps": 4.43,
       "file": "audio/vo_a06_v05/l3.wav"
     },
     {
       "id": "l4",
       "text": "Sợ mất tiền? Tập đầu tư mô phỏng trước, sai không mất đồng nào.",
       "spoken": "Sợ mất tiền? Tập đầu tư mô phỏng trước, sai không mất đồng nào.",
-      "start": 11.535,
-      "dur": 4.04,
-      "sps": 3.47,
+      "start": 11.31,
+      "dur": 4.18,
+      "sps": 3.35,
       "file": "audio/vo_a06_v05/l4.wav"
     },
     {
       "id": "l5",
       "text": "Trao đổi và cập nhật thị trường liên tục cùng chuyên viên phân tích DSC.",
       "spoken": "Trao đổi và cập nhật thị trường liên tục cùng chuyên viên phân tích Đi-ét-si.",
-      "start": 16.025,
-      "dur": 3.642,
-      "sps": 4.67,
+      "start": 15.94,
+      "dur": 3.73,
+      "sps": 4.56,
       "file": "audio/vo_a06_v05/l5.wav"
     },
     {
       "id": "l6",
       "text": "Hết cảnh tự mò một mình!",
       "spoken": "Hết cảnh tự mò một mình!",
-      "start": 20.117,
+      "start": 20.12,
       "dur": 1.565,
       "sps": 3.83,
       "file": "audio/vo_a06_v05/l6.wav"
@@ -63,11 +63,11 @@
       "id": "l7",
       "text": "Mở tài khoản chứng khoán DSC ngay hôm nay!",
       "spoken": "Mở tài khoản chứng khoán Đi-ét-si ngay hôm nay!",
-      "start": 22.132,
-      "dur": 2.615,
-      "sps": 4.21,
+      "start": 22.135,
+      "dur": 2.47,
+      "sps": 4.45,
       "file": "audio/vo_a06_v05/l7.wav"
     }
   ],
-  "end": 26.047
+  "end": 25.905
 }

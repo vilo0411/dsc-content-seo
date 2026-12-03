@@ -8,17 +8,17 @@
   "enter_on_section_rise": false,
   "lines_on_grid": "7/7",
   "gaps_s": [
-    0.55,
-    0.47,
-    0.64,
     0.46,
-    0.61,
+    0.46,
+    0.46,
+    0.57,
+    0.52,
     0.68
   ],
   "cta_on_downbeat": false,
   "cta_on_section_rise": false,
-  "added_wait_s": 0.72,
-  "end_s": 26.764,
+  "added_wait_s": 0.46,
+  "end_s": 26.369,
   "beats_in_video": [
     0.1,
     0.6,
@@ -72,8 +72,7 @@
     24.599,
     25.099,
     25.599,
-    26.099,
-    26.599
+    26.099
   ],
   "downbeats_in_video": [
     0.1,

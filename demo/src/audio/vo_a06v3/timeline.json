@@ -1,0 +1,56 @@
+{
+  "voice": "Laomedeia",
+  "model": "gemini-2.5-flash-tts",
+  "lines": [
+    {
+      "id": "l1",
+      "start": 0.15,
+      "dur": 2.971,
+      "text": "Mới vào chứng khoán? Đừng tự mò!",
+      "file": "audio\\vo_a06v3\\l1.wav"
+    },
+    {
+      "id": "l2",
+      "start": 3.371,
+      "dur": 11.451,
+      "text": "Bắt đầu cùng DSC, có đủ ba thứ này.",
+      "file": "audio\\vo_a06v3\\l2.wav"
+    },
+    {
+      "id": "l3",
+      "start": 15.272,
+      "dur": 13.091,
+      "text": "Một: đào tạo miễn phí. Học từ đọc một cổ phiếu đến tự lên kế hoạch giao dịch đầu tiên.",
+      "file": "audio\\vo_a06v3\\l3.wav"
+    },
+    {
+      "id": "l4",
+      "start": 28.814,
+      "dur": 5.771,
+      "text": "Hai: tài khoản đầu tư mô phỏng. Đặt lệnh như thật, sai cũng không mất đồng nào.",
+      "file": "audio\\vo_a06v3\\l4.wav"
+    },
+    {
+      "id": "l5",
+      "start": 35.035,
+      "dur": 5.291,
+      "text": "Ba: phân vân mã nào, cứ hỏi cộng đồng DSC Forum và nhóm Zalo.",
+      "file": "audio\\vo_a06v3\\l5.wav"
+    },
+    {
+      "id": "l6",
+      "start": 40.726,
+      "dur": 6.891,
+      "text": "Học, tập, hỏi: đủ cả!",
+      "file": "audio\\vo_a06v3\\l6.wav"
+    },
+    {
+      "id": "l7",
+      "start": 47.967,
+      "dur": 11.931,
+      "text": "Mở tài khoản chứng khoán DSC ngay!",
+      "file": "audio\\vo_a06v3\\l7.wav"
+    }
+  ],
+  "end": 61.498
+}

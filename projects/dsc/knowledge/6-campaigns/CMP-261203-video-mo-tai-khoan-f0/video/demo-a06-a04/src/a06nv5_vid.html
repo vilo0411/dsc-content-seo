@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="dsc-dark.css">
+<script src="lib.js"></script><script src="dsc-dark-v03.js"></script><script src="audio/vo_a06n_v05/timeline_mk158.js"></script>
+<script src="chars_rig.js"></script><script src="notion_puppet.js"></script><!-- rig only for thumbnail faces + boil() -->
+<style>
+  /* G1/A06 student version v3 ("Notion doodle", character-led). VO = script_v05.json a06n (A06 V05.2 + new l2:
+     "Mở tài khoản chứng khoán DSC, bạn có ngay một chỗ để học, tập và trao đổi."), beat-fitted to Happy Times (158).
+     v3 (user 03/12): no karaoke captions; drawn doodle arms (no pasted Notionists gesture arms); l2 shows the action
+     (tap "Mở tài khoản") before Học/Tập/Trao đổi; more SFX in render_a06n.py.
+     Cast (DiceBear Notionists CC0, rigged by notion_rig.py): Mai = student, Nam = friend, Lan = DSC analyst.
+     ?theme=color -> skin/shirts in brand colours + mint page + colour blobs; default = black ink on white. */
+  body { color: var(--gun); background: #fff; }
+  .page { width: 1080px; height: 1920px; background: #fff; }
+  .page::before { background-image: radial-gradient(rgba(39,45,43,.13) 1.6px, transparent 1.8px); background-size: 40px 40px; }
+  body.color .page { background: #EEFBF4; }
+  .el { position: absolute; left: 0; top: 0; will-change: transform, opacity; }
+  .hl { color: var(--gun); }
+  .mk { background: linear-gradient(transparent 56%, rgba(42,208,61,.55) 56%, rgba(42,208,61,.55) 92%, transparent 92%) no-repeat 0 0 / 100% 100%;
+        padding: 0 6px; margin: 0 -6px; }
+  .tag { color: var(--pine); border-color: rgba(29,65,48,.35); }
+  .fig { width: 1000px; height: 1370px; }
+  .fig img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+  /* gen canvases leave wide margins: Mai fills ~46% of the height (bottom at 74%), Lan/Nam ~70% (bottom at 86%) */
+  .fig.mai img { transform: scale(1.55); transform-origin: 50% 74%; }
+  .fig.lan img, .fig.nam img { transform: scale(1.1); transform-origin: 50% 86%; -webkit-mask-image: linear-gradient(#000 78%, transparent 88%); }
+  .blob { border-radius: 50%; }
+  /* hook video cards (round 5): AI-drawn finance teacher / expert / KOL + role chip + title + views */
+  .vd { width: 270px; border: 4px solid var(--gun); border-radius: 22px; background: #fff; overflow: hidden; box-shadow: 8px 8px 0 rgba(29,65,48,.14); }
+  .vd .th { position: relative; height: 150px; background: #EEFBF4; border-bottom: 3px solid var(--gun); }
+  .vd .th img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+  .vd .rl { position: absolute; left: 8px; top: 8px; font-weight: 800; font-size: 18px; letter-spacing: .06em; padding: 4px 10px; border-radius: 999px;
+            background: var(--gun); color: #fff; display: flex; align-items: center; gap: 6px; }
+  .vd .rl.live { background: #fff; color: var(--gun); border: 2px solid var(--gun); }
+  .vd .rl.live i { width: 10px; height: 10px; border-radius: 50%; background: var(--gun); box-shadow: 0 0 0 3px var(--lime); }
+  .vd .pl { position: absolute; right: 8px; bottom: 8px; }
+  .vd .tt { font-weight: 800; font-size: 22px; line-height: 1.2; padding: 10px 12px 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .vd .vw { font-weight: 600; font-size: 17px; color: #6B7772; padding: 0 12px 10px; }
+  .adv { font-weight: 800; font-size: 30px; padding: 12px 22px; border: 4px solid var(--gun); border-radius: 26px; background: #fff; white-space: nowrap;
+         box-shadow: 6px 6px 0 rgba(29,65,48,.16); }
+  .adv.l { border-bottom-left-radius: 6px; } .adv.r { border-bottom-right-radius: 6px; background: var(--mint); }
+  .qm { font-weight: 800; font-size: 120px; color: var(--pine); }
+  .cnt { font-weight: 800; font-size: 36px; color: var(--gun); background: var(--lime); border: 4px solid var(--gun); border-radius: 999px; padding: 10px 26px; white-space: nowrap; }
+  .bub { padding: 22px 36px; border: 4px solid var(--gun); border-radius: 60px; background: var(--mint); font-weight: 800; font-size: 50px; white-space: nowrap; text-align: center;
+         box-shadow: 8px 8px 0 rgba(29,65,48,.14); }
+  .bub .ck { display: inline-block; vertical-align: -6px; margin-right: 8px; }
+  .lab { font-weight: 800; font-size: 150px; line-height: 1.1; letter-spacing: -.02em; white-space: nowrap; }
+  .nc { background: #fff; border: 4px solid var(--gun); border-radius: 30px; box-shadow: 10px 10px 0 rgba(29,65,48,.16); }
+  #wb { width: 600px; padding: 30px 34px 30px; }
+  #wb .t { font-size: 50px; font-weight: 800; }
+  .stk { position: absolute; right: -26px; top: -36px; font-weight: 800; font-size: 32px; color: var(--gun); background: var(--lime); border: 4px solid var(--gun);
+         border-radius: 16px; padding: 8px 20px; transform: rotate(7deg); }
+  .path { display: flex; flex-direction: column; gap: 14px; margin-top: 20px; }
+  .path .p { display: flex; align-items: center; gap: 16px; font-size: 34px; font-weight: 700; }
+  .path .b { width: 44px; height: 44px; border: 4px solid var(--gun); border-radius: 10px; display: grid; place-items: center; background: #fff; }
+  .path .p.on .b { background: var(--lime); }
+  .path .p .b svg { opacity: 0; } .path .p.on .b svg { opacity: 1; }
+  .phn { border: 5px solid var(--gun); border-radius: 60px; background: #fff; box-shadow: 14px 14px 0 rgba(29,65,48,.16); }
+  .phn .notch { position: absolute; left: 50%; margin-left: -55px; top: 22px; width: 110px; height: 22px; border-radius: 11px; background: var(--gun); }
+  #ph { width: 470px; height: 760px; padding: 70px 30px 30px; }
+  #ph .k { font-size: 26px; font-weight: 800; color: #7C8883; letter-spacing: .08em; }
+  #ph .chart { margin-top: 10px; height: 200px; border-bottom: 3px solid #E0E7E3; }
+  .pill { position: relative; height: 104px; margin-top: 34px; border-radius: 999px; border: 4px solid var(--gun); background: linear-gradient(90deg,#61CC6C,#14A46E); overflow: hidden; }
+  .pill span { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 800; font-size: 36px; color: var(--gun); text-align: center; line-height: 1.1; }
+  .pill .sim { background: var(--mint); }
+  #ph .bal { margin-top: 26px; font-size: 28px; font-weight: 700; color: #5F6B66; display: flex; justify-content: space-between; }
+  #ph .bal b { color: var(--pine); }
+  #ph2 { width: 400px; height: 640px; padding: 90px 30px 30px; text-align: center; }
+  #ph2 .lg { height: 46px; }
+  #ph2 .w { font-size: 34px; font-weight: 800; margin-top: 30px; line-height: 1.2; }
+  #ph2 .ln { height: 14px; border-radius: 7px; background: #E3E9E6; margin: 16px auto 0; }
+  .rip { width: 160px; height: 160px; border: 6px solid var(--gun); border-radius: 50%; }
+  .sub2 { font-size: 46px; font-weight: 800; }
+  .msg { display: flex; align-items: flex-start; gap: 16px; }
+  .msg .av { flex: none; width: 88px; height: 88px; border-radius: 50%; border: 4px solid var(--gun); background: var(--mint); overflow: hidden; }
+  .msg .av img { width: 210%; margin: -12% 0 0 -55%; }
+  .msg .bb { border: 4px solid var(--gun); border-radius: 8px 28px 28px 28px; padding: 14px 24px; background: #fff; box-shadow: 8px 8px 0 rgba(29,65,48,.12); }
+  .msg .tm { font-size: 24px; font-weight: 800; color: var(--pine); }
+  .msg .tx { font-size: 36px; font-weight: 700; margin-top: 2px; white-space: nowrap; }
+  .chip2 { font-weight: 800; font-size: 28px; padding: 8px 18px; border: 3px solid var(--gun); border-radius: 999px; background: var(--mint); white-space: nowrap; }
+  .cta { border: 4px solid var(--gun); box-shadow: 10px 10px 0 rgba(29,65,48,.16); }
+  .note { color: #6B7772; }
+</style></head>
+<body><div class="page" id="root"></div>
+<script>
+const AS = '../assets/';
+const COLOR = new URLSearchParams(location.search).get('theme') === 'color';
+if (COLOR) document.body.classList.add('color');
+const T = id => VO.lines.find(l => l.id === id).start;
+const E = id => { const l = VO.lines.find(x => x.id === id); return l.start + l.dur; };
+const PLAY = `<svg class="pl" width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="${LIME}" stroke="${GUN}" stroke-width="3.5"/><path d="M16 12.5l11 7.5-11 7.5z" fill="${GUN}"/></svg>`;
+const CHECK = (w = 40) => `<svg width="${w}" height="${w}" viewBox="0 0 24 24" fill="none" stroke="${GUN}" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>`;
+const STAR = `<svg width="56" height="56" viewBox="0 0 24 24"><path d="M12 2l2.6 6.3 6.8.5-5.2 4.4 1.6 6.6L12 16.3 6.2 19.8l1.6-6.6L2.6 8.8l6.8-.5z" fill="${LIME}" stroke="${GUN}" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
+const DROP = `<svg width="54" height="76" viewBox="0 0 30 42"><path d="M15 2C11 12 4 19 4 27a11 11 0 0022 0C26 19 19 12 15 2z" fill="${MINT}" stroke="${GUN}" stroke-width="2.6"/></svg>`;
+const SPARK = `<svg width="120" height="120" viewBox="0 0 100 100" fill="none" stroke="${GUN}" stroke-width="6" stroke-linecap="round"><path d="M50 8v22M50 70v22M8 50h22M70 50h22M22 22l12 12M66 66l12 12M78 22L66 34M34 66L22 78"/></svg>`;
+const FACE = n => `<svg class="f" viewBox="330 180 1100 1100">${pzRecolor(RIG._faces[n], 'mai', 'x', false)}</svg>`;
+const FACES = Object.keys(RIG._faces);
+// 6 cards around Mai: left / right columns (x, y, tilt), each a generic role (no real person or channel)
+const VIDS = [
+  { k: 'ex_thay', role: 'THẦY', t: '5 bước chọn cổ phiếu', v: '1,2 Tr lượt xem', at: [20, 640, -6] },
+  { k: 'ex_cg1', role: 'CHUYÊN GIA', t: 'Nhận định thị trường', v: '865 N lượt xem', at: [790, 650, 6] },
+  { k: 'ex_kol', role: 'KOL', t: 'Lướt sóng cho F0', v: '2,4 Tr lượt xem', at: [20, 900, 4] },
+  { k: 'ex_live', role: 'LIVE', t: 'Soi nến trực tiếp', v: '3,1 N đang xem', at: [790, 910, -4], live: 1 },
+  { k: 'ex_khoa', role: 'KHÓA HỌC', t: 'Đầu tư từ A đến Z', v: '540 N lượt xem', at: [20, 1160, -3] },
+  { k: 'ex_cg2', role: 'CHUYÊN GIA', t: 'Giữ dài hạn mới bền', v: '1,8 Tr lượt xem', at: [790, 1170, 5] },
+];
+// conflicting advice, in pairs (method level only: no tickers, no profit promises); [text, side, y, time]
+const ADV = [['Lướt sóng mới nhanh!', 'l', 588, 1.0], ['Phải nắm giữ dài hạn!', 'r', 612, 1.25],
+  ['Học PTKT trước!', 'l', 1400, 1.6], ['Học PTCB trước!', 'r', 1440, 1.85], ['Vào ngay kẻo lỡ!', 'l', 1530, 2.2], ['Khoan, chờ đã!', 'r', 1570, 2.45]];
+const CONF = Array.from({ length: 26 }, (_, i) => ({ a: -Math.PI / 2 + (((i * 37) % 26) / 26 - .5) * 2.6, v: 900 + (i * 53) % 600, c: [LIME, MINT, EMER, GUN][i % 4], k: i % 3 }));
+const POSE = k => `${AS}characters/ai/poses/${k}${COLOR ? '_c' : ''}.png`;
+// figure = stacked pose images (864x1184 canvases share one scale); bottom edge fades out
+const FIG = (id, keys) => `<div class="fig el ${keys[0].split('_')[0]}" id="${id}">${keys.map(k => `<img data-k="${k}" src="${POSE(k)}">`).join('')}</div>`;
+function figPose(id, t, list, { r = 0, dy = 0 } = {}) {
+  let cur = list[0][1], prev = null, tc = -9;
+  for (const [ts, k] of list) if (t >= ts) { prev = cur; cur = k; tc = ts; }
+  const k = P(t, tc, tc + .1, 'lin');
+  $(id).querySelectorAll('img').forEach(im => { im.style.opacity = im.dataset.k === cur ? k : (im.dataset.k === prev ? 1 - k : 0); });
+  const popAmt = 1 - P(t, tc, tc + .3, 'out');            // squash-and-settle on every pose change
+  const inner = $(id).firstChild.parentNode;
+  inner.style.transform += ` translateY(${dy}px) rotate(${r}deg) scale(${1 + .05 * popAmt}, ${1 - .04 * popAmt})`;
+}
+const BUBS = [['Học', 50, 580], ['Tập', 370, 540], ['Trao đổi', 640, 580]];
+$('root').innerHTML = `
+  ${COLOR ? `<div class="blob el" id="bl0" style="width:820px;height:820px;background:#8CFFCC"></div><div class="blob el" id="bl1" style="width:420px;height:420px;background:#2AD03D"></div>` : ''}
+  <img class="logo" src="${AS}real/logo-dsc-lime.svg" style="left:60px;top:160px;height:44px;z-index:5">
+  <div class="tag" style="right:60px;top:160px;z-index:5">DEMO Ý TƯỞNG · CHƯA DUYỆT CHẠY</div>
+
+  <div class="hl el" id="h1" style="width:960px;font-size:86px">Lướt trăm video…<br><span class="mk" id="mk1">vẫn chưa biết</span><br>bắt đầu?</div>
+  <div class="hl el" id="h2a" style="width:960px;font-size:84px">Mở tài khoản<br><span class="mk" id="mk2a">chứng khoán DSC</span></div>
+  <div class="hl el" id="h2b" style="width:960px;font-size:76px">Có ngay <span class="mk" id="mk2b">1 chỗ</span> để<br>học, tập, trao đổi</div>
+  ${['Học', 'Tập', 'Trao đổi'].map((k, i) => `<div class="lab el" id="LB${i}"><span class="mk" id="mkL${i}">${k}</span></div>`).join('')}
+  <div class="hl el" id="h6" style="width:960px;font-size:74px;text-align:center">Học có <span class="mk" id="mk6">thầy</span>,<br>tập có <span class="mk" id="mk6b">sân</span>,<br>hỏi có <span class="mk" id="mk6c">hội</span>!</div>
+
+  <div class="phn el" id="ph2"><div class="notch"></div><img class="lg" src="${AS}real/logo-dsc-lime.svg"><div class="w">Đầu tư chứng khoán<br>cùng DSC</div>
+    <div class="ln" style="width:80%"></div><div class="ln" style="width:60%"></div>
+    <div class="pill" id="pill2" style="margin-top:60px"><span style="justify-items:end;padding-right:34px">Mở tài khoản</span><span class="sim" id="pOk2">${CHECK(56)}</span></div></div>
+  <div class="nc el" id="wb"><div class="stk">MIỄN PHÍ</div><div class="t">Khóa tân thủ</div>
+    <div class="path">${['Đọc cổ phiếu', 'Đặt lệnh', 'Lập kế hoạch'].map((s, i) => `<div class="p" id="ls${i}"><span class="b">${CHECK(30)}</span>${s}</div>`).join('')}</div></div>
+  <div class="el" id="ecg" style="width:520px;height:120px;overflow:hidden"><svg width="1080" height="120" viewBox="0 0 1080 120"><polyline id="ecgL" points="0,60 300,60 340,60 370,10 400,110 430,40 450,60 640,60 680,60 710,10 740,110 770,40 790,60 1080,60" fill="none" stroke="${GUN}" stroke-width="6" stroke-linejoin="round" stroke-dasharray="2200" /></svg></div>
+  <div class="phn el" id="ph"><div class="notch"></div><div class="k">TÀI KHOẢN</div>
+    <svg class="chart" width="400" height="200" viewBox="0 0 200 100" preserveAspectRatio="none"><polyline points="0,80 25,70 50,74 75,52 100,60 125,40 150,46 175,28 200,34" fill="none" stroke="${EMER}" stroke-width="4" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
+    <div class="pill" id="pill"><span>Đặt lệnh Mua</span><span class="sim" id="pSim">Đầu tư<br>mô phỏng ✓</span></div>
+    <div class="bal"><span>Số dư thật</span><b id="bal">vẫn nguyên ✓</b></div></div>
+  <div class="hl el sub2" id="s4">Sai không mất <span class="mk" id="mk4">đồng nào</span></div>
+  <div class="hl el" id="s5" style="font-size:44px;width:960px">Cập nhật thị trường <span class="mk" id="mk5">liên tục</span></div>
+  ${[['Vừa xong', 'Diễn biến phiên sáng'], ['5 phút trước', 'Thanh khoản hôm nay'], ['15 phút trước', 'Nhóm ngành đáng chú ý']].map((m, i) =>
+    `<div class="msg el" id="r${i}"><div class="av"><img src="${POSE('lan_phone')}"></div><div class="bb"><div class="tm">${m[0]}</div><div class="tx">${m[1]}</div></div></div>`).join('')}
+  <div class="chip2 el" id="lanTag">Chuyên viên phân tích DSC</div>
+  <div class="chip2 el" id="chTag" style="background:#fff">DSC Forum + Zalo</div>
+
+  ${VIDS.map((v, i) => `<div class="vd el" id="V${i}"><div class="th"><img src="${AS}characters/ai/poses/${v.k}.png">
+    <span class="rl${v.live ? ' live' : ''}">${v.live ? '<i></i>' : ''}${v.role}</span>${PLAY}</div><div class="tt">${v.t}</div><div class="vw">${v.v}</div></div>`).join('')}
+  ${FIG('cL', ['lan_teach', 'lan_phone', 'lan_wave'])}
+  ${FIG('cN', ['nam_master', 'nam_thumb', 'nam_cheer'])}
+  ${FIG('cM', ['mai_scroll', 'mai_tap', 'mai_cheer', 'mai_think', 'mai_worry', 'mai_thumb', 'mai_phone', 'mai_point'])}
+  <div class="rip el" id="rip"></div>
+
+  ${[0, 1].map(i => `<div class="qm el" id="Q${i}">?</div>`).join('')}
+  ${ADV.map(([tx, sd], i) => `<div class="adv ${sd} el" id="AD${i}">${tx}</div>`).join('')}
+  ${[0, 1, 2].map(i => `<div class="el" id="ST${i}">${STAR}</div>`).join('')}
+  <div class="el" id="drop">${DROP}</div><div class="el" id="drop2">${DROP}</div>
+  <div class="cnt el" id="cnt">Đã xem: <span id="cntN">0</span> video</div>
+  ${BUBS.map(([k], i) => `<div class="bub el" id="BB${i}"><span class="ck" id="bk${i}">${CHECK(48)}</span>${k}</div>`).join('')}
+  ${[0, 1].map(i => `<div class="el" id="SP${i}">${SPARK}</div>`).join('')}
+  ${CONF.map((c, i) => `<div class="el" id="CF${i}">${c.k === 0 ? `<div style="width:22px;height:22px;border-radius:50%;background:${c.c};border:3px solid ${GUN}"></div>`
+    : c.k === 1 ? `<div style="width:16px;height:40px;border-radius:4px;background:${c.c};border:3px solid ${GUN}"></div>`
+    : `<svg width="44" height="24" viewBox="0 0 44 24"><path d="M2 12q5-10 10 0t10 0 10 0 10 0" fill="none" stroke="${c.c}" stroke-width="5" stroke-linecap="round"/></svg>`}</div>`).join('')}
+
+  <div class="cta el" id="cta" style="width:900px;height:120px;font-size:42px"><span>Mở tài khoản chứng khoán DSC</span><span class="ar" style="width:56px;height:56px">${LI.arrow()}</span></div>
+  <div class="note el" id="note" style="width:960px;font-size:22px;text-align:center">Đăng ký trực tuyến. Giao dịch thật sau khi hoàn tất xác thực theo quy định.</div>
+`;
+boilInit();
+const HY = 300;
+const mark = (id, p) => { $(id).style.backgroundSize = `${Math.round(100 * p)}% 100%`; };
+function cast(id, t, frames) { const f = kf(t, frames); place(id, { x: f.x, y: f.y, s: f.s, o: f.o ?? 1, r: f.r ?? 0 }); return f; }
+const at = (t, list) => { let v = list[0][1]; for (const [ts, s] of list) if (t >= ts) v = s; return v; };
+// timing shared with render_a06n.py (SFX cues): keep formulas in sync
+function cues() {
+  const t2 = T('l2'), t3 = T('l3'), t4 = T('l4'), t5 = T('l5'), t6 = T('l6'), t7 = T('l7') - .25, e1 = E('l1');
+  return { t2, t3, t4, t5, t6, t7, stopAt: e1 - .2, tap2: t2 + 1.05, burst: t2 + 2.05, pr: t4 + 1.9, relief: t4 + 2.25 };
+}
+window.cues = cues;
+window.renderAt = function (t) {
+  const { t2, t3, t4, t5, t6, t7, stopAt, tap2, burst, pr, relief } = cues();
+  const bt = Math.max(0, 1 - (((t - .1) % .5 + .5) % .5) / .2) ** 2;   // 120 BPM beat pulse (lines start on beats from 0.1 s)
+  const fx = boil(t);
+  ['wb', 'ph', 'ph2', 'BB0', 'BB1', 'BB2', 'ecg'].forEach(id => { $(id).style.filter = fx; });
+
+  // ---------------- cast: AI-drawn poses (gen_poses.py), swapped per beat of the story ----------------
+  const wob = (k) => Math.sin(t * 2.2 + k) * 6;
+  const M = cast('cM', t, [[0, { x: 140, y: 829, s: 0.8 }], [stopAt, { x: 140, y: 829, s: 0.8 }], [stopAt + .12, { x: 110, y: 788, s: 0.86, _e: 'out' }],
+    [t2 - .1, { x: 125, y: 808, s: 0.83 }], [t2 + .45, { x: 20, y: 1031, s: 0.62 }], [burst, { x: 20, y: 1031, s: 0.62 }], [burst + .3, { x: 50, y: 1031, s: 0.62 }],
+    [t3 - .15, { x: 50, y: 1031, s: 0.62 }], [t3 + .35, { x: -30, y: 1112, s: 0.56 }], [t4 - .15, { x: -30, y: 1112, s: 0.56 }], [t4 + .35, { x: -10, y: 1031, s: 0.62 }],
+    [t5 - .15, { x: -10, y: 1031, s: 0.62 }], [t5 + .4, { x: 340, y: 1274, s: 0.4 }], [t6 - .15, { x: 340, y: 1274, s: 0.4 }],
+    [t6 + .35, { x: 250, y: 1072, s: 0.58 }], [t7 - .15, { x: 250, y: 1072, s: 0.58 }], [t7 + .35, { x: 240, y: 952, s: 0.6 }]]);
+  const shake = (t > t4 + .2 && t < pr) ? Math.sin(t * 60) * 1.6 : 0;
+  const cheer = (t > burst && t < t3) || (t > t6 && t < t7);
+  figPose('cM', t, [[0, 'mai_scroll'], [t2 + .15, 'mai_tap'], [burst, 'mai_cheer'], [t3 + .1, 'mai_think'], [t4 + .1, 'mai_worry'], [pr + .12, 'mai_thumb'],
+    [t5 + .1, 'mai_phone'], [t6 + .05, 'mai_cheer'], [t7, 'mai_point']], {
+    r: t < t2 ? (t > stopAt ? Math.sin(t * 14) * 3 * (1 - P(t, stopAt + .3, t2)) : Math.sin(t * 5) * 1.5) : shake + (cheer ? 2 * Math.sin(t * 6) : wob(0) * .3),
+    dy: cheer ? -22 * bt : wob(1), M });
+  cast('cL', t, [[0, { x: 1150, y: 1033, s: 0.6 }], [t3 - .05, { x: 1150, y: 1033, s: 0.6 }], [t3 + .45, { x: 480, y: 1033, s: 0.6, _e: 'out' }],
+    [t4 - .2, { x: 480, y: 1033, s: 0.6 }], [t4 + .2, { x: 1150, y: 1033, s: 0.6 }], [t5 - .1, { x: 1110, y: 1272, s: 0.38 }], [t5 + .4, { x: 690, y: 1272, s: 0.38, _e: 'out' }],
+    [t6 - .15, { x: 690, y: 1272, s: 0.38 }], [t6 + .35, { x: 680, y: 1245, s: 0.42 }], [t7 - .15, { x: 680, y: 1245, s: 0.42 }], [t7 + .3, { x: 1190, y: 1245, s: 0.42 }]]);
+  figPose('cL', t, [[0, 'lan_teach'], [t5 - .1, 'lan_phone'], [t6 + .05, 'lan_wave']], { r: wob(2) * .3, dy: t > t6 ? -16 * bt : wob(3) });
+  cast('cN', t, [[0, { x: -490, y: 1272, s: 0.38 }], [t5 - .1, { x: -490, y: 1272, s: 0.38 }], [t5 + .4, { x: 10, y: 1272, s: 0.38, _e: 'out' }],
+    [t6 - .15, { x: 10, y: 1272, s: 0.38 }], [t6 + .35, { x: -20, y: 1245, s: 0.42 }], [t7 - .15, { x: -20, y: 1245, s: 0.42 }], [t7 + .3, { x: -560, y: 1245, s: 0.42 }]]);
+  figPose('cN', t, [[0, 'nam_master'], [t5 + 2.1, 'nam_thumb'], [t6 + .05, 'nam_cheer']], { r: wob(4) * .3, dy: t > t6 ? -16 * bt : wob(5) });
+
+  // ---------------- colour blobs ----------------
+  if (COLOR) {
+    const b = kf(t, [[0, { x: 130, y: 620, s: 1 }], [t2 + .4, { x: -120, y: 760, s: .9 }], [t3 + .3, { x: -260, y: 820, s: .9 }], [t4 + .3, { x: -260, y: 700, s: 1 }],
+      [t5 + .3, { x: 130, y: 980, s: .9 }], [t6 + .3, { x: 130, y: 820, s: 1 }]]);
+    place('bl0', { ...b, o: .55 });
+    const b1 = kf(t, [[0, { x: 760, y: 560, s: 1 }], [t2 + .4, { x: 700, y: 640, s: 1.3 }], [t3 + .3, { x: 620, y: 470, s: 1.2 }], [t4 + .3, { x: 640, y: 560, s: 1.4 }],
+      [t5 + .3, { x: 700, y: 1050, s: 1 }], [t6 + .3, { x: 760, y: 420, s: .8 }]]);
+    place('bl1', { ...b1, o: .3 });
+  }
+
+  // ---------------- hook FX ----------------
+  const PHN = { x: M.x + 205 * M.s, y: M.y + 440 * M.s };   // phone in mai_scroll
+  VIDS.forEach(({ at: [x, y, r] }, i) => {
+    const ts = .2 + i * .3, p = P(t, ts, ts + .55, 'back'), fall = P(t, t2 - .1, t2 + .7, 'lin');
+    place('V' + i, { x: L(PHN.x - 135, x, p), y: L(PHN.y - 110, y, p) + Math.sin(t * 3 + i) * 6 * p + 1500 * fall * fall,
+      s: L(.25, 1, p), r: L(0, r, p) + 50 * fall * (i % 2 ? 1 : -1), o: P(t, ts, ts + .1) });
+  });
+  // advice bubbles pile up pair by pair, wobble, then drop away with the cards
+  ADV.forEach(([tx, sd, y, ts], i) => {
+    const a = pop(t, ts, .3), fall = P(t, t2 - .1, t2 + .6, 'lin');
+    const w = $('AD' + i).offsetWidth;
+    place('AD' + i, { x: sd === 'l' ? 40 : 1040 - w, y: y + 1500 * fall * fall + 4 * Math.sin(t * 9 + i), s: a.s, o: a.o, r: (sd === 'l' ? -4 : 4) + 2 * Math.sin(t * 7 + i) });
+  });
+  [[400, 700, 1.4], [600, 690, 2.0]].forEach(([x, y, ts], i) => { const a = pop(t, ts, .35, stopAt, .2); place('Q' + i, { x, y, s: a.s, o: a.o, r: [-12, 10][i] }); });
+  [0, 1, 2].forEach(i => {
+    const a = t * 5 + i * 2.1, o = P(t, stopAt, stopAt + .2) * (1 - P(t, t2 + .1, t2 + .3));
+    place('ST' + i, { x: M.x + 472 * M.s + Math.cos(a) * 330 * M.s, y: M.y + 60 * M.s + Math.sin(a) * 60 * M.s, s: .8 + .25 * Math.sin(a), o, r: a * 40 });
+  });
+  const d1 = P(t, stopAt + .1, stopAt + .35) * (1 - P(t, t2 + .2, t2 + .4)), d2 = P(t, t4 + .3, t4 + .5) * (1 - P(t, relief - .1, relief + .1));
+  place('drop', { x: M.x + 730 * M.s, y: M.y + 200 * M.s + 30 * ((t * 1.5) % 1), o: Math.max(d1, d2), s: M.s / .8 });
+  place('drop2', { x: M.x + 250 * M.s, y: M.y + 230 * M.s + 30 * ((t * 1.5 + .5) % 1), o: d2, s: M.s / .9, r: -15 });
+  $('cntN').textContent = Math.round(L(1, 100, P(t, 0, stopAt, 'inOut')));
+  place('cnt', { x: 360, y: 1620, r: -3, o: P(t, .2, .5) * (1 - P(t, t2 - .2, t2 + .1)), s: 1 + .12 * P(t, stopAt, stopAt + .15, 'back') - .12 * P(t, stopAt + .15, stopAt + .4) });
+  place('h1', kf(t, [[0, { x: 60, y: HY, o: 1 }], [t2 - .3, { x: 60, y: HY, o: 1 }], [t2, { x: 60, y: HY - 40, o: 0 }]]));
+  mark('mk1', P(t, .5, 1.1));
+
+  // ---------------- l2: tap "Mở tài khoản" -> Học / Tập / Trao đổi burst out of the phone ----------------
+  place('h2a', kf(t, [[t2 - .05, { x: 60, y: HY + 40, o: 0 }], [t2 + .3, { x: 60, y: HY, o: 1 }], [burst - .3, { x: 60, y: HY, o: 1 }], [burst, { x: 60, y: HY - 40, o: 0 }]]));
+  mark('mk2a', P(t, t2 + .4, t2 + .9));
+  place('h2b', kf(t, [[burst - .05, { x: 60, y: HY + 40, o: 0 }], [burst + .3, { x: 60, y: HY, o: 1 }], [t3 - .3, { x: 60, y: HY, o: 1 }], [t3, { x: 60, y: HY - 40, o: 0 }]]));
+  mark('mk2b', P(t, burst + .4, burst + .8));
+  place('ph2', kf(t, [[t2 + .05, { x: 1100, y: 700, r: 14, o: 1 }], [t2 + .45, { x: 600, y: 700, r: 5, o: 1, _e: 'out' }], [t3 - .3, { x: 600, y: 700 + 10 * Math.sin(t * 3), r: 5, o: 1 }],
+    [t3 + .1, { x: 1120, y: 720, r: 14, o: 1 }]]));
+  const press2 = P(t, tap2, tap2 + .1) * (1 - P(t, tap2 + .1, tap2 + .28));
+  S('pill2', { s: 1 - .08 * press2 });
+  S('pOk2', { o: P(t, tap2 + .1, tap2 + .25) });
+  const r2 = P(t, tap2, tap2 + .5, 'out'), r4 = P(t, pr, pr + .5, 'out');
+  const rip = t < t3 ? { x: 700 - 80, y: 1180 - 80, s: L(.3, 1.6, r2), o: (1 - r2) * (t > tap2 ? 1 : 0) } : { x: 735 - 80, y: 1010 - 80, s: L(.3, 1.6, r4), o: (1 - r4) * (t > pr ? 1 : 0) };
+  place('rip', rip);
+  BUBS.forEach(([k, x, y], i) => {
+    const tb = burst + i * .22, p = P(t, tb, tb + .5, 'back');
+    const out = 1 - P(t, t3 - .3, t3);
+    const back = pop(t, t6 + .2 + i * .22, .45), on = t >= t6 - .1;
+    let px, py, s, o;
+    if (!on) { px = L(760, x, p); py = L(900, y, p); s = L(.3, 1, p); o = P(t, tb, tb + .08) * out; }
+    else { px = x; py = y + 60; s = back.s; o = back.o; }
+    if (t > t7 - .2) { const u = P(t, t7 - .2, t7 + .3, 'inOut'); py = L(y + 60, 400 + (i === 1 ? -30 : 0), u); s = L(1, .92, u); }
+    place('BB' + i, { x: px, y: py + 8 * Math.sin(t * 3 + i), s, o, r: [-4, 3, -3][i] });
+    $('bk' + i).style.display = on ? '' : 'none';
+  });
+  [0, 1].forEach(i => { const a = pop(t, burst + .1 + i * .3, .3, burst + .9 + i * .3, .3); place('SP' + i, { x: [920, 260][i], y: [700, 760][i], s: a.s, o: a.o, r: t * 60 }); });
+
+  // ---------------- l3 Học / l4 Tập / l5 Trao đổi ----------------
+  [[t3, t4], [t4, t5], [t5, t6]].forEach(([a, b], i) => {
+    const p = pop(t, a - .05, .45, b - .3, .25);
+    place('LB' + i, { x: 60, y: HY - 10 + L(30, 0, P(t, a - .05, a + .3)), s: p.s, o: p.o, r: -2 });
+    mark('mkL' + i, P(t, a + .2, a + .6));
+  });
+  place('wb', kf(t, [[t3 + .1, { x: 420, y: 560, o: 0, s: .8, r: 6 }], [t3 + .55, { x: 420, y: 520, o: 1, s: 1, r: 3, _e: 'back' }], [t4 - .3, { x: 420, y: 520, o: 1, s: 1, r: 3 }], [t4, { x: 420, y: 480, o: 0, s: .95, r: 3 }]]));
+  [0, 1, 2].forEach(i => $('ls' + i).classList.toggle('on', t >= t3 + 1.3 + i * .75));
+
+  place('ecg', { x: 20, y: 700, o: P(t, t4 + .2, t4 + .4) * (1 - P(t, relief, relief + .3)) });
+  $('ecgL').style.strokeDashoffset = 2200 - 2200 * ((t * 1.3) % 1);
+  place('ph', kf(t, [[t4 - .05, { x: 1100, y: 640, o: 1, r: 12 }], [t4 + .4, { x: 560, y: 640, o: 1, r: 6, _e: 'out' }], [t5 - .3, { x: 560, y: 640, o: 1, r: 6 }], [t5, { x: 1120, y: 640, o: 1, r: 14 }]]));
+  const press = P(t, pr, pr + .12) * (1 - P(t, pr + .12, pr + .3));
+  S('pill', { s: 1 - .07 * press });
+  S('pSim', { o: P(t, pr + .15, pr + .35) });
+  S('bal', { o: .35 + .65 * P(t, pr + .5, pr + .8) });
+  place('s4', kf(t, [[pr + .4, { x: 60, y: HY + 200, o: 0 }], [pr + .7, { x: 60, y: HY + 190, o: 1 }], [t5 - .3, { x: 60, y: HY + 190, o: 1 }], [t5, { x: 60, y: HY + 150, o: 0 }]]));
+  mark('mk4', P(t, pr + .8, pr + 1.2));
+
+  place('s5', kf(t, [[t5 + .2, { x: 60, y: HY + 175, o: 0 }], [t5 + .5, { x: 60, y: HY + 165, o: 1 }], [t6 - .3, { x: 60, y: HY + 165, o: 1 }], [t6, { x: 60, y: HY + 130, o: 0 }]]));
+  mark('mk5', P(t, t5 + .6, t5 + 1.1));
+  [0, 1, 2].forEach(i => { const a = pop(t, t5 + .9 + i * .55, .4, t6 - .3, .25); place('r' + i, { x: 70 + i * 40, y: 570 + i * 160, s: a.s, o: a.o }); });
+  const tg = pop(t, t5 + .5, .4, t6 - .3, .25);
+  place('lanTag', { x: 600, y: 1070 + 6 * Math.sin(t * 3), s: tg.s, o: tg.o, r: 3 });
+  const tg2 = pop(t, t5 + 2.5, .4, t6 - .3, .25);
+  place('chTag', { x: 60, y: 1070 + 6 * Math.sin(t * 3 + 1), s: tg2.s, o: tg2.o, r: -3 });
+
+  // ---------------- l6 cheer + confetti / l7 CTA ----------------
+  place('h6', kf(t, [[t6 - .05, { x: 60, y: HY + 40, o: 0 }], [t6 + .3, { x: 60, y: HY - 20, o: 1 }], [t7 - .25, { x: 60, y: HY - 20, o: 1 }], [t7 + .05, { x: 60, y: HY - 60, o: 0 }]]));
+  [['mk6', .3], ['mk6b', 1.05], ['mk6c', 1.8]].forEach(([id, d]) => mark(id, P(t, t6 + d, t6 + d + .35)));   // follows the VO
+  CONF.forEach((c, i) => {
+    const tt = t - (t6 + .45);
+    if (tt < 0 || tt > 1.6) { S('CF' + i, { o: 0 }); return; }
+    S('CF' + i, { x: 540 + Math.cos(c.a) * c.v * tt, y: 900 + Math.sin(c.a) * c.v * tt + 750 * tt * tt, r: tt * 400 * (i % 2 ? 1 : -1), o: 1 - P(tt, 1.2, 1.6) });
+  });
+  const c = pop(t, t7, .5);
+  place('cta', { x: 90, y: 640, s: c.s * (1 + .03 * bt * P(t, t7 + .6, t7 + .8)), o: c.o });
+  place('note', { x: 60, y: 1584, o: P(t, t7 + .4, t7 + .8) });
+};
+renderAt(0);
+</script></body></html>

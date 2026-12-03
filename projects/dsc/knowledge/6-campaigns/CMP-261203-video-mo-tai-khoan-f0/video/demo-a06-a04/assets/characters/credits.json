@@ -1,0 +1,18 @@
+{
+ "source": "DiceBear Notionists 9.x (https://www.dicebear.com/styles/notionists/)",
+ "author": "Zoish (https://heyzoish.gumroad.com/l/notionists)",
+ "license": "CC0 1.0",
+ "files": {
+  "stu_phone_shock.svg": "https://api.dicebear.com/9.x/notionists/svg?glassesProbability=0&beardProbability=0&seed=Mai&gesture=handPhone&gestureProbability=100&lips=variant15&brows=variant05",
+  "stu_phone_worry.svg": "https://api.dicebear.com/9.x/notionists/svg?glassesProbability=0&beardProbability=0&seed=Mai&gesture=handPhone&gestureProbability=100&lips=variant19&brows=variant12",
+  "stu_hand_smile.svg": "https://api.dicebear.com/9.x/notionists/svg?glassesProbability=0&beardProbability=0&seed=Mai&gesture=hand&gestureProbability=100&lips=variant23&brows=variant01",
+  "stu_ok_happy.svg": "https://api.dicebear.com/9.x/notionists/svg?glassesProbability=0&beardProbability=0&seed=Mai&gesture=ok&gestureProbability=100&lips=variant25&brows=variant01",
+  "stu_point_up.svg": "https://api.dicebear.com/9.x/notionists/svg?glassesProbability=0&beardProbability=0&seed=Mai&gesture=pointLongArm&gestureProbability=100&lips=variant25&brows=variant01",
+  "stu_wave.svg": "https://api.dicebear.com/9.x/notionists/svg?glassesProbability=0&beardProbability=0&seed=Mai&gesture=waveLongArm&gestureProbability=100&lips=variant25&brows=variant01",
+  "stu_plain.svg": "https://api.dicebear.com/9.x/notionists/svg?glassesProbability=0&beardProbability=0&seed=Mai&gestureProbability=0&lips=variant14&brows=variant05",
+  "analyst.svg": "https://api.dicebear.com/9.x/notionists/svg?seed=Lan&glassesProbability=100&beardProbability=0&lips=variant25&gestureProbability=0"
+ },
+ "ai": {
+  "ai/hook_c1.png": "Gemini 2.5 Flash Image (Vertex), prompt in src/gen_img_vertex.py call — bake-off only"
+ }
+}

@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wireframe v3 — LDP Mở tài khoản Chứng khoán DSC (Anti-AI-Slop)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #EEF1F0;
+      color: #1F2422;
+      line-height: 1.45;
+      padding: 28px 16px 64px;
+    }
+    .board {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .board-header {
+      background: #272D2B;
+      color: #FFFFFF;
+      padding: 20px 24px;
+      border-radius: 10px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .board-header h1 { font-size: 18px; font-weight: 700; }
+    .board-header p { font-size: 13px; color: #C8D3CE; margin-top: 4px; }
+    .legend {
+      display: flex;
+      gap: 14px;
+      font-size: 12px;
+      color: #8CFFCC;
+    }
+
+    .wf-frame {
+      background: #FFFFFF;
+      border: 2px solid #C5CECA;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    }
+
+    .wf-section {
+      padding: 28px 32px;
+      border-bottom: 2px dashed #D3DCD8;
+      position: relative;
+    }
+    .wf-section.dark {
+      background: #272D2B;
+      color: #FFFFFF;
+      border-bottom-color: #3E4844;
+    }
+    .wf-section.tint {
+      background: #F4FAF7;
+    }
+
+    .sec-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 4px;
+      background: #E2EAE6;
+      color: #1D4130;
+      margin-bottom: 14px;
+    }
+    .dark .sec-tag {
+      background: #1D4130;
+      color: #8CFFCC;
+    }
+
+    .wf-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 32px;
+      background: #1F2422;
+      color: #FFFFFF;
+      border-bottom: 1px solid #3A423F;
+    }
+    .wf-box {
+      border: 1.5px dashed #9AA6A1;
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 12px;
+      color: #55605C;
+      background: rgba(255, 255, 255, 0.6);
+    }
+    .dark .wf-box {
+      border-color: #6B7873;
+      color: #C8D3CE;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .grid-2-equal {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    @media (min-width: 820px) {
+      .grid-2 { grid-template-columns: 1.15fr 0.85fr; }
+      .grid-2-equal { grid-template-columns: 1fr 1fr; }
+    }
+
+    .wf-h1 {
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+    .wf-h2 {
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+    .wf-sub {
+      font-size: 14px;
+      opacity: 0.85;
+      margin-bottom: 16px;
+    }
+    .wf-line-meta {
+      font-size: 12px;
+      font-weight: 600;
+      color: #8CFFCC;
+      margin-bottom: 14px;
+      letter-spacing: 0.02em;
+    }
+
+    .media-slot {
+      border: 2px dashed #7F8E88;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #E7ECEA;
+      position: relative;
+    }
+    .media-slot img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+      filter: saturate(0.85);
+    }
+    .media-slot.tall img {
+      height: 280px;
+      object-fit: contain;
+      background: #E9F7EF;
+    }
+    .media-label {
+      background: #1D4130;
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 5px 10px;
+    }
+
+    /* Form Wireframe */
+    .wf-form {
+      background: #FFFFFF;
+      color: #1F2422;
+      border: 2px solid #1D4130;
+      border-radius: 10px;
+      padding: 18px;
+    }
+    .wf-form-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .wf-form-title span {
+      font-size: 11px;
+      color: #1D4130;
+      background: #DDF7EA;
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+    .wf-input {
+      border: 1px solid #B8C3BE;
+      border-radius: 5px;
+      padding: 8px 10px;
+      font-size: 12px;
+      color: #55605C;
+      background: #FAFAFA;
+      margin-bottom: 8px;
+    }
+    .wf-input-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .wf-btn {
+      display: inline-block;
+      background: #2AD03D;
+      color: #1F2422;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-align: center;
+      border: 1.5px solid #1D4130;
+    }
+    .wf-btn.full { display: block; width: 100%; margin-top: 10px; }
+    .cta-target {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: #1D4130;
+      margin-left: 8px;
+    }
+
+    /* Editorial list (no cards, no slop) */
+    .editorial-row {
+      padding: 14px 0;
+      border-top: 1px solid #C5CECA;
+    }
+    .editorial-row:last-of-type {
+      border-bottom: 1px solid #C5CECA;
+      margin-bottom: 18px;
+    }
+    .editorial-row strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 3px;
+    }
+    .editorial-row span {
+      font-size: 13px;
+      color: #4A524F;
+    }
+
+    /* Timeline 3 steps */
+    .timeline-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    @media (min-width: 768px) {
+      .timeline-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+    .step-item {
+      border-top: 3px solid #1D4130;
+      padding-top: 12px;
+    }
+    .step-num {
+      font-size: 26px;
+      font-weight: 800;
+      color: #1D4130;
+      margin-bottom: 4px;
+    }
+    .step-item strong { display: block; font-size: 15px; margin-bottom: 4px; }
+    .step-item p { font-size: 13px; color: #4A524F; }
+
+    /* Metrics + Photos */
+    .metrics-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .metric-cell {
+      border-left: 3px solid #2AD03D;
+      padding-left: 10px;
+    }
+    .metric-cell b { display: block; font-size: 18px; color: #1D4130; }
+    .metric-cell span { font-size: 12px; color: #4A524F; }
+
+    .faq-wf {
+      border-top: 1px solid #C5CECA;
+    }
+    .faq-wf-row {
+      padding: 12px 0;
+      border-bottom: 1px solid #C5CECA;
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="board">
+    <div class="board-header">
+      <div>
+        <h1>WIREFRAME v3 — LDP Mở Tài Khoản DSC (Anti-AI-Slop)</h1>
+        <p>Bố cục Editorial bất đối xứng • Không pill/badge thừa • Dùng ảnh thật &amp; App DSC Trading thật • 2 Form đầu &amp; cuối</p>
+      </div>
+      <div class="legend">
+        <span>[ ] Khung hình / UI</span>
+        <span>---&gt; Cuộn về Form cuối (#form-cuoi)</span>
+      </div>
+    </div>
+
+    <div class="wf-frame">
+      <!-- HEADER -->
+      <div class="wf-nav">
+        <div class="wf-box" style="color:#FFF; border-color:#6B7873;">LOGO DSC (Nền tối)</div>
+        <div>
+          <span class="wf-btn" style="padding:7px 14px; font-size:12px;">Mở tài khoản ngay</span>
+          <span class="cta-target" style="color:#8CFFCC;">--&gt; #form-cuoi</span>
+        </div>
+      </div>
+
+      <!-- SECTION 1: HERO + FORM 1 -->
+      <div class="wf-section dark">
+        <span class="sec-tag">Section 01 • Hero + Form 1 (Đầu trang)</span>
+        <div class="grid-2">
+          <div>
+            <div class="wf-line-meta">CHỨNG KHOÁN DSC • EKYC ONLINE 3 PHÚT • MÔI GIỚI 1:1</div>
+            <div class="wf-h1">Mở tài khoản chứng khoán DSC — Có Môi giới 1:1 đồng hành</div>
+            <p class="wf-sub">Miễn phí mở và duy trì tài khoản. Phí giao dịch từ 0,1% (theo biểu phí hiện hành), bắt đầu từ 1 lô 100 cổ phiếu.</p>
+            <div class="media-slot">
+              <img src="assets/stock/investor-cafe.jpg" alt="Ảnh nhà đầu tư trẻ dùng điện thoại">
+              <div class="media-label">ẢNH CHÍNH HERO: stock/investor-cafe.jpg (Nhà đầu tư F0 thực tế, không text overlay)</div>
+            </div>
+          </div>
+
+          <div class="wf-form">
+            <div class="wf-form-title">Form 1: Đăng ký mở tài khoản DSC <span>Demo trực tiếp</span></div>
+            <div class="wf-input">[ Input ] Họ và tên *</div>
+            <div class="wf-input">[ Input ] Số CCCD (12 chữ số) *</div>
+            <div class="wf-input-row">
+              <div class="wf-input">[ Input ] Số điện thoại *</div>
+              <div class="wf-input">[ Input ] Email *</div>
+            </div>
+            <div class="wf-input-row">
+              <div class="wf-input">[ Input ] Mật khẩu *</div>
+              <div class="wf-input">[ Input ] Mã giới thiệu</div>
+            </div>
+            <div style="font-size:11px; color:#4A524F; margin:4px 0 8px;">[x] Đồng ý điều khoản mở tài khoản trực tuyến DSC</div>
+            <div class="wf-btn full">Mở tài khoản ngay</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 2: APP THẬT + 3 LỢI ÍCH EDITORIAL -->
+      <div class="wf-section">
+        <span class="sec-tag">Section 02 • Ảnh App DSC Trading thật + Lợi ích (Bỏ mockup CSS &amp; bỏ card)</span>
+        <div class="grid-2-equal">
+          <div class="media-slot tall">
+            <img src="assets/official/dsc-app-hand-cropped.png" alt="Ảnh tay cầm App DSC Trading thật">
+            <div class="media-label">ẢNH APP THẬT: official/dsc-app-hand-cropped.png (Từ Google Play DSC Trading)</div>
+          </div>
+
+          <div>
+            <div class="wf-h2">Không cần biết hết mới bắt đầu — có chuyên gia DSC khi bạn cần</div>
+            <div class="editorial-row">
+              <strong>01. Mở eKYC 3 phút, 0đ phí duy trì</strong>
+              <span>Đăng ký 100% online tại nhà, không thu phí mở hay phí giữ tài khoản.</span>
+            </div>
+            <div class="editorial-row">
+              <strong>02. Chuyên gia Môi giới 1:1 đồng hành</strong>
+              <span>Hướng dẫn đọc bảng giá, đặt lệnh đầu tiên và kỷ luật quản trị rủi ro.</span>
+            </div>
+            <div class="editorial-row">
+              <strong>03. Phí từ 0,1%, nạp tiền định danh BIDV 963369</strong>
+              <span>Biểu phí hiện hành của DSC, chuyển tiền 24/7 vào đúng tiểu khoản chính chủ.</span>
+            </div>
+            <span class="wf-btn">Mở tài khoản ngay</span>
+            <span class="cta-target">--&gt; Cuộn về #form-cuoi</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 3: TIMELINE 3 BƯỚC + ẢNH LIFESTYLE -->
+      <div class="wf-section tint">
+        <span class="sec-tag">Section 03 • Quy trình 3 bước (Timeline ngang + Ảnh thực tế tại nhà)</span>
+        <div class="wf-h2">Ba bước từ đăng ký đến lệnh mua đầu tiên</div>
+
+        <div class="timeline-3">
+          <div class="step-item">
+            <div class="step-num">01</div>
+            <strong>Điền form &amp; eKYC CCCD</strong>
+            <p>Nhập thông tin, quét CCCD gắn chip trong 3 phút để nhận số TK 024Cxxxxxx.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-num">02</div>
+            <strong>Nạp vốn qua BIDV 963369</strong>
+            <p>Chuyển khoản 24/7 từ 4 ngân hàng liên kết, bắt đầu từ 2–3 triệu đồng.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-num">03</div>
+            <strong>Đặt lệnh cùng Môi giới 1:1</strong>
+            <p>Mua từ 1 lô 100 cp trên App DSC Trading với hướng dẫn trực tiếp 1:1.</p>
+          </div>
+        </div>
+
+        <div class="grid-2-equal">
+          <div class="media-slot">
+            <img src="assets/stock/investor-home-desk.jpg" alt="Nhà đầu tư thao tác trên điện thoại tại nhà">
+            <div class="media-label">ẢNH LIFESTYLE: stock/investor-home-desk.jpg (Thao tác mở TK &amp; đặt lệnh tại nhà)</div>
+          </div>
+          <div class="media-slot tall">
+            <img src="assets/official/dsc-app-chart-cropped.png" alt="Màn hình đồ thị App DSC Trading thật">
+            <div class="media-label">ẢNH MÀN HÌNH ĐỒ THỊ THẬT: official/dsc-app-chart-cropped.png</div>
+          </div>
+        </div>
+
+        <div style="margin-top: 20px; text-align: center;">
+          <span class="wf-btn">Mở tài khoản ngay</span>
+          <span class="cta-target">--&gt; Cuộn về #form-cuoi</span>
+        </div>
+      </div>
+
+      <!-- SECTION 4: BẰNG CHỨNG & 2 ẢNH ĐỘI NGŨ THẬT -->
+      <div class="wf-section">
+        <span class="sec-tag">Section 04 • Bằng chứng tin cậy &amp; Con người DSC (2 ảnh thật của bạn)</span>
+        <div class="wf-h2">Pháp lý minh bạch và đội ngũ đồng hành trực tiếp</div>
+
+        <div class="metrics-bar">
+          <div class="metric-cell">
+            <b>2006 – 2021</b>
+            <span>Thành lập &amp; tái cấu trúc toàn diện</span>
+          </div>
+          <div class="metric-cell">
+            <b>HOSE 24/10/2024</b>
+            <span>Mã DSC niêm yết • Thành viên HOSE/HNX/VSDC</span>
+          </div>
+          <div class="metric-cell">
+            <b>5 Ngân hàng 24/7</b>
+            <span>BIDV 963369, VCB, VietinBank, TCB, VIB</span>
+          </div>
+        </div>
+
+        <div class="grid-2-equal">
+          <div class="media-slot">
+            <img src="assets/dsc-advisor-1on1.jpg" alt="Chuyên gia DSC tư vấn 1:1">
+            <div class="media-label">ẢNH THẬT 1: dsc-advisor-1on1.jpg (Tư vấn 1:1 cho khách hàng)</div>
+          </div>
+          <div class="media-slot">
+            <img src="assets/dsc-team.jpg" alt="Đội ngũ Chứng khoán DSC">
+            <div class="media-label">ẢNH THẬT 2: dsc-team.jpg (Đội ngũ chuyên viên DSC)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 5: FAQ TỐI GIẢN -->
+      <div class="wf-section tint">
+        <span class="sec-tag">Section 05 • FAQ tối giản (4 dòng accordion đóng mặc định)</span>
+        <div class="faq-wf">
+          <div class="faq-wf-row"><span>1. Mở tài khoản online có mất phí duy trì không?</span><span>+</span></div>
+          <div class="faq-wf-row"><span>2. Vốn chỉ vài triệu đồng có được Môi giới 1:1 hỗ trợ không?</span><span>+</span></div>
+          <div class="faq-wf-row"><span>3. Vì sao phí giao dịch từ 0,1% thay vì miễn phí 0%?</span><span>+</span></div>
+          <div class="faq-wf-row"><span>4. Nạp và rút tiền trên DSC Trading có nhanh và an toàn không?</span><span>+</span></div>
+        </div>
+      </div>
+
+      <!-- SECTION 6: CLOSING + FORM 2 -->
+      <div class="wf-section dark" style="border-bottom: none;">
+        <span class="sec-tag">Section 06 • Closing + Form 2 (#form-cuoi — Đích của mọi nút CTA)</span>
+        <div class="grid-2">
+          <div>
+            <div class="wf-h2" style="color:#FFF;">Sẵn sàng mở tài khoản chứng khoán DSC chỉ trong 3 phút</div>
+            <p class="wf-sub">• Miễn phí mở &amp; duy trì tài khoản<br>• Phí giao dịch từ 0,1% theo biểu phí hiện hành<br>• Chuyên gia Môi giới 1:1 hỗ trợ từ lệnh đầu tiên</p>
+            <div class="wf-box" style="margin-top: 20px;">
+              [ Footer Pháp lý ] Công ty Cổ phần Chứng khoán DSC • Miễn trừ rủi ro đầu tư chứng khoán.
+            </div>
+          </div>
+
+          <div class="wf-form">
+            <div class="wf-form-title">Form 2: Đăng ký ngay tại đây <span>#form-cuoi</span></div>
+            <div class="wf-input">[ Input ] Họ và tên *</div>
+            <div class="wf-input">[ Input ] Số CCCD (12 chữ số) *</div>
+            <div class="wf-input-row">
+              <div class="wf-input">[ Input ] Số điện thoại *</div>
+              <div class="wf-input">[ Input ] Email *</div>
+            </div>
+            <div class="wf-input-row">
+              <div class="wf-input">[ Input ] Mật khẩu *</div>
+              <div class="wf-input">[ Input ] Mã giới thiệu</div>
+            </div>
+            <div style="font-size:11px; color:#4A524F; margin:4px 0 8px;">[x] Đồng ý điều khoản mở tài khoản trực tuyến DSC</div>
+            <div class="wf-btn full">Mở tài khoản ngay</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

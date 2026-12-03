@@ -16,6 +16,7 @@ Khung theo `customer-research` + `content-strategy` của coreyhaines31/marketin
 | Câu hỏi | Nguồn (ưu tiên script / dữ liệu thật trong repo / nguồn chính thức) |
 |---|---|
 | Số liệu thị trường (VN-Index, thanh khoản, mã) | `python scripts/market_facts.py --brief` |
+| Định giá thị trường, ngành hút/rút tiền, chỉ số tài chính 1 mã | DNSE MCP → `market_facts.py --ingest` (`finance-vn/README.md` §DNSE) |
 | Số tài khoản, quy định, văn bản | nguồn trong `knowledge/1-brand/source-whitelist.md` (VSDC, UBCKNN, HOSE…) — ghi kỳ số liệu |
 | Tin mới / sự kiện | `python scripts/news_feed.py --topic "<chủ đề>" --days 30` |
 | Nhà đầu tư quan tâm gì (VoC & Objections) | GSC query của DSC (MCP `query_search_analytics`, nhóm theo chủ đề) · `knowledge/3-seo/strategy/gsc-opportunities.md` · PAA/related trong `knowledge/3-seo/strategy/serp-opportunities.md` · `knowledge/3-seo/logs/revision-log.md` · `knowledge/raw/intel/dump.md` |

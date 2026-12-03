@@ -1,0 +1,57 @@
+{
+  "script_hash": "f9d26c8b8f2da5274862c98353f7409f8370643d217e032b56d39d1e2309b971",
+  "engine": {
+    "repository": "https://github.com/lumtekvn/lumreels.git",
+    "revision": "f92512c32b3240f5f80c4d4622222471e6d4df3b",
+    "hyperframes": "0.9.102",
+    "patch": "project-fonts-v1",
+    "node_min": 22
+  },
+  "duration": 20,
+  "segments": [
+    {
+      "file": "scene\\assets\\voice-0.mp3",
+      "duration": 2.712,
+      "provider": "gcp",
+      "voice": "vi-VN-Neural2-D",
+      "language": "vi",
+      "text": "Mới đầu tư chứng khoán, sợ đặt nhầm lệnh?",
+      "cache_key": "adb7c4aeeded0fcf867bc7a0d9b617e39e427925e213c8c125b4b076c43111d4",
+      "t": 0,
+      "end": 2.712
+    },
+    {
+      "file": "scene\\assets\\voice-1.mp3",
+      "duration": 4.488,
+      "provider": "gcp",
+      "voice": "vi-VN-Neural2-D",
+      "language": "vi",
+      "text": "Mở DSC online 3 phút, chuyên gia 1:1 đồng hành.",
+      "cache_key": "ea7d5cde3b4a8a7076dc0ba342e0818962822f0a0a3978bdf899273710068f11",
+      "t": 4,
+      "end": 8.488
+    },
+    {
+      "file": "scene\\assets\\voice-2.mp3",
+      "duration": 5.064,
+      "provider": "gcp",
+      "voice": "vi-VN-Neural2-D",
+      "language": "vi",
+      "text": "Dùng DSC One, miễn phí duy trì, nạp tiền nhanh hai tư trên bảy.",
+      "cache_key": "377876f71eb138ce253c586f744498a00a56a398417442d3f55b9cc8d89eb058",
+      "t": 10,
+      "end": 15.064
+    },
+    {
+      "file": "scene\\assets\\voice-3.mp3",
+      "duration": 2.376,
+      "provider": "gcp",
+      "voice": "vi-VN-Neural2-D",
+      "language": "vi",
+      "text": "Mở tài khoản DSC ngay hôm nay.",
+      "cache_key": "903010b490b37ef9b77b12c48c163a85b213a3ae74e1fe9ecbe155b4478e8f3f",
+      "t": 16,
+      "end": 18.376
+    }
+  ]
+}

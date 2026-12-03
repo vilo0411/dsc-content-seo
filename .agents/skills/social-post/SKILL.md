@@ -11,7 +11,7 @@ model: sonnet
 
 ## Bước 1 — Chất liệu
 - Có slug: xác nhận bài đã live (`grep <slug> knowledge/3-seo/logs/publish-ledger.csv`; cần nội dung live: `python scripts/sync_live.py --show <slug>`). Lấy 1 ý mạnh nhất + số liệu có nguồn trong bài. Finalized nhưng chưa live → dừng, báo user.
-- Chủ đề tự do: `python scripts/news_feed.py --topic "<chủ đề>" --days 14`, số liệu `python scripts/market_facts.py --brief`.
+- Chủ đề tự do: `python scripts/news_feed.py --topic "<chủ đề>" --days 14`, số liệu `python scripts/market_facts.py --brief` (có MCP `dnse`: ingest `market_get_overview` trước để có P/E VN-Index — `finance-vn/README.md` §DNSE; không nhắc tên DNSE trong post).
 - Persona: chọn theo kênh (channel-specs.md) → `python scripts/persona.py P<n> --part tone`.
 
 ## Bước 2 — Viết

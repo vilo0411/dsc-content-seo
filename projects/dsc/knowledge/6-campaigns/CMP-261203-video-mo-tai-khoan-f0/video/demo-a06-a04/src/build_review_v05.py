@@ -16,6 +16,8 @@ F0 = [('a11', 'G1 · A11 — tập thao tác trước khi dùng tiền thật', 
 
 
 def section(c, label, img, base):
+    folder = f"ads/{base.removeprefix('DSC_DEMO_')}/"  # finals live in ads/<G?_A??>/
+    img, base = folder + img, folder + base
     tl = json.loads((ROOT / f'audio/vo_{c}_v05/timeline_mk158.json').read_text(encoding='utf-8'))
     bf = json.loads((ROOT / f'audio/vo_{c}_v05/beatfit_mk158.json').read_text(encoding='utf-8'))
     rows = ''.join(f"<tr><td>{l['start']:.1f}s</td><td>{html.escape(l['text'])}</td><td>{l['dur']:.1f}s · {l['sps']}</td></tr>" for l in tl['lines'])

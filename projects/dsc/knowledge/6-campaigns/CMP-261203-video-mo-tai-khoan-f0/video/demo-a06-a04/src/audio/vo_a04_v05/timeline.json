@@ -10,55 +10,55 @@
       "text": "Muốn đầu tư từ lâu… mà cứ để mai?",
       "spoken": "Muốn đầu tư từ lâu… mà cứ để mai?",
       "start": 0.1,
-      "dur": 2.74,
-      "sps": 3.28,
+      "dur": 2.68,
+      "sps": 3.36,
       "file": "audio/vo_a04_v05/l1.wav"
     },
     {
       "id": "l2",
       "text": "Chưa biết gì? Có khóa tân thủ miễn phí, học từ con số không.",
       "spoken": "Chưa biết gì? Có khóa tân thủ miễn phí, học từ con số không.",
-      "start": 3.29,
-      "dur": 4.29,
-      "sps": 3.26,
+      "start": 3.23,
+      "dur": 4.5,
+      "sps": 3.11,
       "file": "audio/vo_a04_v05/l2.wav"
     },
     {
       "id": "l3",
       "text": "Sợ mất tiền? Tập đầu tư mô phỏng trước, sai không mất đồng nào.",
       "spoken": "Sợ mất tiền? Tập đầu tư mô phỏng trước, sai không mất đồng nào.",
-      "start": 8.03,
-      "dur": 4.65,
-      "sps": 3.01,
+      "start": 8.18,
+      "dur": 4.23,
+      "sps": 3.31,
       "file": "audio/vo_a04_v05/l3.wav"
     },
     {
       "id": "l4",
       "text": "Ngại thủ tục? Đăng ký ngay trên điện thoại, từng bước có hướng dẫn.",
       "spoken": "Ngại thủ tục? Đăng ký ngay trên điện thoại, từng bước có hướng dẫn.",
-      "start": 13.13,
-      "dur": 3.94,
-      "sps": 3.55,
+      "start": 12.86,
+      "dur": 4.12,
+      "sps": 3.4,
       "file": "audio/vo_a04_v05/l4.wav"
     },
     {
       "id": "l5",
       "text": "Bắt đầu đầu tư chứng khoán dễ hơn cùng DSC!",
       "spoken": "Bắt đầu đầu tư chứng khoán dễ hơn cùng Đi-ét-si!",
-      "start": 17.52,
-      "dur": 2.865,
-      "sps": 4.19,
+      "start": 17.43,
+      "dur": 2.717,
+      "sps": 4.42,
       "file": "audio/vo_a04_v05/l5.wav"
     },
     {
       "id": "l6",
       "text": "Mở tài khoản chứng khoán DSC, ngay hôm nay!",
       "spoken": "Mở tài khoản chứng khoán Đi-ét-si, ngay hôm nay!",
-      "start": 20.835,
-      "dur": 2.605,
-      "sps": 4.22,
+      "start": 20.597,
+      "dur": 2.61,
+      "sps": 4.21,
       "file": "audio/vo_a04_v05/l6.wav"
     }
   ],
-  "end": 24.74
+  "end": 24.507
 }

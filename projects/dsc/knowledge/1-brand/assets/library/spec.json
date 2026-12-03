@@ -1059,6 +1059,141 @@
       "subject": "scattered golden bokeh lights and tiny glitter sparkles of varied sizes, denser at the edges, on a pure solid black background",
       "blend": "screen",
       "ref": "fanpage"
+    },
+    {
+      "id": "mo-hand-phone-blank",
+      "kind": "motif",
+      "source": "codex",
+      "theme": "photo",
+      "side": "none",
+      "master": "tall",
+      "season": "all",
+      "tags": [
+        "tay",
+        "điện thoại",
+        "màn hình trống",
+        "ghép screenshot"
+      ],
+      "subject": "photorealistic young Southeast Asian hand holding a modern black smartphone perfectly upright and straight, front view, screen facing the viewer completely flat and evenly filled with pure solid bright green #00FF00 with no interface and no reflections, thin black bezels, natural skin, short clean nails, light beige knit sleeve visible at wrist, no face",
+      "allow_red": false,
+      "ref": "ads C02"
+    },
+    {
+      "id": "mo-finger-hover",
+      "kind": "motif",
+      "source": "codex",
+      "theme": "photo",
+      "side": "none",
+      "master": "square",
+      "season": "all",
+      "tags": [
+        "ngón tay",
+        "do dự",
+        "nút mua",
+        "A11"
+      ],
+      "subject": "photorealistic young Southeast Asian hand with index finger extended, hovering hesitantly just above an imaginary touchscreen, pointing slightly down and forward, side three-quarter view, natural skin, short clean nails, light beige knit sleeve at wrist, no phone, no face",
+      "allow_red": false,
+      "ref": "brief A11"
+    },
+    {
+      "id": "mo-hands-phone-typing",
+      "kind": "motif",
+      "source": "codex",
+      "theme": "photo",
+      "side": "none",
+      "master": "square",
+      "season": "all",
+      "tags": [
+        "hai tay",
+        "gõ",
+        "điện thoại",
+        "A04"
+      ],
+      "subject": "photorealistic two young Southeast Asian hands holding a modern black smartphone in portrait, both thumbs about to type, viewed from slightly above the shoulder, screen facing the viewer completely flat and evenly filled with pure solid bright green #00FF00 with no interface, light beige knit sleeves, no face",
+      "allow_red": false,
+      "ref": "brief A04"
+    },
+    {
+      "id": "bg-dk-ribbon-edge",
+      "kind": "bg",
+      "source": "codex",
+      "theme": "dark",
+      "side": "center",
+      "master": "tall",
+      "season": "all",
+      "tags": [
+        "v1.0",
+        "gunmetal",
+        "kính xanh",
+        "dải lụa",
+        "nền tối"
+      ],
+      "subject": "a few translucent green glass ribbons sweeping in from the bottom-right corner and a thin one along the top-left edge, large calm dark gunmetal center, faint diagonal green light streak"
+    },
+    {
+      "id": "mo-ic3d-learn",
+      "kind": "motif",
+      "source": "codex",
+      "theme": "icon3d",
+      "side": "none",
+      "master": "square",
+      "season": "all",
+      "tags": [
+        "học",
+        "khóa học",
+        "icon 3D"
+      ],
+      "subject": "a graduation cap resting on an open book, three-quarter view",
+      "allow_red": false
+    },
+    {
+      "id": "mo-ic3d-practice",
+      "kind": "motif",
+      "source": "codex",
+      "theme": "icon3d",
+      "side": "none",
+      "master": "square",
+      "season": "all",
+      "tags": [
+        "tập",
+        "demo",
+        "icon 3D"
+      ],
+      "subject": "a smartphone standing slightly tilted with a simple rounded play button on its blank screen, three-quarter view",
+      "allow_red": false
+    },
+    {
+      "id": "mo-ic3d-talk",
+      "kind": "motif",
+      "source": "codex",
+      "theme": "icon3d",
+      "side": "none",
+      "master": "square",
+      "season": "all",
+      "tags": [
+        "trao đổi",
+        "forum",
+        "icon 3D"
+      ],
+      "subject": "two overlapping rounded speech bubbles, one with three dots, three-quarter view",
+      "allow_red": false
+    },
+    {
+      "id": "mo-ic3d-calendar",
+      "kind": "motif",
+      "source": "codex",
+      "theme": "icon3d",
+      "side": "none",
+      "master": "square",
+      "season": "all",
+      "tags": [
+        "để mai",
+        "trì hoãn",
+        "icon 3D"
+      ],
+      "subject": "a desk calendar with blank pages, top page curling as if being torn off, three-quarter view",
+      "allow_red": false
     }
   ]
 }

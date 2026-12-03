@@ -2,22 +2,22 @@
   "concept": "a04",
   "track": "158",
   "bpm": 120.01,
-  "music_start_s": 11.91,
+  "music_start_s": 15.91,
   "drop": false,
   "enter_t": null,
   "enter_on_section_rise": false,
   "lines_on_grid": "6/6",
   "gaps_s": [
-    0.51,
-    0.46,
-    0.6,
-    0.56,
-    1.38
+    0.57,
+    0.5,
+    0.52,
+    0.63,
+    0.53
   ],
-  "cta_on_downbeat": true,
+  "cta_on_downbeat": false,
   "cta_on_section_rise": false,
-  "added_wait_s": 1.26,
-  "end_s": 26.004,
+  "added_wait_s": 0.5,
+  "end_s": 25.009,
   "beats_in_video": [
     0.1,
     0.6,
@@ -68,9 +68,7 @@
     23.099,
     23.599,
     24.099,
-    24.599,
-    25.099,
-    25.599
+    24.599
   ],
   "downbeats_in_video": [
     0.1,

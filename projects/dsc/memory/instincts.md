@@ -10,7 +10,7 @@
 - Sapo chốt ở outline, draft chép nguyên, câu ≤ 30 từ. Đoạn 1 trả lời thẳng + 1 số, mở theo loại bài: Comparison = tiêu chí chia + biên độ; Definition = bản chất + số bất ngờ; How-to = số bước + tên bước; Review = Nên/Không nên + điều kiện; Toplist = tiêu chí + số 1. Đoạn 2: đúng câu “Trong bài viết này, Chứng khoán DSC tóm tắt những điểm chính bạn cần nắm.” + 3–5 bullet kết luận có số theo H2 + câu mời đọc riêng, từ tình huống người đọc.
 
 ### [I106] Văn phong định chế tài chính, từ cấm nằm trong blacklist (lint)
-- Giọng định chế tài chính: mộc mạc, chính xác, đi thẳng vào số liệu. Không từ cường điệu, văn nói, từ lóng, ngoặc kép bọc từ thường, tiếng Anh thô khi có từ Việt chuẩn (trader → nhà đầu tư chủ động). Từ cấm cụ thể: anti-ai-rules-blacklist.md.
+- Giọng định chế tài chính, chính xác nhưng không cứng: câu có chủ ngữ, có câu nối, không định nghĩa “là việc”, không lặp 1 từ trong 3 câu. Không cường điệu, văn nói, từ lóng (về bờ), ngoặc kép bọc từ thường, tiếng Anh thô.
 
 ### [I107] Tiêu đề Sentence case, giọng báo cáo, có H2 chứa keyword (lint)
 - Mọi tiêu đề (Title ≤ 59 ký tự, H1–H4) viết Sentence case, chỉ viết hoa tên riêng/mã (DSC, HOSE, VN-Index). H2/H3 là cụm danh từ mô tả, giọng báo cáo (“Các loại phí khi đầu tư chứng chỉ quỹ và mức ảnh hưởng đến lợi nhuận”); không văn nói (“ăn bao nhiêu”), không nhãn mở đầu kiểu “Số liệu 2026:”. Ít nhất 1 H2 chứa keyword hoặc câu hỏi keyword. H2/H3 lấy từ PAA giữ nguyên dạng câu hỏi.
@@ -19,7 +19,7 @@
 - Câu ≤ 7 từ dùng để ngắt nhịp phải mang dữ kiện (“MAGEF dẫn đầu với 64,31%.”); cấm câu nhận xét rỗng hoặc câu hỏi tu từ chuyển ý (“Kết quả này đáng chú ý.”, “Vậy nhà đầu tư nhận được gì?”) — xử lý hết SLOP-filler. Không dùng nhân vật có tên, tuổi, nghề (chị Lan, Minh 27 tuổi) ở mọi loại bài; viết “Ví dụ, với 500 triệu …”.
 
 ### [I110] Số liệu: 12 tháng gần nhất, kiểm bài gốc, có nguồn (lint)
-- Ưu tiên số trong 12 tháng gần nhất (cuối 2026 thì số 2025 là cũ), mỗi số có nguồn + ngày. Số lấy qua WebSearch/AI Overview phải mở bài gốc kiểm năm, mốc, nguồn. Chỉ số/mã chạy lại market_facts.py, kể cả bài optimize đã có số. Quy định có số tiền tra văn bản hiện hành. Không lập bảng so sánh đối thủ khi không có nguồn công khai.
+- Số trong 12 tháng gần nhất, mỗi số có nguồn + ngày. Giá mã/chỉ số là giá đóng cửa phiên đã kết thúc (market_facts.py/DNSE), không dùng số giữa phiên, chạy lại cả số của bản optimize trước. Số từ WebSearch/AI Overview mở bài gốc kiểm năm, nguồn; quy định có số tiền tra văn bản hiện hành. Bảng so đối thủ chỉ khi có nguồn công khai.
 
 ### [I112] Product Bridge nối từ kết luận bài, nói lợi ích bằng tiền (lint)
 - 1) Câu mở H2 DSC nêu lý do cụ thể người đọc cần sản phẩm (vd ETF niêm yết → cần tài khoản CK), không tham chiếu ngược “ví dụ ở bước X”, nói rõ điều DSC KHÔNG làm. 2) Trả lời vì sao chọn DSC: bảng so DSC với kênh thay thế (CTCK khác, công ty quản lý quỹ/đại lý) bằng tiền trên ví dụ của bài; DSC không rẻ nhất thì nói thẳng, nhấn Môi giới 1:1 hỗ trợ tư vấn đầu tư. 3) Không list tính năng rời.
@@ -65,7 +65,7 @@
 - Ngoài phần chiến lược, có phần nền (cách lập, cấu tạo, công thức) để khớp truy vấn học thuật. Bài cho nhà đầu tư chủ động (P3) thêm hướng dẫn thực hành từng bước và sai lầm thường gặp.
 
 ### [I045] Ảnh: vẽ bằng design system, đúng kích thước CMS
-- Ảnh có chữ/số vẽ bằng code theo image-design-system.md: bìa 1000×600, trong bài 800×500, số khớp bài; sơ đồ có sẵn mà mờ, chữ nhỏ, có logo đối thủ thì vẽ lại. Ảnh app: ảnh thật cắt vào khung. AI chỉ sinh minh họa không chữ; hết quota thì bỏ qua.
+- Ảnh có chữ/số vẽ bằng code theo image-design-system.md (dsc_design.py): bìa 1920×1024, trong bài 800×500, số khớp bài; sơ đồ có sẵn mà mờ, chữ nhỏ, có logo đối thủ thì vẽ lại. Ảnh app: ảnh thật trên site, cắt ghép vào khung. AI sinh ảnh chỉ cho minh họa không chữ; hết quota thì bỏ qua, không thay khối vuông PIL.
 
 ## ✅ Đã tự động hoá (vẫn phải tuân thủ khi viết)
 

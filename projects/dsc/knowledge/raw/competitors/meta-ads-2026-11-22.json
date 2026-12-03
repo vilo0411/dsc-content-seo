@@ -1,0 +1,480 @@
+{
+ "source": "E:/project/ads-crawl/projects/chung-khoan/crawl-2026-11-22 (all_ads.csv, competitors_summary.csv)",
+ "crawled": "2026-11-22",
+ "method": "Facebook Ad Library, 24 trang CTCK (Top 10 + xu hướng). Tỷ lệ tính theo creative (asset_id) để trang chạy nhiều bản sao không làm lệch. Signals do công cụ crawl gắn nhãn; nhóm từ khóa dò trong tiêu đề + nội dung.",
+ "totals": {
+  "ads": 639,
+  "creatives": 184,
+  "pages_active": 21,
+  "pages_tracked": 25
+ },
+ "offer_any": {
+  "creatives": 137,
+  "pct": 74
+ },
+ "all_three": 0,
+ "signals": [
+  {
+   "label": "App / nền tảng",
+   "creatives": 100,
+   "pct": 54,
+   "pages": 17
+  },
+  {
+   "label": "Quà / tiền thưởng",
+   "creatives": 92,
+   "pct": 50,
+   "pages": 18
+  },
+  {
+   "label": "Mở tài khoản / eKYC",
+   "creatives": 85,
+   "pct": 46,
+   "pages": 15
+  },
+  {
+   "label": "Miễn / giảm phí",
+   "creatives": 80,
+   "pct": 43,
+   "pages": 15
+  },
+  {
+   "label": "Margin / lãi vay",
+   "creatives": 56,
+   "pct": 30,
+   "pages": 15
+  },
+  {
+   "label": "Kiến thức / webinar",
+   "creatives": 55,
+   "pct": 30,
+   "pages": 16
+  },
+  {
+   "label": "Tích sản / dài hạn",
+   "creatives": 47,
+   "pct": 26,
+   "pages": 15
+  },
+  {
+   "label": "Hạn ưu đãi / khẩn cấp",
+   "creatives": 44,
+   "pct": 24,
+   "pages": 17
+  },
+  {
+   "label": "Phân tích / khuyến nghị",
+   "creatives": 41,
+   "pct": 22,
+   "pages": 15
+  },
+  {
+   "label": "Uy tín / thương hiệu",
+   "creatives": 33,
+   "pct": 18,
+   "pages": 13
+  },
+  {
+   "label": "Giới thiệu bạn bè",
+   "creatives": 19,
+   "pct": 10,
+   "pages": 7
+  }
+ ],
+ "keywords": [
+  {
+   "label": "Nói với người mới / F0",
+   "creatives": 17,
+   "pct": 9,
+   "pages": [
+    "Chứng Khoán Yuanta Việt Nam - YSVN",
+    "Chứng khoán LPS",
+    "Chứng khoán MB",
+    "HD Securities",
+    "KB Securities Vietnam"
+   ]
+  },
+  {
+   "label": "Khóa học / lớp học",
+   "creatives": 22,
+   "pct": 12,
+   "pages": [
+    "Chứng Khoán SSI",
+    "Chứng Khoán Yuanta Việt Nam - YSVN",
+    "Chứng khoán KIS",
+    "Chứng khoán LPS",
+    "Chứng khoán MB",
+    "Chứng khoán Vietcap",
+    "HD Securities",
+    "KB Securities Vietnam"
+   ]
+  },
+  {
+   "label": "Cộng đồng / nhóm trao đổi",
+   "creatives": 22,
+   "pct": 12,
+   "pages": [
+    "Chứng Khoán An Bình - ABS",
+    "Chứng Khoán Shinhan Việt Nam - SSV",
+    "Chứng Khoán Yuanta Việt Nam - YSVN",
+    "Chứng khoán Nhất Việt - VFS",
+    "Chứng khoán Tân Việt",
+    "Chứng khoán Vietcap",
+    "Công ty Cổ phần Chứng khoán DNSE",
+    "TPS - Chứng Khoán Tiên Phong"
+   ]
+  },
+  {
+   "label": "Tập mô phỏng / giả lập",
+   "creatives": 12,
+   "pct": 7,
+   "pages": [
+    "Chứng khoán LPS"
+   ]
+  }
+ ],
+ "format": [
+  {
+   "label": "Ảnh đơn",
+   "pct": 59
+  },
+  {
+   "label": "Dynamic (DCO)",
+   "pct": 17
+  },
+  {
+   "label": "Video",
+   "pct": 16
+  },
+  {
+   "label": "Nhiều ảnh",
+   "pct": 6
+  },
+  {
+   "label": "Carousel",
+   "pct": 2
+  }
+ ],
+ "stage": [
+  {
+   "label": "Chuyển đổi",
+   "pct": 52
+  },
+  {
+   "label": "Nhận biết",
+   "pct": 33
+  },
+  {
+   "label": "Cân nhắc",
+   "pct": 15
+  }
+ ],
+ "pages": [
+  {
+   "page": "Chứng khoán LPS",
+   "group": "Xu hướng",
+   "ads": 345,
+   "creatives": 30,
+   "video_pct": 17,
+   "new_14d": 139,
+   "objective": "Cài app"
+  },
+  {
+   "page": "Chứng khoán KIS",
+   "group": "Top 10",
+   "ads": 25,
+   "creatives": 18,
+   "video_pct": 12,
+   "new_14d": 5,
+   "objective": "Lead / chuyển đổi trên web"
+  },
+  {
+   "page": "Chứng Khoán An Bình - ABS",
+   "group": "Xu hướng",
+   "ads": 23,
+   "creatives": 18,
+   "video_pct": 4,
+   "new_14d": 6,
+   "objective": "Tương tác / video view"
+  },
+  {
+   "page": "Chứng Khoán Yuanta Việt Nam - YSVN",
+   "group": "Xu hướng",
+   "ads": 20,
+   "creatives": 14,
+   "video_pct": 20,
+   "new_14d": 10,
+   "objective": "Tương tác / video view"
+  },
+  {
+   "page": "Chứng Khoán SSI",
+   "group": "Top 10",
+   "ads": 17,
+   "creatives": 13,
+   "video_pct": 12,
+   "new_14d": 6,
+   "objective": "Lead / chuyển đổi trên web"
+  },
+  {
+   "page": "Chứng khoán MB",
+   "group": "Top 10",
+   "ads": 69,
+   "creatives": 13,
+   "video_pct": 46,
+   "new_14d": 23,
+   "objective": "Cài app"
+  },
+  {
+   "page": "Chứng khoán VPBank - VPBank Securities",
+   "group": "Top 10",
+   "ads": 9,
+   "creatives": 9,
+   "video_pct": 0,
+   "new_14d": 5,
+   "objective": "Tương tác / video view"
+  },
+  {
+   "page": "Chứng Khoán Shinhan Việt Nam - SSV",
+   "group": "Xu hướng",
+   "ads": 35,
+   "creatives": 9,
+   "video_pct": 0,
+   "new_14d": 35,
+   "objective": "Traffic → landing"
+  },
+  {
+   "page": "KB Securities Vietnam",
+   "group": "Xu hướng",
+   "ads": 14,
+   "creatives": 9,
+   "video_pct": 0,
+   "new_14d": 14,
+   "objective": "Traffic → landing"
+  },
+  {
+   "page": "VNDIRECT Securities Corporation",
+   "group": "Top 10",
+   "ads": 28,
+   "creatives": 8,
+   "video_pct": 0,
+   "new_14d": 28,
+   "objective": "Traffic → landing"
+  },
+  {
+   "page": "HD Securities",
+   "group": "Xu hướng",
+   "ads": 10,
+   "creatives": 8,
+   "video_pct": 40,
+   "new_14d": 2,
+   "objective": "Like trang"
+  },
+  {
+   "page": "Techcom Securities - TCBS",
+   "group": "Top 10",
+   "ads": 6,
+   "creatives": 5,
+   "video_pct": 17,
+   "new_14d": 6,
+   "objective": "Cài app"
+  },
+  {
+   "page": "Chứng khoán HSC",
+   "group": "Top 10",
+   "ads": 5,
+   "creatives": 5,
+   "video_pct": 0,
+   "new_14d": 5,
+   "objective": "Tương tác / video view"
+  },
+  {
+   "page": "Chứng khoán Nhất Việt - VFS",
+   "group": "Xu hướng",
+   "ads": 11,
+   "creatives": 5,
+   "video_pct": 18,
+   "new_14d": 9,
+   "objective": "Tương tác / video view"
+  },
+  {
+   "page": "Công ty Cổ phần Chứng khoán DNSE",
+   "group": "Xu hướng",
+   "ads": 5,
+   "creatives": 5,
+   "video_pct": 0,
+   "new_14d": 2,
+   "objective": "Traffic → bài viết / PR"
+  },
+  {
+   "page": "TPS - Chứng Khoán Tiên Phong",
+   "group": "Xu hướng",
+   "ads": 5,
+   "creatives": 4,
+   "video_pct": 20,
+   "new_14d": 4,
+   "objective": "Tương tác / video view"
+  },
+  {
+   "page": "Chứng khoán Vietcap",
+   "group": "Top 10",
+   "ads": 3,
+   "creatives": 3,
+   "video_pct": 0,
+   "new_14d": 2,
+   "objective": "Tương tác / video view"
+  },
+  {
+   "page": "Chứng khoán ACB - ACBS",
+   "group": "Xu hướng",
+   "ads": 4,
+   "creatives": 3,
+   "video_pct": 0,
+   "new_14d": 2,
+   "objective": "Tin nhắn"
+  },
+  {
+   "page": "Vietcombank Securities - VCBS",
+   "group": "Xu hướng",
+   "ads": 3,
+   "creatives": 3,
+   "video_pct": 33,
+   "new_14d": 3,
+   "objective": "Tương tác / video view"
+  },
+  {
+   "page": "Chứng Khoán KIRIN",
+   "group": "Xu hướng",
+   "ads": 1,
+   "creatives": 1,
+   "video_pct": 0,
+   "new_14d": 0,
+   "objective": "Like trang"
+  },
+  {
+   "page": "Chứng khoán Tân Việt",
+   "group": "Xu hướng",
+   "ads": 1,
+   "creatives": 1,
+   "video_pct": 0,
+   "new_14d": 0,
+   "objective": "Traffic → bài viết / PR"
+  }
+ ],
+ "segments": {
+  "top10": {
+   "creatives": 74,
+   "pages": 8,
+   "signals": {
+    "App / nền tảng": 73,
+    "Quà / tiền thưởng": 58,
+    "Mở tài khoản / eKYC": 62,
+    "Miễn / giảm phí": 41,
+    "Margin / lãi vay": 15,
+    "Kiến thức / webinar": 24,
+    "Tích sản / dài hạn": 18,
+    "Hạn ưu đãi / khẩn cấp": 26,
+    "Phân tích / khuyến nghị": 11,
+    "Uy tín / thương hiệu": 11,
+    "Giới thiệu bạn bè": 15
+   },
+   "keywords": {
+    "Nói với người mới / F0": 1,
+    "Khóa học / lớp học": 5,
+    "Cộng đồng / nhóm trao đổi": 1,
+    "Tập mô phỏng / giả lập": 0
+   },
+   "offer_any": 81,
+   "format": {
+    "Ảnh đơn": 45,
+    "Dynamic (DCO)": 36,
+    "Video": 14,
+    "Carousel": 3,
+    "Nhiều ảnh": 3
+   },
+   "objective": {
+    "Cài app": 28,
+    "Lead / chuyển đổi trên web": 27,
+    "Tương tác / video view": 24,
+    "Traffic → landing": 12
+   },
+   "video_or_dco": 14
+  },
+  "other": {
+   "creatives": 110,
+   "pages": 13,
+   "signals": {
+    "App / nền tảng": 42,
+    "Quà / tiền thưởng": 45,
+    "Mở tài khoản / eKYC": 35,
+    "Miễn / giảm phí": 45,
+    "Margin / lãi vay": 41,
+    "Kiến thức / webinar": 34,
+    "Tích sản / dài hạn": 31,
+    "Hạn ưu đãi / khẩn cấp": 23,
+    "Phân tích / khuyến nghị": 30,
+    "Uy tín / thương hiệu": 23,
+    "Giới thiệu bạn bè": 7
+   },
+   "keywords": {
+    "Nói với người mới / F0": 15,
+    "Khóa học / lớp học": 16,
+    "Cộng đồng / nhóm trao đổi": 19,
+    "Tập mô phỏng / giả lập": 11
+   },
+   "offer_any": 74,
+   "format": {
+    "Ảnh đơn": 69,
+    "Video": 17,
+    "Nhiều ảnh": 8,
+    "Dynamic (DCO)": 4,
+    "Carousel": 2
+   },
+   "objective": {
+    "Cài app": 35,
+    "Tương tác / video view": 28,
+    "Like trang": 11,
+    "Traffic → landing": 8
+   },
+   "video_or_dco": 17
+  },
+  "long": {
+   "creatives": 54,
+   "pages": 10,
+   "signals": {
+    "App / nền tảng": 37,
+    "Quà / tiền thưởng": 54,
+    "Mở tài khoản / eKYC": 56,
+    "Miễn / giảm phí": 37,
+    "Margin / lãi vay": 19,
+    "Kiến thức / webinar": 28,
+    "Tích sản / dài hạn": 24,
+    "Hạn ưu đãi / khẩn cấp": 28,
+    "Phân tích / khuyến nghị": 19,
+    "Uy tín / thương hiệu": 19,
+    "Giới thiệu bạn bè": 17
+   },
+   "keywords": {
+    "Nói với người mới / F0": 7,
+    "Khóa học / lớp học": 11,
+    "Cộng đồng / nhóm trao đổi": 17,
+    "Tập mô phỏng / giả lập": 6
+   },
+   "offer_any": 65,
+   "format": {
+    "Ảnh đơn": 56,
+    "Dynamic (DCO)": 26,
+    "Video": 9,
+    "Carousel": 6,
+    "Nhiều ảnh": 4
+   },
+   "objective": {
+    "Lead / chuyển đổi trên web": 24,
+    "Cài app": 20,
+    "Like trang": 19,
+    "Tương tác / video view": 17
+   },
+   "video_or_dco": 9
+  }
+ },
+ "segments_note": "top10 = nhóm 'Top 10' trong competitors.txt của ads-crawl (SSI, TCBS, Vietcap, HSC, MBS, VNDIRECT, KIS, VPBankS; VPS, Mirae không chạy QC lúc cào). other = nhóm 'Xu hướng'. long = creative có quảng cáo chạy ≥ 30 ngày (dấu hiệu được giữ lại, không phải bằng chứng hiệu quả)."
+}

@@ -18,6 +18,8 @@
 | Tốc độ trang / Core Web Vitals | mở PageSpeed bằng tay | `python3 scripts/pagespeed.py [--url …] [--local]` — chỉ project có khối `site` (sở hữu code); CMS như dsc tự bỏ qua |
 | AI slop (nhịp câu, bằng chứng) | đọc lại rồi đoán | `python scripts/slop_check.py <file> [-v]` |
 | Số liệu thị trường để viết / kiểm | tự nhớ giá, chỉ số | `python scripts/market_facts.py --brief [--tickers VCB,HPG]` · `--verify <file>` |
+| Chỉ số tài chính 1 mã (P/E, ROE, KQKD quý) · P/E VN-Index | WebSearch / CafeF | DNSE MCP → `market_facts.py --ingest - --symbol <MÃ>\|VNINDEX` → `--brief --tickers <MÃ>` (bảng tool: `.agents/packs/finance-vn/README.md` §DNSE) |
+| Ví dụ RSI thật cho bài chỉ báo | tự bịa ví dụ | `python scripts/market_facts.py --ticker <MÃ> --rsi --days 365` |
 | Fact của brand lệch ở bài nào | grep tay | `python scripts/fact_consistency.py [--due] [--changed <id>]` |
 | Tin tức quanh keyword | WebSearch | `python scripts/news_feed.py --topic "<kw>" --days 14` |
 | SERP + đối thủ + thuật ngữ cần phủ | browser / WebSearch | `python .agents/skills/web-serp/scripts/serp_research.py "<kw>" --extract 5` (cache, block `Topic Coverage`) |

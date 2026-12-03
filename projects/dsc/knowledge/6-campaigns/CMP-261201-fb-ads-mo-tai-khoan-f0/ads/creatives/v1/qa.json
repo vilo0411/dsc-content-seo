@@ -1,0 +1,136 @@
+{
+  "job": "CMP-261201-fb-ads-mo-tai-khoan-f0",
+  "version": 1,
+  "rendered_at": "2026-12-01T14:35:49",
+  "creatives": {
+    "ads-v1": {
+      "size": "1080x1350",
+      "layout": "hero",
+      "theme": "dark",
+      "group": null,
+      "status": "Đạt",
+      "issues": [],
+      "fit": {
+        "eyebrow": 1.0,
+        "headline": 1.0,
+        "sub": 1.0,
+        "note": 1.0
+      }
+    },
+    "ads-v2": {
+      "size": "1080x1350",
+      "layout": "bignum",
+      "theme": "pine",
+      "group": null,
+      "status": "Đạt",
+      "issues": [],
+      "fit": {
+        "eyebrow": 1.0,
+        "big": 1.0,
+        "headline": 1.0,
+        "sub": 0.96,
+        "note": 1.0
+      }
+    },
+    "ads-v3": {
+      "size": "1080x1350",
+      "layout": "kv-center",
+      "theme": "dark",
+      "group": null,
+      "status": "Đạt",
+      "issues": [],
+      "fit": {
+        "badge": 1.0,
+        "headline": 1.0,
+        "sub": 1.0,
+        "note": 1.0
+      }
+    },
+    "ads-v1-1080x1080": {
+      "size": "1080x1080",
+      "layout": "hero",
+      "theme": "dark",
+      "group": null,
+      "status": "Đạt",
+      "issues": [],
+      "fit": {
+        "eyebrow": 1.0,
+        "headline": 1.0,
+        "sub": 1.0,
+        "note": 1.0
+      }
+    },
+    "ads-v1-1080x1920": {
+      "size": "1080x1920",
+      "layout": "hero",
+      "theme": "dark",
+      "group": null,
+      "status": "Đạt",
+      "issues": [],
+      "fit": {
+        "eyebrow": 1.0,
+        "headline": 1.0,
+        "sub": 1.0,
+        "note": 1.0
+      }
+    },
+    "ads-v2-1080x1080": {
+      "size": "1080x1080",
+      "layout": "bignum",
+      "theme": "pine",
+      "group": null,
+      "status": "Đạt",
+      "issues": [],
+      "fit": {
+        "eyebrow": 1.0,
+        "big": 1.0,
+        "headline": 1.0,
+        "sub": 0.96,
+        "note": 1.0
+      }
+    },
+    "ads-v2-1080x1920": {
+      "size": "1080x1920",
+      "layout": "bignum",
+      "theme": "pine",
+      "group": null,
+      "status": "Đạt",
+      "issues": [],
+      "fit": {
+        "eyebrow": 1.0,
+        "big": 1.0,
+        "headline": 1.0,
+        "sub": 0.92,
+        "note": 1.0
+      }
+    },
+    "ads-v3-1080x1080": {
+      "size": "1080x1080",
+      "layout": "kv-center",
+      "theme": "dark",
+      "group": null,
+      "status": "Đạt",
+      "issues": [],
+      "fit": {
+        "badge": 1.0,
+        "headline": 1.0,
+        "sub": 1.0,
+        "note": 1.0
+      }
+    },
+    "ads-v3-1080x1920": {
+      "size": "1080x1920",
+      "layout": "kv-center",
+      "theme": "dark",
+      "group": null,
+      "status": "Đạt",
+      "issues": [],
+      "fit": {
+        "badge": 1.0,
+        "headline": 1.0,
+        "sub": 1.0,
+        "note": 1.0
+      }
+    }
+  }
+}

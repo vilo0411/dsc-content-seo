@@ -1119,6 +1119,219 @@
       "created": "2026-11-24T20:43:39",
       "used": [],
       "status": "active"
+    },
+    "mo-hand-phone-blank": {
+      "kind": "motif",
+      "theme": "photo",
+      "side": "none",
+      "master": "tall",
+      "season": "all",
+      "tags": [
+        "tay",
+        "điện thoại",
+        "màn hình trống",
+        "ghép screenshot"
+      ],
+      "blend": null,
+      "file": "knowledge\\1-brand\\assets\\library\\motif\\mo-hand-phone-blank.png",
+      "size": [
+        1254,
+        1192
+      ],
+      "source": {
+        "type": "codex",
+        "license": "tạo bởi AI cho DSC"
+      },
+      "prompt": "Single isolated object for compositing: photorealistic young Southeast Asian hand holding a modern black smartphone perfectly upright and straight, front view, screen facing the viewer completely flat and evenly filled with pure solid bright green #00FF00 with no interface and no reflections, thin black bezels, natural skin, short clean nails, light beige knit sleeve visible at wrist, no face. Style: clean realistic commercial product photography, natural soft daylight, neutral true-to-life colors, plain modern device with simple thin black bezel and no decoration, no ornaments, minimal and modern. Centered, fully visible with generous margin, nothing cropped. Background: a perfectly flat, uniform, solid pure magenta (#FF00FF) color filling the entire canvas, no gradient, no shadow on the background, no floor, no other objects. The object itself must not contain magenta or pink. Aspect ratio 9:16 vertical. No red anywhere.  Absolutely NO text, NO letters, NO numbers, NO logos, NO watermarks, NO brand marks, NO people or faces, NO coins, NO banknotes, NO price arrows or profit symbols.",
+      "created": "2026-12-02T14:58:16",
+      "used": [],
+      "status": "active"
+    },
+    "mo-finger-hover": {
+      "kind": "motif",
+      "theme": "photo",
+      "side": "none",
+      "master": "square",
+      "season": "all",
+      "tags": [
+        "ngón tay",
+        "do dự",
+        "nút mua",
+        "A11"
+      ],
+      "blend": null,
+      "file": "knowledge\\1-brand\\assets\\library\\motif\\mo-finger-hover.png",
+      "size": [
+        1167,
+        557
+      ],
+      "source": {
+        "type": "codex",
+        "license": "tạo bởi AI cho DSC"
+      },
+      "prompt": "Single isolated object for compositing: photorealistic young Southeast Asian hand with index finger extended, hovering hesitantly just above an imaginary touchscreen, pointing slightly down and forward, side three-quarter view, natural skin, short clean nails, light beige knit sleeve at wrist, no phone, no face. Style: clean realistic commercial product photography, natural soft daylight, neutral true-to-life colors, plain modern device with simple thin black bezel and no decoration, no ornaments, minimal and modern. Centered, fully visible with generous margin, nothing cropped. Background: a perfectly flat, uniform, solid pure magenta (#FF00FF) color filling the entire canvas, no gradient, no shadow on the background, no floor, no other objects. The object itself must not contain magenta or pink. Aspect ratio 1:1 square. No red anywhere.  Absolutely NO text, NO letters, NO numbers, NO logos, NO watermarks, NO brand marks, NO people or faces, NO coins, NO banknotes, NO price arrows or profit symbols.",
+      "created": "2026-12-02T14:58:49",
+      "used": [],
+      "status": "active"
+    },
+    "mo-hands-phone-typing": {
+      "kind": "motif",
+      "theme": "photo",
+      "side": "none",
+      "master": "square",
+      "season": "all",
+      "tags": [
+        "hai tay",
+        "gõ",
+        "điện thoại",
+        "A04"
+      ],
+      "blend": null,
+      "file": "knowledge\\1-brand\\assets\\library\\motif\\mo-hands-phone-typing.png",
+      "size": [
+        1254,
+        1163
+      ],
+      "source": {
+        "type": "codex",
+        "license": "tạo bởi AI cho DSC"
+      },
+      "prompt": "Single isolated object for compositing: photorealistic two young Southeast Asian hands holding a modern black smartphone in portrait, both thumbs about to type, viewed from slightly above the shoulder, screen facing the viewer completely flat and evenly filled with pure solid bright green #00FF00 with no interface, light beige knit sleeves, no face. Style: clean realistic commercial product photography, natural soft daylight, neutral true-to-life colors, plain modern device with simple thin black bezel and no decoration, no ornaments, minimal and modern. Centered, fully visible with generous margin, nothing cropped. Background: a perfectly flat, uniform, solid pure magenta (#FF00FF) color filling the entire canvas, no gradient, no shadow on the background, no floor, no other objects. The object itself must not contain magenta or pink. Aspect ratio 1:1 square. No red anywhere.  Absolutely NO text, NO letters, NO numbers, NO logos, NO watermarks, NO brand marks, NO people or faces, NO coins, NO banknotes, NO price arrows or profit symbols.",
+      "created": "2026-12-02T15:07:10",
+      "used": [],
+      "status": "active"
+    },
+    "bg-dk-ribbon-edge": {
+      "kind": "bg",
+      "theme": "dark",
+      "side": "center",
+      "master": "tall",
+      "season": "all",
+      "tags": [
+        "v1.0",
+        "gunmetal",
+        "kính xanh",
+        "dải lụa",
+        "nền tối"
+      ],
+      "blend": null,
+      "file": "knowledge\\1-brand\\assets\\library\\bg\\bg-dk-ribbon-edge.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "source": {
+        "type": "codex",
+        "license": "tạo bởi AI cho DSC"
+      },
+      "prompt": "Background plate for premium social media visuals of a Vietnamese securities company. Subject: a few translucent green glass ribbons sweeping in from the bottom-right corner and a thin one along the top-left edge, large calm dark gunmetal center, faint diagonal green light streak.   Style: abstract 3D render, glossy translucent green glass ribbons and silk-like folds twisting in layers with thin dark edges, soft diagonal streaks of green light on a near-black gunmetal background (#272D2B), lime green (#2AD03D) and emerald (#1BBE72) highlights, subtle frosted mint (#8CFFCC) glow, cinematic depth, minimal and premium, no gold. Composition: keep the central area calm and uncluttered, details only near the edges as negative space for text added later; the subject sits on the opposite side. Aspect ratio 9:16 vertical, about 1080x1920px, high detail. No red anywhere.  Absolutely NO text, NO letters, NO numbers, NO logos, NO watermarks, NO brand marks, NO people or faces, NO coins, NO banknotes, NO price arrows or profit symbols.",
+      "created": "2026-12-02T15:16:14",
+      "used": [],
+      "status": "active"
+    },
+    "mo-ic3d-learn": {
+      "kind": "motif",
+      "theme": "icon3d",
+      "side": "none",
+      "master": "square",
+      "season": "all",
+      "tags": [
+        "học",
+        "khóa học",
+        "icon 3D"
+      ],
+      "blend": null,
+      "file": "knowledge\\1-brand\\assets\\library\\motif\\mo-ic3d-learn.png",
+      "size": [
+        1075,
+        886
+      ],
+      "source": {
+        "type": "codex",
+        "license": "tạo bởi AI cho DSC"
+      },
+      "prompt": "Single isolated object for compositing: a graduation cap resting on an open book, three-quarter view. Style: premium fintech app 3D icon, solid opaque frosted emerald-green glass (#1BBE72) body with glowing lime (#2AD03D) rim light and soft frosted mint (#8CFFCC) highlights, smooth rounded geometry, soft studio lighting, the background must not show through the object, clean and modern, no gold. Centered, fully visible with generous margin, nothing cropped. Background: a perfectly flat, uniform, solid pure magenta (#FF00FF) color filling the entire canvas, no gradient, no shadow on the background, no floor, no other objects. The object itself must not contain magenta or pink. Aspect ratio 1:1 square. No red anywhere.  Absolutely NO text, NO letters, NO numbers, NO logos, NO watermarks, NO brand marks, NO people or faces, NO coins, NO banknotes, NO price arrows or profit symbols.",
+      "created": "2026-12-02T15:36:45",
+      "used": [],
+      "status": "active"
+    },
+    "mo-ic3d-practice": {
+      "kind": "motif",
+      "theme": "icon3d",
+      "side": "none",
+      "master": "square",
+      "season": "all",
+      "tags": [
+        "tập",
+        "demo",
+        "icon 3D"
+      ],
+      "blend": null,
+      "file": "knowledge\\1-brand\\assets\\library\\motif\\mo-ic3d-practice.png",
+      "size": [
+        574,
+        1094
+      ],
+      "source": {
+        "type": "codex",
+        "license": "tạo bởi AI cho DSC"
+      },
+      "prompt": "Single isolated object for compositing: a smartphone standing slightly tilted with a simple rounded play button on its blank screen, three-quarter view. Style: premium fintech app 3D icon, solid opaque frosted emerald-green glass (#1BBE72) body with glowing lime (#2AD03D) rim light and soft frosted mint (#8CFFCC) highlights, smooth rounded geometry, soft studio lighting, the background must not show through the object, clean and modern, no gold. Centered, fully visible with generous margin, nothing cropped. Background: a perfectly flat, uniform, solid pure magenta (#FF00FF) color filling the entire canvas, no gradient, no shadow on the background, no floor, no other objects. The object itself must not contain magenta or pink. Aspect ratio 1:1 square. No red anywhere.  Absolutely NO text, NO letters, NO numbers, NO logos, NO watermarks, NO brand marks, NO people or faces, NO coins, NO banknotes, NO price arrows or profit symbols.",
+      "created": "2026-12-02T15:37:29",
+      "used": [],
+      "status": "active"
+    },
+    "mo-ic3d-talk": {
+      "kind": "motif",
+      "theme": "icon3d",
+      "side": "none",
+      "master": "square",
+      "season": "all",
+      "tags": [
+        "trao đổi",
+        "forum",
+        "icon 3D"
+      ],
+      "blend": null,
+      "file": "knowledge\\1-brand\\assets\\library\\motif\\mo-ic3d-talk.png",
+      "size": [
+        1043,
+        903
+      ],
+      "source": {
+        "type": "codex",
+        "license": "tạo bởi AI cho DSC"
+      },
+      "prompt": "Single isolated object for compositing: two overlapping rounded speech bubbles, one with three dots, three-quarter view. Style: premium fintech app 3D icon, solid opaque frosted emerald-green glass (#1BBE72) body with glowing lime (#2AD03D) rim light and soft frosted mint (#8CFFCC) highlights, smooth rounded geometry, soft studio lighting, the background must not show through the object, clean and modern, no gold. Centered, fully visible with generous margin, nothing cropped. Background: a perfectly flat, uniform, solid pure magenta (#FF00FF) color filling the entire canvas, no gradient, no shadow on the background, no floor, no other objects. The object itself must not contain magenta or pink. Aspect ratio 1:1 square. No red anywhere.  Absolutely NO text, NO letters, NO numbers, NO logos, NO watermarks, NO brand marks, NO people or faces, NO coins, NO banknotes, NO price arrows or profit symbols.",
+      "created": "2026-12-02T15:38:00",
+      "used": [],
+      "status": "active"
+    },
+    "mo-ic3d-calendar": {
+      "kind": "motif",
+      "theme": "icon3d",
+      "side": "none",
+      "master": "square",
+      "season": "all",
+      "tags": [
+        "để mai",
+        "trì hoãn",
+        "icon 3D"
+      ],
+      "blend": null,
+      "file": "knowledge\\1-brand\\assets\\library\\motif\\mo-ic3d-calendar.png",
+      "size": [
+        1115,
+        1074
+      ],
+      "source": {
+        "type": "codex",
+        "license": "tạo bởi AI cho DSC"
+      },
+      "prompt": "Single isolated object for compositing: a desk calendar with blank pages, top page curling as if being torn off, three-quarter view. Style: premium fintech app 3D icon, solid opaque frosted emerald-green glass (#1BBE72) body with glowing lime (#2AD03D) rim light and soft frosted mint (#8CFFCC) highlights, smooth rounded geometry, soft studio lighting, the background must not show through the object, clean and modern, no gold. Centered, fully visible with generous margin, nothing cropped. Background: a perfectly flat, uniform, solid pure magenta (#FF00FF) color filling the entire canvas, no gradient, no shadow on the background, no floor, no other objects. The object itself must not contain magenta or pink. Aspect ratio 1:1 square. No red anywhere.  Absolutely NO text, NO letters, NO numbers, NO logos, NO watermarks, NO brand marks, NO people or faces, NO coins, NO banknotes, NO price arrows or profit symbols.",
+      "created": "2026-12-02T15:38:47",
+      "used": [],
+      "status": "active"
     }
   }
 }

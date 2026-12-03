@@ -11,6 +11,7 @@ Status: Chờ duyệt
 # Video quảng cáo mở tài khoản cho người mới (A06 Học–Tập–Hỏi, A04 Bắt đầu dễ hơn)
 
 > Nguồn: chuyển từ thư mục `demo/` (bộ demo creative cho quản lý, 01–02/12/2026). Brief creative gốc: [video/DSC_Creative_Demo_Brief.md](video/DSC_Creative_Demo_Brief.md). Toolchain và lịch sử: [video/demo-a06-a04/README.md](video/demo-a06-a04/README.md).
+> **Kế hoạch trình quản lý (03/12/2026):** [DSC_Facebook_Ads_Plan_Summary_v1.3.html](DSC_Facebook_Ads_Plan_Summary_v1.3.html) — 5 concept (bỏ A01), media V05 trong `video/demo-a06-a04/ads/`, test 100.000đ/ngày; mục lục cố định + tổng quan 1 màn hình; thị trường từ crawl Ad Library 22/11 (`knowledge/raw/competitors/meta-ads-2026-11-22.json`, mẫu đối thủ ở `creative_refs/`). Dựng lại: `python build_plan_summary.py`.
 
 ## 1. Mục tiêu
 - Mục tiêu kinh doanh: tăng số tài khoản chứng khoán mở mới từ người trẻ chưa có tài khoản DSC. Hiện là **bản demo ý tưởng cho quản lý**, chưa duyệt chạy.

@@ -1,128 +1,105 @@
+"""Images for cach-mua-co-phieu-online-cho-nguoi-moi-bat-dau, built on dsc_design.py.
+In-article infographics: 800x500 (CMS standard). Run from repo root:
+    python projects/dsc/scripts/images/generate_buy_stock_online_images.py
+"""
 import os
-import math
-from PIL import Image, ImageDraw
+import sys
 
-def add_watermark_logo(base_img, is_dark_bg=True):
-    logo_path = 'knowledge/1-brand/assets/logos/logo-for-dark-bg.png' if is_dark_bg else 'knowledge/1-brand/assets/logos/logo-for-light-bg.png'
-    if not os.path.exists(logo_path):
-        print(f"Logo not found at {logo_path}")
-        return base_img
-    
-    logo = Image.open(logo_path).convert("RGBA")
-    target_w = 180
-    aspect = logo.height / logo.width
-    target_h = int(target_w * aspect)
-    logo = logo.resize((target_w, target_h), Image.Resampling.LANCZOS)
-    
-    pad_x = int(base_img.width * 0.04)
-    pad_y = int(base_img.height * 0.04)
-    
-    base_img.paste(logo, (pad_x, pad_y), logo)
-    return base_img
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from dsc_design import (  # noqa: E402
+    C, MARGIN, CANVAS, Canvas, inline_frame, tag,
+)
 
-def draw_iso_block(draw, cx, cy, w, h, d, c_top, c_left, c_right):
-    dx = d * math.cos(math.radians(30))
-    dy = d * math.sin(math.radians(30))
-    w2 = w / 2
-    
-    # Top face
-    top_poly = [
-        (cx, cy - h - dy),
-        (cx + w2, cy - h),
-        (cx, cy - h + dy),
-        (cx - w2, cy - h)
-    ]
-    draw.polygon(top_poly, fill=c_top)
-    
-    # Left face
-    left_poly = [
-        (cx - w2, cy - h),
-        (cx, cy - h + dy),
-        (cx, cy + dy),
-        (cx - w2, cy)
-    ]
-    draw.polygon(left_poly, fill=c_left)
-    
-    # Right face
-    right_poly = [
-        (cx, cy - h + dy),
-        (cx + w2, cy - h),
-        (cx + w2, cy),
-        (cx, cy + dy)
-    ]
-    draw.polygon(right_poly, fill=c_right)
+OUT = "projects/dsc/knowledge/3-seo/content/images"
+SLUG = "cach-mua-co-phieu-online-cho-nguoi-moi-bat-dau"
+W, H = CANVAS
+R = W - MARGIN
+BOTTOM = H - 58
+
+
+def out(name):
+    return os.path.join(OUT, f"{SLUG}-{name}.jpg")
+
 
 def create_5step_pipeline_image():
-    # 4:3 ratio: 1000x750
-    w, h = 1000, 750
-    img = Image.new("RGB", (w, h), "#0D1B2A")
-    draw = ImageDraw.Draw(img)
-    
-    # Grid lines
-    for x in range(0, w, 50):
-        draw.line([(x, 0), (x, h)], fill="#14283D", width=1)
-    for y in range(0, h, 50):
-        draw.line([(0, y), (w, y)], fill="#14283D", width=1)
-        
-    # Draw 5 ascending isometric platforms
-    steps_data = [
-        (220, 520, 90, 40, 60, "#00AD14", "#008510", "#00640C"),
-        (360, 470, 90, 70, 60, "#10E7B3", "#0DB88E", "#0A8A6B"),
-        (500, 420, 90, 100, 60, "#2BE841", "#22BA34", "#198C27"),
-        (640, 370, 90, 130, 60, "#10E7B3", "#0DB88E", "#0A8A6B"),
-        (780, 320, 90, 160, 60, "#2BE841", "#00AD14", "#008510")
+    cv, top = inline_frame(
+        "Quy trình 5 bước mua cổ phiếu online cho F0",
+        "Thực hiện hoàn toàn trên điện thoại, cổ phiếu về lúc 13h00 ngày T+2",
+        eyebrow="HƯỚNG DẪN",
+        source="Áp dụng tại mọi công ty chứng khoán",
+    )
+    rows = [
+        ("Mở TK eKYC", "CCCD gắn chip và tài khoản ngân hàng chính chủ", "3 phút"),
+        ("Nạp tiền", "Chuyển khoản định danh hoặc Napas 24/7", "Tức thì"),
+        ("Chọn mã CP", "Ưu tiên thanh khoản cao, lô chẵn 100 cp", "Từ 1,87 tr"),
+        ("Đặt lệnh mua", "Dùng lệnh LO hoặc MP trong giờ giao dịch", "9h00–15h00"),
+        ("Quản lý T+2", "Cổ phiếu về lúc 13h00 T+2, kỷ luật cắt lỗ", "T+2"),
     ]
-    
-    # Connecting pipeline curve
-    points = [(cx, cy - h_val - 20) for (cx, cy, _, h_val, _, _, _, _) in steps_data]
-    for i in range(len(points) - 1):
-        draw.line([points[i], points[i+1]], fill="#2BE841", width=5)
-        
-    for cx, cy, bw, bh, bd, c_top, c_left, c_right in steps_data:
-        draw_iso_block(draw, cx, cy, bw, bh, bd, c_top, c_left, c_right)
-        # Small glowing orb on top
-        orb_y = cy - bh - 20
-        draw.ellipse([(cx - 12, orb_y - 12), (cx + 12, orb_y + 12)], fill="#E8F8F2", outline="#2BE841", width=2)
-        
-    img = add_watermark_logo(img, is_dark_bg=True)
-    out_dir = "knowledge/3-seo/content/images"
-    os.makedirs(out_dir, exist_ok=True)
-    out_path = os.path.join(out_dir, "cach-mua-co-phieu-online-cho-nguoi-moi-bat-dau-quy-trinh-5-buoc.jpg")
-    img.save(out_path, quality=95)
-    print(f"Saved: {out_path}")
+    gap = 10
+    cw = (R - MARGIN - gap * 4) / 5
+    for i, (title, sub, tg) in enumerate(rows):
+        x0 = MARGIN + i * (cw + gap)
+        cv.card(x0, top, x0 + cw, BOTTOM)
+        is_last = i == 4
+        cv.rect(x0 + 12, top + 14, x0 + 44, top + 46, "navy" if is_last else "green", r=10)
+        cv.text(x0 + 28, top + 30, str(i + 1), "num_m", "white" if is_last else "navy", anchor="mm")
+        y = cv.wrap(x0 + 12, top + 58, title, "h2", "navy", cw - 24, lh=1.25)
+        cv.wrap(x0 + 12, y + 6, sub, "body", "ink_2", cw - 24, lh=1.35)
+        tag(cv, x0 + 12, BOTTOM - 34, tg)
+    cv.save(out("quy-trinh-5-buoc"))
+
 
 def create_capital_calculation_image():
-    # 4:3 ratio: 1000x750
-    w, h = 1000, 750
-    img = Image.new("RGB", (w, h), "#0D1B2A")
-    draw = ImageDraw.Draw(img)
-    
-    # Background pattern
-    for x in range(0, w, 50):
-        draw.line([(x, 0), (x, h)], fill="#14283D", width=1)
-    for y in range(0, h, 50):
-        draw.line([(0, y), (w, y)], fill="#14283D", width=1)
-        
-    # Central isometric base
-    draw_iso_block(draw, 500, 560, 380, 30, 220, "#19354E", "#13283B", "#0E1D2B")
-    
-    # 3 distinct pillars representing 3 asset allocations / 100 shares lot
-    draw_iso_block(draw, 380, 500, 70, 110, 50, "#10E7B3", "#0DB88E", "#0A8A6B")
-    draw_iso_block(draw, 500, 480, 70, 160, 50, "#2BE841", "#22BA34", "#198C27")
-    draw_iso_block(draw, 620, 460, 70, 210, 50, "#00AD14", "#008510", "#00640C")
-    
-    # Floating coin cylinders on top
-    for cx, top_y, c_top in [(380, 500 - 110 - 30, "#E8F8F2"), (500, 480 - 160 - 30, "#E8F8F2"), (620, 460 - 210 - 30, "#E8F8F2")]:
-        draw.ellipse([(cx - 25, top_y - 12), (cx + 25, top_y + 12)], fill=c_top, outline="#2BE841", width=2)
-        
-    img = add_watermark_logo(img, is_dark_bg=True)
-    out_dir = "knowledge/3-seo/content/images"
-    os.makedirs(out_dir, exist_ok=True)
-    out_path = os.path.join(out_dir, "cach-mua-co-phieu-online-cho-nguoi-moi-bat-dau-bang-tinh-von.jpg")
-    img.save(out_path, quality=95)
-    print(f"Saved: {out_path}")
+    cv, top = inline_frame(
+        "Vốn tối thiểu mua 1 lô 100 cổ phiếu (01/12/2026)",
+        "Giá đóng cửa HOSE ngày 01/12/2026 · Chưa gồm phí sở giao dịch",
+        eyebrow="CHI PHÍ THỰC TẾ",
+        source="Nguồn: HOSE & Chứng khoán DSC (01/12/2026)",
+    )
+    # Left card: highlight stat + fee/tax breakdown
+    lx0, lx1 = MARGIN, MARGIN + 230
+    cv.card(lx0, top, lx1, BOTTOM)
+    cv.text(lx0 + 18, top + 20, "VỐN KHỞI ĐIỂM TỪ", "eyebrow", "ink_3", tracking=1.0)
+    cv.text(lx0 + 18, top + 44, "1,87 tr", "num_xl", "navy")
+    cv.text(lx0 + 18, top + 100, "1 lô chẵn 100 cổ phiếu MBB", "body_m", "green_700")
+    cv.line([(lx0 + 18, top + 132), (lx1 - 18, top + 132)], "line", 1)
+    cv.text(lx0 + 18, top + 148, "Chi phí giao dịch 2 chiều", "h2", "navy")
+    breakdown = [
+        ("Phí mua (DSC)", "từ 0,1%"),
+        ("Phí bán (DSC)", "từ 0,1%"),
+        ("Thuế TNCN khi bán", "0,1%"),
+    ]
+    for idx, (lab, val) in enumerate(breakdown):
+        yy = top + 184 + idx * 30
+        cv.text(lx0 + 18, yy, lab, "body", "ink_2")
+        cv.text(lx1 - 18, yy, val, "body_m", "navy", anchor="ra")
+    cv.line([(lx0 + 18, BOTTOM - 44), (lx1 - 18, BOTTOM - 44)], "line", 1)
+    cv.text(lx0 + 18, BOTTOM - 30, "Tổng 2 chiều", "body_m", "ink_2")
+    cv.text(lx1 - 18, BOTTOM - 30, "~0,3%", "num_m", "green_700", anchor="ra")
+
+    # Right card: horizontal bars for 5 tickers
+    rx0, rx1 = lx1 + 16, R
+    cv.card(rx0, top, rx1, BOTTOM)
+    cv.text(rx0 + 20, top + 18, "Vốn 1 lô (100 cp) các mã đầu ngành", "h2", "navy")
+    items = [
+        ("MBB · 18.700 đ/cp", 1.87, "1,87 triệu", True),
+        ("HPG · 20.200 đ/cp", 2.02, "2,02 triệu", False),
+        ("TCB · 21.600 đ/cp", 2.16, "2,16 triệu", False),
+        ("FPT · 45.600 đ/cp", 4.56, "4,56 triệu", False),
+        ("VNM · 54.000 đ/cp", 5.40, "5,40 triệu", False),
+    ]
+    max_v = 5.40
+    bx0, bx1 = rx0 + 20, rx1 - 20
+    for idx, (lab, val, val_str, highlight) in enumerate(items):
+        yy = top + 56 + idx * 50
+        cv.text(bx0, yy, lab, "body_m", "navy" if highlight else "ink_2")
+        cv.text(bx1, yy, val_str, "body_m", "green_700" if highlight else "navy", anchor="ra")
+        cv.rect(bx0, yy + 22, bx1, yy + 34, "track", r=6)
+        cv.rect(bx0, yy + 22, bx0 + (bx1 - bx0) * (val / max_v), yy + 34, "green" if highlight else "navy", r=6)
+    cv.save(out("bang-tinh-von"))
+
 
 if __name__ == "__main__":
+    os.makedirs(OUT, exist_ok=True)
     create_5step_pipeline_image()
     create_capital_calculation_image()
-

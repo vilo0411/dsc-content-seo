@@ -1,6 +1,6 @@
 ---
 Title: Có nên mua cổ phiếu PNJ lúc này? Cách mua PNJ an toàn
-Meta_Description: Có nên mua cổ phiếu PNJ lúc này: F0 chưa nên, vốn dài hạn chỉ gom 10–20%. Hướng dẫn 4 bước mua PNJ trên App DSC Trading, từ khoảng 1,5 triệu đồng/lô.
+Meta_Description: Có nên mua cổ phiếu PNJ lúc này: F0 chưa nên, vốn dài hạn chỉ gom 10–20%. Hướng dẫn 4 bước mua PNJ trên App DSC Trading, từ khoảng 1,24 triệu đồng/lô.
 Target_Keyword: có nên mua cổ phiếu pnj
 Secondary_Keywords: có nên mua cổ phiếu pnj lúc này, cách mua cổ phiếu pnj, mua cổ phiếu pnj ở đâu, mã cổ phiếu pnj là gì
 PAA_Questions:
@@ -8,16 +8,16 @@ PAA_Questions:
   - Mua cổ phiếu PNJ cần bao nhiêu tiền?
   - Mã cổ phiếu PNJ là gì?
 Created: 2026-11-13
-Updated: 2026-11-19
+Updated: 2026-12-01
 ---
 
 # Có nên mua cổ phiếu PNJ lúc này và cách mua PNJ an toàn tại DSC
 
 Có nên mua cổ phiếu PNJ lúc này? Nhà đầu tư mới: chưa nên mua.
 
-PNJ đóng cửa 15.050 đồng phiên 6/11/2026, thấp hơn khoảng 77% so với trước sự cố kim cương đầu tháng 7 (Dân trí, 7/11/2026). Nhà đầu tư dài hạn chấp nhận rủi ro chỉ nên gom dần tối đa 10–20% danh mục.
+PNJ đóng cửa 12.350 đồng phiên 30/11/2026, thấp hơn khoảng 80% so với mức 63.100 đồng phiên 2/7/2026, ngay trước sự cố kim cương đầu tháng 7. Nhà đầu tư dài hạn chấp nhận rủi ro chỉ nên gom dần tối đa 10–20% danh mục.
 
-Trong bài viết này, DSC trả lời ai nên và chưa nên mua PNJ. Sau đó là 4 bước mua cổ phiếu PNJ trên App DSC Trading và số vốn cần cho 1 lô. Phần định giá, kỹ thuật và số liệu từng quý nằm ở bài [phân tích tổng quan và kết quả kinh doanh cổ phiếu PNJ](https://www.dsc.com.vn/kien-thuc/co-phieu-pnj-tong-quan-nhan-dinh-ket-qua-kinh-doanh-moi-nhat).
+Trong bài viết này, DSC trả lời ai nên và chưa nên mua PNJ. Sau đó là 4 bước mua cổ phiếu PNJ trên App DSC Trading và số vốn cần cho 1 lô.
 
 ![Có nên mua cổ phiếu PNJ hay không?](https://extgw.dsc.com.vn/eback/uploads/2_19_03fdb56537.jpg)
 
@@ -47,7 +47,7 @@ PNJ đang trải qua giai đoạn mà Chủ tịch HĐQT Cao Thị Ngọc Dung g
 * **Kế hoạch huy động vốn**: ĐHĐCĐ bất thường ngày 21/10/2026 thông qua phát hành riêng lẻ tối đa 550 triệu cổ phiếu, dự kiến thu khoảng 8.000 tỷ đồng. Người mua là [các nhà đầu tư chứng khoán chuyên nghiệp](https://www.dsc.com.vn/kien-thuc/nha-dau-tu-chung-khoan-chuyen-nghiep-la-gi).
 * **Dòng tiền khối ngoại**: Nhà đầu tư nước ngoài bán ròng hơn 1.840 tỷ đồng PNJ trong 3 tháng tính đến 6/11/2026.
 
-Lượng cổ phiếu mới gấp 1,6 lần số đang lưu hành. Rủi ro đi kèm là [pha loãng cổ phiếu](https://www.dsc.com.vn/kien-thuc/pha-loang-co-phieu-la-gi-anh-huong-va-cach-tinh-toan) cho cổ đông hiện hữu. Định giá P/B, chỉ báo kỹ thuật và số liệu từng quý nằm ở bài [cổ phiếu PNJ: nhận định và kết quả kinh doanh mới nhất](https://www.dsc.com.vn/kien-thuc/co-phieu-pnj-tong-quan-nhan-dinh-ket-qua-kinh-doanh-moi-nhat).
+Lượng cổ phiếu mới gấp 1,6 lần số đang lưu hành. Rủi ro đi kèm là [pha loãng cổ phiếu](https://www.dsc.com.vn/kien-thuc/pha-loang-co-phieu-la-gi-anh-huong-va-cach-tinh-toan) cho cổ đông hiện hữu. Khi số cổ phiếu tăng 1,6 lần, giá trị sổ sách và [kết quả kinh doanh cổ phiếu PNJ](https://www.dsc.com.vn/kien-thuc/co-phieu-pnj-tong-quan-nhan-dinh-ket-qua-kinh-doanh-moi-nhat) phải chia cho nhiều cổ phiếu hơn, nên P/B và EPS cũ không còn dùng để so sánh được.
 
 ![](https://extgw.dsc.com.vn/eback/uploads/image_3f6793fc9d.png)
 
@@ -58,7 +58,7 @@ Lượng cổ phiếu mới gấp 1,6 lần số đang lưu hành. Rủi ro đi 
 Câu trả lời phụ thuộc vào kinh nghiệm, số vốn có thể để yên 2–3 năm và khả năng chịu biến động 7% mỗi phiên:
 
 * **Nhà đầu tư F0 và người ưu tiên an toàn**: Chưa nên mua. PNJ chưa có giá phát hành riêng lẻ và chưa có báo cáo tài chính soát xét cho thấy lỗ đã dừng.
-* **Nhà đầu tư lướt sóng ngắn hạn**: Không phù hợp, và không dùng margin cho mã này. PNJ mất 62,8% chỉ từ 10/9 đến 9/11/2026, từ 38.500 xuống 14.200 đồng.
+* **Nhà đầu tư lướt sóng ngắn hạn**: Không phù hợp, và không dùng margin cho mã này. PNJ mất 62,8% chỉ từ 10/9 đến 9/11/2026, từ 38.200 xuống 14.200 đồng.
 * **Nhà đầu tư giá trị chấp nhận rủi ro**: Có thể gom dần tối đa 10–20% danh mục, chia 3–4 lần mua. Chỉ bắt đầu sau khi PNJ công bố giá và đối tác phát hành.
 
 | Tiêu chí | Kịch bản thận trọng (đứng ngoài) | Kịch bản tích sản (gom từng phần) |
@@ -88,22 +88,22 @@ DSC không đặt giá mục tiêu cho PNJ và không quyết định mua thay b
 | PNJ công bố giá phát hành 550 triệu cổ phiếu | Mua phần tiếp theo hay dừng | So giá phát hành với thị giá, ước mức pha loãng cho cổ phần đang giữ |
 | PNJ công bố BCTC quý 4/2026 | Giữ tiếp hay cắt lỗ | Đọc lại kết quả kinh doanh cốt lõi, đặt lại mức cắt lỗ |
 
-Phí giao dịch tại DSC từ 0,1% giá trị lệnh. Gom đủ 1.000 cổ phiếu PNJ, tương đương 15.050.000 đồng theo giá ngày 6/11/2026, tốn 15.050 đồng phí mua.
+Phí giao dịch tại DSC từ 0,1% giá trị lệnh. Gom đủ 1.000 cổ phiếu PNJ, tương đương 12.350.000 đồng theo giá đóng cửa 30/11/2026, tốn 12.350 đồng phí mua.
 
 DSC mở tài khoản qua eKYC trong 3 phút, miễn phí mở và duy trì. Ngay khi tài khoản được kích hoạt, nhà đầu tư được kết nối với chuyên gia Môi giới 1:1. Tỷ trọng PNJ trong danh mục nhờ đó được xác lập trước lần giải ngân đầu tiên.
 
-<div style="background: linear-gradient(135deg, #0D1B2A 0%, #0A3D2E 100%); border-radius: 12px; padding: 30px; margin: 30px 0; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 10px 30px rgba(13, 27, 42, 0.25); position: relative; overflow: hidden; color: #ffffff; gap: 20px; flex-wrap: wrap;">
-  <div aria-hidden="true" style="position: absolute; top: -50%; right: -20%; width: 300px; height: 300px; background: radial-gradient(circle, rgba(43, 232, 65, 0.18) 0%, rgba(43, 232, 65, 0) 70%); border-radius: 50%;"></div>
+<div style="background: linear-gradient(135deg, #272D2B 0%, #1D4130 100%); border-radius: 12px; padding: 30px; margin: 30px 0; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 10px 30px rgba(39, 45, 43, 0.25); position: relative; overflow: hidden; color: #ffffff; gap: 20px; flex-wrap: wrap;">
+  <div aria-hidden="true" style="position: absolute; top: -50%; right: -20%; width: 300px; height: 300px; background: radial-gradient(circle, rgba(42, 208, 61, 0.20) 0%, rgba(42, 208, 61, 0) 70%); border-radius: 50%;"></div>
   <div style="flex: 1 1 260px; position: relative; z-index: 1;">
     <p style="font-size: 22px; line-height: 1.35; margin: 0 0 10px 0; font-weight: 700; color: #ffffff;">Mở tài khoản để mua cổ phiếu PNJ trên App DSC Trading</p>
-    <p style="font-size: 15px; line-height: 1.5; margin: 0; color: #E8F8F2;">eKYC 3 phút, miễn phí mở và duy trì tài khoản, phí giao dịch từ 0,1%, nạp tiền qua mã 963369.</p>
+    <p style="font-size: 15px; line-height: 1.5; margin: 0; color: #8CFFCC;">eKYC 3 phút, miễn phí mở và duy trì tài khoản, phí giao dịch từ 0,1%, nạp tiền qua mã 963369.</p>
   </div>
-  <a href="https://www.dsc.com.vn/mo-tai-khoan" style="background: #2BE841; color: #0D1B2A; padding: 14px 32px; border-radius: 30px; text-decoration: none; font-weight: 700; font-size: 16px; display: inline-block; position: relative; z-index: 1;">Mở tài khoản eKYC</a>
+  <a href="https://www.dsc.com.vn/mo-tai-khoan" style="background: #2AD03D; color: #272D2B; padding: 14px 32px; border-radius: 30px; text-decoration: none; font-weight: 700; font-size: 16px; display: inline-block; position: relative; z-index: 1;">Mở tài khoản eKYC</a>
 </div>
 
 ## Cách mua cổ phiếu PNJ: hướng dẫn 4 bước trên App DSC Trading
 
-Cá nhân không mua cổ phiếu PNJ tại cửa hàng trang sức PNJ hay trực tiếp tại HOSE. Bạn mua qua một công ty chứng khoán thành viên, theo 4 bước dưới đây. Quy trình chung cho mọi mã có ở bài [cách mua cổ phiếu online cho người mới bắt đầu](https://www.dsc.com.vn/kien-thuc/cach-mua-co-phieu-online-cho-nguoi-moi-bat-dau).
+Cá nhân không mua cổ phiếu PNJ tại cửa hàng trang sức PNJ hay trực tiếp tại HOSE. Bạn mua qua một công ty chứng khoán thành viên, theo 4 bước dưới đây, giống [cách mua cổ phiếu online cho người mới bắt đầu](https://www.dsc.com.vn/kien-thuc/cach-mua-co-phieu-online-cho-nguoi-moi-bat-dau) với mọi mã khác.
 
 ### Bước 1: Mở tài khoản chứng khoán eKYC
 
@@ -113,13 +113,13 @@ Tải App DSC Trading từ App Store hoặc Google Play, chụp 2 mặt CCCD g�
 
 Chuyển khoản tới ngân hàng BIDV, số tài khoản thụ hưởng là 963369 + 6 số cuối tài khoản chứng khoán + số đuôi tiểu khoản. Ví dụ, tài khoản 024C123456 nạp vào tiểu khoản thường đuôi 1 thì nhập 9633691234561.
 
-Mỗi lô cần 1.506.505 đồng. Con số này tính theo giá đóng cửa 15.050 đồng phiên 6/11/2026 và phí giao dịch 0,1%:
+Mỗi lô cần 1.236.235 đồng. Con số này tính theo giá đóng cửa 12.350 đồng phiên 30/11/2026 và phí giao dịch 0,1%:
 
 | Khối lượng | Giá trị cổ phiếu | Phí mua (0,1%) | Tổng tiền cần nạp |
 | :--- | :--- | :--- | :--- |
-| 100 cổ phiếu (1 lô) | 1.505.000 đồng | 1.505 đồng | 1.506.505 đồng |
-| 500 cổ phiếu | 7.525.000 đồng | 7.525 đồng | 7.532.525 đồng |
-| 1.000 cổ phiếu | 15.050.000 đồng | 15.050 đồng | 15.065.050 đồng |
+| 100 cổ phiếu (1 lô) | 1.235.000 đồng | 1.235 đồng | 1.236.235 đồng |
+| 500 cổ phiếu | 6.175.000 đồng | 6.175 đồng | 6.181.175 đồng |
+| 1.000 cổ phiếu | 12.350.000 đồng | 12.350 đồng | 12.362.350 đồng |
 
 ### Bước 3: Tìm mã PNJ và chọn lệnh giới hạn
 
@@ -139,7 +139,7 @@ Lệnh chuyển trạng thái Đã khớp trong Sổ lệnh là bạn đã mua x
 
 Ba điểm dưới đây khác với mua một mã ổn định:
 
-* **Biên độ thực tế**: Biên độ 7% bằng 1.050 đồng mỗi phiên ở giá 15.050 đồng. Hai phiên giảm sàn liên tiếp làm 1 lô mất gần 200.000 đồng.
+* **Biên độ thực tế**: Biên độ 7% bằng khoảng 860 đồng mỗi phiên ở giá 12.350 đồng. Hai phiên giảm sàn liên tiếp, xuống 11.500 rồi 10.700 đồng, làm 1 lô mất 165.000 đồng.
 * **Không dùng margin**: Mã đang lỗ và giảm liên tục có thể bị cắt tỷ lệ cho vay bất kỳ lúc nào. Mua bằng tiền mặt ở tiểu khoản đuôi 1.
 * **Chia lệnh theo mốc tin**: Mua phần đầu sau khi PNJ công bố giá phát hành, phần tiếp theo sau BCTC quý 4/2026. Không giải ngân một lần.
 
@@ -151,7 +151,7 @@ Bạn mua cổ phiếu PNJ qua tài khoản tại công ty chứng khoán, như 
 
 ### Mua cổ phiếu PNJ cần bao nhiêu tiền?
 
-Theo giá đóng cửa 15.050 đồng phiên 6/11/2026, 1 lô 100 cổ phiếu PNJ cần khoảng 1.506.505 đồng, gồm 1.505.000 đồng tiền cổ phiếu và 1.505 đồng phí mua 0,1%.
+Theo giá đóng cửa 12.350 đồng phiên 30/11/2026, 1 lô 100 cổ phiếu PNJ cần khoảng 1.236.235 đồng, gồm 1.235.000 đồng tiền cổ phiếu và 1.235 đồng phí mua 0,1%.
 
 ### Mã cổ phiếu PNJ là gì?
 

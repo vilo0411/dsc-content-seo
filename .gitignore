@@ -72,3 +72,10 @@ __pycache__/
 .claude/agents/
 projects/*/memory/handoff.md
 projects/*/knowledge/logs/usage/
+
+# ── Demo / campaign build output (large media, nested repo) ──
+demo/**/*.mp4
+demo/**/*.mp3
+demo/**/*.wav
+demo/**/*.log
+projects/*/knowledge/6-campaigns/*/online-summary/

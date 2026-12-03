@@ -1,0 +1,159 @@
+{
+  "job": "CMP-261201-fb-ads-mo-tai-khoan-f0",
+  "source": "copy-v1.md",
+  "channel": "ads",
+  "version": 1,
+  "approved": [],
+  "creatives": [
+    {
+      "id": "ads-v1",
+      "layout": "hero",
+      "theme": "dark",
+      "size": "1080x1350",
+      "text": {
+        "eyebrow": "MÔI GIỚI 1:1 DSC",
+        "headline": "Đầu tư — **Không phải tự mò đường**",
+        "sub": "Chuyên gia đồng hành từ lệnh đầu tiên",
+        "cta": "Đăng ký ngay",
+        "note": "Phí giao dịch từ 0,1% theo biểu phí hiện hành của DSC."
+      },
+      "image": {
+        "src": "knowledge/6-campaigns/CMP-261201-fb-ads-mo-tai-khoan-f0/ads/creatives/assets/dsc-team.jpg",
+        "focus": "50% 20%"
+      }
+    },
+    {
+      "id": "ads-v2",
+      "layout": "bignum",
+      "theme": "pine",
+      "size": "1080x1350",
+      "text": {
+        "eyebrow": "CHỨNG KHOÁN DSC",
+        "big": "3 phút",
+        "headline": "Mở eKYC, **0đ duy trì**",
+        "sub": "Bắt đầu chỉ từ 1 lô 100 cổ phiếu • Môi giới 1:1",
+        "cta": "Đăng ký ngay",
+        "note": "Phí giao dịch từ 0,1% theo biểu phí hiện hành của DSC."
+      }
+    },
+    {
+      "id": "ads-v3",
+      "layout": "kv-center",
+      "theme": "dark",
+      "size": "1080x1350",
+      "text": {
+        "badge": "DSC ONE",
+        "headline": "Nền tảng **DSC One** — Chuyên gia 1:1",
+        "sub": "Giao dịch mượt trên Web & App",
+        "cta": "Tìm hiểu thêm",
+        "note": "Phí giao dịch từ 0,1% theo biểu phí hiện hành của DSC."
+      },
+      "image": {
+        "src": "knowledge/6-campaigns/CMP-261201-fb-ads-mo-tai-khoan-f0/ads/creatives/assets/dsc-one-macbook.png",
+        "focus": "45% 40%"
+      }
+    },
+    {
+      "id": "ads-v1-1080x1080",
+      "layout": "hero",
+      "theme": "dark",
+      "size": "1080x1080",
+      "text": {
+        "eyebrow": "MÔI GIỚI 1:1 DSC",
+        "headline": "Đầu tư — **Không phải tự mò đường**",
+        "sub": "Chuyên gia đồng hành từ lệnh đầu tiên",
+        "cta": "Đăng ký ngay",
+        "note": "Phí giao dịch từ 0,1% theo biểu phí hiện hành của DSC."
+      },
+      "image": {
+        "src": "knowledge/6-campaigns/CMP-261201-fb-ads-mo-tai-khoan-f0/ads/creatives/assets/dsc-team.jpg",
+        "focus": "50% 20%"
+      },
+      "adapted_from": "ads-v1"
+    },
+    {
+      "id": "ads-v1-1080x1920",
+      "layout": "hero",
+      "theme": "dark",
+      "size": "1080x1920",
+      "text": {
+        "eyebrow": "MÔI GIỚI 1:1 DSC",
+        "headline": "Đầu tư — **Không phải tự mò đường**",
+        "sub": "Chuyên gia đồng hành từ lệnh đầu tiên",
+        "cta": "Đăng ký ngay",
+        "note": "Phí giao dịch từ 0,1% theo biểu phí hiện hành của DSC."
+      },
+      "image": {
+        "src": "knowledge/6-campaigns/CMP-261201-fb-ads-mo-tai-khoan-f0/ads/creatives/assets/dsc-team.jpg",
+        "focus": "50% 20%"
+      },
+      "adapted_from": "ads-v1"
+    },
+    {
+      "id": "ads-v2-1080x1080",
+      "layout": "bignum",
+      "theme": "pine",
+      "size": "1080x1080",
+      "text": {
+        "eyebrow": "CHỨNG KHOÁN DSC",
+        "big": "3 phút",
+        "headline": "Mở eKYC, **0đ duy trì**",
+        "sub": "Bắt đầu chỉ từ 1 lô 100 cổ phiếu • Môi giới 1:1",
+        "cta": "Đăng ký ngay",
+        "note": "Phí giao dịch từ 0,1% theo biểu phí hiện hành của DSC."
+      },
+      "adapted_from": "ads-v2"
+    },
+    {
+      "id": "ads-v2-1080x1920",
+      "layout": "bignum",
+      "theme": "pine",
+      "size": "1080x1920",
+      "text": {
+        "eyebrow": "CHỨNG KHOÁN DSC",
+        "big": "3 phút",
+        "headline": "Mở eKYC, **0đ duy trì**",
+        "sub": "Bắt đầu chỉ từ 1 lô 100 cổ phiếu • Môi giới 1:1",
+        "cta": "Đăng ký ngay",
+        "note": "Phí giao dịch từ 0,1% theo biểu phí hiện hành của DSC."
+      },
+      "adapted_from": "ads-v2"
+    },
+    {
+      "id": "ads-v3-1080x1080",
+      "layout": "kv-center",
+      "theme": "dark",
+      "size": "1080x1080",
+      "text": {
+        "badge": "DSC ONE",
+        "headline": "Nền tảng **DSC One** — Chuyên gia 1:1",
+        "sub": "Giao dịch mượt trên Web & App",
+        "cta": "Tìm hiểu thêm",
+        "note": "Phí giao dịch từ 0,1% theo biểu phí hiện hành của DSC."
+      },
+      "image": {
+        "src": "knowledge/6-campaigns/CMP-261201-fb-ads-mo-tai-khoan-f0/ads/creatives/assets/dsc-one-macbook.png",
+        "focus": "45% 40%"
+      },
+      "adapted_from": "ads-v3"
+    },
+    {
+      "id": "ads-v3-1080x1920",
+      "layout": "kv-center",
+      "theme": "dark",
+      "size": "1080x1920",
+      "text": {
+        "badge": "DSC ONE",
+        "headline": "Nền tảng **DSC One** — Chuyên gia 1:1",
+        "sub": "Giao dịch mượt trên Web & App",
+        "cta": "Tìm hiểu thêm",
+        "note": "Phí giao dịch từ 0,1% theo biểu phí hiện hành của DSC."
+      },
+      "image": {
+        "src": "knowledge/6-campaigns/CMP-261201-fb-ads-mo-tai-khoan-f0/ads/creatives/assets/dsc-one-macbook.png",
+        "focus": "45% 40%"
+      },
+      "adapted_from": "ads-v3"
+    }
+  ]
+}

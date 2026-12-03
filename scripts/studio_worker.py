@@ -68,6 +68,9 @@ def snapshot(proot):
                     docs.append({**metadata(proot, f, "seo"), "stage": stage})
         working = row["status"] not in ("Published", "Finalized")
         stage = "draft" if working and any(d["stage"] == "draft" for d in docs) else "outline" if working and any(d["stage"] == "outline" for d in docs) else "live" if row["live"] == "yes" else "final" if any(d["stage"] == "final" for d in docs) else "planned"
+        if stage == "draft":
+            # Gate 2: open the draft / rewrite first, the outline or proposal stays listed after it.
+            docs.sort(key=lambda d: d["stage"] != "draft")
         seo.append(dict(id=row["slug"], slug=slug, title=row["title"] or row["key_chinh"] or slug,
                         keyword=row["key_chinh"], cluster=row["subgroup_name"] or row["cluster_name"],
                         status=row["status"], stage=stage, live=row["live"] == "yes", docs=docs,

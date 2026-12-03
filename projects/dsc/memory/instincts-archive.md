@@ -44,12 +44,12 @@
 - **ID:** I106
 - **Trạng thái:** ACTIVE
 - **Tag:** van-phong
-- **Nguồn:** gộp từ I004, I025, I031, I032, I037, I043, I073, I094
+- **Nguồn:** gộp từ I004, I025, I031, I032, I037, I043, I073, I094, cach-dau-tu-chung-khoan-cho-nguoi-moi-bat-dau (Claude viết hơi cứng, 2026-12-01)
 - **Phạm vi:** Global
 - **Checklist:** qa_lint:CL2-softban, qa_lint:CL2-quotes
 - **Máy kiểm:** partial
-- **Cập nhật:** 2026-11-09
-- **Bản năng:** Giọng định chế tài chính: mộc mạc, chính xác, đi thẳng vào số liệu. Không từ cường điệu, văn nói, từ lóng, ngoặc kép bọc từ thường, tiếng Anh thô khi có từ Việt chuẩn (trader → nhà đầu tư chủ động). Từ cấm cụ thể: anti-ai-rules-blacklist.md.
+- **Cập nhật:** 2026-12-01
+- **Bản năng:** Giọng định chế tài chính, chính xác nhưng không cứng: câu có chủ ngữ, có câu nối, không định nghĩa “là việc”, không lặp 1 từ trong 3 câu. Không cường điệu, văn nói, từ lóng (về bờ), ngoặc kép bọc từ thường, tiếng Anh thô.
 
 ### Tiêu đề Sentence case, giọng báo cáo, có H2 chứa keyword
 - **ID:** I107
@@ -88,12 +88,12 @@
 - **ID:** I110
 - **Trạng thái:** ACTIVE
 - **Tag:** so-lieu
-- **Nguồn:** gộp từ I009, I048, I086, I089, I103
+- **Nguồn:** gộp từ I009, I048, I086, I089, I103, cach-dau-tu-chung-khoan-cho-nguoi-moi-bat-dau
 - **Phạm vi:** Global
 - **Checklist:** market_facts:FACT-index-wrong, market_facts:FACT-stale, outline_lint:DATA-stale, outline_lint:DATA-unverified
 - **Máy kiểm:** partial
-- **Cập nhật:** 2026-11-09
-- **Bản năng:** Ưu tiên số trong 12 tháng gần nhất (cuối 2026 thì số 2025 là cũ), mỗi số có nguồn + ngày. Số lấy qua WebSearch/AI Overview phải mở bài gốc kiểm năm, mốc, nguồn. Chỉ số/mã chạy lại market_facts.py, kể cả bài optimize đã có số. Quy định có số tiền tra văn bản hiện hành. Không lập bảng so sánh đối thủ khi không có nguồn công khai.
+- **Cập nhật:** 2026-12-01
+- **Bản năng:** Số trong 12 tháng gần nhất, mỗi số có nguồn + ngày. Giá mã/chỉ số là giá đóng cửa phiên đã kết thúc (market_facts.py/DNSE), không dùng số giữa phiên, chạy lại cả số của bản optimize trước. Số từ WebSearch/AI Overview mở bài gốc kiểm năm, nguồn; quy định có số tiền tra văn bản hiện hành. Bảng so đối thủ chỉ khi có nguồn công khai.
 
 ### Chỉ nhắc sản phẩm DSC thật có (không phái sinh, không quỹ mở)
 - **ID:** I111
@@ -263,10 +263,10 @@
 - **ID:** I127
 - **Trạng thái:** ACTIVE
 - **Tag:** f0-thong-so
-- **Nguồn:** gộp từ I002, I006, I010, I013, I015, I064, I080, I081
+- **Nguồn:** gộp từ I002, I006, I010, I013, I015, I064, I080, I081, cach-dau-tu-chung-khoan-cho-nguoi-moi-bat-dau
 - **Phạm vi:** Chỉ topic: Giao dịch cơ bản (F0)
-- **Cập nhật:** 2026-11-09
-- **Bản năng:** Biên độ HOSE ±7%, HNX ±10%, UPCoM ±15%, lô chẵn 100 cp, T+2 (cổ phiếu về 13h ngày T+2 mới bán được; VN chưa có T0 — “lướt T0” là bán hàng có sẵn). Tài khoản 024Cxxxxxx: tiểu khoản 1 thường, 6 ký quỹ; nạp qua mã định danh 963369. Cặp dễ nhầm (Sở GDCK vs CTCK, thuế 0,1% vs 5% cổ tức) phân biệt ngay đầu; margin luôn có kịch bản 2 chiều trừ lãi vay.
+- **Cập nhật:** 2026-12-01
+- **Bản năng:** Biên độ HOSE ±7%, HNX ±10%, UPCoM ±15%, lô chẵn 100 cp, T+2 (cổ phiếu về 13h ngày T+2 mới bán; VN chưa có T0, lướt T0 = bán hàng có sẵn). Tài khoản 024Cxxxxxx: tiểu khoản 1 thường, 6 ký quỹ; nạp qua 963369. Cặp dễ nhầm (Sở GDCK vs CTCK, thuế 0,1% vs 5% cổ tức) phân biệt ngay đầu; margin có kịch bản 2 chiều trừ lãi vay; ví dụ cắt lỗ là kế hoạch, kèm cảnh báo trước T+2 hoặc khi giảm sàn có thể không bán được.
 
 ### Chỉ số tài chính: ví dụ từ BCTC thật, ngưỡng theo ngành
 - **ID:** I128
@@ -717,11 +717,11 @@
 ### Ảnh: vẽ bằng design system, đúng kích thước CMS
 - **ID:** I045
 - **Trạng thái:** ACTIVE
-- **Nguồn:** chi-so-roa-la-gi-y-nghia-va-cach-su-dung; cach-choi-chung-khoan
-- **Phản hồi từ User:** "khi bị quota thì tôi muốn ko tạo ảnh nữa" · "thiết kế hơi xấu. làm design system/brand guideline và thiết kế lại" · "ảnh định dạng 800x500" · "featured thì vẫn dùng tỷ lệ 1000x600" (2026-11-18) · "ảnh sơ đồ chữ nhỏ, mờ, có logo đối thủ" (7 bài, 2026-11-27) · "ảnh bìa nền tối: mockup dùng màn hình sáng" (2026-11-30)
+- **Nguồn:** chi-so-roa-la-gi-y-nghia-va-cach-su-dung; cach-choi-chung-khoan; cac-co-phieu-niem-yet-thuoc-tap-doan-vingroup-danh-sach-day-du-va-cap-nhat-nam-2024
+- **Phản hồi từ User:** "khi bị quota thì tôi muốn ko tạo ảnh nữa" · "thiết kế hơi xấu. làm design system/brand guideline và thiết kế lại" · "ảnh định dạng 800x500" · "featured thì vẫn dùng tỷ lệ 1000x600" (2026-11-18) · "ảnh sơ đồ chữ nhỏ, mờ, có logo đối thủ" (7 bài, 2026-11-27) · "ảnh bìa nền tối: mockup dùng màn hình sáng" (2026-11-30) · "về ảnh bìa thì từ bây giờ đổi thành tỷ lệ 1920x1024" (2026-12-03)
 - **Tag:** anh
 - **Cập nhật:** 2026-12-03
-- **Bản năng:** Ảnh có chữ/số vẽ bằng code theo image-design-system.md: bìa 1000×600, trong bài 800×500, số khớp bài; sơ đồ có sẵn mà mờ, chữ nhỏ, có logo đối thủ thì vẽ lại. Ảnh app: ảnh thật cắt vào khung. AI chỉ sinh minh họa không chữ; hết quota thì bỏ qua.
+- **Bản năng:** Ảnh có chữ/số vẽ bằng code theo image-design-system.md (dsc_design.py): bìa 1920×1024, trong bài 800×500, số khớp bài; sơ đồ có sẵn mà mờ, chữ nhỏ, có logo đối thủ thì vẽ lại. Ảnh app: ảnh thật trên site, cắt ghép vào khung. AI sinh ảnh chỉ cho minh họa không chữ; hết quota thì bỏ qua, không thay khối vuông PIL.
 - **Phạm vi:** Global
 
 ---
