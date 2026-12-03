@@ -1,0 +1,46 @@
+{
+  "name": "editorial-clarity",
+  "style": "KV",
+  "align": "left",
+  "logo": "left",
+  "host": false,
+  "grid": false,
+  "needs_image": true,
+  "variants": {
+    "4:5": {
+      "regions": {
+        "image": {
+          "box": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "fade": "none"
+        },
+        "big": {
+          "box": [
+            0.04,
+            0.16,
+            0.92,
+            0.23
+          ],
+          "size": "mega",
+          "valign": "center",
+          "max_lines": 1
+        },
+        "headline": {
+          "box": [
+            0.05,
+            0.395,
+            0.9,
+            0.075
+          ],
+          "size": "l",
+          "valign": "start",
+          "max_lines": 1
+        }
+      }
+    }
+  }
+}

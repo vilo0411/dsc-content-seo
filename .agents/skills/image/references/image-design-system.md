@@ -68,7 +68,8 @@ Câu chữ trong ảnh: viết hoa đầu câu, không viết hoa toàn bộ (tr
 ## 6. Checklist trước khi chèn ảnh
 - [ ] Mọi số trong ảnh khớp với số trong bài (giá, %, ngày).
 - [ ] Footer ghi nguồn khi ảnh có phí, thuế, lãi suất hoặc giá.
-- [ ] Không có đỏ, không có logo đối thủ, không có chữ do AI sinh.
+- [ ] Không có đỏ, không có logo đối thủ, không có chữ do AI sinh. Ảnh sơ đồ có sẵn trong bản nháp (Google Docs, ảnh chụp nguồn) mà chữ nhỏ/mờ/có logo bên khác → vẽ lại theo file này, không giữ ảnh gốc.
+- [ ] Ảnh bìa nền tối: màn hình mockup dùng nền sáng (mint/trắng) để tách khỏi nền; không đặt mockup tối trên nền tối.
 - [ ] Đúng kích thước: ảnh trong bài 800×500, ảnh bìa 1000×600; chữ nhỏ nhất 12 px; không chữ nào bị card / mockup che.
 - [ ] Không chữ nào tràn khỏi card hay khung ảnh. `Canvas.save()` tự kiểm và **không lưu** nếu tràn (in ra chữ + tọa độ). Card hẹp (4 cột ≈ 172 px) không đặt nhãn bên cạnh hình; đưa chú thích lên phụ đề hoặc chân card. Vẽ chữ bằng `cv.d.text` trực tiếp thì gọi thêm `cv.track(bbox, s)`.
 - [ ] Chỉ có 1 điểm nhấn màu, phần còn lại dùng `navy` / `neutral`.

@@ -47,11 +47,19 @@ Tổng duration khớp brief (15–90 giây); mỗi cảnh ≥2 giây. Heading/n
 
 Style `explainer`, `list`, `product` tạo starter có thể chỉnh. Token lấy từ brand; brand không có vai trò màu DSC thì dùng thứ tự palette của project. Kiểm bằng mắt trước khi sử dụng cho brand mới. Không bật theme mùa vụ trong bản đầu.
 
+## Quy trình duyệt creative 4 bước (user chốt 03/12/2026)
+Không làm liền tới output rồi mới cho xem. Mỗi bước chờ user OK mới sang bước sau; góp ý ghi theo mã cảnh (`A11-C3`) và chỉ sửa đúng cảnh đó.
+1. **Whiteboard lo-fi** (kịch bản + phác thảo): storyboard JSON (`concepts[].scenes[]`: lời đọc, chữ trên hình, khung `boxes`, chuyển động, footage) → `python3 scripts/video_whiteboard.py <storyboard.json>` → HTML mở offline. JSON là nguồn duy nhất, agent nào cũng sửa được. Góp ý: ô đỏ dưới mỗi cảnh → nút "Tải góp ý" ra `wb_comments_<ver>.json`.
+2. **Khung hình + giọng** (gửi cùng lúc): board 1 khung tĩnh/cảnh render từ chính HTML sẽ xuất video + ảnh 4:5; bảng chọn footage B-roll; file nghe giọng + nhạc + phụ đề (TTS + beat fit).
+3. **Animatic**: render nhanh độ phân giải thấp có tiếng, kiểm nhịp chuyển cảnh.
+4. **Xuất cuối**: mỗi concept 4 format — ảnh 4:5, video voice, video chỉ nhạc (không phụ đề), B-roll + voice.
+Lời đọc không đọc nhãn mục ("Học:", "Tập:"); nhãn chỉ hiện trên hình. Phần tử xuất hiện sau phải biến đổi tại chỗ, không chừa chỗ trống.
+
 ## Render, TTS và QA
 
 `prepare` chỉ chạy sau Gate 1: tạo từng đoạn TTS, đo duration bằng ffprobe, cache theo provider/voice/language/text rồi chép vào asset phiên bản. Lời dài hơn cảnh trừ 0,3 giây thì dừng. Caption hiển thị từng đoạn trọn lời, chưa có căn từng từ.
 
-Giao diện `video_tts.synthesize(text, cache, provider, voice, language)` trả file, duration, text và metadata. Mặc định edge với Nam Minh; lỗi NoAudioReceived thử tối đa ba lần rồi dừng. Có thể tạo job bằng `--tts-provider gtts` để dùng giọng Google Translate miễn phí khi Edge không ổn định. Hai provider có cache riêng, không tự đổi provider/giọng giữa chừng. Cả hai gửi lời qua mạng; lỗi không tạo file im lặng. Google Cloud/Gemini bằng API key chưa bật. Khi bổ sung phải giữ đầu ra này và cache tách provider/model/voice/settings. Tham khảo [gTTS](https://gtts.readthedocs.io/en/v2.5.4/module.html), [Edge NoAudioReceived](https://github.com/rany2/edge-tts/issues/512).
+Giao diện `video_tts.synthesize(text, cache, provider, voice, language)` trả file, duration, text và metadata. Mặc định edge với Nam Minh; lỗi NoAudioReceived thử tối đa ba lần rồi dừng. Có thể tạo job bằng `--tts-provider gtts` để dùng giọng Google Translate miễn phí khi Edge không ổn định. Hai provider có cache riêng, không tự đổi provider/giọng giữa chừng. Cả hai gửi lời qua mạng; lỗi không tạo file im lặng. Google Cloud/Gemini chưa nối vào `video.py`; đã dùng được ngoài CLI qua toolchain tham chiếu `projects/dsc/knowledge/6-campaigns/CMP-261203-video-mo-tai-khoan-f0/video/demo-a06-a04/src/` (`voice_v04.py`: Gemini 2.5 Flash TTS bằng service account `GCP_SA_KEY` trong `.env`, kiểm transcript từng take bằng `review_take.py`; `beat_fit.py`: khớp câu với phách nhạc; `finish_v04.py`: mix, ducking, bản chỉ nhạc). Bài học: `learnings.md`. Khi bổ sung phải giữ đầu ra này và cache tách provider/model/voice/settings. Tham khảo [gTTS](https://gtts.readthedocs.io/en/v2.5.4/module.html), [Edge NoAudioReceived](https://github.com/rany2/edge-tts/issues/512).
 
 Bridge dựng hình riêng bằng engine render, giữ silent.mp4 theo hash input hình. Trộn lại nhạc/giọng dùng lại video im lặng nếu hình không đổi. Nhạc/SFX tổng hợp qua LumReels, giọng riêng được duck nhạc và chuẩn hóa hai lượt. Không dùng fallback trả video im lặng của upstream.
 

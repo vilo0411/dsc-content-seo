@@ -21,6 +21,11 @@
 - **So sánh sản phẩm/phí với đối thủ & Lịch mùa vụ chứng khoán:** `knowledge/2-market/account-opening-comparison.md` và `knowledge/2-market/market-landscape.md` (§4).
 
 ## 3. Kênh
+
+**Tham khảo thiết kế poster / social / campaign:** `knowledge/1-brand/design-references/README.md` → gallery `index.html` + `playbook.md`. Chọn 1–2 ref, ghi kỹ thuật muốn học trong brief; luôn chuyển sang chuẩn DESIGN.md. Ảnh ref chỉ để nghiên cứu, không phải asset sản xuất đã duyệt.
+
+**Nền tảng và feedback thiết kế:** `knowledge/1-brand/design-references/design-foundations-dsc.md` — tài liệu vận dụng từ hướng dẫn user cung cấp và phân tích poster thử nghiệm v1. Dùng để chốt thứ tự nhìn, trục và nhóm nội dung trước khi tạo hình; QA kỹ thuật không thay thế đánh giá ý tưởng/thị giác.
+
 | Kênh | Vai trò | Skill | Output |
 |---|---|---|---|
 | SEO (dsc.com.vn/kien-thuc) | Kênh chính, tạo traffic + lead | `/write`, `/optimize`, `/weekly`… | `knowledge/3-seo/content/` |
@@ -28,6 +33,7 @@
 | Social / syndication (Facebook, LinkedIn, Zalo, Pinterest…) | Phân phối lại bài SEO | `/syndicate` | `knowledge/4-channels/social/` |
 | Email | Nuôi dưỡng sau khi mở tài khoản | `/email-sequence` | `knowledge/4-channels/email/` |
 | Landing page | Chuyển đổi | `/copy-landing`, `/cro` | `knowledge/4-channels/landing/` |
+| Video quảng cáo dọc | Ads Meta/TikTok, demo cho quản lý | `/video` (+ toolchain tham chiếu trong CMP-261203) | `knowledge/6-campaigns/<CMP>/video/` |
 | Đo lường | KPI, báo cáo | `/analytics-report` | `knowledge/5-analytics/` |
 | Thị trường & đối thủ | Ai rank keyword của DSC, đối thủ đăng gì, xu hướng | `/competitor-watch`, `/competitor-profile`, `/market-research` | `knowledge/2-market/` |
 
@@ -38,6 +44,7 @@
 - **Giọng thương hiệu:** chuyên nghiệp, gần gũi, không hàn lâm. Rule văn: `knowledge/1-brand/anti-ai-rules.md` + blacklist `anti-ai-rules-blacklist.md`; tên sản phẩm / từ cấm: `knowledge/1-brand/glossary.md`.
 - **Tài chính (YMYL):** không hứa lợi nhuận, không cam kết mức sinh lời, không nói "chắc chắn / không rủi ro". Nhận định mua/bán mã cụ thể phải có câu miễn trừ (instinct I113). Copy quảng cáo có số liệu sản phẩm phải khớp `brand-facts.json`; fact nào `needs_confirmation` thì không dùng trong ads/email.
 - **Pháp lý quảng cáo chứng khoán và chính sách Google Ads về dịch vụ tài chính:** câu nào nghi vấn → đánh dấu `[CẦN PHÁP CHẾ DUYỆT]`, không tự quyết. Việc đang chờ lãnh đạo xác nhận: `knowledge/1-brand/confirm-with-leadership.md`.
+- **Video / giọng đọc** (rule chung: `.agents/domains/video/learnings.md`): text gửi TTS viết **DSC → “Đi-ét-si”** (đọc nhanh như một từ; DSC One → “Đi-ét-si One”), chữ trên hình giữ “DSC”. Không dùng cụm “gỡ cả 3” hoặc chữ “gỡ” gắn với tiền/tài khoản (liên tưởng gỡ nợ). Giọng đã chọn cho chiến dịch mở tài khoản: Gemini TTS **Leda**; nhạc: Mixkit Happy Times (license cần pháp chế đối chiếu trước khi chạy trả phí).
 - **Link ngoài:** chỉ tới nguồn trong `knowledge/1-brand/source-whitelist.md`.
 - **Không UTM** trừ khi user yêu cầu (đã chọn tắt UTM cho syndication).
 - **Không đăng / chạy / gửi thật.** Skill chỉ soạn bản nháp + đề xuất; user tự publish, tự bật campaign, tự gửi email.

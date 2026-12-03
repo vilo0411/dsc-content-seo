@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="dsc-dark.css">
+<script src="lib.js"></script><script src="dsc-dark-v03.js"></script><script src="audio/vo_a04_v05/timeline_mk158.js"></script>
+<style>
+  /* G2/A04 V05 — script V05.2 "Để mai" ×3 struck one by one; V04 style; caption band bottom 1560 */
+  .page { width: 1080px; height: 1920px; }
+  .el { position: absolute; left: 0; top: 0; will-change: transform, opacity; }
+  #ph { width: 1080px; height: 1100px; -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 22%, #000 62%, transparent 100%); }
+  .hlv { width: 960px; font-size: 88px; }
+  .memo { display: flex; align-items: center; gap: 18px; font-weight: 800; font-size: 60px; color: var(--sub); padding: 22px 34px; white-space: nowrap;
+          background: rgba(39,45,43,.78); border: 1px solid rgba(255,255,255,.18); border-radius: 22px; backdrop-filter: blur(12px); box-shadow: 0 18px 40px rgba(0,0,0,.4); }
+  .memo .pin { width: 22px; height: 22px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 14px rgba(42,208,61,.7); flex: none; }
+  .memo .x { position: absolute; left: 24px; top: 50%; height: 7px; background: var(--mint); border-radius: 4px; box-shadow: 0 0 16px rgba(140,255,204,.6); }
+  .memo .ok { position: absolute; right: -26px; top: -22px; width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(90deg,#61CC6C,#14A46E); display: grid; place-items: center; }
+  .big { width: 880px; padding: 44px 48px 46px; }
+  .big .q { position: relative; display: inline-block; font-size: 36px; font-weight: 700; color: var(--note); }
+  .big .q i { position: absolute; left: -4px; top: 54%; height: 4px; background: var(--mint); border-radius: 2px; }
+  .big .t { font-size: 62px; font-weight: 800; line-height: 1.08; margin-top: 14px; }
+  .big .d { font-size: 32px; font-weight: 500; line-height: 1.4; color: var(--sub); margin-top: 12px; }
+  .big .ic { position: absolute; right: 30px; top: -120px; width: 230px; filter: drop-shadow(0 24px 30px rgba(0,0,0,.5)); }
+  .buy { display: inline-block; font-weight: 800; font-size: 30px; color: var(--gun); background: linear-gradient(90deg,#61CC6C,#14A46E); border-radius: 999px; padding: 14px 44px; }
+  .sim { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 26px; color: var(--gun); background: var(--mint); border-radius: 999px; padding: 10px 20px; }
+  .ui { margin-top: 26px; border-radius: 20px; background: rgba(0,0,0,.22); border: 1px solid rgba(255,255,255,.1); padding: 22px 24px; display: flex; align-items: center; justify-content: space-between; }
+  .pill { position: relative; height: 84px; border-radius: 999px; background: linear-gradient(90deg,#61CC6C,#14A46E); overflow: hidden; }
+  .pill span { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 800; font-size: 34px; color: var(--gun); }
+  .pill #pSim { background: var(--mint); }
+  .bal { display: flex; justify-content: space-between; align-items: center; margin-top: 18px; font-size: 28px; font-weight: 600; color: var(--sub); }
+  .bal b { color: var(--mint); }
+  body.broll, body.broll .page { background: transparent !important; }
+  body.broll .page::before { display: none; }
+  .glow { border-radius: 50%; background: radial-gradient(circle, rgba(42,208,61,.3), transparent 65%); }
+  #h2 { width: 960px; padding: 0; text-align: center; color: #FFFFFF; }
+  .solve-intro { display: block; font-size: 74px; line-height: 1.15; }
+  .solve-main { position: relative; display: inline-block; font-size: 250px; line-height: 1.2; letter-spacing: -.04em; margin-top: 20px;
+                background: linear-gradient(90deg, #8CFFCC, #2AD03D); -webkit-background-clip: text; background-clip: text; color: transparent;
+                filter: drop-shadow(0 0 40px rgba(42,208,61,.55)); }
+  .hilite { position: absolute; height: 40px; border-radius: 20px; background: rgba(42,208,61,.28); }
+  .solve-brand { display: block; font-size: 58px; line-height: 1.4; margin-top: 18px; }
+</style></head>
+<body><div class="page" id="root"></div>
+<script>
+const AS = '../assets/', IC = AS + 'icons3d-dsc/';
+const T = id => VO.lines.find(l => l.id === id).start;
+const E = id => { const l = VO.lines.find(x => x.id === id); return l.start + l.dur; };
+const MEMOS = ['Để mai tìm hiểu…', 'Để mai tập thử…', 'Để mai mở tài khoản…'];
+$('root').innerHTML = `
+  <div style="position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(180deg,rgba(39,45,43,0),rgba(39,45,43,.92) 50%)"></div>
+  <div class="el" id="brdim" style="width:1080px;height:1920px;background:linear-gradient(180deg,rgba(39,45,43,.8),rgba(39,45,43,.5) 40%,rgba(39,45,43,.6) 70%,rgba(39,45,43,.9))"></div>
+  <div class="ph el" id="ph"><img src="${AS}people/a04_person.jpg" style="object-position:50% 30%"></div>
+  <img class="logo" src="${AS}real/logo-dsc-white.svg" style="left:60px;top:160px">
+  <div class="tag" style="right:60px;top:160px">DEMO Ý TƯỞNG · CHƯA DUYỆT CHẠY</div>
+
+  <div class="hl hlv el" id="h1">Muốn đầu tư từ lâu…<br><span class="ac">mà cứ để mai?</span></div>
+  ${MEMOS.map((m, i) => `<div class="memo el" id="m${i}"><span class="pin"></span>${m}<div class="x" id="mx${i}"></div></div>`).join('')}
+
+  <div class="glass big el" id="B1"><img class="ic" src="${IC}mo-ic3d-learn.png"><span class="q">Chưa biết gì?<i id="q1"></i></span>
+    <div class="t">Học từ số 0</div><div class="d">Khóa tân thủ miễn phí</div></div>
+  <div class="glass big el" id="B2"><img class="ic" src="${IC}mo-ic3d-practice.png" style="width:130px;right:70px;top:-175px"><span class="q">Sợ mất tiền?<i id="q2"></i></span>
+    <div class="t">Tập đầu tư mô phỏng</div><div class="d">Sai không mất đồng nào</div>
+    <div class="ui" style="display:block"><div class="pill" id="pill"><span id="pBuy">Đặt lệnh Mua</span><span id="pSim">Đầu tư mô phỏng ✓</span></div>
+      <div class="bal"><span>Số dư thật</span><b id="bal">vẫn nguyên ✓</b></div></div></div>
+  <div class="glass big el" id="B3"><span class="q">Ngại thủ tục?<i id="q3"></i></span>
+    <div class="t">Đăng ký trên điện thoại</div><div class="d">Từng bước có hướng dẫn</div></div>
+  <div class="glow el" id="glow" style="width:760px;height:760px"></div>
+  <img class="el" id="phone" src="${AS}composite/hands-phone_form-dangky.png" style="width:640px;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%);filter:drop-shadow(0 24px 40px rgba(0,0,0,.45))">
+
+  <div class="hl hlv el" id="h2"><span class="solve-intro">Bắt đầu đầu tư<br>chứng khoán</span><span class="solve-main" id="sm">dễ hơn</span><span class="solve-brand">cùng DSC</span></div>
+  <div class="cta el" id="cta" style="width:900px;height:116px;font-size:42px"><span>Mở tài khoản chứng khoán DSC</span><span class="ar" style="width:54px;height:54px">${LI.arrow()}</span></div>
+  <div class="note el" id="note" style="width:960px;font-size:22px;text-align:center">Đăng ký trực tuyến. Giao dịch thật sau khi hoàn tất xác thực theo quy định.</div>
+`;
+const HY = 300;
+const BR = location.search.includes('broll');
+if (BR) document.body.classList.add('broll');
+window.renderAt = function (t) {
+  const t1 = T('l1'), t2 = T('l2'), t3 = T('l3'), t4 = T('l4'), t5 = T('l5'), t6 = T('l6') - .2, e1 = E('l1');
+  place('ph', { x: 0, y: 700, s: L(1, 1.05, P(t, 0, 6, 'lin')), o: 1 - .95 * P(t, t2 - .1, t2 + .3) });
+  place('h1', kf(t, [[0, { x: 60, y: HY, o: 1 }], [t2 - .3, { x: 60, y: HY, o: 1 }], [t2, { x: 60, y: HY - 40, o: 0 }]]));
+
+  // hook: three "Để mai" notes pile up (last one lands as the question ends and holds), then dock at the top as a to-do list
+  const big = [[90, 640, -4], [150, 790, 3], [70, 940, -2]];
+  const dock = i => [60, HY + i * 118, 0];
+  const strikeAt = [t2 + 1.1, t3 + 1.2, t4 + 1.0];   // struck as each fear is answered
+  MEMOS.forEach((_, i) => {
+    const tin = t1 + .15 + i * (e1 - t1 - .3) / 3;
+    const a = pop(t, tin, .35);
+    const d = P(t, t2 - .1, t2 + .4, 'inOut');
+    const [bx, by, br] = big[i], [dx, dy] = dock(i);
+    const out = P(t, t5 - .3, t5);
+    place('m' + i, { x: L(bx, dx, d), y: L(by, dy, d), r: L(br, 0, d), s: a.s * L(1, .72, d), o: a.o * (1 - .45 * P(t, strikeAt[i] + .3, strikeAt[i] + .6)) * (1 - out) });
+    $('mx' + i).style.width = ($('m' + i).offsetWidth - 48) * P(t, strikeAt[i], strikeAt[i] + .3) + 'px';
+  });
+
+  // answers
+  [['B1', 'q1', t2, t3], ['B2', 'q2', t3, t4], ['B3', 'q3', t4, t5]].forEach(([id, q, a, b]) => {
+    const y = id === 'B3' ? 690 : 760;
+    place(id, kf(t, [[a - .05, { x: 100, y: y + 100, o: 0, s: .94 }], [a + .4, { x: 100, y, o: 1, s: 1, _e: 'out' }],
+      [b - .35, { x: 100, y: y - 10, o: 1, s: 1 }], [b - .05, { x: 100, y: y - 80, o: 0, s: .96 }]]));
+    $(q).style.width = 'calc(' + Math.round(100 * P(t, a + .7, a + 1.0)) + '% + 8px)';
+  });
+  const pr = t3 + 1.9, press = P(t, pr, pr + .12) * (1 - P(t, pr + .12, pr + .3));
+  S('pill', { s: 1 - .06 * press });
+  S('pSim', { o: P(t, pr + .15, pr + .35) });
+  S('bal', { o: .35 + .65 * P(t, pr + .5, pr + .8) });
+  const ph = kf(t, [[t4 + .5, { x: 1100, y: 1000, o: 0 }], [t4 + 1.0, { x: 380, y: 1000, o: 1, _e: 'out' }], [t5 - .3, { x: 380, y: 990, o: 1 }], [t5, { x: 380, y: 1100, o: 0 }]]);
+  place('phone', ph); place('glow', { x: ph.x - 60, y: ph.y - 80, o: ph.o * .9 });
+
+  // solve line, then CTA under it
+  // no scale on centred text: place() keeps the left edge, so scaling shifts a centred block off-centre (user 03/12)
+  const h2 = kf(t, [[t5 - .05, { x: 60, y: 600, o: 0 }], [t5 + .3, { x: 60, y: 540, o: 1, _e: 'out' }], [t6, { x: 60, y: 540, o: 1 }], [t6 + .4, { x: 60, y: 400, o: 1 }]]);
+  place('h2', h2);
+  const ts = t5 + E('l5') - T('l5') - 1.5;    // "dễ hơn" lands on its word (~1.5 s before the line ends)
+  // visible with the line (no empty gap), then punches up on its word
+  S('sm', { s: L(.9, 1, P(t, t5, t5 + .4)) * (1 + .14 * P(t, ts, ts + .15) * (1 - P(t, ts + .15, ts + .5))), o: P(t, t5, t5 + .3) });
+  const c = pop(t, t6 + .1, .5);
+  place('cta', { x: 90, y: 1250, s: c.s * (1 + .015 * Math.sin(Math.max(0, t - t6 - .9) * 3)), o: c.o });
+  place('note', { x: 60, y: 1584, o: P(t, t6 + .5, t6 + .9) });
+  S('brdim', { o: BR ? 1 : 0 });
+  if (BR) { S('ph', { o: 0 }); }
+  captionsAt(t);
+};
+captionsInit();
+renderAt(0);
+</script></body></html>

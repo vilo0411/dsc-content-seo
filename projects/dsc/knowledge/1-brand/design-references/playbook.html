@@ -1,0 +1,185 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hướng dẫn thiết kế DSC</title><style>@font-face{font-family:Jakarta;src:url('../assets/fonts/PlusJakartaSans-Regular.ttf')}*{box-sizing:border-box}body{margin:0;background:#FFFFFF;color:#272D2B;font:16px/1.8 Jakarta,sans-serif}main{max-width:1120px;margin:auto;padding:40px 24px}h1,h2{line-height:1.4}h1{font-size:32px}h2{font-size:24px;margin-top:44px}a{color:#1D4130}table{border-collapse:collapse;width:100%;display:block;overflow-x:auto;font-size:14px}td,th{padding:12px;text-align:left;vertical-align:top;border:1px solid #DCE5E0;min-width:160px}pre{background:#F2FBF6;padding:20px;overflow:auto}code{font-size:14px}nav{margin-bottom:28px}@media(max-width:500px){main{padding:24px 16px}h1{font-size:27px}}</style><main><nav><a href="index.html">Thư viện ảnh</a> · <a href="design-foundations-dsc.html">Nền tảng design</a> · <a href="playbook.md">Bản Markdown</a></nav><h1>Hướng dẫn thiết kế poster social và campaign DSC</h1>
+<p>Ngày tạo: 02/12/2026. Dùng cùng <a href="index.html">thư viện ref</a>, <a href="../DESIGN.md">DESIGN.md</a>, <a href="../brand.json">brand.json</a> và quy trình <code>/creative</code>. Các hướng dưới đây là đề xuất thiết kế rút từ ảnh đã xem, chưa có bằng chứng cải thiện CTR hay chuyển đổi.</p>
+<h2>1. Các kỹ thuật nên học</h2>
+<p>Trước khi chọn vật liệu/ánh sáng, đọc <a href="design-foundations-dsc.html">nền tảng design áp dụng cho DSC</a>. Chốt thông điệp, thứ tự nhìn và thử hai hướng khối xám (chữ làm chủ thể / hình làm chủ thể), rồi mới phát triển một hướng thành ảnh. Không lấy một nền 3D đúng màu làm bằng chứng rằng ý tưởng hoặc bố cục đã tốt.</p>
+<table>
+<thead>
+<tr>
+<th>Ref</th>
+<th>Quan sát trên ảnh</th>
+<th>Cách chuyển sang DSC</th>
+<th>Thành phần không chuyển sang</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P01</td>
+<td>Lưới chia ô, vật thể kim loại vượt ranh giới ô, bề mặt kính mờ tạo lớp trước/sau</td>
+<td>Một dải kính xanh xuyên qua 2–3 vùng; chữ vẫn nằm trên một lưới căn rõ</td>
+<td>Đồng xu, ký hiệu tiền, nền đỏ, phối serif</td>
+</tr>
+<tr>
+<td>P03</td>
+<td>Điện thoại chiếm phần lớn một bên; các thẻ nhỏ nghiêng tạo nhịp; ánh sáng dưới chủ thể</td>
+<td>Khối kính xanh làm tâm điểm; nếu nói về thao tác app, ghép ảnh DSC thật và giới hạn thẻ phụ</td>
+<td>Logo/app đối thủ, tay người trong ảnh gốc, các con số của mẫu</td>
+</tr>
+<tr>
+<td>P04</td>
+<td>Spotlight từ trên, một vùng sáng trung tâm và các lớp tối quanh rìa</td>
+<td>Dùng spotlight làm nổi bề mặt trừu tượng; dành vùng tối sạch cho tiêu đề</td>
+<td>Mũi tên tăng giá, bóng trader và màn hình gợi lợi nhuận</td>
+</tr>
+<tr>
+<td>P05</td>
+<td>Đường chéo dẫn mắt; vật thể phía trước, nhân vật phía sau; tiêu đề giữ một góc ổn định</td>
+<td>Học độ sâu do che khuất và hướng chéo; dùng mảng kính thay nhân vật</td>
+<td>Màu tím, người thật, logo, số ngày và nội dung sản phẩm ngoại</td>
+</tr>
+<tr>
+<td>P09</td>
+<td>Công tắc quá khổ là một ẩn dụ đơn giản; nhãn chức năng gom quanh chủ thể; CTA tách thành một hàng</td>
+<td>Chuyển ý “bắt đầu” thành khe sáng mở giữa hai lớp kính; một cụm chức năng hoặc một ảnh app thật</td>
+<td>Công tắc như giao diện DSC nếu sản phẩm không có; các đồ thị/tiền và nội dung đối thủ</td>
+</tr>
+<tr>
+<td>P10</td>
+<td>Các thẻ xếp lớp trong một vật chứa; cạnh sáng làm tách bề mặt; khối chữ nằm phía trên</td>
+<td>Dùng các phiến kính trừu tượng biểu đạt thứ tự thông tin; slide giáo dục dùng số/chữ HTML</td>
+<td>Tên hạng tài khoản, ưu đãi hay dịch vụ không có ở DSC; màu cam/vàng ngoài theme được phép</td>
+</tr>
+</tbody>
+</table>
+<p>ID trên chỉ những ảnh đã xem trực tiếp. Ghi chú các ảnh còn lại nằm ở gallery và manifest sau khi kiểm tra. Dáng vẻ 3D trong ảnh không xác nhận tác giả đã dùng phần mềm dựng 3D nào.</p>
+<h2>2. Dựng chiều sâu có chủ đích</h2>
+<p><strong>Chủ thể.</strong> Một ảnh có một vật thể chính hoặc một cụm gắn kết. Thu nhỏ ảnh về màn hình điện thoại: cần nhận ra ý chính trước khi đọc dòng phụ. Không thêm biểu tượng tài chính chỉ để lấp khoảng trống.</p>
+<p><strong>Ba lớp.</strong> Nền ambient mờ → chủ thể có cạnh và bề mặt rõ → một lớp tiền cảnh nhỏ nếu cần. Dùng che khuất, độ lớn và độ nét để tạo khoảng cách; tránh nhiều lớp trong suốt chồng lên vùng chữ.</p>
+<p><strong>Vật liệu.</strong> Mỗi concept chọn một vật liệu chính: kính xanh mờ, khối mềm xanh hoặc dải lụa theo DESIGN.md. Vật liệu phụ chỉ giúp tách lớp. Không làm mọi thứ cùng phát sáng hoặc phản chiếu như kim loại.</p>
+<p><strong>Ánh sáng.</strong> Một hướng sáng chính, một ánh viền nhẹ nếu cần. Bloom tập trung ở cạnh chủ thể; vùng chữ cần tương phản ổn định. Chỉ dùng token màu/gradient trong brand.json; không lấy màu mẫu.</p>
+<p><strong>Phối cảnh.</strong> Cùng một cụm phải có cùng hướng nhìn và bóng đổ. Tránh ghép thẻ chính diện lên thiết bị có góc nghiêng mà không biến đổi phối cảnh. Với ảnh app thật, giữ đúng nội dung và tỉ lệ; không dùng AI bịa giao diện hoặc số dư.</p>
+<p><strong>Đồ họa phẳng.</strong> Grid, đường phân chia, nhãn và thanh tiến trình là phần cấu trúc. Mỗi đường nối phải biểu đạt quan hệ cụ thể; không dùng mạng nối trang trí. Bỏ bớt chi tiết khi thu nhỏ thấy chủ thể mất nét.</p>
+<h2>3. Sáu bố cục để bắt đầu</h2>
+<p>Các tỷ lệ dưới đây là điểm xuất phát để thử, không phải quy chuẩn mới. Chuẩn chữ/khoảng trống theo DESIGN.md; chữ tiếng Việt và logo luôn dựng thật bằng công cụ thiết kế.</p>
+<table>
+<thead>
+<tr>
+<th>Hướng</th>
+<th>Bố trí</th>
+<th>Phù hợp</th>
+<th>Ánh xạ engine hiện có</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chủ thể lệch phải</td>
+<td>Khối chữ bên trái khoảng 40–50% khung; chủ thể ở phải và hơi tràn mép</td>
+<td>Poster sản phẩm, bìa campaign</td>
+<td><code>kv-left</code> nghĩa là vùng trống/chữ bên trái</td>
+</tr>
+<tr>
+<td>Chủ thể lệch trái</td>
+<td>Đảo hướng sáng và vùng chữ để có bố cục cân đối mới</td>
+<td>Biến thể cùng concept</td>
+<td><code>kv-right</code> nghĩa là vùng trống/chữ bên phải</td>
+</tr>
+<tr>
+<td>Chủ thể dưới tiêu đề</td>
+<td>Tiêu đề trên; vật thể chính phía dưới; dòng CTA có khoảng cách riêng</td>
+<td>Một thông điệp nổi bật</td>
+<td><code>kv-center</code>, cần kiểm vùng trống thực tế của ảnh</td>
+</tr>
+<tr>
+<td>Các lớp có thứ tự</td>
+<td>Một cụm phiến kính có lớp trước/sau; tối đa vài nhãn ngắn, không biến thành dashboard</td>
+<td>Giải thích khái niệm hoặc tiến trình</td>
+<td>KV làm nền; thông tin nhiều chuyển thành <code>steps</code>/carousel</td>
+</tr>
+<tr>
+<td>Luận điểm và bằng chứng</td>
+<td>Tiêu đề lớn + một ảnh app DSC thật hoặc một sơ đồ cần thiết</td>
+<td>Giáo dục và tính năng có thể kiểm chứng</td>
+<td><code>thesis</code>, <code>hero</code> hoặc <code>rows</code> tùy lượng thông tin</td>
+</tr>
+<tr>
+<td>Một con số có nguồn</td>
+<td>Con số là điểm nhìn chính; khối hỗ trợ rất ngắn, điều kiện đủ đọc</td>
+<td>Thời gian, lịch, thông báo; claim sản phẩm chỉ khi đã xác minh</td>
+<td><code>bignum</code>; không dùng <code>gold3d</code> vàng cho bài thường</td>
+</tr>
+</tbody>
+</table>
+<p>Không ép mọi poster thành nền tối. Social giáo dục nên xen kẽ nền trắng/mint và sơ đồ rõ theo S02/S03 ở <code>knowledge/4-channels/social/visual-styles.md</code>. Dùng 3D khi nó giúp diễn đạt ý, không đặt 3D vào mọi slide.</p>
+<h2>4. Phân cấp chữ và khoảng thở</h2>
+<p>Chọn một tiêu đề ngắn từ copy đã duyệt, ngắt dòng theo cụm nghĩa tiếng Việt. Nhấn một cụm bằng weight hoặc màu hợp lệ. Plus Jakarta Sans là font chính; không mượn serif, script hay font hẹp của ref.</p>
+<p>Tối đa ba cấp chữ. Badge chỉ xuất hiện nếu giúp nhận diện nội dung; không mặc định phải có cả badge, script, sub và CTA. Vùng chủ thể có nhiều cạnh sáng thì chuyển chữ sang vùng tối hoặc dùng scrim từ nền. Không thu nhỏ chữ để nhồi thêm thông tin.</p>
+<p>Xem bản đầy đủ, bản 390px và thumbnail. Nếu tiêu đề chỉ đọc được khi phóng to hoặc CTA chìm vào glow, cần sửa bố cục trước khi sửa hiệu ứng. Chú thích điều kiện có thể lớn hơn mức tối thiểu trong guideline nếu bản điện thoại khó đọc.</p>
+<h2>5. Từ một ảnh sang cả campaign</h2>
+<p>Giữ cùng ý tưởng, vật liệu, hướng ánh sáng, vị trí logo và cách phân cấp chữ. Thay góc nhìn, độ lớn, điểm cắt và nền sáng/tối theo nhiệm vụ của từng ảnh. Không chỉ thay headline trên cùng một nền.</p>
+<p>Ví dụ một bộ giới thiệu kiến thức: bìa có một khối kính xanh mở lớp → slide cơ chế dùng sơ đồ phẳng → slide đối chiếu dùng hai cột → slide kết đưa lại một phần khối kính. Đây là khung đề xuất; nội dung cụ thể vẫn lấy từ brief/copy đã duyệt.</p>
+<p>Làm ảnh chính 4:5 trước, kiểm logo/chữ rồi mới bố trí lại 1:1, 9:16 và ngang. Không crop tự động khi làm mất chủ thể hoặc vùng chữ. <code>creative.py adapt</code> hỗ trợ tạo biến thể nhưng từng khổ vẫn cần QA mắt; dùng safe zone hiện có và kiểm lại yêu cầu nền tảng lúc xuất bản.</p>
+<h2>6. Hướng phát triển motion</h2>
+<p>Chưa có clip chuyển động được xác minh từ những nguồn đang xem. Các ý sau là đề xuất phát triển từ bố cục tĩnh, không phải mô tả animation của tác giả.</p>
+<table>
+<thead>
+<tr>
+<th>Mục đích</th>
+<th>Chuyển động gợi ý</th>
+<th>Giữ rõ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thấy vật liệu</td>
+<td>Một lượt sáng đi qua cạnh kính</td>
+<td>Chữ và logo ổn định, không nhấp nháy</td>
+</tr>
+<tr>
+<td>Thấy chiều sâu</td>
+<td>Dịch rất nhẹ các lớp trước/sau</td>
+<td>Một góc nhìn chính, tránh nhiều vật cùng quay</td>
+</tr>
+<tr>
+<td>Hiểu trình tự</td>
+<td>Mỗi lớp/nhãn hiện theo thứ tự nội dung</td>
+<td>Mỗi trạng thái dừng đủ để đọc</td>
+</tr>
+<tr>
+<td>Nối các ảnh trong campaign</td>
+<td>Dải kính dẫn sang bố cục kế tiếp</td>
+<td>Giữ dấu hiệu hình ảnh của cùng một bộ</td>
+</tr>
+</tbody>
+</table>
+<p>Trước khi sản xuất motion, làm một storyboard và chốt keyframe tĩnh. Khi có yêu cầu dựng video thực tế, dùng quy trình video tương ứng; bộ ref hiện tại không thay thế gate kịch bản và QA render.</p>
+<h2>7. Mẫu brief cho một ảnh</h2>
+<pre><code class="language-text">Job / creative ID:
+Vấn đề truyền thông:
+Persona / kênh / khổ:
+Một điều người xem cần hiểu:
+Copy đã duyệt / file nguồn:
+Ref ID và URL: [1–2 mẫu]
+Kỹ thuật học từ từng ref: [độ sâu / lưới / ánh sáng / tỷ lệ chủ thể]
+Ẩn dụ chính và lý do hợp thông điệp:
+Chủ thể / vật liệu / hướng sáng:
+Vùng chữ / vùng chủ thể / thứ tự đọc:
+Chủ thể chính / trục căn / nhóm nội dung:
+Hai hướng khối xám đã thử / lý do chọn:
+Token nền / nhấn: [tên token từ brand.json]
+Layout engine hiện có:
+Asset sản xuất có quyền dùng / nguồn / trạng thái duyệt:
+Claim cần xác minh / điều kiện / nguồn fact:
+Biến thể cần thử: [chỉ đổi một yếu tố]
+Tiêu chí đạt ở bản điện thoại:
+</code></pre>
+<p>Ví dụ mô tả nền để phát triển ý tưởng, chưa phải lệnh tạo ảnh: “Một dải kính xanh mờ tách thành ba lớp mềm liên tục, ánh cạnh Frosted Mint trên nền Gunmetal/Pine Teal theo brand.json. Chủ thể ở nửa phải, nửa trái tối và yên cho khối chữ. Không chữ, số, logo, người, tiền, mũi tên hay biểu đồ.” Sau khi có brief cụ thể vẫn kiểm prompt bằng quy trình <code>/creative</code>.</p>
+<h2>8. Kiểm trước khi trình</h2>
+<p>Đánh giá riêng ý tưởng và thứ tự nhìn theo <a href="design-foundations-dsc.html">phiếu nền tảng</a>. Xem bản xám và thumbnail trước khi kết luận; QA máy đạt chỉ xác nhận những điều máy kiểm được.</p>
+<ul>
+<li>Ý ảnh có thể giải thích bằng một câu; chủ thể phục vụ câu đó.</li>
+<li>Chữ/nguồn sản phẩm đã duyệt, claim đúng brand-facts; không đem ưu đãi hay kết quả giao dịch của ref sang DSC.</li>
+<li>Màu, font, logo và hình ảnh đúng DESIGN.md. Không dùng ảnh ref như asset sản xuất.</li>
+<li>Phối cảnh, bóng và vật liệu thống nhất; glow không che chữ, chủ thể không chạm logo.</li>
+<li>Tiêu đề rõ ở bản điện thoại, thứ tự đọc không bị các thẻ phụ tranh giành.</li>
+<li>Mọi khổ đã xem trực tiếp; render QA máy đạt và QA mắt theo <code>/creative</code> trước gate.</li>
+</ul>
+<p>Đánh giá thẩm mỹ chưa xác nhận hiệu quả. Nếu thử A/B, giữ cùng audience/copy/offer và chỉ thay một yếu tố hình ảnh; chỉ kết luận khi có kết quả đo phù hợp.</p></main></html>

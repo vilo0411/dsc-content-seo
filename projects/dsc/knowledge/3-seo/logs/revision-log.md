@@ -595,3 +595,177 @@ File này ghi lại các chỉnh sửa thực tế mà người dùng thực hi�
 - **Pattern:** Bài viết nhiều người xem + thẻ [![thumbnail](..) tiêu đề · N lượt xem](url)
 - **Rule học được:** Bài import từ live phải bỏ widget giao diện (bài liên quan, lượt xem) trước khi Finalize
 - **Scope:** import
+
+### [2026-12-02] - dsc-demo-video
+- **Lỗi đã sửa:** Câu chuyển 'Bắt đầu cùng DSC' / 'Bắt đầu dễ hơn cùng DSC' không nói bắt đầu việc gì
+- **Pattern:** Bắt đầu cùng DSC, có đủ ba thứ này. | Bắt đầu dễ hơn cùng DSC!
+- **Rule học được:** Câu CTA/chuyển trong video phải nêu rõ hành động (bắt đầu đầu tư chứng khoán), không để động từ trơn 'bắt đầu'
+- **Scope:** video
+
+### [2026-12-02] - dsc-demo-video
+- **Lỗi đã sửa:** TTS đọc DSC chậm 'đê ét xê'
+- **Pattern:** DSC trong text gửi TTS
+- **Rule học được:** Text gửi TTS viết DSC thành 'Đi-ét-si' (đọc nhanh như một từ); chữ hiển thị vẫn DSC
+- **Scope:** video
+
+### [2026-12-02] - dsc-demo-video
+- **Lỗi đã sửa:** Giọng đọc dồn, không nghỉ sau từ đếm Một/Hai/Ba
+- **Pattern:** Một: đào tạo… (nghỉ 0,1 s)
+- **Rule học được:** Lời đọc quảng cáo: nghỉ ~0,35 s sau từ đếm, 0,24–0,36 s cuối câu/câu hỏi; không nén mọi khoảng lặng
+- **Scope:** video
+
+### [2026-12-02] - dsc-ref-study-facebook-v1
+- **Lỗi đã sửa:** Ghi nhận poster thử nghiệm bị đánh giá nhìn bình thường; bổ sung kiến thức nền tảng design và phân tích nguyên nhân trước khi làm mẫu tiếp
+- **Pattern:** nhìn bình thường thế
+- **Rule học được:** Feedback riêng mẫu v1: đúng màu và có nền 3D chưa đủ; cần đánh giá ý tưởng thị giác, phân cấp, tương phản, trục và khoảng cách. Chưa nâng thành rule phổ quát từ một mẫu.
+- **Scope:** creative
+
+### [2026-12-02] - dsc-ref-study-facebook-v1
+- **Lỗi đã sửa:** Làm lại poster theo yêu cầu: từ khóa Hiểu rõ làm chủ thể, giảm phần phụ và gắn hình kính với việc nhìn rõ thông tin
+- **Pattern:** nhìn bình thường thế; thử tạo lại cho tôi xem
+- **Rule học được:** Áp dụng bài học design cho mẫu này: chốt phân cấp trước vật liệu; thử bố cục chữ lớn và hình lớn, chọn hướng chữ lớn; giữ chuẩn DSC.
+- **Scope:** creative
+
+### [2026-12-02] - dsc-demo-video
+- **Lỗi đã sửa:** List ý dính nhau, nhịp 5 âm tiết/s: tách từng ý gọi TTS riêng, nghỉ cố định 0,42 s sau Một/Hai/Ba và cuối câu, 0,3 s giữa Học/tập/hỏi; speakingRate 0.9 (~3,5 âm tiết/s như mẫu)
+- **Pattern:** TTS Gemini không tự nghỉ giữa các ý list
+- **Rule học được:** Voice ads list: mỗi ý một take, khoảng nghỉ chèn bằng code 0,4–0,6 s; nhịp 3,3–4 âm tiết/s
+- **Scope:** video
+
+### [2026-12-02] - dsc-demo-video
+- **Lỗi đã sửa:** Bỏ nén/căng→drop (riser+impact chồng giọng); thay bằng nhạc đều hoặc nền drone nhẹ rồi nhạc vào trong khoảng nghỉ trước câu 2 kèm 1 whoosh; SFX 14–16 → 7–8; nhạc −2 dB
+- **Pattern:** Chuyển nhạc trùng lúc giọng vào gây loạn
+- **Rule học được:** Chuyển nhạc chỉ trong khoảng nghỉ, 1 SFX/cảnh, không impact đè giọng
+- **Scope:** video
+
+### [2026-12-02] - dsc-demo-video
+- **Lỗi đã sửa:** Hai/Ba méo, giọng như 2 người ghép: bỏ tách từng ý thành nhiều lượt TTS; mỗi câu 1 take, chèn nghỉ vào khoảng lặng thật giữa từ (open_pauses)
+- **Pattern:** Ghép nhiều take TTS lệch âm sắc; từ đơn lẻ đọc méo
+- **Rule học được:** Voice ads: 1 câu = 1 take; nghỉ chèn tại khoảng lặng có sẵn, không ghép take
+- **Scope:** video
+
+### [2026-12-02] - dsc-demo-video
+- **Lỗi đã sửa:** Học, tập, hỏi: đủ cả! đọc liền theo take gốc (script_v04 'natural'), không chèn nghỉ; bản chỉ nhạc bỏ phụ đề karaoke (render nocap)
+- **Pattern:** Câu khẩu hiệu ngắn bị chia nhịp nghe gượng; bản không voice vẫn hiện karaoke
+- **Rule học được:** Khẩu hiệu ngắn để TTS đọc liền; bản music-only không có caption karaoke
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** Kịch bản V04 chán, hook kém: hook lời khuyên chung, nêu brand sớm, đếm Một/Hai/Ba, đọc tên tính năng
+- **Pattern:** Mới vào chứng khoán? Đừng tự mò! / Sợ mất tiền? Sợ không biết gì? Sợ thủ tục?
+- **Rule học được:** Hook video mở bằng 1 khoảnh khắc cụ thể người xem từng trải (lướt video, để mai, bấm đại lệnh); câu 2 nói họ thiếu gì; lợi ích đọc ra kết quả; câu chốt quay về nỗi bực ở hook
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** Tập: nói rõ sợ mất tiền thay bấm nhầm; Trao đổi: nhấn diễn biến thị trường cập nhật liên tục; bỏ hook theo mùa; A01/A02 làm lại insight
+- **Pattern:** Sợ bấm nhầm? / Trao đổi nhận định trên DSC Forum và Zalo / Định đầu tư từ đầu năm
+- **Rule học được:** Lợi ích gọi thẳng nỗi lo thật của người xem (sợ mất tiền); kênh trao đổi bán bằng tính cập nhật liên tục; hook không gắn mùa/thời điểm; concept thủ tục/phí phải có insight + ẩn dụ hình, không giải thích quy trình
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** Đổi 'tiền mô phỏng' → 'đầu tư mô phỏng'; thêm chuyên viên phân tích vào Trao đổi; bỏ A01; A02 thêm lý do chọn DSC (phần Bạn nhận)
+- **Pattern:** Tập bằng tiền mô phỏng / A02 chỉ nói phí minh bạch
+- **Rule học được:** Gọi tính năng là 'đầu tư mô phỏng'; Trao đổi luôn kèm 'chuyên viên phân tích'; concept về phí/thủ tục phải trả lời 'vì sao chọn brand này', không chỉ giải thích chung ngành
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** Bỏ nhãn 'Học:/Tập:/Trao đổi:' khỏi lời đọc + phụ đề, câu mở bằng động từ ('Học đầu tư chứng khoán miễn phí với khóa tân thủ…'); nhãn HỌC/TẬP/TRAO ĐỔI làm nổi trên hình; badge đầu tư mô phỏng để trống chỗ; 'dễ hơn' chưa nổi; cảnh CTA A04 lệch tâm; mỗi kịch bản 4 format (ảnh, VO, nhạc, B-roll)
+- **Pattern:** Nhãn đếm/nhãn mục đọc thành tiếng làm lời đọc cứng; UI chừa chỗ cho phần tử xuất hiện sau tạo khoảng trống
+- **Rule học được:** Nhãn mục chỉ hiện trên hình, lời đọc bắt đầu bằng động từ; phần tử xuất hiện sau phải biến đổi tại chỗ, không chừa chỗ trống
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** A11 đọc LO/ATO/ATC = Lờ-ô, A-tê-ô, A-tê-xê
+- **Pattern:** đọc thuật ngữ lệnh theo kiểu chữ cái tiếng Việt
+- **Rule học được:** Lệnh LO/ATO/ATC đọc Lờ-ô / A-tê-ô / A-tê-xê
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** Thêm nhiều ảnh nền để chọn, không dùng mãi 1 nền ribbon
+- **Pattern:** mọi video cùng 1 background
+- **Rule học được:** Mỗi bộ video có vài lựa chọn nền theo brand, không lặp 1 nền
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** Frame cuối không thu nhỏ khối nội dung; end card căn giữa
+- **Pattern:** zoom out khối nội dung ở cảnh CTA làm lệch, xấu
+- **Rule học được:** Cảnh CTA: không scale khối cũ; dựng end card tĩnh căn giữa
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** Lời đọc nói rõ mở tài khoản DSC được gì (ưu đãi, lợi ích)
+- **Pattern:** liệt kê tính năng mà không gắn với hành động mở tài khoản DSC
+- **Rule học được:** Lợi ích phải gắn 'Mở tài khoản DSC, bạn được…'; thấy rõ ưu điểm DSC
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** A11 l1 nghỉ ở dấu phẩy Lờ-ô, A-tê-ô, A-tê-xê
+- **Pattern:** liệt kê có dấu phẩy đọc liền không nghỉ
+- **Rule học được:** Câu liệt kê: chèn nghỉ ~0,3 s ở dấu phẩy
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** End card bớt chữ, thêm khoảng trắng, rõ chính-phụ
+- **Pattern:** end card nhồi tiêu đề+chip+3 dòng mô tả+CTA
+- **Rule học được:** End card: 1 tiêu đề, 3 lợi ích 1-3 chữ, 1 CTA; không mô tả phụ
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** Bỏ mũi tên trong headline, headline ngắn (Hiểu lệnh mua TỰ TIN)
+- **Pattern:** headline dài, dùng → nối ý
+- **Rule học được:** Headline video ≤ 6 chữ/dòng, không dùng mũi tên
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** B-roll ghép màn xanh nhìn giả
+- **Pattern:** UI tĩnh dán phẳng lên màn, rung góc, không ánh sáng
+- **Rule học được:** Ghép màn: track mượt, khớp sáng/blur/grain/phản chiếu, UI phản hồi chạm
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** Nền G1 = st-hanoi-dusk, G3 = bg-em-lighttrail-r
+- **Pattern:** chọn nền
+- **Rule học được:** G1 st-hanoi-dusk · G3 bg-em-lighttrail-r (test)
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** A05 bỏ 'tuần đầu học một buổi tân thủ' (bịa)
+- **Pattern:** bịa chi tiết ưu đãi không có nguồn
+- **Rule học được:** Chỉ nói: mở TK DSC có nền tảng học - thực hành - trao đổi; không thêm số buổi/thời hạn
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** A02 bỏ 'rõ từng dòng'
+- **Pattern:** cụm sáo rỗng
+- **Rule học được:** Phí: nói số cụ thể, không thêm 'rõ từng dòng'
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** Giọng nghe như 2 người ghép
+- **Pattern:** mỗi câu 1 lượt TTS khác nhau về âm sắc
+- **Rule học được:** Cả kịch bản 1 lượt TTS rồi cắt theo khoảng lặng
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** B-roll: nội dung màn phải cuộn theo ngón vuốt
+- **Pattern:** ghép màn tĩnh trong khi tay thao tác vuốt
+- **Rule học được:** Màn ghép phải phản hồi thao tác (vuốt = cuộn theo ngón, chạm = phản hồi)
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** B-roll: khung màn bám theo máy, không rung
+- **Pattern:** bám góc theo đường bao vùng xanh bị ngón tay làm méo -> rung
+- **Rule học được:** Bám màn bằng fit 4 cạnh (bỏ điểm bị che) + làm mượt, kiểm độ rung bằng số
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** B-roll: vuốt lên bị lỗi/rung, chữ Đặt lệnh bị lẹm
+- **Pattern:** chỉ bắt vuốt chậm; UI sát mép màn bị khung nới cắt
+- **Rule học được:** Cuộn theo quỹ đạo ngón cả 2 chiều + quán tính; UI chừa vùng an toàn theo khung nới
+- **Scope:** video
+
+### [2026-12-03] - CMP-261203-video-mo-tai-khoan-f0
+- **Lỗi đã sửa:** B-roll A11: bỏ dải tối trên/dưới (full khung 9:16); khung màn không bị kéo lộ xanh khi bấm; tối nền để card/chữ trắng dễ đọc
+- **Pattern:** B-roll màn xanh: khung vuông + nền mờ tạo dải tối; đóng băng quad khi bấm làm lộ xanh; footage sáng dưới card trắng thiếu tương phản
+- **Rule học được:** B-roll tay thật: crop full 9:16, không đóng băng quad lúc phone vẫn chuyển động, phủ tối đủ để chữ/card trắng đạt tương phản
+- **Scope:** video

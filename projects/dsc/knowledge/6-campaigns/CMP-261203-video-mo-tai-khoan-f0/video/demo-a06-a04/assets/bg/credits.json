@@ -1,0 +1,54 @@
+{
+ "bg-em-candles-r": {
+  "library": "1-brand/assets/library/bg/bg-em-candles-r.png",
+  "source": {
+   "type": "codex",
+   "license": "tạo bởi AI cho DSC"
+  },
+  "status": "active"
+ },
+ "bg-em-lighttrail-r": {
+  "library": "1-brand/assets/library/bg/bg-em-lighttrail-r.png",
+  "source": {
+   "type": "codex",
+   "license": "tạo bởi AI cho DSC"
+  },
+  "status": "active"
+ },
+ "bg-em-mountain-t": {
+  "library": "1-brand/assets/library/bg/bg-em-mountain-t.png",
+  "source": {
+   "type": "codex",
+   "license": "tạo bởi AI cho DSC"
+  },
+  "status": "active"
+ },
+ "bg-em-bokeh-c": {
+  "library": "1-brand/assets/library/bg/bg-em-bokeh-c.png",
+  "source": {
+   "type": "codex",
+   "license": "tạo bởi AI cho DSC"
+  },
+  "status": "active"
+ },
+ "bg-em-podium-t": {
+  "library": "1-brand/assets/library/bg/bg-em-podium-t.png",
+  "source": {
+   "type": "codex",
+   "license": "tạo bởi AI cho DSC"
+  },
+  "status": "active"
+ },
+ "st-hanoi-dusk": {
+  "library": "1-brand/assets/library/bg/st-hanoi-dusk.png",
+  "source": {
+   "type": "unsplash",
+   "photo_id": "Cj9YgIWSpTs",
+   "author": "Minh Bách Trương",
+   "author_url": "https://unsplash.com/@minhbach",
+   "photo_url": "https://unsplash.com/photos/lighted-cityscape-at-night-Cj9YgIWSpTs",
+   "license": "Unsplash License (dùng thương mại, không bắt buộc ghi công)"
+  },
+  "status": "active"
+ }
+}

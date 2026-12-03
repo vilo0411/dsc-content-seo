@@ -1,0 +1,89 @@
+{
+  "has_voiceover": true,
+  "voice": {
+    "gender": "female",
+    "style": "professional, celebratory, authoritative",
+    "pace": "normal"
+  },
+  "speech": [
+    {
+      "start": 1.2,
+      "end": 2.1,
+      "text": "Tự hào đón nhận"
+    },
+    {
+      "start": 2.2,
+      "end": 3.4,
+      "text": "Giải thưởng quốc tế"
+    },
+    {
+      "start": 3.5,
+      "end": 6.4,
+      "text": "Công ty chứng khoán sáng tạo nhất Việt Nam 2025"
+    },
+    {
+      "start": 6.5,
+      "end": 8.0,
+      "text": "về phân tích đầu tư"
+    },
+    {
+      "start": 8.2,
+      "end": 10.2,
+      "text": "International Finance Award 2025"
+    },
+    {
+      "start": 10.5,
+      "end": 12.0,
+      "text": "ABS - Trọn vẹn trải nghiệm đầu tư"
+    }
+  ],
+  "list_delivery": "",
+  "music": {
+    "present": true,
+    "genre": "cinematic orchestral",
+    "mood": "triumphant, prestigious, grand",
+    "approx_bpm": 128,
+    "key_mode": "major",
+    "changes": [],
+    "level_vs_voice": "close to voice"
+  },
+  "sfx": [
+    {
+      "t": 1.0,
+      "what": "cinematic swoosh"
+    },
+    {
+      "t": 3.0,
+      "what": "magical shimmer/sparkle"
+    },
+    {
+      "t": 5.0,
+      "what": "whoosh transition"
+    },
+    {
+      "t": 10.5,
+      "what": "logo chime ping"
+    }
+  ],
+  "scene_cuts": [
+    1.0,
+    3.0,
+    5.0,
+    7.0,
+    10.0
+  ],
+  "structure": "0:00-0:01 Hook (Visual reveal), 0:01-0:08 Achievement (Award announcement), 0:08-0:12 CTA/Branding (QR code and slogan)",
+  "what_makes_audio_work": "The triumphant orchestral score and authoritative female voiceover establish a sense of prestige and global recognition, effectively reinforcing the brand's credibility and success in the financial sector.",
+  "measured": {
+    "speech_db": -8.843029022216797,
+    "gap_db": -10.339672088623047,
+    "pauses_s": [
+      0.1,
+      0.1,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "syllables_per_s_while_talking": 3.4
+  }
+}

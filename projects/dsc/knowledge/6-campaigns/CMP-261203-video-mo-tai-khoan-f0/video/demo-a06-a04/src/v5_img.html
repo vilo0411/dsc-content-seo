@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="dsc-dark.css"><script src="lib.js"></script><script src="dsc-dark-v03.js"></script><script src="v5_common.js"></script>
+<style>
+  /* 4:5 still ads for A11 / A05 / A02 (WB-V05-3 image boxes), same components as the a*v5_vid.html pages. ?c=a11|a05|a02 */
+  .page { width: 1080px; height: 1350px; }
+  .hl { left: 60px; top: 130px; width: 960px; font-size: 76px; }
+  .glass.p { position: absolute; }
+  .chip4 { position: relative; text-align: center; font-size: 34px; font-weight: 800; padding: 18px 0; border-radius: 18px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.16); }
+  .fly { position: absolute; font-weight: 800; font-size: 38px; color: var(--gun); background: var(--mint); border-radius: 999px; padding: 8px 24px; box-shadow: 0 14px 30px rgba(0,0,0,.35); }
+  .pill { position: relative; height: 96px; border-radius: 999px; background: linear-gradient(90deg,#61CC6C,#14A46E); display: grid; place-items: center; font-weight: 800; font-size: 42px; color: var(--gun); }
+  .ring { position: absolute; width: 110px; height: 110px; border-radius: 50%; border: 6px solid rgba(255,255,255,.9); background: rgba(255,255,255,.18); box-shadow: 0 0 30px rgba(255,255,255,.4); }
+  .sub2 { position: absolute; left: 60px; width: 960px; font-size: 36px; font-weight: 700; line-height: 1.35; color: var(--sub); }
+  .sub2 b { color: var(--mint); }
+  .it { display: flex; align-items: center; gap: 24px; margin-top: 18px; padding: 22px 24px; border-radius: 20px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.12); }
+  .it .bx { flex: none; width: 64px; height: 64px; border-radius: 16px; background: linear-gradient(90deg,#61CC6C,#14A46E); display: grid; place-items: center; }
+  .it .k { font-size: 20px; font-weight: 800; letter-spacing: .18em; color: var(--mint); }
+  .it .t { font-size: 38px; font-weight: 800; margin-top: 2px; }
+  .it img { margin-left: auto; width: 96px; }
+  #paper { position: absolute; background: #F4F7F5; color: var(--gun); border-radius: 8px; padding: 30px 44px; box-shadow: 0 30px 60px rgba(0,0,0,.45); }
+  .sec { font-size: 28px; font-weight: 800; letter-spacing: .18em; color: #14A46E; }
+  .ln { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 2px dashed #c9d3ce; font-size: 28px; font-weight: 600; color: #5c6762; }
+  .get { display: flex; align-items: center; gap: 20px; padding: 12px 0; font-size: 40px; font-weight: 800; line-height: 1.15; }
+  .get .ck { flex: none; width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(90deg,#61CC6C,#14A46E); display: grid; place-items: center; }
+  .get small { display: block; font-size: 24px; font-weight: 600; color: #5c6762; }
+  .tear { border-top: 3px dashed #9aa5a0; margin: 18px -44px; }
+</style></head>
+<body><div class="page" id="root"></div>
+<script>
+const A = '../assets/', IC = A + 'icons3d-dsc/';
+const C = new URLSearchParams(location.search).get('c') || 'a11';
+const CTA = (y, w = 760) => `<div class="cta" style="left:${(1080 - w) / 2}px;top:${y}px;width:${w}px;height:96px;font-size:36px"><span>Mở tài khoản chứng khoán DSC</span><span class="ar" style="width:46px;height:46px">${LI.arrow()}</span></div>`;
+const NOTE = (y, txt = 'Đăng ký trực tuyến. Giao dịch thật sau khi hoàn tất xác thực theo quy định.') => `<div class="note" style="left:60px;width:960px;top:${y}px;font-size:19px;text-align:center">${txt}</div>`;
+const HEAD = `<img class="logo" src="${A}real/logo-dsc-white.svg" style="left:60px;top:56px"><div class="tag" style="right:60px;top:56px">DEMO Ý TƯỞNG · CHƯA DUYỆT CHẠY</div>`;
+const PAGES = {
+  a11: `${HEAD}
+    <div class="hl">Chưa rõ LO, ATO, ATC<br><span class="ac">đã bấm Mua?</span></div>
+    <div class="glass p" style="left:220px;top:450px;width:640px;padding:34px 36px">
+      <div style="display:flex;justify-content:space-between;font-size:34px;font-weight:800">Đặt lệnh<span style="font-size:15px;font-weight:700;letter-spacing:.1em;color:var(--mint);border:1px solid rgba(140,255,204,.45);border-radius:999px;padding:6px 12px;align-self:center">MÀN HÌNH MINH HỌA</span></div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px">${['LO', 'ATO', 'ATC', 'MP'].map(k => `<div class="chip4">${k}</div>`).join('')}</div>
+      <div class="pill" style="margin-top:28px">MUA</div></div>
+    <div class="ring" style="left:600px;top:712px"></div>
+    <div class="fly" style="left:70px;top:480px;transform:rotate(-8deg)">LO</div><div class="fly" style="left:880px;top:540px;transform:rotate(7deg)">ATO</div>
+    <div class="fly" style="left:90px;top:770px;transform:rotate(6deg)">ATC</div>
+    <div class="glass p" style="left:60px;top:920px;width:960px;padding:28px 36px;display:flex;align-items:center;gap:26px">
+      <img src="${IC}mo-ic3d-practice.png" style="width:74px"><div><div style="font-size:24px;font-weight:800;letter-spacing:.14em;color:var(--mint)">MỞ TÀI KHOẢN DSC MIỄN PHÍ, BẠN ĐƯỢC</div><div style="font-size:40px;font-weight:800;margin-top:6px">Tập trước với <span style="color:var(--mint)">Đầu tư mô phỏng</span></div>
+      <div style="font-size:28px;font-weight:600;color:var(--sub);margin-top:6px">Đặt sai cũng không mất đồng nào · Khóa tân thủ miễn phí</div></div></div>
+    ${CTA(1130)}${NOTE(1256)}`,
+  a05: `${HEAD}
+    <div class="hl">Mở rồi…<br><span class="ac">chưa đăng nhập?</span></div>
+    <div class="glass p" style="left:80px;top:390px;width:920px;padding:34px 40px">
+      <div style="display:flex;justify-content:space-between;font-size:24px;font-weight:800;letter-spacing:.2em;color:var(--mint)">MỞ TÀI KHOẢN DSC · BẠN CÓ<span style="color:var(--sub);letter-spacing:0;font-size:28px">3/3</span></div>
+      ${[['HỌC', 'Khóa tân thủ miễn phí', 'learn'], ['TẬP', 'Đầu tư mô phỏng', 'practice'], ['TRAO ĐỔI', 'Cập nhật thị trường liên tục', 'talk']].map(([k, t, ic]) =>
+        `<div class="it"><span class="bx">${LI.check}</span><div><div class="k">${k}</div><div class="t">${t}</div></div><img src="${IC}mo-ic3d-${ic}.png" ${ic === 'practice' ? 'style="width:56px"' : ''}></div>`).join('')}
+      <div style="font-size:26px;font-weight:600;color:var(--sub);margin-top:22px">cùng <b style="color:#fff">chuyên viên phân tích</b> · DSC Forum + Zalo</div></div>
+    <div class="sub2" style="top:1040px;text-align:center">Có sẵn nơi <b>học, tập và trao đổi</b></div>
+    ${CTA(1130)}${NOTE(1256)}`,
+  a02: `${HEAD}
+    <div class="hl" style="font-size:72px;top:120px">Mua 10 triệu<br><span class="ac">phí bao nhiêu?</span></div>
+    <div id="paper" style="left:150px;top:320px;width:780px">
+      <div class="sec" style="font-size:22px">BẠN TRẢ</div>
+      <div class="ln"><span>Giá trị lệnh</span><b>10.000.000đ</b></div>
+      <div class="ln"><span>Phí giao dịch (từ 0,1%*)</span><b>từ 10.000đ</b></div>
+      <div class="tear"></div>
+      <div class="sec">MỞ TÀI KHOẢN DSC, BẠN ĐƯỢC</div>
+      ${[['Khóa tân thủ', 'miễn phí'], ['Đầu tư mô phỏng', 'tập trước, không phát sinh phí'], ['Cập nhật thị trường liên tục', 'cùng chuyên viên phân tích · DSC Forum + Zalo']].map(([a, b]) =>
+        `<div class="get"><span class="ck">${LI.check}</span><span>${a}<small>${b}</small></span></div>`).join('')}</div>
+    ${CTA(1010)}${NOTE(1130, '*Biểu phí áp dụng từ 20/08/2025, xem tại dsc.com.vn/bieu-phi.<br>Mức 0,1% áp dụng theo điều kiện tài khoản. Khi bán: thuế TNCN 0,1% theo quy định.')}`,
+};
+$('root').innerHTML = PAGES[C];
+applyBg({ a11: 'st-hanoi-dusk', a05: 'bg-em-mountain-t', a02: 'bg-em-lighttrail-r' }[C]);
+</script></body></html>

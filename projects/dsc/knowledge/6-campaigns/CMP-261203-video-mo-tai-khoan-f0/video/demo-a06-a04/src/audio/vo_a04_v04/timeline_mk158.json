@@ -1,0 +1,85 @@
+{
+  "voice": "Leda",
+  "style": "punchy",
+  "model": "gemini-2.5-flash-tts",
+  "source": "tts",
+  "lines": [
+    {
+      "id": "l1",
+      "text": "Sợ mất tiền? Sợ không biết gì? Sợ thủ tục rườm rà?",
+      "spoken": "Sợ mất tiền? Sợ không biết gì? Sợ thủ tục rườm rà?",
+      "start": 0.1,
+      "dur": 4.38,
+      "tempo": 1.0,
+      "sps": 2.74,
+      "file": "audio/vo_a04_v04/l1.wav"
+    },
+    {
+      "id": "l2",
+      "text": "Bắt đầu đầu tư chứng khoán dễ hơn cùng DSC!",
+      "spoken": "Bắt đầu đầu tư chứng khoán dễ hơn cùng Đi-ét-si!",
+      "start": 5.1,
+      "dur": 3.03,
+      "tempo": 1.0,
+      "sps": 3.96,
+      "file": "audio/vo_a04_v04/l2.wav"
+    },
+    {
+      "id": "l3",
+      "text": "Không biết gì? Có đào tạo miễn phí, học từ con số không.",
+      "spoken": "Không biết gì? Có đào tạo miễn phí, học từ con số không.",
+      "start": 8.6,
+      "dur": 4.43,
+      "tempo": 1.0,
+      "sps": 2.93,
+      "file": "audio/vo_a04_v04/l3.wav"
+    },
+    {
+      "id": "l4",
+      "text": "Sợ mất tiền? Tập trước trên tài khoản đầu tư mô phỏng, sai không mất đồng nào.",
+      "spoken": "Sợ mất tiền? Tập trước trên tài khoản đầu tư mô phỏng, sai không mất đồng nào.",
+      "start": 13.599,
+      "dur": 4.89,
+      "tempo": 1.0,
+      "sps": 3.48,
+      "file": "audio/vo_a04_v04/l4.wav"
+    },
+    {
+      "id": "l5",
+      "text": "Sợ thủ tục? Đăng ký online ngay trên điện thoại, miễn phí mở tài khoản.",
+      "spoken": "Sợ thủ tục? Đăng ký online ngay trên điện thoại, miễn phí mở tài khoản.",
+      "start": 19.099,
+      "dur": 4.642,
+      "tempo": 1.0,
+      "sps": 3.23,
+      "file": "audio/vo_a04_v04/l5.wav"
+    },
+    {
+      "id": "l6",
+      "text": "Sẵn sàng thì giao dịch trên app DSC One.",
+      "spoken": "Sẵn sàng thì giao dịch trên app Đi-ét-si One.",
+      "start": 24.349,
+      "dur": 2.81,
+      "tempo": 1.0,
+      "sps": 3.91,
+      "file": "audio/vo_a04_v04/l6.wav"
+    },
+    {
+      "id": "l7",
+      "text": "Mở tài khoản chứng khoán DSC ngay!",
+      "spoken": "Mở tài khoản chứng khoán Đi-ét-si ngay!",
+      "start": 28.099,
+      "dur": 2.15,
+      "tempo": 1.0,
+      "sps": 4.19,
+      "file": "audio/vo_a04_v04/l7.wav"
+    }
+  ],
+  "end": 31.549,
+  "music": {
+    "track": "158",
+    "offset": 5.912,
+    "bpm": 120.01,
+    "enter_t": null
+  }
+}

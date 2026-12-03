@@ -1,0 +1,63 @@
+{
+  "fps": 30,
+  "segments": [
+    {
+      "file": "hook_confused.mp4",
+      "in": 0.8,
+      "dur": 1.741,
+      "cx": 0.55,
+      "speed": 1.344055,
+      "hold": true
+    },
+    {
+      "file": "thinking_wall.mp4",
+      "in": 3.0,
+      "dur": 2.826,
+      "cx": 0.42,
+      "speed": 1.019108,
+      "hold": true
+    },
+    {
+      "file": "learn_laptop.mp4",
+      "in": 0.4,
+      "dur": 4.503,
+      "cx": 0.3,
+      "speed": 1.114812,
+      "hold": true
+    },
+    {
+      "file": "phone_hands.mp4",
+      "in": 0.5,
+      "dur": 4.151,
+      "cx": 0.7,
+      "blur": 22,
+      "speed": 1.324982,
+      "hold": true
+    },
+    {
+      "file": "group_talk.mp4",
+      "in": 0.3,
+      "dur": 4.021,
+      "cx": 0.5,
+      "speed": 1.191246,
+      "hold": true
+    },
+    {
+      "file": "phone_hands.mp4",
+      "in": 7.0,
+      "dur": 1.781,
+      "cx": 0.7,
+      "blur": 22,
+      "speed": 1.28018,
+      "hold": true
+    },
+    {
+      "file": "phone_coffee.mp4",
+      "in": 2.0,
+      "dur": 3.536,
+      "cx": 0.64,
+      "speed": 1.054864,
+      "hold": true
+    }
+  ]
+}

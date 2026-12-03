@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "name": "DSC 3D kit v1",
+  "format": "RGBA raster PNG; not editable 3D geometry",
+  "status": "draft_pending_review",
+  "assets": [
+    {
+      "id": "mo-clarity-frame-v1",
+      "title": "Khung kính nhìn rõ",
+      "file": "mo-clarity-frame-v1.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "transparent_fraction": 0.5966,
+      "partial_alpha_fraction": 0.4024,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "object_bbox": [
+        0,
+        9,
+        1254,
+        1254
+      ],
+      "status": "draft_pending_review",
+      "kind": "motif",
+      "theme": [
+        "dark",
+        "pine",
+        "paper"
+      ],
+      "season": "all",
+      "tags": [
+        "clarity",
+        "glass",
+        "frame"
+      ],
+      "references": [
+        "P01",
+        "P10"
+      ],
+      "reference_role": "material_and_layering_principles_only_no_reference_image_supplied",
+      "source": {
+        "type": "image_gen",
+        "created": "2026-12-02",
+        "generated_original": "/Users/nguyenvietloc/.codex/generated_images/01a23726-4609-7d90-a65d-64afcc01ced1/exec-4cf45a1e-e18a-466d-8920-3acc4fd7c6d4.png"
+      },
+      "sha256": "c90cdfa1ffd4cced6ef3bd151ce9f8cdbd6635e8e6902cd352304ca9f666a5b4",
+      "qa": {
+        "alpha": "pass",
+        "size": "pass",
+        "visual_review": "checked_on_light_and_dark",
+        "note": "Raster render with baked lighting and glass appearance; not editable 3D geometry."
+      }
+    },
+    {
+      "id": "mo-layered-glass-v1",
+      "title": "Các phiến kính xếp lớp",
+      "file": "mo-layered-glass-v1.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "transparent_fraction": 0.486,
+      "partial_alpha_fraction": 0.5137,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_bbox": [
+        0,
+        0,
+        1238,
+        1254
+      ],
+      "status": "draft_pending_review",
+      "kind": "motif",
+      "theme": [
+        "dark",
+        "pine",
+        "paper"
+      ],
+      "season": "all",
+      "tags": [
+        "analysis",
+        "glass",
+        "layers"
+      ],
+      "references": [
+        "P03",
+        "P10"
+      ],
+      "reference_role": "material_and_layering_principles_only_no_reference_image_supplied",
+      "source": {
+        "type": "image_gen",
+        "created": "2026-12-02",
+        "generated_original": "/Users/nguyenvietloc/.codex/generated_images/01a23726-4609-7d90-a65d-64afcc01ced1/exec-ce507c44-a4db-448e-8524-41af8d38721e.png"
+      },
+      "sha256": "9f9a9055b76ac7208dcdfe0f2bec67a832e964db7a6302ecff4265378470b951",
+      "qa": {
+        "alpha": "pass",
+        "size": "pass",
+        "visual_review": "checked_on_light_and_dark",
+        "note": "Raster render with baked lighting and glass appearance; not editable 3D geometry."
+      }
+    },
+    {
+      "id": "mo-flow-ribbon-v1",
+      "title": "Dải lụa dẫn mắt",
+      "file": "mo-flow-ribbon-v1.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "transparent_fraction": 0.7992,
+      "partial_alpha_fraction": 0.2004,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_bbox": [
+        0,
+        17,
+        1234,
+        1254
+      ],
+      "status": "draft_pending_review",
+      "kind": "motif",
+      "theme": [
+        "dark",
+        "pine",
+        "paper"
+      ],
+      "season": "all",
+      "tags": [
+        "flow",
+        "silk",
+        "ribbon"
+      ],
+      "references": [
+        "P11"
+      ],
+      "reference_role": "material_and_layering_principles_only_no_reference_image_supplied",
+      "source": {
+        "type": "image_gen",
+        "created": "2026-12-02",
+        "generated_original": "/Users/nguyenvietloc/.codex/generated_images/01a23726-4609-7d90-a65d-64afcc01ced1/exec-55f69487-7af3-4fc3-9249-51664fa34955.png"
+      },
+      "sha256": "d976a79593df5c6e2124a93815e21ccf86cebbf0dd8cf240369f67f0d5f82e93",
+      "qa": {
+        "alpha": "pass",
+        "size": "pass",
+        "visual_review": "checked_on_light_and_dark",
+        "note": "Raster render with baked lighting and glass appearance; not editable 3D geometry."
+      }
+    }
+  ]
+}

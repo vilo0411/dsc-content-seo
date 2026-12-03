@@ -1,0 +1,200 @@
+{
+  "_note": "V05.2 script (approved 03/12/2026, SCRIPTS_V05.md). Single source for narration + captions of A06/A04 V05. 'text' = caption/on-screen; TTS receives DSC -> Đi-ét-si. 'natural' = read as one breath (no inserted pauses). V05.3 (user 03/12): no spoken labels 'Học:/Tập:/Trao đổi:' — lines start with the verb; labels shown large on screen only.",
+  "dsc_spoken": "Đi-ét-si",
+  "voice": [
+    "Leda",
+    "punchy"
+  ],
+  "track": "158",
+  "a06": {
+    "lines": [
+      [
+        "l1",
+        "Lướt trăm video chứng khoán, vẫn chưa biết bắt đầu từ đâu?"
+      ],
+      [
+        "l2",
+        "Bạn thiếu một chỗ để học, tập và trao đổi."
+      ],
+      [
+        "l3",
+        "Học đầu tư chứng khoán miễn phí với khóa tân thủ, từ đọc cổ phiếu đến lập kế hoạch."
+      ],
+      [
+        "l4",
+        "Sợ mất tiền? Tập đầu tư mô phỏng trước, sai không mất đồng nào."
+      ],
+      [
+        "l5",
+        "Trao đổi và cập nhật thị trường liên tục cùng chuyên viên phân tích DSC."
+      ],
+      [
+        "l6",
+        "Hết cảnh tự mò một mình!"
+      ],
+      [
+        "l7",
+        "Mở tài khoản chứng khoán DSC ngay hôm nay!"
+      ]
+    ],
+    "natural": [
+      "l1",
+      "l2",
+      "l3",
+      "l5",
+      "l6",
+      "l7"
+    ]
+  },
+  "a04": {
+    "lines": [
+      [
+        "l1",
+        "Muốn đầu tư từ lâu… mà cứ để mai?"
+      ],
+      [
+        "l2",
+        "Chưa biết gì? Có khóa tân thủ miễn phí, học từ con số không."
+      ],
+      [
+        "l3",
+        "Sợ mất tiền? Tập đầu tư mô phỏng trước, sai không mất đồng nào."
+      ],
+      [
+        "l4",
+        "Ngại thủ tục? Đăng ký ngay trên điện thoại, từng bước có hướng dẫn."
+      ],
+      [
+        "l5",
+        "Bắt đầu đầu tư chứng khoán dễ hơn cùng DSC!"
+      ],
+      [
+        "l6",
+        "Mở tài khoản chứng khoán DSC, ngay hôm nay!"
+      ]
+    ],
+    "natural": [
+      "l5",
+      "l6"
+    ]
+  },
+  "_note_wb": "WB-V05-3 (approved step 1, 03/12/2026): a11/a05/a02 lines copied from video/storyboard/wb_v05_a11_a05_a02.json. 'say' = TTS text override; 'say_alt' = extra audition take (listen and choose at step 2).",
+  "a11": {
+    "lines": [
+      [
+        "l1",
+        "LO, ATO, ATC… chưa phân biệt được mà đã định bấm Mua?"
+      ],
+      [
+        "l2",
+        "Sợ bấm sai là mất tiền thật?"
+      ],
+      [
+        "l3",
+        "Mở tài khoản DSC, bạn được học từng loại lệnh qua khóa tân thủ miễn phí."
+      ],
+      [
+        "l4",
+        "Được tập ngay bằng đầu tư mô phỏng, đặt sai cũng không mất đồng nào."
+      ],
+      [
+        "l5",
+        "Hiểu lệnh rồi, bấm Mua mới tự tin."
+      ],
+      [
+        "l6",
+        "Mở tài khoản chứng khoán DSC miễn phí ngay hôm nay!"
+      ]
+    ],
+    "natural": [
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6"
+    ],
+    "say": {
+      "l1": "Lờ-ô, A-tê-ô, A-tê-xê… chưa phân biệt được mà đã định bấm Mua?"
+    },
+    "one_take": true,
+    "comma": [
+      "l1"
+    ]
+  },
+  "a05": {
+    "lines": [
+      [
+        "l1",
+        "Tài khoản chứng khoán mở rồi… mà chưa đăng nhập lần nào?"
+      ],
+      [
+        "l2",
+        "Không phải lười, chỉ là chưa biết bắt đầu từ đâu."
+      ],
+      [
+        "l3",
+        "Mở tài khoản DSC, bạn có sẵn khóa tân thủ miễn phí để học."
+      ],
+      [
+        "l4",
+        "Có đầu tư mô phỏng để thực hành, sai không mất đồng nào."
+      ],
+      [
+        "l5",
+        "Có chuyên viên phân tích DSC cập nhật thị trường liên tục để trao đổi."
+      ],
+      [
+        "l6",
+        "Mở tài khoản DSC miễn phí, có sẵn nơi học, tập và trao đổi!"
+      ]
+    ],
+    "natural": [
+      "l2",
+      "l3",
+      "l4",
+      "l5"
+    ],
+    "one_take": true,
+    "comma": [
+      "l6"
+    ]
+  },
+  "a02": {
+    "lines": [
+      [
+        "l1",
+        "Mua 10 triệu cổ phiếu, thực tế bạn trả bao nhiêu?"
+      ],
+      [
+        "l2",
+        "Ở DSC, phí giao dịch từ 0,1%, tức chỉ từ 10 nghìn đồng."
+      ],
+      [
+        "l3",
+        "Mở tài khoản DSC miễn phí, bạn còn được học khóa tân thủ miễn phí, tập trước bằng đầu tư mô phỏng,"
+      ],
+      [
+        "l4",
+        "và cập nhật thị trường liên tục cùng chuyên viên phân tích DSC."
+      ],
+      [
+        "l5",
+        "Mở tài khoản chứng khoán DSC ngay hôm nay!"
+      ]
+    ],
+    "natural": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5"
+    ],
+    "say": {
+      "l1": "Mua mười triệu cổ phiếu, thực tế bạn trả bao nhiêu?",
+      "l2": "Ở Đi-ét-si, phí giao dịch từ không phẩy một phần trăm, tức chỉ từ mười nghìn đồng."
+    },
+    "one_take": true
+  },
+  "_note_r2": "Round 2 (user 03/12): LO/ATO/ATC read 'Lờ-ô, A-tê-ô, A-tê-xê'; benefits tied to opening a DSC account ('Mở tài khoản DSC, bạn được…'); account opening is free (user-confirmed).",
+  "_note_r3": "Round 3 (user 03/12): one TTS take per video (one_take) cut at word gaps; list commas get pauses (comma); A05 no invented 'tuần đầu 1 buổi' — say the account gives a place to learn / practise / discuss; A02 no 'rõ từng dòng'."
+}

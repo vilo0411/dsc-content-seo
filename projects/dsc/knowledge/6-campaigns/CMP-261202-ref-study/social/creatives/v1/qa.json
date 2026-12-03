@@ -1,0 +1,19 @@
+{
+  "job": "CMP-261202-ref-study",
+  "version": 1,
+  "rendered_at": "2026-12-02T22:09:24",
+  "creatives": {
+    "facebook-v1": {
+      "size": "1080x1350",
+      "layout": "kv-center",
+      "theme": "dark",
+      "group": null,
+      "status": "Đạt",
+      "issues": [],
+      "fit": {
+        "badge": 1.0,
+        "headline": 1.0
+      }
+    }
+  }
+}

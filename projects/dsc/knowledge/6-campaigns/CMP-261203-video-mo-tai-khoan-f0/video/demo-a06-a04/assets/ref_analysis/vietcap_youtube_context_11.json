@@ -1,0 +1,115 @@
+{
+  "has_voiceover": true,
+  "voice": {
+    "gender": "male",
+    "style": "professional, confident, and reassuring",
+    "pace": "normal"
+  },
+  "speech": [
+    {
+      "start": 0.0,
+      "end": 4.1,
+      "text": "Giữa trăm ngàn chỉ số, làm sao để nhận diện cổ phiếu tiềm năng?"
+    },
+    {
+      "start": 4.8,
+      "end": 12.0,
+      "text": "Đừng lo lắng, Vietcap IQ cung cấp dữ liệu theo thời gian thực, kết hợp cùng nhận định từ đội ngũ chuyên gia, sẽ giúp bạn"
+    },
+    {
+      "start": 12.5,
+      "end": 14.5,
+      "text": "Đánh giá và xếp hạng cổ phiếu tiềm năng"
+    },
+    {
+      "start": 15.0,
+      "end": 16.2,
+      "text": "Nhận diện sóng ngành"
+    },
+    {
+      "start": 16.6,
+      "end": 19.8,
+      "text": "Cung cấp cơ sở dữ liệu chi tiết về các doanh nghiệp niêm yết"
+    },
+    {
+      "start": 20.5,
+      "end": 27.5,
+      "text": "Kết hợp cùng bộ lọc cá nhân hóa, cùng khả năng tùy chỉnh cao, giúp tối ưu trải nghiệm và thời gian đưa ra quyết định"
+    },
+    {
+      "start": 28.0,
+      "end": 33.0,
+      "text": "Mọi cơ hội trong tầm tay, khi có công cụ phân tích thông minh và dễ sử dụng"
+    },
+    {
+      "start": 33.5,
+      "end": 38.0,
+      "text": "Đơn giản hóa mọi quyết định đầu tư cùng Vietcap IQ"
+    }
+  ],
+  "list_delivery": "Short pauses (approx 0.5s) between feature points with subtle digital UI sound effects.",
+  "music": {
+    "present": true,
+    "genre": "Corporate Tech",
+    "mood": "Optimistic, rhythmic, and modern",
+    "approx_bpm": 120,
+    "key_mode": "major",
+    "changes": [
+      {
+        "t": 4.5,
+        "what": "Transition from a slightly tense, questioning drone to an upbeat, driving corporate beat."
+      }
+    ],
+    "level_vs_voice": "balanced"
+  },
+  "sfx": [
+    {
+      "t": 4.5,
+      "what": "Digital transition whoosh"
+    },
+    {
+      "t": 12.5,
+      "what": "Digital interface blip"
+    },
+    {
+      "t": 15.0,
+      "what": "Digital interface blip"
+    },
+    {
+      "t": 16.6,
+      "what": "Digital interface blip"
+    },
+    {
+      "t": 21.0,
+      "what": "Soft digital swipe sound"
+    }
+  ],
+  "scene_cuts": [
+    0.0,
+    4.5,
+    7.2,
+    12.5,
+    15.0,
+    16.6,
+    20.5,
+    28.0,
+    30.2,
+    33.5
+  ],
+  "structure": "0:00-0:04 Hook/Problem (Confusion with market indicators), 0:04-0:33 Solution/Features (Vietcap IQ data and tools), 0:33-0:38 CTA/Slogan.",
+  "what_makes_audio_work": "The professional male voiceover provides a sense of authority, while the transition from tense to upbeat music mirrors the user's journey from confusion to clarity using the app's smart tools.",
+  "measured": {
+    "speech_db": -22.186555862426758,
+    "gap_db": -26.53464126586914,
+    "pauses_s": [
+      0.7,
+      0.5,
+      0.5,
+      0.4,
+      0.7,
+      0.5,
+      0.5
+    ],
+    "syllables_per_s_while_talking": 3.57
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "job": "CMP-261202-ref-study",
+  "source": "copy-v2.md",
+  "channel": "social",
+  "version": 2,
+  "approved": [],
+  "creatives": [
+    {
+      "id": "facebook-v2",
+      "layout": "/Users/nguyenvietloc/Documents/dsc-content-seo/projects/dsc/knowledge/6-campaigns/CMP-261202-ref-study/social/creatives/layouts/editorial-clarity",
+      "theme": "dark",
+      "logo_pos": "left",
+      "size": "1080x1350",
+      "text": {
+        "big": "Hiểu rõ",
+        "headline": "trước khi giao dịch"
+      },
+      "reference_note": "P10 vật liệu; typography lớn và tương phản theo design-foundations-dsc.md"
+    }
+  ]
+}

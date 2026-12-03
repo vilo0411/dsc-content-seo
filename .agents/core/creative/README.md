@@ -22,6 +22,12 @@ Học từ tabcom-designer-plugin (Annie-246): tạo ảnh qua Codex CLI; kiểm
 > Dùng chung cho Ads, Social, Campaign. Engine: `scripts/creative.py` (HTML → PNG bằng Chromium qua Playwright). Skill: `/creative`.
 > Học từ design-agent-plugin (runbylinh): design.json là nguồn duy nhất, chữ là chữ HTML thật, QA máy + QA mắt, duyệt theo version, đo hiệu quả theo mẫu.
 
+## 0b. Phân cấp trước vật liệu (ảnh và video)
+Feedback lặp ở poster và video: “nhìn bình thường”, “ko phân cấp”, “bị chìm với background”. Trước khi chọn nền, 3D hay hiệu ứng:
+1. Chốt **1 chủ thể** cho mỗi khung (một từ khoá, một con số hoặc một hình). Chủ thể lớn nhất và là chỗ duy nhất dùng màu nhấn; chữ dẫn nhỏ hơn rõ rệt (≥ 2 bậc cỡ chữ); nền và người lùi xuống (tối, mờ, giảm bão hoà).
+2. Phác 2 hướng (chữ lớn / hình lớn) bằng khối xám, chọn hướng đọc rõ ở cỡ điện thoại rồi mới tạo vật liệu.
+3. Đúng màu và có nền 3D chưa đủ để duyệt: tự hỏi “nhìn 1 giây thấy gì trước?”. Chi tiết: `projects/<p>/knowledge/1-brand/design-references/design-foundations-*.md` (nếu có). Video: `.agents/domains/video/learnings.md` V030–V033.
+
 ## 1. Luồng
 ```
 copy đã lint (ads/copy-vN.md, social/<kênh>-…-vN.md)

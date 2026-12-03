@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="dsc-dark.css">
+<style>
+  /* A11 order screen for the green-screen B-roll, v3 (user 03/12: content must scroll with the finger).
+     Layout follows the real DSC Trading "Đặt lệnh" screen (knowledge/1-brand/assets/screens/dsc-trading-dat-lenh.jpg):
+     light theme, small UI text. No ticker, price or account number (illustrative).
+     ?part=body  -> tall scrolling content 750x2600 (viewport on the phone: y 200..1220)
+     ?part=chrome&state=idle|sim -> fixed status/header (0..200) + button/nav (1220..1624), transparent in between */
+  html, body { margin: 0; width: 750px; overflow: hidden; background: transparent; }
+  body { color: #1f2421; font-family: PJS, sans-serif; }
+  .top { position: absolute; left: 0; top: 0; width: 750px; height: 200px; background: #fff; border-bottom: 1px solid #eceeed; }
+  .sb { display: flex; justify-content: space-between; padding: 28px 44px 0; font-size: 30px; font-weight: 700; }
+  .sb i { font-style: normal; letter-spacing: 4px; }
+  .hd { display: flex; justify-content: space-between; align-items: center; padding: 40px 32px 0; font-size: 32px; font-weight: 600; }
+  .hd span { color: #8a938f; font-size: 26px; }
+  .bot { position: absolute; left: 0; top: 1220px; width: 750px; height: 404px; background: #fff; border-top: 1px solid #eceeed; }
+  .btn { position: absolute; left: 32px; right: 32px; top: 36px; height: 120px; border-radius: 10px; display: grid; place-items: center;
+         font-size: 40px; font-weight: 700; color: #fff; background: #19a64a; }
+  .sim .btn { background: #8CFFCC; color: #1D4130; }
+  .toast { position: absolute; left: 60px; right: 60px; top: -110px; padding: 20px 26px; border-radius: 14px; background: #1D4130; color: #fff;
+           font-size: 26px; font-weight: 600; text-align: center; display: none; }
+  .sim .toast { display: block; }
+  .nav { position: absolute; left: 0; right: 0; bottom: 0; height: 150px; border-top: 1px solid #e6e9e8; display: flex; }
+  .nav div { flex: 1; text-align: center; font-size: 21px; color: #8a938f; padding-top: 30px; }
+  .nav div::before { content: ""; display: block; width: 40px; height: 40px; margin: 0 auto 10px; border-radius: 8px; background: #c9cfcc; }
+  .nav .on { color: #1a8f3a; } .nav .on::before { background: #2AD03D; }
+  .wm { position: absolute; right: 32px; top: 2px; font-size: 18px; color: #b3bbb7; }
+  /* body */
+  .body { width: 750px; height: 3600px; background: #fff; padding-top: 24px; }
+  .sec { margin: 34px 32px 0; font-size: 26px; font-weight: 700; color: #8a938f; letter-spacing: .04em; }
+  .card { margin: 18px 32px 0; padding: 26px 28px; border-radius: 12px; background: #eef1f8; font-size: 30px; color: #8a938f; display: flex; justify-content: space-between; }
+  .ob { margin: 18px 32px 0; }
+  .ob div { display: flex; justify-content: space-between; padding: 16px 4px; border-bottom: 1px solid #eef0ef; font-size: 28px; color: #9aa39f; }
+  .gap { height: 18px; background: #eceeed; margin-top: 30px; }
+  .tabs { display: flex; gap: 6px; margin: 30px 32px 0; }
+  .tabs div { flex: 1; text-align: center; font-size: 32px; padding: 22px 0; border-radius: 8px; }
+  .tabs .b { background: #d7f2d9; color: #1a8f3a; font-weight: 700; }
+  .tabs .s { background: #fbe0e0; color: #c96b6b; }
+  .row { display: flex; gap: 12px; margin: 18px 32px 0; }
+  .ot { flex: 1; text-align: center; font-size: 30px; font-weight: 700; padding: 18px 0; border-radius: 8px; border: 2px solid #e2e6e4; color: #55605b; }
+  .ot.on { border-color: #2AD03D; color: #1a8f3a; background: #f0fbf1; }
+  .fld { display: flex; align-items: center; justify-content: space-between; margin: 22px 32px 0; padding: 22px 26px; border: 2px solid #e2e6e4; border-radius: 8px; font-size: 32px; }
+  .fld b { font-weight: 400; color: #55605b; } .fld em { font-style: normal; font-size: 40px; color: #55605b; }
+  .news { margin: 18px 32px 0; padding: 24px 26px; border-radius: 12px; background: #f6f8f7; font-size: 27px; color: #55605b; line-height: 1.4; }
+  .news i { display: block; font-style: normal; font-size: 22px; color: #9aa39f; margin-bottom: 6px; }
+  .help { margin: 18px 32px 0; padding: 24px 26px; border-radius: 12px; border: 2px solid #e2e6e4; font-size: 27px; color: #55605b; line-height: 1.4; }
+  .help b { display: inline-block; min-width: 92px; color: #1a8f3a; }
+</style></head>
+<body>
+<script>
+const q = new URLSearchParams(location.search);
+const dash = '— —';
+if (q.get('part') === 'body') {
+  document.body.innerHTML = `<div class="body">
+    <div class="sec">BẢNG GIÁ</div>
+    <div class="card"><span>Nhập mã chứng khoán</span><span>${dash}</span></div>
+    <div class="ob">${['KL mua', 'Giá mua', 'Giá bán', 'KL bán'].map(() => '').join('')}
+      <div><span>KL mua</span><span>Giá mua</span><span>Giá bán</span><span>KL bán</span></div>
+      ${[1, 2, 3, 4].map(() => `<div><span>${dash}</span><span>${dash}</span><span>${dash}</span><span>${dash}</span></div>`).join('')}</div>
+    <div class="sec">CẬP NHẬT THỊ TRƯỜNG</div>
+    ${[['Vừa xong', 'Diễn biến phiên sáng'], ['5 phút trước', 'Thanh khoản toàn thị trường'], ['15 phút trước', 'Nhóm ngành đáng chú ý'], ['30 phút trước', 'Chuyên viên phân tích trả lời câu hỏi']]
+      .map(([a, b]) => `<div class="news"><i>${a}</i>${b}</div>`).join('')}
+    <div class="gap"></div>
+    <div class="tabs"><div class="b">Lệnh mua</div><div class="s">Lệnh bán</div></div>
+    <div class="sec">LOẠI LỆNH</div>
+    <div class="row"><div class="ot on">LO</div><div class="ot">ATO</div><div class="ot">ATC</div><div class="ot">MP</div></div>
+    <div class="fld"><b>Giá</b><em>−</em><span style="color:#8a938f">${dash}</span><em>+</em></div>
+    <div class="fld"><b>KL</b><em>−</em><span style="color:#8a938f">${dash}</span><em>+</em></div>
+    <div class="sec">LOẠI LỆNH LÀ GÌ?</div>
+    <div class="help"><b>LO</b>Lệnh giới hạn: mua/bán ở mức giá bạn chọn</div>
+    <div class="help"><b>ATO</b>Khớp tại giá mở cửa</div>
+    <div class="help"><b>ATC</b>Khớp tại giá đóng cửa</div>
+    <div class="help"><b>MP</b>Lệnh thị trường</div>
+    <div class="sec">SỨC MUA</div>
+    <div class="card"><span>Tài khoản đầu tư mô phỏng</span><span>${dash}</span></div>
+    <div class="sec">SỔ LỆNH HÔM NAY</div>
+    <div class="ob"><div><span>Mã</span><span>Loại</span><span>KL</span><span>Trạng thái</span></div>
+      ${[1, 2, 3, 4, 5, 6].map(() => `<div><span>${dash}</span><span>${dash}</span><span>${dash}</span><span>${dash}</span></div>`).join('')}</div>
+    <div class="sec">HỌC CÙNG DSC</div>
+    ${['Khóa tân thủ: đọc bảng giá', 'Khóa tân thủ: các loại lệnh', 'Khóa tân thủ: quản lý vốn'].map(x => `<div class="news">${x}</div>`).join('')}
+  </div>`;
+} else {
+  document.body.innerHTML = `<div id="scr" style="position:relative;width:750px;height:1624px">
+    <div class="top"><div class="sb"><span>10:19</span><i>▮▮▮ ◔ ▭</i></div>
+      <div class="hd"><span style="color:#1f2421;font-size:34px;font-weight:700">Đặt lệnh</span><span>Cổ phiếu ▾</span></div></div>
+    <div class="bot"><div class="toast">Đã đặt lệnh trên tài khoản đầu tư mô phỏng · số dư thật vẫn nguyên</div>
+      <div class="wm">Màn hình minh họa</div><div class="btn" id="btn">Đặt lệnh mua</div>
+      <div class="nav"><div>Danh mục</div><div>Bảng giá</div><div class="on">Đặt lệnh</div><div>Sổ lệnh</div><div>Tài sản</div><div>Menu</div></div></div></div>`;
+  if (q.get('state') === 'sim') {
+    document.getElementById('scr').classList.add('sim');
+    document.getElementById('btn').textContent = 'Đầu tư mô phỏng ✓';
+  }
+}
+</script></body></html>

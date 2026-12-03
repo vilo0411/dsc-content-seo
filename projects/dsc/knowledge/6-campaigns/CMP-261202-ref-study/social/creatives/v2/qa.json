@@ -1,0 +1,19 @@
+{
+  "job": "CMP-261202-ref-study",
+  "version": 2,
+  "rendered_at": "2026-12-02T22:23:03",
+  "creatives": {
+    "facebook-v2": {
+      "size": "1080x1350",
+      "layout": "/Users/nguyenvietloc/Documents/dsc-content-seo/projects/dsc/knowledge/6-campaigns/CMP-261202-ref-study/social/creatives/layouts/editorial-clarity",
+      "theme": "dark",
+      "group": null,
+      "status": "Đạt",
+      "issues": [],
+      "fit": {
+        "big": 1.0,
+        "headline": 1.0
+      }
+    }
+  }
+}

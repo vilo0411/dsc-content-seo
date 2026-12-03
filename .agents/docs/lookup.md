@@ -44,3 +44,4 @@
 | Token tiêu theo skill / agent / project | đoán | `python scripts/token_usage.py scan` → `stats [--by skill\|agent\|model] [--all]` |
 | Cần chạm project khác (user yêu cầu rõ) | đọc thẳng `projects/<khác>/` | `python scripts/project.py allow <slug>` (60 phút) · hoặc `use <slug>` |
 | Model theo việc (tier) | dùng 1 model cho mọi việc | `.agents/model-tiers.json` → `python scripts/link_agent_dirs.py` (Claude Code) · agent khác: `python scripts/model_hint.py <skill>` |
+| Whiteboard lo-fi video/ảnh (bước 1 duyệt creative) | dựng luôn video rồi mới cho xem | `python3 scripts/video_whiteboard.py <storyboard.json>` |

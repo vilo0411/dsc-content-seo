@@ -1,0 +1,705 @@
+{
+  "_doc": "Bước 1 (lo-fi whiteboard) cho A11/A05/A02. Nguồn duy nhất: sửa file này, chạy `python3 video/demo-a06-a04/src/build_whiteboard.py video/storyboard/wb_v05_a11_a05_a02.json` để ra HTML. Agent nào cũng sửa được. boxes = [x, y, w, h, nhãn, kiểu] theo % khung (kiểu: text | big | photo | card | btn | ui | note). Âm tiết/giây ước tính 3,6 (giọng Leda V05).",
+  "version": "WB-V05-5",
+  "created": "2026-12-03",
+  "status": "Bước 2 vòng 2 (user 03/12): lời gắn lợi ích mở tài khoản DSC, end card tĩnh, nền chọn từ thư viện",
+  "rules": [
+    "Không đọc nhãn mục (Học:, Tập:) — nhãn chỉ hiện trên hình",
+    "Đầu tư mô phỏng (không 'tiền mô phỏng'); Trao đổi luôn có 'chuyên viên phân tích' + 'cập nhật thị trường liên tục'",
+    "Không mã cổ phiếu, không giá, không hứa lợi nhuận; không 'độc quyền', không '0 đồng', không 'thấp nhất'",
+    "Mỗi concept 4 format: ảnh 4:5, video voice, video chỉ nhạc, B-roll + voice",
+    "⚠️ NHẮC: nhạc Happy Times, SFX và footage B-roll Mixkit chưa chắc được dùng thương mại (free 720p = personal use). Kiểm license hoặc thay Pexels trước khi chạy thật"
+  ],
+  "concepts": [
+    {
+      "id": "A11",
+      "group": "G1",
+      "title": "Tập thao tác trước khi dùng tiền thật",
+      "hook_alt": "Chưa hiểu lệnh. Đã định bấm Mua?",
+      "scenes": [
+        {
+          "vo": "LO, ATO, ATC… chưa phân biệt được mà đã định bấm Mua?",
+          "say": "Lờ-ô, A-tê-ô, A-tê-xê (user chốt 03/12)",
+          "onscreen": "LO · ATO · ATC… chưa phân biệt? Đã định bấm Mua?",
+          "boxes": [
+            [
+              6,
+              10,
+              88,
+              16,
+              "Hook 2 dòng, 'bấm Mua?' nổi màu",
+              "big"
+            ],
+            [
+              14,
+              32,
+              72,
+              44,
+              "Màn hình đặt lệnh minh họa (phóng to, không mã/giá)",
+              "ui"
+            ],
+            [
+              30,
+              62,
+              40,
+              8,
+              "MUA",
+              "btn"
+            ],
+            [
+              44,
+              52,
+              14,
+              8,
+              "◯ vòng chạm",
+              "note"
+            ],
+            [
+              6,
+              36,
+              16,
+              6,
+              "LO",
+              "btn"
+            ],
+            [
+              76,
+              40,
+              18,
+              6,
+              "ATO",
+              "btn"
+            ],
+            [
+              6,
+              78,
+              18,
+              6,
+              "ATC",
+              "btn"
+            ],
+            [
+              76,
+              80,
+              16,
+              6,
+              "MP",
+              "btn"
+            ]
+          ],
+          "motion": "Vòng chạm trắng mờ tiến tới nút MUA, nhấp nháy, lùi ra (do dự); chip LO/ATO/ATC/MP bay quanh; dừng hình khi hết câu hỏi",
+          "broll": "Tay thật: ngón tay đưa tới nút Mua rồi khựng — Pexels px_9558186, ghép màn hình đặt lệnh minh họa vào màn xanh"
+        },
+        {
+          "vo": "Sợ bấm sai là mất tiền thật?",
+          "onscreen": "Sợ bấm sai → mất tiền thật?",
+          "boxes": [
+            [
+              6,
+              14,
+              88,
+              12,
+              "Sợ bấm sai → mất tiền thật?",
+              "big"
+            ],
+            [
+              25,
+              36,
+              50,
+              30,
+              "Nút MUA rung nhẹ, dấu ⚠",
+              "card"
+            ]
+          ],
+          "motion": "Nút Mua rung; chip rơi xuống",
+          "broll": "thinking_wall"
+        },
+        {
+          "vo": "Mở tài khoản DSC, bạn được học từng loại lệnh qua khóa tân thủ miễn phí.",
+          "onscreen": "HỌC · Khóa tân thủ miễn phí",
+          "boxes": [
+            [
+              8,
+              18,
+              50,
+              9,
+              "HỌC (nhãn lớn)",
+              "big"
+            ],
+            [
+              8,
+              32,
+              84,
+              30,
+              "Thẻ: LO = giá bạn chọn · ATO = giá mở cửa · ATC = giá đóng cửa",
+              "card"
+            ]
+          ],
+          "motion": "Thẻ trượt lên; 3 dòng giải thích hiện lần lượt",
+          "broll": "learn_laptop"
+        },
+        {
+          "vo": "Được tập ngay bằng đầu tư mô phỏng, đặt sai cũng không mất đồng nào.",
+          "onscreen": "TẬP · Đầu tư mô phỏng · Sai không mất đồng nào",
+          "boxes": [
+            [
+              8,
+              18,
+              50,
+              9,
+              "TẬP (nhãn lớn)",
+              "big"
+            ],
+            [
+              8,
+              32,
+              84,
+              34,
+              "Thẻ: nút 'Đặt lệnh Mua' → đổi tại chỗ thành 'Đầu tư mô phỏng ✓' · Số dư thật: vẫn nguyên",
+              "card"
+            ]
+          ],
+          "motion": "Bấm nút → nút đổi nhãn tại chỗ (không chừa chỗ trống)",
+          "broll": "phone_hands (mờ)"
+        },
+        {
+          "vo": "Hiểu lệnh rồi, bấm Mua mới tự tin.",
+          "onscreen": "Hiểu lệnh rồi → bấm Mua tự tin",
+          "boxes": [
+            [
+              6,
+              16,
+              88,
+              14,
+              "Hiểu lệnh rồi, bấm Mua mới tự tin",
+              "big"
+            ],
+            [
+              14,
+              36,
+              72,
+              34,
+              "Màn hình đặt lệnh: chip LO/ATO/ATC xếp hàng ✓",
+              "ui"
+            ],
+            [
+              30,
+              60,
+              40,
+              8,
+              "MUA",
+              "btn"
+            ]
+          ],
+          "motion": "Quay về hình hook: vòng chạm bấm dứt khoát, loang ra; nút → 'Đầu tư mô phỏng ✓' tại chỗ",
+          "broll": "Tay thật bấm dứt khoát — Pexels px_9558186, ghép màn hình đặt lệnh minh họa vào màn xanh"
+        },
+        {
+          "vo": "Mở tài khoản chứng khoán DSC miễn phí ngay hôm nay!",
+          "onscreen": "[Mở tài khoản chứng khoán DSC]",
+          "boxes": [
+            [
+              6,
+              20,
+              88,
+              14,
+              "Hàng chip ✓ thu nhỏ phía trên",
+              "ui"
+            ],
+            [
+              8,
+              64,
+              84,
+              7,
+              "CTA: Mở tài khoản chứng khoán DSC →",
+              "btn"
+            ],
+            [
+              8,
+              78,
+              84,
+              4,
+              "dòng điều kiện nhỏ",
+              "note"
+            ]
+          ],
+          "motion": "CTA pop, nhịp nhẹ",
+          "broll": "phone_coffee (mờ)"
+        }
+      ],
+      "image": {
+        "boxes": [
+          [
+            6,
+            6,
+            88,
+            14,
+            "Hook: LO, ATO, ATC… chưa phân biệt? Đã định bấm Mua?",
+            "big"
+          ],
+          [
+            20,
+            26,
+            60,
+            36,
+            "Màn hình đặt lệnh + vòng chạm trên nút MUA, chip bay quanh",
+            "ui"
+          ],
+          [
+            8,
+            66,
+            84,
+            10,
+            "Tập trước với Đầu tư mô phỏng · sai không mất đồng nào",
+            "card"
+          ],
+          [
+            12,
+            82,
+            76,
+            7,
+            "CTA",
+            "btn"
+          ]
+        ]
+      },
+      "open": [
+        "Hình: cách 1 (vòng chạm, video thường + ảnh) + cách 2 (tay thật, B-roll) — user chọn 03/12. Stock B-roll CHỐT: Pexels px_9558186 (C1 do dự, C5 bấm), dự phòng px_39142921",
+        "Đọc 'LO, ATO, ATC' thế nào cho tự nhiên? (đánh vần từng chữ hay 'Lô')",
+        "Dòng giải thích lệnh trên thẻ HỌC có cần pháp chế duyệt?"
+      ]
+    },
+    {
+      "id": "A05",
+      "group": "G2",
+      "title": "Mở xong, có việc để bắt đầu",
+      "hook_alt": "Đăng ký thành công. Rồi… làm gì tiếp?",
+      "scenes": [
+        {
+          "vo": "Tài khoản chứng khoán mở rồi… mà chưa đăng nhập lần nào?",
+          "onscreen": "Mở rồi… chưa đăng nhập lần nào?",
+          "boxes": [
+            [
+              6,
+              10,
+              88,
+              16,
+              "Hook 2 dòng",
+              "big"
+            ],
+            [
+              18,
+              34,
+              64,
+              40,
+              "Màn hình 'Đăng ký thành công ✓' phủ bụi, mạng nhện góc",
+              "ui"
+            ]
+          ],
+          "motion": "Bụi rơi nhẹ, zoom chậm vào màn hình",
+          "broll": "hook_confused / phone_coffee"
+        },
+        {
+          "vo": "Không phải lười, chỉ là chưa biết bắt đầu từ đâu.",
+          "onscreen": "Không phải lười. Chỉ là chưa biết **việc đầu tiên**",
+          "boxes": [
+            [
+              6,
+              18,
+              88,
+              18,
+              "Không phải lười. Chỉ là chưa biết việc đầu tiên",
+              "big"
+            ],
+            [
+              20,
+              44,
+              60,
+              22,
+              "Checklist trống 3 ô",
+              "card"
+            ]
+          ],
+          "motion": "Thổi bay bụi; checklist trống hiện ra",
+          "broll": "thinking_wall"
+        },
+        {
+          "vo": "Mở tài khoản DSC, bạn có sẵn khóa tân thủ miễn phí để học.",
+          "onscreen": "HỌC · 1 buổi tân thủ ✓",
+          "boxes": [
+            [
+              8,
+              14,
+              84,
+              8,
+              "TUẦN ĐẦU (tiêu đề checklist)",
+              "text"
+            ],
+            [
+              8,
+              26,
+              84,
+              12,
+              "☐ → ✓ HỌC · 1 buổi tân thủ miễn phí",
+              "card"
+            ],
+            [
+              8,
+              42,
+              84,
+              10,
+              "☐ TẬP …",
+              "ui"
+            ],
+            [
+              8,
+              56,
+              84,
+              10,
+              "☐ TRAO ĐỔI …",
+              "ui"
+            ]
+          ],
+          "motion": "Ô 1 được tích, dòng sáng lên",
+          "broll": "learn_laptop"
+        },
+        {
+          "vo": "Có đầu tư mô phỏng để thực hành, sai không mất đồng nào.",
+          "onscreen": "TẬP · 1 lệnh đầu tư mô phỏng ✓",
+          "boxes": [
+            [
+              8,
+              14,
+              84,
+              8,
+              "TUẦN ĐẦU",
+              "text"
+            ],
+            [
+              8,
+              26,
+              84,
+              10,
+              "✓ HỌC",
+              "ui"
+            ],
+            [
+              8,
+              40,
+              84,
+              14,
+              "☐ → ✓ TẬP · 1 lệnh đầu tư mô phỏng (nút Mua đổi nhãn tại chỗ)",
+              "card"
+            ],
+            [
+              8,
+              58,
+              84,
+              10,
+              "☐ TRAO ĐỔI …",
+              "ui"
+            ]
+          ],
+          "motion": "Ô 2 được tích",
+          "broll": "phone_hands (mờ)"
+        },
+        {
+          "vo": "Có chuyên viên phân tích DSC cập nhật thị trường liên tục để trao đổi.",
+          "onscreen": "TRAO ĐỔI · Cập nhật thị trường liên tục · chuyên viên phân tích · Forum + Zalo ✓",
+          "boxes": [
+            [
+              8,
+              14,
+              84,
+              8,
+              "TUẦN ĐẦU",
+              "text"
+            ],
+            [
+              8,
+              26,
+              84,
+              10,
+              "✓ HỌC",
+              "ui"
+            ],
+            [
+              8,
+              40,
+              84,
+              10,
+              "✓ TẬP",
+              "ui"
+            ],
+            [
+              8,
+              54,
+              84,
+              16,
+              "☐ → ✓ TRAO ĐỔI · bảng tin mốc giờ (Vừa xong, 5 phút trước), không mã/giá",
+              "card"
+            ]
+          ],
+          "motion": "Ô 3 được tích; 2 dòng tin chạy",
+          "broll": "group_talk"
+        },
+        {
+          "vo": "Mở tài khoản DSC miễn phí, có sẵn nơi học, tập và trao đổi!",
+          "onscreen": "[Mở tài khoản chứng khoán DSC]",
+          "boxes": [
+            [
+              6,
+              16,
+              88,
+              14,
+              "Checklist 3/3 ✓ thu nhỏ",
+              "ui"
+            ],
+            [
+              8,
+              64,
+              84,
+              7,
+              "CTA: Mở tài khoản chứng khoán DSC →",
+              "btn"
+            ],
+            [
+              8,
+              78,
+              84,
+              4,
+              "dòng điều kiện nhỏ",
+              "note"
+            ]
+          ],
+          "motion": "CTA pop",
+          "broll": "phone_coffee (mờ)"
+        }
+      ],
+      "image": {
+        "boxes": [
+          [
+            6,
+            6,
+            88,
+            14,
+            "Hook: Mở rồi… chưa đăng nhập lần nào?",
+            "big"
+          ],
+          [
+            10,
+            24,
+            80,
+            42,
+            "Checklist tuần đầu: ✓ Học · ✓ Tập · ✓ Trao đổi",
+            "card"
+          ],
+          [
+            12,
+            72,
+            76,
+            7,
+            "CTA",
+            "btn"
+          ]
+        ]
+      },
+      "open": [
+        "A05 nói với người ĐÃ mở tài khoản (có thể ở công ty khác). CTA 'Mở tài khoản DSC' hay 'Đăng nhập DSC'? Nháp đang dùng mở tài khoản, câu lời: 'tuần đầu đã có sẵn việc để làm'"
+      ]
+    },
+    {
+      "id": "A02",
+      "group": "G3",
+      "title": "Phí rõ ràng, và bạn nhận về gì",
+      "hook_alt": "Trả phí giao dịch rồi, bạn nhận lại được gì?",
+      "scenes": [
+        {
+          "vo": "Mua 10 triệu cổ phiếu, thực tế bạn trả bao nhiêu?",
+          "onscreen": "Mua 10 triệu cổ phiếu, thực tế trả bao nhiêu?",
+          "boxes": [
+            [
+              6,
+              12,
+              88,
+              12,
+              "Hook",
+              "big"
+            ],
+            [
+              14,
+              34,
+              72,
+              16,
+              "10.000.000đ  ?",
+              "big"
+            ]
+          ],
+          "motion": "Số đếm lên tới 10.000.000đ, dấu ? nhấp nháy",
+          "broll": "phone_coffee"
+        },
+        {
+          "vo": "Ở DSC, phí giao dịch từ 0,1%, tức chỉ từ 10 nghìn đồng.",
+          "onscreen": "BẠN TRẢ · biết trước từng khoản, không bất ngờ",
+          "boxes": [
+            [
+              16,
+              10,
+              68,
+              70,
+              "Hóa đơn dọc in ra · BẠN TRẢ: Giá trị lệnh 10.000.000đ · Phí giao dịch từ 0,1% = từ 10.000đ · (khi bán) Thuế TNCN 0,1% theo quy định",
+              "ui"
+            ]
+          ],
+          "motion": "Hóa đơn in từng dòng từ trên xuống (tiếng máy in nhẹ)",
+          "broll": "learn_laptop (mờ)"
+        },
+        {
+          "vo": "Mở tài khoản DSC miễn phí, bạn còn được học khóa tân thủ miễn phí, tập trước bằng đầu tư mô phỏng,",
+          "onscreen": "BẠN NHẬN ✓ Khóa tân thủ — miễn phí ✓ Đầu tư mô phỏng — không phát sinh phí",
+          "boxes": [
+            [
+              16,
+              6,
+              68,
+              18,
+              "Phần BẠN TRẢ thu nhỏ, chữ nhỏ",
+              "ui"
+            ],
+            [
+              16,
+              26,
+              68,
+              4,
+              "đường cắt răng cưa",
+              "note"
+            ],
+            [
+              16,
+              32,
+              68,
+              40,
+              "BẠN NHẬN (chữ to hơn): ✓ Khóa tân thủ — miễn phí · ✓ Đầu tư mô phỏng — không phát sinh phí",
+              "card"
+            ]
+          ],
+          "motion": "Hóa đơn in tiếp qua đường cắt; mỗi dòng ✓ pop",
+          "broll": "phone_hands (mờ)"
+        },
+        {
+          "vo": "và cập nhật thị trường liên tục cùng chuyên viên phân tích DSC.",
+          "onscreen": "✓ Cập nhật thị trường liên tục cùng chuyên viên phân tích · DSC Forum + Zalo",
+          "boxes": [
+            [
+              16,
+              6,
+              68,
+              14,
+              "BẠN TRẢ (nhỏ)",
+              "ui"
+            ],
+            [
+              16,
+              24,
+              68,
+              48,
+              "BẠN NHẬN: 3 dòng ✓, dòng 3 sáng lên",
+              "card"
+            ],
+            [
+              10,
+              76,
+              80,
+              6,
+              "Không chỉ là phí. Bạn nhận về cả lộ trình bắt đầu",
+              "text"
+            ]
+          ],
+          "motion": "Dòng 3 ✓ + câu kết hiện",
+          "broll": "group_talk"
+        },
+        {
+          "vo": "Mở tài khoản chứng khoán DSC ngay hôm nay!",
+          "onscreen": "[Mở tài khoản chứng khoán DSC] · Biểu phí áp dụng từ 20/08/2025 · dsc.com.vn/bieu-phi",
+          "boxes": [
+            [
+              16,
+              10,
+              68,
+              40,
+              "Hóa đơn gập thành thẻ",
+              "ui"
+            ],
+            [
+              8,
+              62,
+              84,
+              7,
+              "CTA: Mở tài khoản chứng khoán DSC →",
+              "btn"
+            ],
+            [
+              8,
+              74,
+              84,
+              6,
+              "Biểu phí áp dụng từ 20/08/2025 · xem tại dsc.com.vn/bieu-phi · mức 0,1% theo điều kiện tài khoản",
+              "note"
+            ]
+          ],
+          "motion": "Hóa đơn gập lại, CTA pop",
+          "broll": "phone_coffee (mờ)"
+        }
+      ],
+      "image": {
+        "boxes": [
+          [
+            6,
+            4,
+            88,
+            10,
+            "Hook: Mua 10 triệu cổ phiếu, thực tế trả bao nhiêu?",
+            "big"
+          ],
+          [
+            18,
+            16,
+            64,
+            16,
+            "BẠN TRẢ (2 dòng chữ nhỏ)",
+            "ui"
+          ],
+          [
+            18,
+            34,
+            64,
+            34,
+            "BẠN NHẬN (3 dòng ✓ chữ lớn — chủ thể của ảnh)",
+            "card"
+          ],
+          [
+            12,
+            72,
+            76,
+            7,
+            "CTA",
+            "btn"
+          ],
+          [
+            8,
+            82,
+            84,
+            5,
+            "Biểu phí từ 20/08/2025 · điều kiện",
+            "note"
+          ]
+        ]
+      },
+      "open": [
+        "Phí giao dịch ghi 'từ 0,1% = từ 10.000đ' (0,1% chỉ áp dụng TK khối Tư vấn số; TK Môi giới 0,15–0,3%) — OK?",
+        "Không nhắc phí duy trì: biểu phí có phí lưu ký 0,3 đ/cổ phiếu/tháng, nên không ghi 'không phí duy trì'",
+        "Pháp chế duyệt ví dụ 10 triệu + cách nói 'bạn nhận về' trước khi chạy thật"
+      ]
+    }
+  ]
+}

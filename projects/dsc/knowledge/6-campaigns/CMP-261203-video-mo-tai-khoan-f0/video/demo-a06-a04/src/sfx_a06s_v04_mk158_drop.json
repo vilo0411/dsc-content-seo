@@ -1,0 +1,85 @@
+[
+  [
+    "sfx_real/impact_deep.mp3",
+    0.0,
+    -20,
+    {
+      "t": 1.4
+    }
+  ],
+  [
+    "sfx_real/notif_bubble.mp3",
+    1.596,
+    -15
+  ],
+  [
+    "sfx_real/pop_whoosh.mp3",
+    4.531,
+    -13
+  ],
+  [
+    "sfx_real/page_turn.mp3",
+    7.415,
+    -12
+  ],
+  [
+    "sfx_real/reward_correct.mp3",
+    8.007,
+    -22
+  ],
+  [
+    "sfx_real/tap_tech.mp3",
+    14.414,
+    -13
+  ],
+  [
+    "sfx_real/woosh_air.mp3",
+    14.687,
+    -24,
+    {
+      "t": 0.9
+    }
+  ],
+  [
+    "sfx_real/notif_msg.mp3",
+    19.914,
+    -15
+  ],
+  [
+    "sfx_real/sweep.mp3",
+    24.614,
+    -17
+  ],
+  [
+    "sfx_real/tap_select.mp3",
+    25.599,
+    -17
+  ],
+  [
+    "sfx_real/tap_option.mp3",
+    25.999,
+    -19,
+    {
+      "t": 0.6
+    }
+  ],
+  [
+    "sfx_real/coin_prize.mp3",
+    26.456,
+    -14
+  ],
+  [
+    "sfx_real/riser_reverse.mp3",
+    25.928,
+    -20,
+    {
+      "ss": 8.6,
+      "t": 1.45
+    }
+  ],
+  [
+    "sfx_real/bells_uplift.mp3",
+    27.862,
+    -16
+  ]
+]

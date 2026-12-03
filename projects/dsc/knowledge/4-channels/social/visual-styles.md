@@ -4,6 +4,8 @@ Trạng thái: đề xuất để xem và chọn hướng; chưa phải ảnh đ
 
 ## Nguyên tắc
 
+- Thư viện tham khảo poster/social/campaign: [gallery](../../1-brand/design-references/index.html) và [hướng dẫn áp dụng](../../1-brand/design-references/playbook.md). Chọn kỹ thuật theo mục tiêu; giữ S01–S04 cho nội dung cần giải thích rõ. Ref không thay thế DESIGN.md và không được dùng trực tiếp như asset sản xuất.
+
 - Màu, font, logo, điều cấm: theo `knowledge/1-brand/DESIGN.md` v1.0 / `brand.json` (không chép lại ở đây). File này chỉ quy định bố cục S01–S04 cho ảnh syndication.
 - Một ảnh truyền đạt một luận điểm. Chọn bố cục theo chức năng nội dung, không dùng cùng một mẫu checklist cho mọi bài.
 - Chữ có ba cấp rõ: tiêu đề, thông tin chính, chú thích. Bản 1080 px: tiêu đề khoảng 64–88 px, nội dung 32–40 px, nguồn 22–26 px; thử xem ở kích thước điện thoại.

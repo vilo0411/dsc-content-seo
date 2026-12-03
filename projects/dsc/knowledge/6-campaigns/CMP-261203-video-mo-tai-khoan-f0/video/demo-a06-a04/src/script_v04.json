@@ -1,0 +1,49 @@
+{
+  "_note": "V04 script. 'text' = captions/on-screen; TTS receives text with DSC -> Đi-ét-si. Lines not listed keep the V03 text. 'visual' = exact replacements applied to the V03 HTML by finish_v04.py prepare. 'natural' = lines kept exactly as the take reads them (no inserted pauses), e.g. 'Học, tập, hỏi: đủ cả!' (user 02/12: split beats sounded unnatural).",
+  "dsc_spoken": "Đi-ét-si",
+  "a06": {
+    "lines": {
+      "l2": "Bắt đầu đầu tư chứng khoán cùng DSC, có đủ ba thứ này."
+    },
+    "visual": [
+      [
+        ">BẮT ĐẦU CÙNG DSC</div></div>",
+        ">BẮT ĐẦU ĐẦU TƯ CHỨNG KHOÁN CÙNG DSC</div></div>"
+      ],
+      [
+        "BẮT ĐẦU CÙNG DSC · 3 THỨ NGƯỜI MỚI CẦN",
+        "ĐẦU TƯ CÙNG DSC · 3 THỨ NGƯỜI MỚI CẦN"
+      ],
+      [
+        "(big ? 'width:150px;right:90px;top:-130px'",
+        "(big ? 'width:150px;right:90px;top:-240px'"
+      ]
+    ],
+    "natural": [
+      "l6"
+    ]
+  },
+  "broll": {
+    "visual": [
+      [
+        ">BẮT ĐẦU CÙNG DSC</div>",
+        ">BẮT ĐẦU ĐẦU TƯ CHỨNG KHOÁN CÙNG DSC</div>"
+      ]
+    ]
+  },
+  "a04": {
+    "lines": {
+      "l2": "Bắt đầu đầu tư chứng khoán dễ hơn cùng DSC!"
+    },
+    "visual": [
+      [
+        "<span class=\"solve-intro\">Bắt đầu</span>",
+        "<span class=\"solve-intro\">Bắt đầu đầu tư<br>chứng khoán</span>"
+      ],
+      [
+        "VO.lines.find(line => line.id === 'l2').text = 'Bắt đầu dễ hơn cùng DSC!';\n",
+        ""
+      ]
+    ]
+  }
+}

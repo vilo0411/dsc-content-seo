@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="dsc-dark.css">
+<script src="lib.js"></script><script src="dsc-dark-v03.js"></script><script src="v5_common.js"></script><script src="audio/vo_a05_v05/timeline_mk158.js"></script>
+<style>
+  /* G2/A05 V05 — WB-V05-3 (approved 03/12): dusty "Đăng ký thành công" screen -> first-week checklist ticked row by row
+     (Học / Tập / Trao đổi, labels on screen only) -> CTA. A06/A04 V05.3 style; caption band bottom 1560. */
+  .page { width: 1080px; height: 1920px; }
+  .el { position: absolute; left: 0; top: 0; will-change: transform, opacity; }
+  .hlv { width: 960px; font-size: 84px; }
+  #ok { width: 640px; height: 640px; padding: 70px 50px; text-align: center; overflow: hidden; }
+  #ok .ck { width: 170px; height: 170px; margin: 30px auto 0; border-radius: 50%; background: linear-gradient(90deg,#61CC6C,#14A46E); display: grid; place-items: center; }
+  #ok .ck svg { width: 96px; height: 96px; }
+  #ok .t { font-size: 50px; font-weight: 800; margin-top: 40px; }
+  #ok .d { font-size: 28px; font-weight: 500; color: var(--sub); margin-top: 14px; }
+  #ok .last { margin-top: 34px; display: inline-block; font-size: 24px; font-weight: 700; color: var(--note); border: 1px dashed rgba(255,255,255,.3); border-radius: 999px; padding: 10px 22px; }
+  #dust { position: absolute; inset: 0; background: rgba(150,140,120,.22); backdrop-filter: grayscale(.8) blur(1px); }
+  .mote { position: absolute; border-radius: 50%; background: rgba(214,205,186,.75); }
+  #web { position: absolute; right: 0; top: 0; width: 230px; height: 230px; }
+  #list { width: 920px; padding: 40px 44px 36px; }
+  #list .hd { display: flex; justify-content: space-between; align-items: baseline; }
+  #list .hd b { font-size: 26px; font-weight: 800; letter-spacing: .2em; color: var(--mint); }
+  #list .hd span { font-size: 30px; font-weight: 800; color: var(--sub); }
+  .it { position: relative; display: flex; align-items: center; gap: 26px; margin-top: 22px; padding: 24px 26px; border-radius: 22px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.12); }
+  .it .bx { position: relative; flex: none; width: 70px; height: 70px; border-radius: 18px; border: 3px solid rgba(140,255,204,.55); }
+  .it .bx i { position: absolute; inset: -3px; border-radius: 18px; background: linear-gradient(90deg,#61CC6C,#14A46E); display: grid; place-items: center; }
+  .it .bx svg { width: 42px; height: 42px; }
+  .it .k { font-size: 22px; font-weight: 800; letter-spacing: .18em; color: var(--mint); }
+  .it .t { font-size: 40px; font-weight: 800; line-height: 1.15; margin-top: 4px; }
+  .it .q { font-size: 40px; font-weight: 800; color: rgba(140,255,204,.35); }
+  .it .hl2 { position: absolute; inset: -1px; border-radius: 22px; border: 2px solid var(--lime); box-shadow: 0 0 30px rgba(42,208,61,.35); background: rgba(42,208,61,.08); }
+  .it .ic { position: absolute; right: 22px; top: 50%; width: 120px; margin-top: -60px; filter: drop-shadow(0 12px 18px rgba(0,0,0,.4)); }
+  #det { width: 920px; height: 300px; }
+  .dv { position: absolute; inset: 0; padding: 30px 40px; }
+  .pill { position: relative; height: 88px; border-radius: 999px; background: linear-gradient(90deg,#61CC6C,#14A46E); overflow: hidden; }
+  .pill span { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 800; font-size: 36px; color: var(--gun); }
+  .pill .sim { background: var(--mint); }
+  .bal { display: flex; justify-content: space-between; margin-top: 18px; font-size: 28px; font-weight: 600; color: var(--sub); }
+  .bal b { color: var(--mint); }
+  .row { display: flex; align-items: center; gap: 16px; font-size: 30px; font-weight: 700; padding: 14px 0; border-top: 1px solid rgba(255,255,255,.08); }
+  .row:first-child { border-top: 0; }
+  .row .tm { flex: 0 0 180px; font-size: 24px; color: var(--mint); }
+  .row .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 12px var(--lime); }
+  .lesson { display: flex; gap: 14px; margin-top: 8px; }
+  .lesson span { flex: 1; text-align: center; font-size: 26px; font-weight: 700; padding: 22px 6px; border-radius: 16px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12); }
+  .lesson span.on { background: rgba(42,208,61,.16); border-color: rgba(42,208,61,.7); }
+  .dlab { font-size: 22px; font-weight: 700; letter-spacing: .14em; color: var(--note); margin-bottom: 16px; }
+  body.broll, body.broll .page { background: transparent !important; }
+  body.broll .page::before { display: none; }
+</style></head>
+<body><div class="page" id="root"></div>
+<script>
+const AS = '../assets/', IC = AS + 'icons3d-dsc/';
+const T = id => VO.lines.find(l => l.id === id).start;
+const E = id => { const l = VO.lines.find(x => x.id === id); return l.start + l.dur; };
+const ITEMS = [{ k: 'HỌC', t: 'Khóa tân thủ miễn phí', ic: 'learn' }, { k: 'TẬP', t: 'Đầu tư mô phỏng', ic: 'practice' },
+  { k: 'TRAO ĐỔI', t: 'Chuyên viên phân tích', ic: 'talk' }];
+// deterministic dust motes
+const MOTES = Array.from({ length: 46 }, (_, i) => ({ x: (i * 137) % 620 + 10, y: (i * 89) % 620 + 10, r: 4 + (i * 7) % 9, v: 18 + (i * 13) % 30 }));
+const WEB = '<svg id="web" viewBox="0 0 100 100" fill="none" stroke="rgba(230,225,210,.55)" stroke-width=".8"><path d="M100 0L40 0M100 0L100 60M100 0L55 45M100 0L75 55M100 0L45 20"/><path d="M84 0Q86 12 100 16M68 0Q72 24 100 32M52 0Q58 36 100 48M40 0Q44 46 100 60"/></svg>';
+$('root').innerHTML = `
+  <div style="position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(180deg,rgba(39,45,43,0),rgba(39,45,43,.92) 50%)"></div>
+  <div class="el" id="brdim" style="width:1080px;height:1920px;background:linear-gradient(180deg,rgba(39,45,43,.8),rgba(39,45,43,.5) 40%,rgba(39,45,43,.6) 70%,rgba(39,45,43,.9))"></div>
+  <img class="logo" src="${AS}real/logo-dsc-white.svg" style="left:60px;top:160px">
+  <div class="tag" style="right:60px;top:160px">DEMO Ý TƯỞNG · CHƯA DUYỆT CHẠY</div>
+
+  <div class="glass el" id="ok"><div class="ck">${LI.check}</div><div class="t">Đăng ký thành công</div><div class="d">Tài khoản chứng khoán đã sẵn sàng</div>
+    <div class="last">Đăng nhập gần nhất: chưa có</div>
+    <div id="dust">${MOTES.map((m, i) => `<span class="mote" id="mo${i}" style="width:${m.r}px;height:${m.r}px"></span>`).join('')}</div>${WEB}</div>
+  <div class="hl hlv el" id="h1">Mở rồi…<br><span class="ac">chưa đăng nhập?</span></div>
+  <div class="hl hlv el" id="h2">Chưa biết<br><span class="ac">bắt đầu từ đâu?</span></div>
+
+  <div class="glass el" id="list"><div class="hd"><b>MỞ TÀI KHOẢN DSC · BẠN CÓ</b><span id="cnt">0/3</span></div>
+    ${ITEMS.map((c, i) => `<div class="it" id="it${i}"><div class="hl2" id="hl${i}"></div><div class="bx"><i id="bx${i}">${LI.check}</i></div>
+      <div style="position:relative"><div class="k">${c.k}</div><div class="t" id="tx${i}">${c.t}</div><div class="q" id="qq${i}">…</div></div>
+      <img class="ic" id="ic${i}" src="${IC}mo-ic3d-${c.ic}.png" ${c.ic === 'practice' ? 'style="width:70px;margin-top:-56px;right:44px"' : ''}></div>`).join('')}</div>
+  <div class="glass el" id="det">
+    <div class="dv" id="d0"><div class="dlab">KHÓA TÂN THỦ · MIỄN PHÍ</div><div class="lesson"><span id="ls0">Đọc cổ phiếu</span><span id="ls1">Đặt lệnh</span><span id="ls2">Lập kế hoạch</span></div></div>
+    <div class="dv" id="d1"><div class="pill" id="pill"><span>Đặt lệnh Mua</span><span class="sim" id="pSim">Đầu tư mô phỏng ✓</span></div>
+      <div class="bal"><span>Số dư thật</span><b id="bal">vẫn nguyên ✓</b></div></div>
+    <div class="dv" id="d2" style="padding-top:22px"><div class="dlab" style="margin-bottom:4px">DSC FORUM + ZALO · CHUYÊN VIÊN PHÂN TÍCH</div>
+      <div class="row" id="r0"><span class="tm">Vừa xong</span><span class="dot"></span>Diễn biến phiên sáng</div>
+      <div class="row" id="r1"><span class="tm">5 phút trước</span><span class="dot"></span>Chuyên viên phân tích trả lời</div>
+      <div class="row" id="r2"><span class="tm">15 phút trước</span><span class="dot"></span>Nhóm ngành đáng chú ý</div></div></div>
+
+  <div class="cta el" id="cta" style="width:900px;height:116px;font-size:42px"><span>Mở tài khoản chứng khoán DSC</span><span class="ar" style="width:54px;height:54px">${LI.arrow()}</span></div>
+  <div class="note el" id="note" style="width:960px;font-size:22px;text-align:center">Đăng ký trực tuyến. Giao dịch thật sau khi hoàn tất xác thực theo quy định.</div>
+`;
+$('root').insertAdjacentHTML('beforeend', endCardHTML(IC));
+applyBg('bg-em-mountain-t');
+const HY = 300;
+const BR = location.search.includes('broll');
+if (BR) document.body.classList.add('broll');
+window.renderAt = function (t) {
+  const t2 = T('l2'), t3 = T('l3'), t4 = T('l4'), t5 = T('l5'), t6 = T('l6') - .2, e2 = E('l2');
+  // --- hook: dusty success screen, slow zoom; l2 blows the dust away, then the screen leaves
+  const blow = P(t, t2 + .2, t2 + 1.4, 'lin');
+  const film = 1 - P(t, t2 + .1, t2 + .9);   // dusty film fades, motes stay to be blown away
+  $('dust').style.background = `rgba(150,140,120,${.22 * film})`; $('dust').style.backdropFilter = `grayscale(${.8 * film})`;
+  place('ok', { x: 220, y: 720, s: L(1, 1.06, P(t, 0, t2, 'lin')) * (1 - .1 * P(t, e2 - .4, e2)), o: P(t, 0, .3) * (1 - P(t, e2 - .4, e2 - .05)) });
+  MOTES.forEach((m, i) => {
+    const fallY = (m.y + m.v * t) % 640;
+    S('mo' + i, { x: m.x + 900 * blow * (0.6 + (i % 5) * .12), y: fallY - 260 * blow * ((i % 3) * .3), o: (.4 + .5 * ((i * 31) % 10) / 10) * P(t, .1, .8) * (1 - blow) });
+  });
+  S('web', { o: P(t, .3, 1.2) * (1 - P(t, t2 + .3, t2 + .9)), x: 200 * P(t, t2 + .3, t2 + .9, 'inOut') });
+  place('h1', kf(t, [[0, { x: 60, y: HY, o: 1 }], [t2 - .3, { x: 60, y: HY, o: 1 }], [t2, { x: 60, y: HY - 40, o: 0 }]]));
+  place('h2', kf(t, [[t2 - .05, { x: 60, y: HY + 40, o: 0 }], [t2 + .3, { x: 60, y: HY, o: 1 }], [t3 - .3, { x: 60, y: HY, o: 1 }], [t3, { x: 60, y: HY - 40, o: 0 }]]));
+
+  // --- empty checklist appears on l2 (after the dust), rows tick on l3 / l4 / l5; docks up for the CTA
+  const lin = P(t, e2 - .45, e2 + .05);
+  const dock = P(t, t6 - .1, t6 + .45, 'inOut');
+  const LY = t < t3 - .3 ? L(820, 760, lin) : L(760, 300, P(t, t3 - .3, t3 + .1, 'inOut'));   // no dock/shrink at the end (user 03/12)
+  place('list', { x: 80, y: LY, o: lin * (1 - dock) });
+  const ticks = [t3 + .9, t4 + .9, t5 + 1.2];
+  const spans = [[t3, t4], [t4, t5], [t5, t6]];
+  ITEMS.forEach((_, i) => {
+    const k = P(t, ticks[i], ticks[i] + .25, 'back');
+    S('bx' + i, { o: P(t, ticks[i], ticks[i] + .12), s: L(.3, 1, k) });
+    const [a, b] = spans[i];
+    S('hl' + i, { o: P(t, a - .05, a + .25) * (1 - P(t, b - .3, b)) });
+    S('tx' + i, { o: t < a ? 0 : P(t, a, a + .3) });
+    S('qq' + i, { o: t < a ? 1 : 0 });
+    S('ic' + i, { o: P(t, a, a + .3), s: L(.6, 1, P(t, a, a + .4, 'back')) });
+    $('qq' + i).style.position = t < a ? 'static' : 'absolute';
+    $('tx' + i).style.display = t < a ? 'none' : 'block';
+  });
+  $('cnt').textContent = ticks.filter(x => t >= x).length + '/3';
+  // detail panel under the list: one view per row, swapped in place (no empty slot)
+  const dIn = P(t, t3 + .1, t3 + .45), dOut = P(t, t6 - .3, t6);
+  place('det', { x: 80, y: 1000 + 40 * (1 - dIn), o: dIn * (1 - dOut) });
+  spans.forEach(([a, b], i) => S('d' + i, { o: P(t, a - .05, a + .25) * (i < 2 ? 1 - P(t, b - .25, b) : 1) }));
+  [0, 1, 2].forEach(i => $('ls' + i).classList.toggle('on', t >= t3 + .4 + i * .45));
+  const pr = t4 + 1.0, pp = P(t, pr, pr + .12) * (1 - P(t, pr + .12, pr + .3));
+  S('pill', { s: 1 - .06 * pp }); S('pSim', { o: P(t, pr + .15, pr + .35) }); S('bal', { o: .35 + .65 * P(t, pr + .5, pr + .8) });
+  [0, 1, 2].forEach(i => S('r' + i, { o: P(t, t5 + .3 + i * .4, t5 + .6 + i * .4), x: L(30, 0, P(t, t5 + .3 + i * .4, t5 + .6 + i * .4)) }));
+
+  endCardAt(t, t6 + .05);
+  const c = pop(t, t6 + .3, .5);
+  place('cta', { x: 90, y: 1250, s: c.s * (1 + .015 * Math.sin(Math.max(0, t - t6 - 1) * 3)), o: c.o });
+  place('note', { x: 60, y: 1584, o: P(t, t6 + .6, t6 + 1) });
+  S('brdim', { o: BR ? 1 : 0 });
+  if (BR) S('ok', { o: 0 });
+  captionsAt(t);
+};
+captionsInit();
+renderAt(0);
+</script></body></html>

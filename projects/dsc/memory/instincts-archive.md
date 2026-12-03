@@ -718,10 +718,10 @@
 - **ID:** I045
 - **Trạng thái:** ACTIVE
 - **Nguồn:** chi-so-roa-la-gi-y-nghia-va-cach-su-dung; cach-choi-chung-khoan
-- **Phản hồi từ User:** "khi bị quota thì tôi muốn ko tạo ảnh nữa" · "thiết kế hơi xấu. làm design system/brand guideline và thiết kế lại" · "ảnh định dạng 800x500" · "featured thì vẫn dùng tỷ lệ 1000x600" (2026-11-18)
+- **Phản hồi từ User:** "khi bị quota thì tôi muốn ko tạo ảnh nữa" · "thiết kế hơi xấu. làm design system/brand guideline và thiết kế lại" · "ảnh định dạng 800x500" · "featured thì vẫn dùng tỷ lệ 1000x600" (2026-11-18) · "ảnh sơ đồ chữ nhỏ, mờ, có logo đối thủ" (7 bài, 2026-11-27) · "ảnh bìa nền tối: mockup dùng màn hình sáng" (2026-11-30)
 - **Tag:** anh
-- **Cập nhật:** 2026-11-18
-- **Bản năng:** Ảnh có chữ/số vẽ bằng code theo image-design-system.md (dsc_design.py): bìa 1000×600, trong bài 800×500, số khớp bài. Ảnh app: ảnh thật trên site, cắt ghép vào khung. AI sinh ảnh chỉ cho minh họa không chữ; Quota thì bỏ qua, không thay khối vuông PIL.
+- **Cập nhật:** 2026-12-03
+- **Bản năng:** Ảnh có chữ/số vẽ bằng code theo image-design-system.md: bìa 1000×600, trong bài 800×500, số khớp bài; sơ đồ có sẵn mà mờ, chữ nhỏ, có logo đối thủ thì vẽ lại. Ảnh app: ảnh thật cắt vào khung. AI chỉ sinh minh họa không chữ; hết quota thì bỏ qua.
 - **Phạm vi:** Global
 
 ---

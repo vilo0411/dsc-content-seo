@@ -1,0 +1,30 @@
+{
+  "job": "CMP-261202-ref-study",
+  "source": "copy-v1.md",
+  "channel": "social",
+  "version": 1,
+  "approved": [],
+  "creatives": [
+    {
+      "id": "facebook-v1",
+      "layout": "kv-center",
+      "theme": "dark",
+      "size": "1080x1350",
+      "text": {
+        "headline": "**Hiểu rõ**\ntrước khi giao dịch",
+        "sub": "",
+        "cta": "",
+        "note": "",
+        "badge": "KIẾN THỨC ĐẦU TƯ"
+      },
+      "reference_note": "P10: phân lớp vật liệu và cạnh sáng, không sao chép màu hay nội dung.",
+      "logo_pos": "left"
+    }
+  ],
+  "user_review": {
+    "status": "needs_revision",
+    "date": "2026-12-02",
+    "feedback": "nhìn bình thường thế",
+    "learning_document": "knowledge/1-brand/design-references/design-foundations-dsc.md"
+  }
+}

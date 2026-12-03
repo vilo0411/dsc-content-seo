@@ -1,0 +1,91 @@
+{
+  "has_voiceover": true,
+  "voice": {
+    "gender": "male",
+    "style": "energetic, enthusiastic, promotional",
+    "pace": "normal"
+  },
+  "speech": [
+    {
+      "start": 0.0,
+      "end": 1.5,
+      "text": "Tải một app, tặng ba quà"
+    },
+    {
+      "start": 1.8,
+      "end": 3.8,
+      "text": "Không phí, không lãi margin trọn đời"
+    },
+    {
+      "start": 4.2,
+      "end": 6.5,
+      "text": "Hai cổ phiếu LPB trị giá một trăm nghìn đồng"
+    },
+    {
+      "start": 7.0,
+      "end": 8.5,
+      "text": "Combo học - hành miễn phí"
+    },
+    {
+      "start": 9.0,
+      "end": 10.5,
+      "text": "Mở tài khoản ngay"
+    }
+  ],
+  "list_delivery": "Items are separated by short pauses (approx 0.5s) and synchronized with 'whoosh' and 'ding' sound effects as each reward card appears.",
+  "music": {
+    "present": true,
+    "genre": "Upbeat Electronic Pop",
+    "mood": "energetic, positive, rewarding",
+    "approx_bpm": 128,
+    "key_mode": "major",
+    "changes": [],
+    "level_vs_voice": "close to voice"
+  },
+  "sfx": [
+    {
+      "t": 0.1,
+      "what": "Whoosh for app bubble appearance"
+    },
+    {
+      "t": 1.0,
+      "what": "Bright chime/ding for gift box"
+    },
+    {
+      "t": 2.0,
+      "what": "Whoosh for first reward card"
+    },
+    {
+      "t": 4.3,
+      "what": "Whoosh for second reward card"
+    },
+    {
+      "t": 7.1,
+      "what": "Whoosh for third reward card"
+    },
+    {
+      "t": 9.2,
+      "what": "High-pitched ding for CTA button"
+    }
+  ],
+  "scene_cuts": [
+    1.0,
+    2.0,
+    4.2,
+    7.0,
+    9.0
+  ],
+  "structure": "0:00-0:01 Hook (Download 1 get 3), 0:01-0:08 Benefits (The 3 gifts), 0:09-0:14 CTA (Open account now)",
+  "what_makes_audio_work": "The energetic male voiceover combined with bright, 'winning' sound effects (dings and whooshes) creates a sense of immediate reward and excitement, perfectly matching the 'gift' theme of the promotion.",
+  "measured": {
+    "speech_db": -15.173381805419922,
+    "gap_db": -18.52678680419922,
+    "pauses_s": [
+      0.3,
+      0.4,
+      0.5,
+      0.5
+    ],
+    "syllables_per_s_while_talking": 3.64
+  }
+}

@@ -1,0 +1,8 @@
+Tool: built-in image_gen. Use case: ads-marketing.
+Background: three softly curved translucent green glass sheets separated into layers; metaphor for understanding information before trading.
+Portrait 4:5. Hero lower right, upper 45% dark and calm for typography.
+Palette: Gunmetal #272D2B, Pine Teal #1D4130, Emerald #1BBE72, Lime #2AD03D, Frosted Mint #8CFFCC edges.
+Precise bevels, restrained edge lighting, soft contact shadow, premium studio material realism.
+No text, numbers, logos, people, coins, charts, profit arrows, particles, stars, networks, blue, purple, orange, gold or red.
+Text and DSC logo subsequently rendered by creative.py with real Plus Jakarta Sans.
+Reference: P10 layering principle described in words, no input reference image.

@@ -1,0 +1,37 @@
+{
+  "has_voiceover": false,
+  "voice": null,
+  "speech": [],
+  "list_delivery": "",
+  "music": {
+    "present": true,
+    "genre": "Electronic Pop",
+    "mood": "Energetic, Upbeat",
+    "approx_bpm": 128,
+    "key_mode": "major",
+    "changes": [],
+    "level_vs_voice": "no voice"
+  },
+  "sfx": [
+    {
+      "t": 0.2,
+      "what": "whoosh"
+    },
+    {
+      "t": 2.1,
+      "what": "sparkle transition whoosh"
+    }
+  ],
+  "scene_cuts": [
+    1.0,
+    2.1
+  ],
+  "structure": "0:00-0:01 Hook (Monthly greeting); 0:01-0:06 Offer (New user rewards); 0:06-0:09 CTA (Open account)",
+  "what_makes_audio_work": "The high-energy electronic track creates a sense of excitement and modernity, aligning with a digital trading app. The subtle transition SFX emphasizes the visual shift to the promotional offers.",
+  "measured": {
+    "speech_db": null,
+    "gap_db": -10.209541320800781,
+    "pauses_s": [],
+    "syllables_per_s_while_talking": null
+  }
+}

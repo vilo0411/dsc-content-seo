@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="dsc-dark.css">
+<script src="lib.js"></script><script src="dsc-dark-v03.js"></script><script src="audio/vo_a04_v04/timeline.js"></script>
+<style>
+  /* G2/A04 sound V02 — script V03 "3 nỗi sợ", timing driven by VO timeline; caption band bottom at 1560 */
+  .page { width: 1080px; height: 1920px; }
+  .el { position: absolute; left: 0; top: 0; will-change: transform, opacity; }
+  .fear { font-weight: 800; font-size: 96px; line-height: 1; color: #fff; white-space: nowrap; }
+  .fear b { color: var(--lime); }
+  .fear .x { position: absolute; left: -8px; top: 52%; height: 8px; background: var(--lime); border-radius: 4px; box-shadow: 0 0 18px rgba(42,208,61,.6); }
+  .hlv { width: 960px; font-size: 92px; }
+  .big { width: 880px; padding: 44px 48px 46px; }
+  .big .q { position: relative; display: inline-block; font-size: 34px; font-weight: 700; color: var(--note); }
+  .big .q i { position: absolute; left: -4px; right: -4px; top: 54%; height: 4px; background: var(--mint); border-radius: 2px; }
+  .big .num { font-size: 22px; font-weight: 700; letter-spacing: .18em; color: var(--mint); margin-top: 18px; }
+  .big .t { font-size: 62px; font-weight: 800; line-height: 1.08; margin-top: 8px; }
+  .big .ic { position: absolute; right: 30px; top: -100px; width: 260px; filter: drop-shadow(0 24px 30px rgba(0,0,0,.5)); }
+  #ph { width: 1080px; height: 980px;
+        -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 22%, #000 62%, transparent 100%); }
+  .glow { border-radius: 50%; background: radial-gradient(circle, rgba(42,208,61,.3), transparent 65%); }
+  .bdg { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 30px; color: #fff; padding: 14px 26px 14px 16px; white-space: nowrap;
+         background: rgba(39,45,43,.7); border: 1px solid rgba(140,255,204,.35); border-radius: 999px; backdrop-filter: blur(14px); box-shadow: 0 14px 30px rgba(0,0,0,.35); }
+  .bdg i { width: 46px; height: 46px; border-radius: 50%; background: rgba(42,208,61,.2); display: grid; place-items: center; }
+  .lbl { font-weight: 800; font-size: 60px; line-height: 1.1; }
+
+  #h2 {width:960px;padding:0;text-align:center;color:#FFFFFF;}
+  .solve-intro{display:block;font-size:74px;line-height:1.15;}
+  .solve-main{display:block;font-size:184px;color:#8CFFCC;line-height:1.3;letter-spacing:-.05em;margin-top:36px;}
+  .solve-brand{display:block;font-size:58px;line-height:1.4;margin-top:18px;}
+</style></head>
+<body><div class="page" id="root"></div>
+<script>
+const AS = '../assets/', IC = AS + 'icons3d-dsc/';
+const T = id => VO.lines.find(l => l.id === id).start;
+const st = 'fill="none" stroke="#8CFFCC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"';
+const BI = {
+  web: `<i><svg width="26" height="26" viewBox="0 0 24 24" ${st}><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M9.5 12l2 2 3.5-4"/></svg></i>`,
+  free: `<i><svg width="26" height="26" viewBox="0 0 24 24" ${st}><path d="M20 12v8H4v-8M2 7h20v5H2zM12 22V7M12 7H8a2 2 0 110-4c3 0 4 4 4 4zM12 7h4a2 2 0 100-4c-3 0-4 4-4 4z"/></svg></i>`,
+  safe: `<i><svg width="26" height="26" viewBox="0 0 24 24" ${st}><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></i>`,
+};
+const FEARS = ['Sợ mất tiền<b>?</b>', 'Sợ không biết gì<b>?</b>', 'Sợ thủ tục<b>?</b>'];
+$('root').innerHTML = `
+  <div style="position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(180deg,rgba(39,45,43,0),rgba(39,45,43,.92) 50%)"></div>
+  <img class="logo" src="${AS}real/logo-dsc-white.svg" style="left:60px;top:160px">
+  <div class="tag" style="right:60px;top:160px">DEMO Ý TƯỞNG · CHƯA DUYỆT CHẠY</div>
+
+  <div class="ph el" id="ph"><img src="${AS}people/a04_person.jpg" style="object-position:50% 30%"></div>
+  ${FEARS.map((f, i) => `<div class="fear el" id="f${i}">${f}<div class="x" id="fx${i}"></div></div>`).join('')}
+  <div class="hl hlv el" id="h2"><span class="solve-intro">Bắt đầu đầu tư<br>chứng khoán</span><span class="solve-main">dễ hơn</span><span class="solve-brand">cùng DSC</span></div>
+
+  <div class="glass big el" id="B1"><img class="ic" src="${IC}mo-ic3d-learn.png"><span class="q">Không biết gì?<i id="q1"></i></span>
+    <div class="t">Đào tạo<br>miễn phí</div></div>
+  <div class="glass big el" id="B2"><img class="ic" src="${IC}mo-ic3d-practice.png" style="width:140px;right:80px;top:-120px"><span class="q">Sợ mất tiền?<i id="q2"></i></span>
+    <div class="t">Tập trên tài khoản<br>đầu tư mô phỏng</div></div>
+  <div class="glass big el" id="B3"><span class="q">Sợ thủ tục?<i id="q3"></i></span>
+    <div class="t">Đăng ký online</div></div>
+
+  <div class="glow el" id="glow" style="width:760px;height:760px"></div>
+  <img class="el" id="phone" src="${AS}composite/hands-phone_form-dangky.png" style="width:720px;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%);filter:drop-shadow(0 24px 40px rgba(0,0,0,.45))">
+  <div class="bdg el" id="b1">${BI.web}Đăng ký online</div>
+  <div class="bdg el" id="b2">${BI.free}Miễn phí mở tài khoản</div>
+  <div class="bdg el" id="b3">${BI.safe}An toàn, nhanh chóng</div>
+
+  <div class="lbl el" id="oneLbl">Sẵn sàng thì giao dịch<br>trên app <span style="color:var(--lime)">DSC One</span></div>
+  <img class="el" id="one" src="${AS}composite/hands-typing_dsc-one.png" style="width:760px;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%);filter:drop-shadow(0 24px 40px rgba(0,0,0,.45))">
+
+  <div class="hl hlv el" id="h7">Bắt đầu<br><span class="ac">ngay hôm nay.</span></div>
+  <div class="cta el" id="cta" style="width:900px;height:116px;font-size:42px"><span>Mở tài khoản chứng khoán DSC</span><span class="ar" style="width:54px;height:54px">${LI.arrow()}</span></div>
+  <div class="note el" id="note" style="width:960px;font-size:22px;text-align:center">Xác thực và giao dịch là bước tiếp theo, theo điều kiện thực tế.</div>
+`;
+const HY = 300;
+window.renderAt = function (t) {
+  const t1 = T('l1'), t2 = T('l2'), t3 = T('l3'), t4 = T('l4'), t5 = T('l5'), t6 = T('l6'), t7 = T('l7') - .2;
+  place('ph', { x: 0, y: 640, s: L(1, 1.05, P(t, 0, 6, 'lin')), o: 1 - .95 * P(t, t2 - .1, t2 + .2) });
+  // hook: three fears appear with the voice (≈ thirds of line 1), struck when "DSC gỡ cả ba"
+  [0, 1.0, 2.0].forEach((d, i) => {
+    const tin = t1 + d - (i === 0 ? .15 : 0);
+    const o = (i === 0 ? 1 : P(t, tin, tin + .2)) * (1 - P(t, t3 - .3, t3)) * (1 - .82 * P(t, t2 - .1, t2 + .2));
+    place('f' + i, { x: 60, y: HY + i * 130 + L(20, 0, P(t, tin, tin + .25)), o, s: 1 });
+    $('fx' + i).style.width = ($('f' + i).offsetWidth + 16) * P(t, t2 + i * .15, t2 + .3 + i * .15) + 'px';
+  });
+  place('h2', kf(t, [[t2 - .05, { x: 60, y: 740, o: 0, s: .9 }], [t2 + .3, { x: 60, y: 700, o: 1, s: 1, _e: 'back' }], [t3 - .3, { x: 60, y: 700, o: 1 }], [t3, { x: 60, y: 680, o: 0 }]]));
+
+  // answers 01 / 02 (cards), 03 = card + real sign-up form with badges
+  [['B1', 'q1', t3, t4], ['B2', 'q2', t4, t5], ['B3', 'q3', t5, t6]].forEach(([id, q, a, b]) => {
+    const y = id === 'B3' ? 300 : 620;
+    place(id, kf(t, [[a - .05, { x: 100, y: y + 100, o: 0, s: .94 }], [a + .4, { x: 100, y, o: 1, s: 1, _e: 'out' }],
+      [b - .35, { x: 100, y: y - 10, o: 1, s: 1 }], [b - .05, { x: 100, y: y - 80, o: 0, s: .96 }]]));
+    $(q).style.width = 'calc(' + Math.round(100 * P(t, a + .9, a + 1.2)) + '% + 8px)';
+  });
+  const ph = kf(t, [[t5 + .2, { x: 1100, y: 640, o: 0 }], [t5 + .7, { x: 330, y: 640, o: 1, _e: 'out' }], [t6 - .3, { x: 330, y: 630, o: 1 }], [t6, { x: 330, y: 760, o: 0 }]]);
+  place('phone', ph); place('glow', { x: ph.x - 20, y: ph.y - 60, o: ph.o * .9 });
+  [['b1', t5 + 1.0, 300, 720], ['b2', t5 + 1.5, 520, 930], ['b3', t5 + 2.0, 300, 1140]].forEach(([id, tin, x, y]) => {
+    const a = pop(t, tin, .4, t6 - .3, .3);
+    place(id, { x, y: y + Math.sin(t * 2 + x) * 4, s: a.s, o: a.o });
+  });
+
+  // DSC One (real price board in hand)
+  place('oneLbl', kf(t, [[t6 - .05, { x: 60, y: HY + 40, o: 0 }], [t6 + .3, { x: 60, y: HY, o: 1 }], [t7 - .2, { x: 60, y: HY, o: 1 }], [t7, { x: 60, y: HY - 40, o: 0 }]]));
+  place('one', kf(t, [[t6, { x: 200, y: 740, o: 0, s: .96 }], [t6 + .4, { x: 160, y: 560, o: 1, s: 1 }], [t7 - .2, { x: 160, y: 550, o: 1, s: 1 }], [t7 + .1, { x: 160, y: 520, o: 0, s: 1 }]]));
+
+  // CTA
+  place('h7', kf(t, [[t7, { x: 60, y: HY + 40, o: 0 }], [t7 + .3, { x: 60, y: HY, o: 1 }]]));
+  const c = pop(t, t7 + .1, .5);
+  place('cta', { x: 90, y: 1250, s: c.s * (1 + .015 * Math.sin(Math.max(0, t - t7 - .9) * 3)), o: c.o });
+  place('note', { x: 60, y: 1584, o: P(t, t7 + .5, t7 + .9) });
+  captionsAt(t);
+};
+VO.lines.forEach(line => {
+  line.captionText = line.text.replace(/^(Một|Hai|Ba)\s*:\s*/i, '');
+});
+captionsInit();
+renderAt(0);
+</script></body></html>

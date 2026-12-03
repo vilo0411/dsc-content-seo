@@ -1,5 +1,9 @@
 # Thư viện asset dựng ảnh
 
+**Bộ 3D mới đang xem:** [DSC 3D kit v1](drafts/dsc-3d-kit-v1/preview.html) — khung kính nhìn rõ, phiến kính xếp lớp, dải lụa xanh; PNG RGBA tách nền. [Cách dùng](drafts/dsc-3d-kit-v1/README.md). Chưa thêm vào danh sách `active`; chỉ nhập sau khi chọn mẫu phù hợp.
+
+**Tham khảo phong cách:** [thư viện ref thiết kế](../../design-references/README.md) + [playbook](../../design-references/playbook.md). Ảnh bên đó chỉ để học bố cục/vật liệu/ánh sáng, không nhập vào `index.json` này hoặc để `pick` chọn làm ảnh sản xuất. Asset tự tạo từ brief vẫn qua QA và duyệt như quy trình dưới đây.
+
 Tạo 1 lần, dùng lại nhiều lần → ảnh ra trong vài giây, không tốn quota Codex cho bài thường.
 Engine: `scripts/asset_lib.py` · dùng trong ảnh: `scripts/creative.py pick` / `"image": {"src": "lib:<id>"}` / `"layers"`.
 

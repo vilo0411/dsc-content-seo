@@ -65,7 +65,7 @@
 - Ngoài phần chiến lược, có phần nền (cách lập, cấu tạo, công thức) để khớp truy vấn học thuật. Bài cho nhà đầu tư chủ động (P3) thêm hướng dẫn thực hành từng bước và sai lầm thường gặp.
 
 ### [I045] Ảnh: vẽ bằng design system, đúng kích thước CMS
-- Ảnh có chữ/số vẽ bằng code theo image-design-system.md (dsc_design.py): bìa 1000×600, trong bài 800×500, số khớp bài. Ảnh app: ảnh thật trên site, cắt ghép vào khung. AI sinh ảnh chỉ cho minh họa không chữ; Quota thì bỏ qua, không thay khối vuông PIL.
+- Ảnh có chữ/số vẽ bằng code theo image-design-system.md: bìa 1000×600, trong bài 800×500, số khớp bài; sơ đồ có sẵn mà mờ, chữ nhỏ, có logo đối thủ thì vẽ lại. Ảnh app: ảnh thật cắt vào khung. AI chỉ sinh minh họa không chữ; hết quota thì bỏ qua.
 
 ## ✅ Đã tự động hoá (vẫn phải tuân thủ khi viết)
 

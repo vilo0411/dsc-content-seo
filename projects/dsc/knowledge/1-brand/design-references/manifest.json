@@ -1,0 +1,431 @@
+{
+  "created": "2026-12-02",
+  "scope": "Pinterest public initial 15 images; not complete board",
+  "references": [
+    {
+      "id": "P01",
+      "source_url": "https://www.pinterest.com/nguyenvietloc0411/ch%E1%BB%A9ng-kho%C3%A1n/",
+      "image_url": "https://i.pinimg.com/originals/a6/be/48/a6be48ac87b3f0b7a735814c2a4aea4c.jpg",
+      "title": "Lưới và kính mờ",
+      "author": null,
+      "review_status": "visually_reviewed",
+      "usage": "reference_only_not_production",
+      "file": "images/P01.jpg",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "7b2066df472a2f064d9e9d8ecef1e9161e9a598273ad0a726b0767919d92100b",
+      "tags": [
+        "graphic",
+        "grid",
+        "glass"
+      ],
+      "visual_note_vi": "Vật thể vượt ô tạo chiều sâu; nhịp chữ đa kích thước. DSC học lưới và kính xanh, bỏ đồng xu, đỏ và serif.",
+      "reviewed_on": "2026-12-02",
+      "collected_on": "2026-12-02",
+      "license_status": "not_verified_reference_only"
+    },
+    {
+      "id": "P02",
+      "source_url": "https://www.pinterest.com/nguyenvietloc0411/ch%E1%BB%A9ng-kho%C3%A1n/",
+      "image_url": "https://i.pinimg.com/originals/48/31/33/483133428501e15e2775c3e716e8ecad.jpg",
+      "title": "Vòng sáng và độ sâu",
+      "author": null,
+      "review_status": "visually_reviewed",
+      "usage": "reference_only_not_production",
+      "file": "images/P02.jpg",
+      "width": 735,
+      "height": 919,
+      "download_url": "https://i.pinimg.com/736x/48/31/33/483133428501e15e2775c3e716e8ecad.jpg",
+      "sha256": "1efb57df3ad35ad9135ee64aac619533236b57a2fea2a13e558345889becb279",
+      "tags": [
+        "product",
+        "lighting",
+        "depth"
+      ],
+      "visual_note_vi": "Điện thoại ở tâm và giấy xoay quanh với độ mờ khác nhau. DSC học chiều sâu và hướng dẫn mắt, bỏ tay người, giấy hóa đơn, logo/app đối thủ và xanh dương.",
+      "reviewed_on": "2026-12-02",
+      "collected_on": "2026-12-02",
+      "license_status": "not_verified_reference_only"
+    },
+    {
+      "id": "P03",
+      "source_url": "https://www.pinterest.com/nguyenvietloc0411/ch%E1%BB%A9ng-kho%C3%A1n/",
+      "image_url": "https://i.pinimg.com/originals/f2/42/d4/f242d4c147d067b193717e14f7217a2b.jpg",
+      "title": "Chủ thể lớn và thẻ nổi",
+      "author": null,
+      "review_status": "visually_reviewed",
+      "usage": "reference_only_not_production",
+      "file": "images/P03.jpg",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "921ccc7154c5a9a7d0c945f483da41eea26804a64c6c81f3b7ecfab76235ea3f",
+      "tags": [
+        "3d",
+        "product",
+        "layout"
+      ],
+      "visual_note_vi": "Một chủ thể lệch phải, thẻ phụ bên trái. DSC học tỷ lệ và vùng sáng, chỉ ghép ảnh app thật nếu cần.",
+      "reviewed_on": "2026-12-02",
+      "collected_on": "2026-12-02",
+      "license_status": "not_verified_reference_only"
+    },
+    {
+      "id": "P04",
+      "source_url": "https://www.pinterest.com/nguyenvietloc0411/ch%E1%BB%A9ng-kho%C3%A1n/",
+      "image_url": "https://i.pinimg.com/originals/87/ae/1e/87ae1eb225293f7bcc98a601e1fce697.jpg",
+      "title": "Spotlight trung tâm",
+      "author": null,
+      "review_status": "visually_reviewed",
+      "usage": "reference_only_not_production",
+      "file": "images/P04.jpg",
+      "width": 1103,
+      "height": 1280,
+      "sha256": "ed9c864553704f8d94029cc1c4c3b3b4f264b4f7dcd65245ef0343efef4c54e6",
+      "tags": [
+        "3d",
+        "lighting"
+      ],
+      "visual_note_vi": "Vùng sáng trên nền sâu tạo tâm điểm. DSC học ánh sáng, bỏ mũi tên tăng và màn hình giao dịch gợi lợi nhuận.",
+      "reviewed_on": "2026-12-02",
+      "collected_on": "2026-12-02",
+      "license_status": "not_verified_reference_only"
+    },
+    {
+      "id": "P05",
+      "source_url": "https://www.pinterest.com/nguyenvietloc0411/ch%E1%BB%A9ng-kho%C3%A1n/",
+      "image_url": "https://i.pinimg.com/originals/2d/2a/46/2d2a467d01c2b8a153f7cd638d8b0716.jpg",
+      "title": "Đường chéo và lớp trước sau",
+      "author": null,
+      "review_status": "visually_reviewed",
+      "usage": "reference_only_not_production",
+      "file": "images/P05.jpg",
+      "width": 750,
+      "height": 938,
+      "sha256": "fde50f05a276286641ab6569eaff4c8b945a42dfb8f302fbee4d0a4ebe62a91c",
+      "tags": [
+        "graphic",
+        "layout",
+        "product"
+      ],
+      "visual_note_vi": "Chồng lớp điện thoại/nhân vật trên đường chéo. DSC giữ hướng dẫn mắt, thay thành mảng trừu tượng xanh.",
+      "reviewed_on": "2026-12-02",
+      "collected_on": "2026-12-02",
+      "license_status": "not_verified_reference_only"
+    },
+    {
+      "id": "P06",
+      "source_url": "https://www.pinterest.com/nguyenvietloc0411/ch%E1%BB%A9ng-kho%C3%A1n/",
+      "image_url": "https://i.pinimg.com/originals/ff/7e/5a/ff7e5aef59789875bab5f5a775874682.jpg",
+      "title": "Ảnh trên board Chứng khoán",
+      "author": null,
+      "review_status": "download_failed",
+      "usage": "reference_only_not_production",
+      "file": null,
+      "error": "HTTPSConnectionPool(host='i.pinimg.com', port=443): Max retries exceeded with url: /736x/ff/7e/5a/ff7e5aef59789875bab5f5a775874682.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='i.pinimg.com', port=443) at 0x105440c20>, 'Connection to i.pinimg.com timed out. (connect timeout=5)'))",
+      "collected_on": "2026-12-02",
+      "license_status": "not_verified_reference_only"
+    },
+    {
+      "id": "P07",
+      "source_url": "https://www.pinterest.com/nguyenvietloc0411/ch%E1%BB%A9ng-kho%C3%A1n/",
+      "image_url": "https://i.pinimg.com/originals/be/41/4e/be414efeceb87b3b3aa5c84941209cc5.jpg",
+      "title": "Một điểm nhấn giữa đám đông",
+      "author": null,
+      "review_status": "visually_reviewed",
+      "usage": "reference_only_not_production",
+      "file": "images/P07.jpg",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "5122f3a8b5ab072b7b8eabf37ea8444d99c51631279da455f42d9a1d728c9b27",
+      "tags": [
+        "contrast",
+        "graphic"
+      ],
+      "visual_note_vi": "Một silhouette sáng giữa các hình tối. DSC có thể học tương phản chọn lọc bằng khối trừu tượng; không dùng màu neon ngoài palette.",
+      "reviewed_on": "2026-12-02",
+      "collected_on": "2026-12-02",
+      "license_status": "not_verified_reference_only"
+    },
+    {
+      "id": "P08",
+      "source_url": "https://www.pinterest.com/nguyenvietloc0411/ch%E1%BB%A9ng-kho%C3%A1n/",
+      "image_url": "https://i.pinimg.com/originals/33/95/67/339567828e2bfaf61707b2cc528e9b0e.jpg",
+      "title": "Con số và nền ambient",
+      "author": null,
+      "review_status": "visually_reviewed",
+      "usage": "reference_only_not_production",
+      "file": "images/P08.jpg",
+      "width": 563,
+      "height": 1000,
+      "download_url": "https://i.pinimg.com/736x/33/95/67/339567828e2bfaf61707b2cc528e9b0e.jpg",
+      "sha256": "d5212889a1d8108f916cafd5cf6a592eaaed2cdb4e9a7e8851a53b79f4889463",
+      "tags": [
+        "typography",
+        "gradient"
+      ],
+      "visual_note_vi": "Số lớn ở phần trên, nền ambient dẫn mắt xuống CTA. DSC học phân cấp và khoảng trống, không dùng 92%, claim tăng lợi nhuận hay mũi tên của mẫu.",
+      "reviewed_on": "2026-12-02",
+      "collected_on": "2026-12-02",
+      "license_status": "not_verified_reference_only"
+    },
+    {
+      "id": "P09",
+      "source_url": "https://www.pinterest.com/nguyenvietloc0411/ch%E1%BB%A9ng-kho%C3%A1n/",
+      "image_url": "https://i.pinimg.com/originals/91/90/35/9190359ed3e12bd24008977c1355be8f.jpg",
+      "title": "Ẩn dụ công tắc",
+      "author": null,
+      "review_status": "visually_reviewed",
+      "usage": "reference_only_not_production",
+      "file": "images/P09.jpg",
+      "width": 2700,
+      "height": 3375,
+      "sha256": "41175d917168ffda8fbc683da9601596ef5c81eadcc094181541f3d27fb1c5e4",
+      "tags": [
+        "3d",
+        "concept",
+        "layout"
+      ],
+      "visual_note_vi": "Công tắc lớn gom nhiều tính năng thành một ý. DSC học cách dùng một ẩn dụ; không bịa tính năng hoặc giao diện công tắc của DSC.",
+      "reviewed_on": "2026-12-02",
+      "collected_on": "2026-12-02",
+      "license_status": "not_verified_reference_only"
+    },
+    {
+      "id": "P10",
+      "source_url": "https://www.pinterest.com/nguyenvietloc0411/ch%E1%BB%A9ng-kho%C3%A1n/",
+      "image_url": "https://i.pinimg.com/originals/5e/fd/71/5efd71f077010176c3639408daee0a8e.jpg",
+      "title": "Tổ chức bằng thẻ xếp lớp",
+      "author": null,
+      "review_status": "visually_reviewed",
+      "usage": "reference_only_not_production",
+      "file": "images/P10.jpg",
+      "width": 2062,
+      "height": 2560,
+      "sha256": "66f8e48e95c982434d102e3d19bb0c9dfd96ef7047e6bf1a24e2f59c4087ac7c",
+      "tags": [
+        "3d",
+        "material",
+        "lighting"
+      ],
+      "visual_note_vi": "Thẻ tài liệu được tổ chức trong một vật chứa, cạnh sáng tách bề mặt. DSC chuyển sang phiến kính, bỏ các hạng tài khoản của mẫu.",
+      "reviewed_on": "2026-12-02",
+      "collected_on": "2026-12-02",
+      "license_status": "not_verified_reference_only"
+    },
+    {
+      "id": "P11",
+      "source_url": "https://www.pinterest.com/nguyenvietloc0411/ch%E1%BB%A9ng-kho%C3%A1n/",
+      "image_url": "https://i.pinimg.com/originals/23/cb/b6/23cbb6bcbe4422c5680867a2639bbe15.jpg",
+      "title": "Chủ thể và vật liệu mềm",
+      "author": null,
+      "review_status": "visually_reviewed",
+      "usage": "reference_only_not_production",
+      "file": "images/P11.jpg",
+      "width": 2700,
+      "height": 3375,
+      "sha256": "6b6b45e935eb062a41f4898e81bc16ceaeb2d8962a307c18a3636ae39d99123a",
+      "tags": [
+        "3d",
+        "material"
+      ],
+      "visual_note_vi": "Điện thoại, vải và nền đá tạo tương phản vật liệu. DSC chỉ học độ rủ và cạnh sáng của dải mềm xanh, tránh thêm sân khấu hùng tráng làm loãng thông điệp.",
+      "reviewed_on": "2026-12-02",
+      "collected_on": "2026-12-02",
+      "license_status": "not_verified_reference_only"
+    },
+    {
+      "id": "P12",
+      "source_url": "https://www.pinterest.com/nguyenvietloc0411/ch%E1%BB%A9ng-kho%C3%A1n/",
+      "image_url": "https://i.pinimg.com/originals/1f/56/35/1f563556a6e7d3b1f367bc14b41698e8.jpg",
+      "title": "Khối nút và nhịp đường chéo",
+      "author": null,
+      "review_status": "visually_reviewed",
+      "usage": "reference_only_not_production",
+      "file": "images/P12.jpg",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "848c35919d895e813d02c08ab87b53ffeb027d325a26dfa3d17541d885a740de",
+      "tags": [
+        "3d",
+        "graphic"
+      ],
+      "visual_note_vi": "Nút lớn và các vật thể tạo đường chéo. Không dùng BUY/SELL, nến đỏ hay đồng xu trong quảng cáo DSC; học kích thước và khoảng cách.",
+      "reviewed_on": "2026-12-02",
+      "collected_on": "2026-12-02",
+      "license_status": "not_verified_reference_only"
+    },
+    {
+      "id": "P13",
+      "source_url": "https://www.pinterest.com/nguyenvietloc0411/ch%E1%BB%A9ng-kho%C3%A1n/",
+      "image_url": "https://i.pinimg.com/originals/4d/0e/e6/4d0ee6ad639df7fcd665d5b521b2b4ff.jpg",
+      "title": "Các lớp giao diện trong suốt",
+      "author": null,
+      "review_status": "visually_reviewed",
+      "usage": "reference_only_not_production",
+      "file": "images/P13.jpg",
+      "width": 1280,
+      "height": 1600,
+      "sha256": "a839eb8234c89b524efb46e578acfd59fa2ea6d9c8067b6f8b4ddbdc30bbcdc4",
+      "tags": [
+        "glass",
+        "product",
+        "layout"
+      ],
+      "visual_note_vi": "Nhiều lớp giao diện chồng quanh một thiết bị. DSC chỉ nên chọn một cụm thật có ý nghĩa; giảm số thẻ để tiêu đề không tranh chủ thể.",
+      "reviewed_on": "2026-12-02",
+      "collected_on": "2026-12-02",
+      "license_status": "not_verified_reference_only"
+    },
+    {
+      "id": "P14",
+      "source_url": "https://www.pinterest.com/nguyenvietloc0411/ch%E1%BB%A9ng-kho%C3%A1n/",
+      "image_url": "https://i.pinimg.com/originals/c8/3a/0c/c83a0c07112ecd46817c72c741a78523.webp",
+      "title": "Nền sáng và thẻ nổi",
+      "author": null,
+      "review_status": "visually_reviewed",
+      "usage": "reference_only_not_production",
+      "file": "images/P14.jpg",
+      "width": 2000,
+      "height": 2001,
+      "sha256": "5ecc23f29c15a3bec277118852fd37841a4948ccb40588a26598e5fe0ea3cfa5",
+      "tags": [
+        "product",
+        "layout"
+      ],
+      "visual_note_vi": "Thiết bị trên nền sáng cho cảm giác nhẹ; các thẻ chia quanh tâm. DSC giữ nền trắng/mint, không dùng logo cổ phiếu/app đối thủ hoặc tay người của ref.",
+      "reviewed_on": "2026-12-02",
+      "collected_on": "2026-12-02",
+      "license_status": "not_verified_reference_only"
+    },
+    {
+      "id": "P15",
+      "source_url": "https://www.pinterest.com/nguyenvietloc0411/ch%E1%BB%A9ng-kho%C3%A1n/",
+      "image_url": "https://i.pinimg.com/originals/c9/c7/44/c9c744cc44b27bb4f6791f0f0758e71c.jpg",
+      "title": "Nhiều thông tin và chủ thể lớn",
+      "author": null,
+      "review_status": "visually_reviewed",
+      "usage": "reference_only_not_production",
+      "file": "images/P15.jpg",
+      "width": 1024,
+      "height": 1280,
+      "sha256": "06af8c5e8f466a850fffd6146c1770ee7d0005ad44db429674e6e541e91564f1",
+      "tags": [
+        "3d",
+        "layout"
+      ],
+      "visual_note_vi": "Mascot và bảng tính năng cạnh tranh chú ý. Học cách gom chức năng nhưng rút xuống một ý; bỏ bò nhân hóa, vàng, lời đòn bẩy và claim của mẫu.",
+      "reviewed_on": "2026-12-02",
+      "collected_on": "2026-12-02",
+      "license_status": "not_verified_reference_only"
+    },
+    {
+      "id": "B01",
+      "source_url": "https://www.behance.net/gallery/232475089/Social-Media-Trading",
+      "image_url": "https://mir-s3-cdn-cf.behance.net/project_modules/1400/8e7139232475089.689ccc0fe782b.png",
+      "title": "Hai thiết bị theo đường chéo",
+      "author": null,
+      "review_status": "visually_reviewed",
+      "usage": "reference_only_not_production",
+      "file": "images/B01.jpg",
+      "width": 1400,
+      "height": 1867,
+      "sha256": "732fcd2a0b9b6b9db5aba7ad163f85697b537841502ea0e856debafde2fb3dac",
+      "tags": [
+        "product",
+        "lighting",
+        "layout"
+      ],
+      "visual_note_vi": "Hai thiết bị tạo chiều sâu trên nền tối. DSC nên giảm hạt trang trí, giữ một tiêu đề rõ; chỉ dùng ảnh giao diện DSC thật.",
+      "reviewed_on": "2026-12-02",
+      "collected_on": "2026-12-02",
+      "license_status": "not_verified_reference_only"
+    },
+    {
+      "id": "B02",
+      "source_url": "https://www.behance.net/gallery/248237801/Social-Media-Prop-Firm-Fundedseat",
+      "image_url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/32ce76248237801.69ecd41c602ce.png",
+      "title": "Chữ lớn và hai card",
+      "author": null,
+      "review_status": "visually_reviewed",
+      "usage": "reference_only_not_production",
+      "file": "images/B02.jpg",
+      "width": 1080,
+      "height": 1080,
+      "sha256": "e340eb6e7a5d5dbd62606abb3c037f238609ea174425d2ee1efb262dc3533134",
+      "tags": [
+        "typography",
+        "graphic",
+        "layout"
+      ],
+      "visual_note_vi": "Khối chữ là tâm điểm, hai card bổ trợ một bên. DSC học tỷ lệ chữ/card, dùng palette DSC, không chuyển claim giá hay payout sang.",
+      "reviewed_on": "2026-12-02",
+      "collected_on": "2026-12-02",
+      "license_status": "not_verified_reference_only"
+    }
+  ],
+  "requested_behance": [
+    {
+      "id": "U01",
+      "title": "Backstop Social Media Ad Design Trading",
+      "source_url": "https://www.behance.net/gallery/257161291/Backstop-Social-Media-Ad-Design-Trading",
+      "review_status": "blocked_http_403_not_viewed",
+      "file": null,
+      "checked_on": "2026-12-02"
+    },
+    {
+      "id": "U02",
+      "title": "Traders Launch Social Media Creatives",
+      "source_url": "https://www.behance.net/gallery/256921865/Traders-Launch-Social-Media-Creatives",
+      "review_status": "blocked_http_403_not_viewed",
+      "file": null,
+      "checked_on": "2026-12-02"
+    },
+    {
+      "id": "U03",
+      "title": "FundedSeat Prop Firm Social Media Design",
+      "source_url": "https://www.behance.net/gallery/256877441/FundedSeat-Prop-Firm-Social-Media-Design",
+      "review_status": "blocked_http_403_not_viewed",
+      "file": null,
+      "checked_on": "2026-12-02"
+    },
+    {
+      "id": "U04",
+      "title": "Trading Firm Social Media Ad Campaign",
+      "source_url": "https://www.behance.net/gallery/255951957/Trading-Firm-Social-Media-Ad-Campaign",
+      "review_status": "blocked_http_403_not_viewed",
+      "file": null,
+      "checked_on": "2026-12-02"
+    },
+    {
+      "id": "U05",
+      "title": "Meta Ad Campaign PrimeX Capital",
+      "source_url": "https://www.behance.net/gallery/204334071/Meta-Ad-Campaign-PrimeX-Capital",
+      "review_status": "blocked_http_403_not_viewed",
+      "file": null,
+      "checked_on": "2026-12-02"
+    }
+  ],
+  "local_folders": {
+    "status": "waiting_for_user_paths",
+    "expected": 3,
+    "reviewed": 0
+  },
+  "counts": {
+    "pinterest_listed": 15,
+    "downloaded": 16,
+    "visually_reviewed": 16
+  },
+  "learning_documents": [
+    {
+      "title": "Hướng dẫn design cơ bản",
+      "source_path": "/Users/nguyenvietloc/Downloads/huong-dan-design-co-ban.md",
+      "local_file": "sources/huong-dan-design-co-ban.md",
+      "sha256": "541b1de6d4151b4794d6cb18093f3386120a05056863a2c8e8a5e374a3aceecb",
+      "read_on": "2026-12-02",
+      "application": "design-foundations-dsc.md",
+      "source_type": "user_provided_secondary_summary",
+      "external_sources_reverified": false,
+      "numeric_examples": "heuristics_not_universal_rules"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "has_voiceover": false,
+  "voice": null,
+  "speech": [],
+  "list_delivery": "Each numbered benefit (01, 02, 03) is introduced with a sharp visual transition synchronized with a percussive chime and a slide sound effect.",
+  "music": {
+    "present": true,
+    "genre": "Upbeat Electronic Pop",
+    "mood": "Energetic, positive, fast-paced",
+    "approx_bpm": 128,
+    "key_mode": "major",
+    "changes": [],
+    "level_vs_voice": "no voice"
+  },
+  "sfx": [
+    {
+      "t": 0.0,
+      "what": "Whoosh and pop as graphic elements appear"
+    },
+    {
+      "t": 2.0,
+      "what": "Sharp chime and slide for item 01"
+    },
+    {
+      "t": 4.0,
+      "what": "Sharp chime and slide for item 02"
+    },
+    {
+      "t": 6.0,
+      "what": "Sharp chime and slide for item 03"
+    },
+    {
+      "t": 8.0,
+      "what": "Final chime and cash register 'ka-ching' sound"
+    }
+  ],
+  "scene_cuts": [
+    2.0,
+    4.0,
+    6.0,
+    8.0
+  ],
+  "structure": "0.0-2.0: Hook (Open account); 2.0-8.0: Three key benefits (01, 02, 03); 8.0-10.0: CTA (Open app).",
+  "what_makes_audio_work": "The fast-paced, rhythmic music and synchronized SFX create a sense of efficiency and speed, matching the '3-minute' promise. The lack of voiceover keeps the focus on the vibrant, text-heavy visuals.",
+  "measured": {
+    "speech_db": null,
+    "gap_db": -8.857132911682129,
+    "pauses_s": [],
+    "syllables_per_s_while_talking": null
+  }
+}

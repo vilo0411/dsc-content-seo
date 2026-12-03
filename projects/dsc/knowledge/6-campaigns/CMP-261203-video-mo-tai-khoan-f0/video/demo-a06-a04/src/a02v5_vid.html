@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="dsc-dark.css">
+<script src="lib.js"></script><script src="dsc-dark-v03.js"></script><script src="v5_common.js"></script><script src="audio/vo_a02_v05/timeline_mk158.js"></script>
+<style>
+  /* G3/A02 V05 — WB-V05-3 (approved 03/12): 10.000.000đ counter -> receipt prints "BẠN TRẢ" (fee from 0,1%) -> tear line ->
+     "BẠN NHẬN" 3 ticks -> CTA + fee-schedule note. Facts: dsc.com.vn/bieu-phi (from 20/08/2025); 0,1% = accounts managed by
+     Tư vấn số; no "phí duy trì" claim (custody fee exists). A06/A04 V05.3 style; caption band bottom 1560. */
+  .page { width: 1080px; height: 1920px; }
+  .el { position: absolute; left: 0; top: 0; will-change: transform, opacity; }
+  .hlv { width: 960px; font-size: 84px; }
+  #amt { width: 960px; text-align: center; font-weight: 800; font-size: 124px; letter-spacing: -.03em; white-space: nowrap; }
+  #amt .q { display: inline-block; margin-left: 18px; background: linear-gradient(90deg,#8CFFCC,#2AD03D); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  #amt .s { display: block; font-size: 30px; font-weight: 700; letter-spacing: .16em; color: var(--note); margin-top: 6px; }
+  #rc { width: 880px; overflow: hidden; }
+  #paper { width: 880px; background: #F4F7F5; color: var(--gun); border-radius: 6px 6px 0 0; padding: 44px 50px 40px; box-shadow: 0 30px 60px rgba(0,0,0,.45); }
+  .rh { display: flex; justify-content: space-between; align-items: center; font-size: 28px; font-weight: 800; letter-spacing: .2em; color: #5c6762; }
+  .rh img { height: 34px; }
+  .sec { font-size: 36px; font-weight: 800; letter-spacing: .18em; margin-top: 30px; color: #14A46E; }
+  .ln { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 18px 0; border-bottom: 2px dashed #c9d3ce; font-size: 40px; font-weight: 600; }
+  .ln b { font-weight: 800; white-space: nowrap; }
+  .ln small { display: block; font-size: 26px; font-weight: 600; color: #6d7873; margin-top: 4px; }
+  .tear { height: 26px; margin: 26px -50px; background: linear-gradient(135deg, #F4F7F5 25%, transparent 25%) -13px 0/26px 26px, linear-gradient(225deg, #F4F7F5 25%, transparent 25%) -13px 0/26px 26px;
+          background-color: transparent; position: relative; }
+  .tear::after { content: ""; position: absolute; left: 0; right: 0; top: 12px; border-top: 3px dashed #9aa5a0; }
+  .get { display: flex; align-items: center; gap: 22px; padding: 20px 0; font-size: 46px; font-weight: 800; line-height: 1.15; }
+  .get .ck { flex: none; width: 70px; height: 70px; border-radius: 50%; background: linear-gradient(90deg,#61CC6C,#14A46E); display: grid; place-items: center; }
+  .get small { display: block; font-size: 28px; font-weight: 600; color: #5c6762; margin-top: 4px; }
+  #end { width: 960px; text-align: center; font-size: 58px; font-weight: 800; line-height: 1.25; }
+  #feenote { width: 960px; font-size: 24px; line-height: 1.45; text-align: center; color: var(--sub); }
+  body.broll, body.broll .page { background: transparent !important; }
+  body.broll .page::before { display: none; }
+</style></head>
+<body><div class="page" id="root"></div>
+<script>
+const AS = '../assets/';
+const T = id => VO.lines.find(l => l.id === id).start;
+const E = id => { const l = VO.lines.find(x => x.id === id); return l.start + l.dur; };
+const PAY = [['Giá trị lệnh', '10.000.000đ', ''], ['Phí giao dịch', 'từ 10.000đ', 'từ 0,1% giá trị lệnh*'], ['Khi bán: thuế TNCN', '0,1%', 'theo quy định']];
+const GET = [['Khóa tân thủ', 'miễn phí'], ['Đầu tư mô phỏng', 'tập trước, không phát sinh phí'], ['Cập nhật thị trường liên tục', 'cùng chuyên viên phân tích · DSC Forum + Zalo']];
+const LOGO = '<svg width="0" height="0"></svg>';
+$('root').innerHTML = `
+  <div style="position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(180deg,rgba(39,45,43,0),rgba(39,45,43,.92) 50%)"></div>
+  <div class="el" id="brdim" style="width:1080px;height:1920px;background:linear-gradient(180deg,rgba(39,45,43,.8),rgba(39,45,43,.5) 40%,rgba(39,45,43,.6) 70%,rgba(39,45,43,.9))"></div>
+  <img class="logo" src="${AS}real/logo-dsc-white.svg" style="left:60px;top:160px">
+  <div class="tag" style="right:60px;top:160px">DEMO Ý TƯỞNG · CHƯA DUYỆT CHẠY</div>
+
+  <div class="hl hlv el" id="h1">Mua 10 triệu<br><span class="ac">phí bao nhiêu?</span></div>
+  <div class="el" id="amt"><span id="amtN">0</span>đ<span class="q" id="qm">?</span><span class="s">GIÁ TRỊ LỆNH VÍ DỤ</span></div>
+
+  <div class="el" id="rc"><div id="paper">
+    <div class="rh"><span>PHIẾU MINH HỌA</span><span>DSC</span></div>
+    <div class="sec" id="secPay">BẠN TRẢ</div>
+    ${PAY.map((r, i) => `<div class="ln" id="p${i}"><span>${r[0]}${r[2] ? `<small>${r[2]}</small>` : ''}</span><b>${r[1]}</b></div>`).join('')}
+    <div class="tear" id="tear"></div>
+    <div class="sec" id="secGet">MỞ TÀI KHOẢN DSC, BẠN ĐƯỢC</div>
+    ${GET.map((r, i) => `<div class="get" id="g${i}"><span class="ck">${LI.check}</span><span>${r[0]}<small>${r[1]}</small></span></div>`).join('')}
+  </div></div>
+
+  <div class="cta el" id="cta" style="width:900px;height:116px;font-size:42px"><span>Mở tài khoản chứng khoán DSC</span><span class="ar" style="width:54px;height:54px">${LI.arrow()}</span></div>
+  <div class="el" id="feenote">*Biểu phí áp dụng từ 20/08/2025, xem tại dsc.com.vn/bieu-phi.<br>Mức 0,1% áp dụng theo điều kiện tài khoản.</div>
+`;
+$('root').insertAdjacentHTML('beforeend', endCardHTML('../assets/icons3d-dsc/'));
+applyBg('bg-em-lighttrail-r');
+const HY = 300;
+const BR = location.search.includes('broll');
+if (BR) document.body.classList.add('broll');
+window.renderAt = function (t) {
+  const t2 = T('l2'), t3 = T('l3'), t4 = T('l4'), t5 = T('l5') - .2, e1 = E('l1');
+  place('h1', kf(t, [[0, { x: 60, y: HY, o: 1 }], [t2 - .3, { x: 60, y: HY, o: 1 }], [t2, { x: 60, y: HY - 40, o: 0 }]]));
+  // counter up to 10.000.000đ, "?" blinks while the question ends
+  const n = Math.round(1e7 * P(t, .3, e1 - .6, 'out') / 1e5) * 1e5;
+  $('amtN').textContent = n.toLocaleString('vi-VN');
+  S('qm', { o: t < e1 - .6 ? 0 : .35 + .65 * (Math.sin(t * 9) > 0 ? 1 : 0) });
+  place('amt', { x: 60, y: 820, o: P(t, .1, .4) * (1 - P(t, t2 - .1, t2 + .25)), s: 1 + .04 * P(t, e1 - .6, e1 - .4, 'back') });
+
+  // receipt: prints downward on l2 (paper slides out of a slot), scrolls up past the tear on l3, folds into a card on l5
+  const paperH = $('paper').offsetHeight;
+  const payH = $('tear').offsetTop + 60;                      // visible height for the BẠN TRẢ part
+  let vis = L(0, payH, P(t, t2 - .05, t2 + 2.6, 'lin'));     // printing
+  vis = L(vis, paperH, P(t, t3 - .1, t3 + 1.6, 'out'));
+  const scrollUp = L(0, payH - 230, P(t, t3 - .1, t3 + 1.2, 'inOut'));
+  const ry = L(520, 440, P(t, t3 - .1, t3 + .6, 'inOut'));
+  $('rc').style.height = Math.max(1, vis - scrollUp) + 'px';
+  $('paper').style.transform = `translateY(${-scrollUp}px)`;
+  const fold = P(t, t5 - .1, t5 + .45, 'inOut');
+  place('rc', { x: 100, y: ry, o: P(t, t2 - .1, t2 + .1) * (1 - fold) });   // receipt fades; centred end card (no shrink, user 03/12)
+  // BẠN TRẢ lines print one by one; on BẠN NHẬN they shrink in emphasis
+  [0, 1, 2].forEach(i => S('p' + i, { o: P(t, t2 + .2 + i * .75, t2 + .45 + i * .75) * L(1, .55, P(t, t3, t3 + .5)) }));
+  S('secPay', { o: L(1, .55, P(t, t3, t3 + .5)) });
+  const gt = [t3 + 1.2, t3 + 2.3, t4 + .2];
+  [0, 1, 2].forEach(i => { const p = P(t, gt[i], gt[i] + .3, 'back'); S('g' + i, { o: P(t, gt[i], gt[i] + .2), x: L(-30, 0, p) }); });
+
+  endCardAt(t, t5 + .05);
+  const c = pop(t, t5 + .3, .5);
+  place('cta', { x: 90, y: 1220, s: c.s * (1 + .015 * Math.sin(Math.max(0, t - t5 - 1) * 3)), o: c.o });
+  place('feenote', { x: 60, y: 1356, o: P(t, t5 + .5, t5 + .9) });
+  S('brdim', { o: BR ? 1 : 0 });
+  captionsAt(t);
+};
+captionsInit();
+renderAt(0);
+</script></body></html>

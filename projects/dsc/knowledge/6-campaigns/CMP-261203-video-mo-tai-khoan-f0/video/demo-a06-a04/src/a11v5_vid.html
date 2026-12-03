@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="dsc-dark.css">
+<script src="lib.js"></script><script src="dsc-dark-v03.js"></script><script src="v5_common.js"></script><script src="audio/vo_a11_v05/timeline_mk158.js"></script>
+<style>
+  /* G1/A11 V05 — WB-V05-3 (approved 03/12): order types LO/ATO/ATC, touch ring hesitates on MUA, then learn + practice,
+     back to the same screen pressing with confidence. A06/A04 V05.3 style; caption band bottom 1560. Illustrative screen: no ticker / price. */
+  .page { width: 1080px; height: 1920px; }
+  .el { position: absolute; left: 0; top: 0; will-change: transform, opacity; }
+  .hlv { width: 960px; font-size: 84px; }
+  #scr { width: 760px; padding: 40px 40px 44px; }
+  .sh { display: flex; justify-content: space-between; align-items: center; font-size: 40px; font-weight: 800; }
+  .sh span { font-size: 18px; font-weight: 700; letter-spacing: .1em; color: var(--mint); border: 1px solid rgba(140,255,204,.45); border-radius: 999px; padding: 6px 14px; }
+  .tabs { display: flex; margin-top: 26px; border-radius: 18px; overflow: hidden; border: 1px solid rgba(255,255,255,.14); }
+  .tabs div { flex: 1; text-align: center; font-size: 32px; font-weight: 800; padding: 16px 0; color: var(--note); }
+  .tabs .on { background: rgba(42,208,61,.2); color: #fff; }
+  .lt { font-size: 20px; font-weight: 700; letter-spacing: .14em; color: var(--note); margin-top: 28px; }
+  .chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 14px; }
+  .chip4 { position: relative; text-align: center; font-size: 36px; font-weight: 800; padding: 20px 0; border-radius: 18px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.16); }
+  .chip4 .ok { position: absolute; right: -10px; top: -14px; width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(90deg,#61CC6C,#14A46E); display: grid; place-items: center; }
+  .chip4 .ok svg { width: 22px; height: 22px; }
+  .fld { display: flex; justify-content: space-between; margin-top: 16px; font-size: 28px; font-weight: 600; color: var(--sub); padding: 20px 24px; border-radius: 16px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.1); }
+  .fld i { font-style: normal; color: var(--note); }
+  .pill { position: relative; height: 104px; margin-top: 30px; border-radius: 999px; background: linear-gradient(90deg,#61CC6C,#14A46E); overflow: hidden; }
+  .pill span { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 800; font-size: 44px; color: var(--gun); }
+  .pill .sim { background: var(--mint); font-size: 38px; }
+  #ring { width: 120px; height: 120px; border-radius: 50%; border: 6px solid rgba(255,255,255,.9); background: rgba(255,255,255,.18); box-shadow: 0 0 30px rgba(255,255,255,.4); }
+  #ripple { width: 120px; height: 120px; border-radius: 50%; border: 4px solid var(--mint); }
+  .fly { font-weight: 800; font-size: 44px; color: var(--gun); background: var(--mint); border-radius: 999px; padding: 10px 26px; box-shadow: 0 14px 30px rgba(0,0,0,.35); }
+  #warn { width: 96px; height: 96px; border-radius: 50%; background: #F5B731; display: grid; place-items: center; font-size: 60px; font-weight: 800; color: var(--gun); box-shadow: 0 0 40px rgba(245,183,49,.5); }
+  .lab { font-weight: 800; font-size: 128px; line-height: 1.3; padding: 0 6px 10px; letter-spacing: -.02em; white-space: nowrap;
+         background: linear-gradient(90deg, #8CFFCC, #2AD03D); -webkit-background-clip: text; background-clip: text; color: transparent;
+         filter: drop-shadow(0 10px 30px rgba(42,208,61,.35)); }
+  .big { width: 880px; padding: 52px 52px 46px; }
+  .big .ic { position: absolute; right: 30px; top: -150px; width: 210px; filter: drop-shadow(0 24px 30px rgba(0,0,0,.5)); }
+  .big .t { font-size: 60px; font-weight: 800; line-height: 1.08; }
+  .big .d { font-size: 30px; font-weight: 500; line-height: 1.4; color: var(--sub); margin-top: 12px; }
+  .ot { display: flex; align-items: center; gap: 22px; padding: 20px 0; border-top: 1px solid rgba(255,255,255,.1); font-size: 32px; font-weight: 600; color: var(--sub); }
+  .ot b { flex: 0 0 120px; text-align: center; font-size: 34px; font-weight: 800; color: var(--gun); background: var(--mint); border-radius: 14px; padding: 8px 0; }
+  .bal { display: flex; justify-content: space-between; margin-top: 18px; font-size: 28px; font-weight: 600; color: var(--sub); }
+  .bal b { color: var(--mint); }
+  .ebk { font-weight: 800; font-size: 26px; letter-spacing: .14em; color: var(--gun); background: var(--mint); border-radius: 999px; padding: 10px 24px; white-space: nowrap; }
+  body.broll, body.broll .page { background: transparent !important; }
+  body.broll .page::before { display: none; }
+</style></head>
+<body><div class="page" id="root"></div>
+<script>
+const AS = '../assets/', IC = AS + 'icons3d-dsc/';
+const T = id => VO.lines.find(l => l.id === id).start;
+const E = id => { const l = VO.lines.find(x => x.id === id); return l.start + l.dur; };
+const TYPES = ['LO', 'ATO', 'ATC', 'MP'];
+const OK = `<span class="ok">${LI.check}</span>`;
+$('root').innerHTML = `
+  <div style="position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(180deg,rgba(39,45,43,0),rgba(39,45,43,.92) 50%)"></div>
+  <div class="el" id="brdim" style="width:1080px;height:1920px;background:linear-gradient(180deg,rgba(39,45,43,.85),rgba(39,45,43,.5) 30%,rgba(39,45,43,.5) 70%,rgba(39,45,43,.92))"></div>
+  <img class="logo" src="${AS}real/logo-dsc-white.svg" style="left:60px;top:160px">
+  <div class="tag" style="right:60px;top:160px">DEMO Ý TƯỞNG · CHƯA DUYỆT CHẠY</div>
+
+  <div class="glass el" id="scr">
+    <div class="sh">Đặt lệnh<span>MÀN HÌNH MINH HỌA</span></div>
+    <div class="tabs"><div class="on">Mua</div><div>Bán</div></div>
+    <div class="lt">LOẠI LỆNH</div>
+    <div class="chips">${TYPES.map((k, i) => `<div class="chip4" id="c${i}">${k}<span class="ok" id="ck${i}">${LI.check}</span></div>`).join('')}</div>
+    <div class="fld"><span>Khối lượng</span><i>— —</i></div>
+    <div class="pill" id="buy"><span>MUA</span><span class="sim" id="buySim">Đầu tư mô phỏng ✓</span></div>
+  </div>
+  ${TYPES.map((k, i) => `<div class="fly el" id="f${i}">${k}</div>`).join('')}
+  <div class="el" id="ripple"></div>
+  <div class="el" id="ring"></div>
+  <div class="el" id="warn">!</div>
+
+  <div class="hl hlv el" id="h1">Chưa rõ LO, ATO, ATC<br><span class="ac">đã bấm Mua?</span></div>
+  <div class="hl hlv el" id="h2">Sợ bấm sai<br><span class="ac">mất tiền thật?</span></div>
+
+  <div class="ebk el" id="ebk">MỞ TÀI KHOẢN DSC · BẠN ĐƯỢC</div>
+  <div class="lab el" id="LB0">HỌC</div>
+  <div class="lab el" id="LB1">TẬP</div>
+  <div class="glass big el" id="B-learn"><img class="ic" src="${IC}mo-ic3d-learn.png"><div class="t">Khóa tân thủ<br>miễn phí</div><div class="d">Tìm hiểu từng loại lệnh</div>
+    <div style="margin-top:22px">
+      <div class="ot" id="o0"><b>LO</b>Lệnh giới hạn: giá bạn chọn</div>
+      <div class="ot" id="o1"><b>ATO</b>Khớp tại giá mở cửa</div>
+      <div class="ot" id="o2"><b>ATC</b>Khớp tại giá đóng cửa</div></div></div>
+  <div class="glass big el" id="B-practice"><img class="ic" src="${IC}mo-ic3d-practice.png" style="width:130px;right:70px;top:-175px">
+    <div class="t">Đầu tư mô phỏng</div><div class="d">Đặt sai cũng không mất đồng nào</div>
+    <div class="pill" id="pill"><span>Đặt lệnh Mua</span><span class="sim" id="pSim">Đầu tư mô phỏng ✓</span></div>
+    <div class="bal"><span>Số dư thật</span><b id="bal">vẫn nguyên ✓</b></div></div>
+
+  <div class="hl hlv el" id="h5">Hiểu lệnh<br>mua <span class="ac">TỰ TIN</span></div>
+  <div class="cta el" id="cta" style="width:900px;height:116px;font-size:42px"><span>Mở tài khoản chứng khoán DSC</span><span class="ar" style="width:54px;height:54px">${LI.arrow()}</span></div>
+  <div class="note el" id="note" style="width:960px;font-size:22px;text-align:center">Đăng ký trực tuyến. Giao dịch thật sau khi hoàn tất xác thực theo quy định.</div>
+`;
+$('root').insertAdjacentHTML('beforeend', endCardHTML(IC));
+applyBg('st-hanoi-dusk');
+const HY = 300, SX = 160, SY = 760;
+const BR = location.search.includes('broll');
+if (BR) document.body.classList.add('broll');
+window.renderAt = function (t) {
+  const t2 = T('l2'), t3 = T('l3'), t4 = T('l4'), t5 = T('l5'), t6 = T('l6') - .2, e1 = E('l1'), e5 = E('l5');
+  // --- order screen: on screen for hook + l2, gone for learn/practice, back for l5, docks small for CTA
+  const sIn = P(t, 0, .4), sOut = P(t, t3 - .3, t3 + .05), sBack = P(t, t5 - .1, t5 + .35), dock = P(t, t6 - .1, t6 + .45, 'inOut');
+  const shake = 10 * Math.sin(t * 60) * P(t, t2 + .2, t2 + .35) * (1 - P(t, t2 + 1.1, t2 + 1.4));
+  const sy = SY;   // no shrink/dock at the end (user 03/12): screen fades, centred end card takes over
+  place('scr', { x: SX + shake, y: sy + 40 * (1 - sIn), o: t < t4 ? sIn * (1 - sOut) : sBack * (1 - dock) });
+  const fy = 0;
+  // chips orbit around the screen during the hook, drop on l2
+  const orbit = [[40, 660, -8], [850, 700, 7], [40, 1250, 6], [860, 1290, -6]];
+  TYPES.forEach((_, i) => {
+    const a = pop(t, .25 + i * .2, .4);
+    const wob = 14 * Math.sin(t * 2.4 + i * 1.7);
+    const fall = P(t, t2 + .3 + i * .06, t2 + 1.1 + i * .06, 'inOut');
+    const [x, y, r] = orbit[i];
+    place('f' + i, { x, y: y + wob + 900 * fall, r: r + 40 * fall, s: a.s, o: a.o * (1 - fall) });
+  });
+  // touch ring: approaches MUA, hesitates (in, back out, in) then freezes at the end of the question
+  const bx = SX + 320, by = sy + $('buy').offsetTop + 52 - 60;   // ring centred on MUA
+  const hes = t < e1 ? [[0, { x: 900, y: 1400, o: 0 }], [.6, { x: 760, y: 1250, o: 1 }], [1.4, { x: bx + 20, y: by + 10, o: 1 }], [2.0, { x: bx + 140, y: by + 110, o: 1 }],
+    [2.7, { x: bx + 40, y: by + 30, o: 1 }], [3.2, { x: bx + 110, y: by + 90, o: 1 }]] : null;
+  let ring;
+  if (t < t2 + .3) ring = kf(Math.min(t, e1 - .2), hes || [[0, { x: bx + 110, y: by + 90, o: 1 }]]), ring.o *= 1 - P(t, t2, t2 + .3);
+  else ring = kf(t, [[t5 + .2, { x: 900, y: 1400, o: 0 }], [t5 + .6, { x: bx + 160, y: by + 150, o: 1 }], [t5 + 1.0, { x: bx, y: by, o: 1 }]]);
+  const press = t5 + 1.05, pd = P(t, press, press + .1) * (1 - P(t, press + .1, press + .3));
+  place('ring', { x: ring.x, y: ring.y, s: 1 - .25 * pd, o: ring.o * (1 - P(t, press + .4, press + .7)) * (t < t4 ? 1 : sBack * (1 - dock)) });
+  const rp = P(t, press, press + .6);
+  place('ripple', { x: bx, y: by, s: 1 + 2.4 * rp, o: (t > press ? 1 - rp : 0) });
+  S('buySim', { o: P(t, press + .1, press + .3) });
+  S('buy', { s: 1 - .05 * pd });
+  TYPES.forEach((_, i) => S('ck' + i, { o: t > t4 ? P(t, t5 + .2 + i * .1, t5 + .4 + i * .1) : 0, s: L(.4, 1, P(t, t5 + .2 + i * .1, t5 + .5 + i * .1, 'back')) }));
+  place('warn', { x: SX + 640, y: SY - 40, ...pop(t, t2 + .15, .4, t3 - .4) });
+
+  place('h1', kf(t, [[0, { x: 60, y: HY, o: 1 }], [t2 - .3, { x: 60, y: HY, o: 1 }], [t2, { x: 60, y: HY - 40, o: 0 }]]));
+  place('h2', kf(t, [[t2 - .05, { x: 60, y: HY + 40, o: 0 }], [t2 + .3, { x: 60, y: HY, o: 1 }], [t3 - .3, { x: 60, y: HY, o: 1 }], [t3, { x: 60, y: HY - 40, o: 0 }]]));
+
+  // --- learn / practice: big label + card (labels shown, never spoken)
+  [['learn', t3, t4], ['practice', t4, t5]].forEach(([id, a, b], i) => {
+    place('B-' + id, kf(t, [[a - .05, { x: 100, y: 820, o: 0, s: .92 }], [a + .4, { x: 100, y: 700, o: 1, s: 1, _e: 'out' }],
+      [b - .35, { x: 100, y: 690, o: 1, s: 1 }], [b - .05, { x: 100, y: 620, o: 0, s: .96 }]]));
+    const p = pop(t, a - .05, .45, b - .3, .25);
+    place('LB' + i, { x: 94, y: 400 + L(30, 0, P(t, a - .05, a + .3)), s: p.s, o: p.o });
+  });
+  place('ebk', { x: 100, y: 330, o: P(t, t3 - .05, t3 + .3) * (1 - P(t, t5 - .3, t5)) });
+  [0, 1, 2].forEach(i => S('o' + i, { o: P(t, t3 + .6 + i * .45, t3 + .9 + i * .45), x: L(30, 0, P(t, t3 + .6 + i * .45, t3 + .9 + i * .45)) }));
+  const pr = t4 + 1.6, pp = P(t, pr, pr + .12) * (1 - P(t, pr + .12, pr + .3));
+  S('pill', { s: 1 - .06 * pp });
+  S('pSim', { o: P(t, pr + .15, pr + .35) });
+  S('bal', { o: .35 + .65 * P(t, pr + .5, pr + .8) });
+
+  // --- l5 confident press, then CTA
+  place('h5', kf(t, [[t5 - .05, { x: 60, y: HY + 40, o: 0 }], [t5 + .3, { x: 60, y: HY, o: 1 }], [t6 - .2, { x: 60, y: HY, o: 1 }], [t6 + .1, { x: 60, y: HY - 40, o: 0 }]]));
+  endCardAt(t, t6 + .05);
+  const c = pop(t, t6 + .3, .5);
+  place('cta', { x: 90, y: 1250, s: c.s * (1 + .015 * Math.sin(Math.max(0, t - t6 - 1) * 3)), o: c.o });
+  place('note', { x: 60, y: 1584, o: P(t, t6 + .6, t6 + 1) });
+  S('brdim', { o: BR ? 1 : 0 });
+  if (BR) { ['scr', 'ring', 'ripple', 'warn', 'f0', 'f1', 'f2', 'f3'].forEach(id => S(id, { o: 0 })); }   // real hand on the phone carries hook + l5
+  captionsAt(t);
+};
+captionsInit();
+renderAt(0);
+</script></body></html>
